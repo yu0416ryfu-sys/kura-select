@@ -4,7 +4,7 @@ description: "使い捨ての流せるトイレブラシを1個あたりのコ�
 category: "flushable-toilet-brush"
 publishedAt: "2026-06-12"
 articleType: "comparison"
-updatedAt: "2026-11-26"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/6172915/"
         matchStatus: "pending"
-        updatedAt: "2026-11-24"
+        updatedAt: "2026-11-28"
         price: 2577
         rating: 4.58
         reviewCount: 104
@@ -68,8 +68,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaya-to%2F20260917004134-01434.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-14"
-        price: 2018
+        updatedAt: "2026-11-28"
+        price: 2225
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/maya-to_20260917004134-01434"
@@ -78,9 +78,9 @@ products:
   - rank: 3
     name: "スクラビングバブル 流せるトイレブラシ 本体+替え16個"
     brand: "スクラビングバブル"
-    price: 1603
+    price: 1812
     capacity: "本体+替え16個"
-    pricePerUnit: "約100円/個"
+    pricePerUnit: "約113円/個"
     rating: 4
     reviewCount: 3
     features:
@@ -101,13 +101,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhatuki%2Fhb00001454.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftomopoko%2Fb0cshz6q7n.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-24"
-        price: 2090
-        rating: 4.86
-        reviewCount: 14
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/hatuki_hb00001454"
+        updatedAt: "2026-11-28"
+        price: 1070
+        rating: 4.45
+        reviewCount: 11
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tomopoko_b0cshz6q7n"
         available: true
   - rank: 4
     name: "スクラビングバブル 流せるトイレブラシ 本体+替え4個"

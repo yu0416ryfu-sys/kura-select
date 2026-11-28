@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-11-26"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1
@@ -152,7 +152,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkyusyusangyou%2Fdotwan-008.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 1199
         rating: 4.96
         reviewCount: 23

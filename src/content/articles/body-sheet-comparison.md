@@ -4,7 +4,7 @@ description: "汗拭きシート・ボディシートを1枚あたりのコス�
 category: "body-sheet"
 publishedAt: "2026-06-10"
 articleType: "comparison"
-updatedAt: "2026-11-27"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1
@@ -203,9 +203,9 @@ products:
   - rank: 7
     name: "ギャツビー アイスデオドラント ボディペーパー"
     brand: "マンダム（GATSBY）"
-    price: 2080
+    price: 2087
     capacity: "30枚"
-    pricePerUnit: "約69円/枚"
+    pricePerUnit: "約70円/枚"
     rating: 4.81
     reviewCount: 21
     features:

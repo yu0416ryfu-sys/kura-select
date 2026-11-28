@@ -4,7 +4,7 @@ description: "ラップ・アルミホイルを1mあたりの価格で徹底比�
 category: "wrap-foil"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-11-26"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "NEWクレラップ ミニミニ 15cm"
@@ -101,7 +101,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901422153502.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 490
         rating: 4.86
         reviewCount: 7
@@ -248,8 +248,8 @@ products:
     price: 1881
     capacity: "22cm×50m×3本"
     pricePerUnit: "約13円/m"
-    rating: 4.73
-    reviewCount: 83
+    rating: 4.74
+    reviewCount: 84
     features:
       - "食品用ラップフィルムの定番ブランド"
       - "中皿サイズに使いやすい幅"

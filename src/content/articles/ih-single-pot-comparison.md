@@ -4,7 +4,7 @@ description: "IH対応の一人用鍋を16cm・18cm中心に9製品比較。卓�
 category: "cooking-pot"
 publishedAt: "2026-05-10"
 articleType: "comparison"
-updatedAt: "2026-11-26"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1

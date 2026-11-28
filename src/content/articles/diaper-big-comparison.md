@@ -4,7 +4,7 @@ description: "BIGサイズ・スーパービッグサイズの紙おむつを1�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-11-19"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "エリエール　グーン　スーパービッグ　テープ止めタイプ"
@@ -31,12 +31,12 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        price: 6984
+        price: 7116
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F60000000002751.html"
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_60000000002751"
         available: true
         matchStatus: "matched"
-        updatedAt: "2026-10-31"
+        updatedAt: "2026-11-28"
         rating: 4
         reviewCount: 3
     genreId: "205198"
@@ -67,7 +67,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhashbaby%2Fw875019-1008--.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 12051
         rating: 0
         reviewCount: 0

@@ -4,7 +4,7 @@ description: "IH対応フライパンを26cm中心に7製品比較。軽量タ�
 category: "cooking-pot"
 publishedAt: "2026-06-06"
 articleType: "comparison"
-updatedAt: "2026-11-22"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1
@@ -195,7 +195,7 @@ products:
     price: 1998
     capacity: "1個"
     rating: 4.51
-    reviewCount: 340
+    reviewCount: 342
     features:
       - "楽天市場で取り扱いのある追加候補"
       - "日用品として使いやすい定番タイプ"

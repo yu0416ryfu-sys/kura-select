@@ -4,7 +4,7 @@ description: "ボディソープを1mLあたりのコストで比較。hadakara�
 category: "body-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-11-22"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "hadakara ボディソープ サラサラfeel 詰め替え 大型 750mL×2袋"
@@ -80,8 +80,8 @@ products:
     price: 3300
     capacity: "400mL×3袋（約300回分）"
     pricePerUnit: "約2.8円/mL"
-    rating: 4.78
-    reviewCount: 99
+    rating: 4.77
+    reviewCount: 100
     features:
       - "製薬会社開発の薬用処方"
       - "植物性アミノ酸系洗浄成分100%"

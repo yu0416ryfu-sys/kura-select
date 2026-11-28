@@ -4,7 +4,7 @@ description: "柔軟剤を容量あたりの単価で徹底比較。消臭・香
 category: "fabric-softener"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-11-26"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "ダウニー サンライズフレッシュ 4L×3本セット"
@@ -114,8 +114,8 @@ products:
     price: 5830
     capacity: "1300mL×6個（7800mL）"
     pricePerUnit: "約0.75円/mL"
-    rating: 4.77
-    reviewCount: 328
+    rating: 4.78
+    reviewCount: 329
     features:
       - "家庭用の詰め替えパウチをケース単位でまとめた構成"
       - "アロマオイル配合で香りの立ち上がりを設計したシリーズ"
@@ -306,8 +306,8 @@ products:
     brand: "花王（ハミング）"
     price: 1113
     capacity: "2000mL"
-    rating: 4.86
-    reviewCount: 35
+    rating: 4.83
+    reviewCount: 36
     features:
       - "肌へのやさしさを重視した素肌おもいシリーズの詰め替えパウチ"
       - "香りの強さを抑えたタイプで、無香料の選択肢もある"

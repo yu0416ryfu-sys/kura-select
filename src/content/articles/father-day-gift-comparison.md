@@ -4,7 +4,7 @@ description: "父の日に贈りやすい実用ギフトを比較。名入れボ
 category: "gift"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-11-27"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4955287917984.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 3800
         rating: 0
         reviewCount: 0
@@ -160,8 +160,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaido-selection%2F014-209.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-27"
-        price: 4880
+        updatedAt: "2026-11-28"
+        price: 4380
         rating: 4.67
         reviewCount: 3
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/maido-selection_014-209"

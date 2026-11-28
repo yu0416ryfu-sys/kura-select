@@ -4,7 +4,7 @@ description: "ヘアボーテ・レフィーネ・KUROなど市販の白髪染�
 category: "hair-color"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-11-27"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1
@@ -38,7 +38,7 @@ products:
     capacity: "100g×2袋"
     pricePerUnit: "約7.9円/g"
     rating: 4.42
-    reviewCount: 3186
+    reviewCount: 3187
     features:
       - "化粧品（染毛料）のヘナ粉末。100g×2袋の初回限定セット"
       - "ナチュラル・インディゴ・ブラウン・ダークブラウンの4種類"
@@ -130,7 +130,7 @@ products:
     capacity: "350g"
     pricePerUnit: "約16円/g"
     rating: 4.28
-    reviewCount: 3172
+    reviewCount: 3174
     features:
       - "シャンプー・トリートメント・白髪染めを1本にしたクリームシャンプー（350g）"
       - "塩基性染料・HC染料に炭を配合（成分表示）"
@@ -149,10 +149,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fibiki-kenkyujyo%2Faz711.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 5478
         rating: 4.17
-        reviewCount: 1223
+        reviewCount: 1224
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ibiki-kenkyujyo_az711"
         available: true
     genreId: "507833"
@@ -230,7 +230,7 @@ products:
     price: 4380
     capacity: "300g"
     rating: 4.04
-    reviewCount: 2699
+    reviewCount: 2700
     features:
       - "化粧品の白髪用カラートリートメント（髪の表面に色をつける・HC染料と塩基性染料）"
       - "乾いた髪なら15〜30分、濡れた髪なら10〜15分おく（メーカーの説明）"
@@ -243,13 +243,13 @@ products:
       - "使った日に育毛剤を使うと、色落ちや定着の弱さにつながることがあると注意書きがある"
     recommendedFor: "ジアミンを避けたく、乾いた髪に塗って時間をとれる方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q7o0n.3rdw64e7.g00q7o0n.3rdw7976/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgardenia%2Fhsrfl_001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgardenia%2Fi%2F10000696%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/1200_0702_1.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/yahoo_hsrf260915.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsvenson%2Fhsrfl.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 7700
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/svenson_hsrfl"
         available: true

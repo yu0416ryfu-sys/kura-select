@@ -4,7 +4,7 @@ description: "シャンプーを1mLあたりの価格と仕上がりで比較。
 category: "shampoo"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-11-26"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "ザクロー精炭酸シャンプー 詰替用"
@@ -101,7 +101,7 @@ products:
     capacity: "300mL"
     pricePerUnit: "約15円/mL"
     rating: 4.23
-    reviewCount: 2427
+    reviewCount: 2428
     features:
       - "医薬部外品（有効成分グリチルリチン酸2K）"
       - "馬油とアミノ酸系の洗浄成分。ノンシリコン"
@@ -153,7 +153,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faisopo%2F3474636858033.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 4180
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/aisopo_3474636858033"
         available: true
@@ -210,7 +210,7 @@ products:
     price: 4180
     capacity: "250ml"
     rating: 4.66
-    reviewCount: 331
+    reviewCount: 333
     features:
       - "区分は化粧品。日本ロレアルの公式ショップの出品"
       - "頭皮になじませて泡立て、2〜3分おいてからすすぐ"

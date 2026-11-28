@@ -4,7 +4,7 @@ description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？
 category: "laundry-detergent"
 publishedAt: "2024-11-15"
 articleType: "comparison"
-updatedAt: "2026-11-26"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "ファーファ 液体洗剤 ベビーフローラル 1100g×8個"
@@ -13,7 +13,7 @@ products:
     capacity: "1100g×8個"
     pricePerUnit: "約0.45円/g"
     rating: 4.76
-    reviewCount: 245
+    reviewCount: 246
     features:
       - "液体タイプの衣料用洗剤（弱アルカリ性・綿・麻・合成繊維用）"
       - "抗菌成分配合で、生乾きのニオイを防ぐと表示"
@@ -75,6 +75,29 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4903301365570-12"
         available: true
   - rank: 3
+    name: "アタックZERO つめかえ用 2300g"
+    brand: "アタック（花王）"
+    price: 2238
+    capacity: "2300g"
+    pricePerUnit: "約0.97円/g"
+    rating: 4.78
+    reviewCount: 36
+    features:
+      - "濃縮タイプの液体洗剤（アタック抗菌EX比で使用量1/3）"
+      - "抗菌・消臭と、洗たく槽の除菌・防カビをうたうシリーズ"
+      - "2300gの詰め替え用1袋"
+    pros:
+      - "メーカーの使用量の目安は水量30Lに約10mlで、1回に使う量が少ない"
+      - "すすぎ1回・蛍光剤無配合と表示されている"
+      - "香りは微香（リーフィブリーズの香り）と表示されている"
+    cons:
+      - "アタックZEROのボトルに詰め替える必要があり、他の洗剤と混ぜると濁ったり固まったりすることがある"
+      - "香りの好みは実際に使って確かめたい"
+    recommendedFor: "部屋干しが多く、少ない量で洗える濃縮の液体洗剤を詰め替えで使い続けたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301466211%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10042602%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/211/4901301466211.jpg?_ex=128x128"
+    genreId: "210182"
+  - rank: 4
     name: "アタック 高活性バイオパワー つめかえ用 750g×8パック"
     brand: "アタック（花王）"
     price: 5900
@@ -109,29 +132,6 @@ products:
         reviewCount: 9
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4901301452429x8"
         available: true
-  - rank: 4
-    name: "アタックZERO つめかえ用 2300g"
-    brand: "アタック（花王）"
-    price: 2483
-    capacity: "2300g"
-    pricePerUnit: "約1.1円/g"
-    rating: 4.78
-    reviewCount: 36
-    features:
-      - "濃縮タイプの液体洗剤（アタック抗菌EX比で使用量1/3）"
-      - "抗菌・消臭と、洗たく槽の除菌・防カビをうたうシリーズ"
-      - "2300gの詰め替え用1袋"
-    pros:
-      - "メーカーの使用量の目安は水量30Lに約10mlで、1回に使う量が少ない"
-      - "すすぎ1回・蛍光剤無配合と表示されている"
-      - "香りは微香（リーフィブリーズの香り）と表示されている"
-    cons:
-      - "アタックZEROのボトルに詰め替える必要があり、他の洗剤と混ぜると濁ったり固まったりすることがある"
-      - "香りの好みは実際に使って確かめたい"
-    recommendedFor: "部屋干しが多く、少ない量で洗える濃縮の液体洗剤を詰め替えで使い続けたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901301466211%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10042602%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/211/4901301466211.jpg?_ex=128x128"
-    genreId: "210182"
   - rank: 5
     name: "大人のさらさ 詰替 超特大 760g×2セット"
     brand: "さらさ（P&G）"

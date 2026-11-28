@@ -4,7 +4,7 @@ description: "普段使いのティッシュペーパーを1組あたりの価�
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-11-27"
+updatedAt: "2026-11-28"
 draft: false
 products:
   - rank: 1
@@ -117,7 +117,7 @@ products:
     capacity: "500枚×60箱"
     pricePerUnit: "約0.51円/組"
     rating: 4.71
-    reviewCount: 886
+    reviewCount: 887
     features:
       - "1箱500枚（250組）の大容量ボックス"
       - "5箱パック×12の60箱入り"

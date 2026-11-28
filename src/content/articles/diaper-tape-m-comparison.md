@@ -4,7 +4,7 @@ description: "Mサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-11-22"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "メリーズ エアスルー テープ Mサイズ 52枚"

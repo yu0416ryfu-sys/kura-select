@@ -4,7 +4,7 @@ description: "食器用洗剤を1mLあたりの単価で徹底比較。ジョイ
 category: "dish-detergent"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-11-23"
+updatedAt: "2026-11-28"
 products:
   - rank: 1
     name: "ライオン チャーミーグリーン 業務用 詰め替え 4L コック付き"
@@ -33,7 +33,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F501277.html"
         matchStatus: "matched"
-        updatedAt: "2026-10-29"
+        updatedAt: "2026-11-28"
         price: 2002
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/sudareyosizu_501277"
         available: true
@@ -75,40 +75,6 @@ products:
         available: true
     genreId: "216012"
   - rank: 3
-    name: "ライオン CHARMY Magica 除菌＋ プロフェッショナル 無香料 ハーバ"
-    brand: "ライオン（チャーミー）"
-    price: 6927
-    capacity: "3.8L×3個"
-    pricePerUnit: "約0.61円/mL"
-    rating: 4.75
-    reviewCount: 16
-    features:
-      - "1本あたりの容量が多くコストダウンに貢献"
-      - "電解水と酵素の力で汚れをしっかり落とす"
-      - "ライオン独自の抗菌処方"
-    pros:
-      - "1本の量が多く詰め替え頻度が少ない"
-      - "電解水の力で除菌・消臭が同時にできる"
-      - "価格が安くコストを最小化できる"
-    cons:
-      - "泡立ちはジョイ・キュキュットに比べてやや控えめ"
-      - "特に強い油汚れには追加使用が必要な場合も"
-    recommendedFor: "コストを最小限にしたい方・除菌・消臭も重視する方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po93n.3rdw6ce8.g00po93n.3rdw7d35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fi-order%2F10053002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fi-order%2Fi%2F10053002%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/2024/10053002.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10053002.html"
-        matchStatus: "pending"
-        updatedAt: "2026-11-22"
-        price: 8496
-        rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sudareyosizu_10053002"
-        available: true
-    genreId: "216012"
-  - rank: 4
     name: "緑の魔女 キッチン 食器用洗剤 業務用 詰め替え 5L 無添加 無香料"
     brand: "ミマスクリーンケア（緑の魔女）"
     price: 3170
@@ -135,14 +101,14 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F9847345.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-22"
+        updatedAt: "2026-11-28"
         price: 3180
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/petkan_9847345"
         available: true
         rating: 4.62
         reviewCount: 100
     genreId: "216012"
-  - rank: 5
+  - rank: 4
     name: "ジョイ W除菌 食器用洗剤 詰め替え 超ジャンボ 1550ml×5セット"
     brand: "P&G（ジョイ）"
     price: 4988
@@ -165,13 +131,47 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405030%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11164781%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/030/405030.jpg?_ex=128x128"
     genreId: "216012"
+  - rank: 5
+    name: "ライオン CHARMY Magica 除菌＋ プロフェッショナル 無香料 ハーバ"
+    brand: "ライオン（チャーミー）"
+    price: 7348
+    capacity: "3.8L×3個"
+    pricePerUnit: "約0.64円/mL"
+    rating: 4.75
+    reviewCount: 16
+    features:
+      - "1本あたりの容量が多くコストダウンに貢献"
+      - "電解水と酵素の力で汚れをしっかり落とす"
+      - "ライオン独自の抗菌処方"
+    pros:
+      - "1本の量が多く詰め替え頻度が少ない"
+      - "電解水の力で除菌・消臭が同時にできる"
+      - "価格が安くコストを最小化できる"
+    cons:
+      - "泡立ちはジョイ・キュキュットに比べてやや控えめ"
+      - "特に強い油汚れには追加使用が必要な場合も"
+    recommendedFor: "コストを最小限にしたい方・除菌・消臭も重視する方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po93n.3rdw6ce8.g00po93n.3rdw7d35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fi-order%2F10053002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fi-order%2Fi%2F10053002%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/2025/10053002.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10053002.html"
+        matchStatus: "pending"
+        updatedAt: "2026-11-28"
+        price: 8496
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sudareyosizu_10053002"
+        available: true
+    genreId: "216012"
   - rank: 6
     name: "ジョイ プロフェッショナル 除菌ジョイコンパクト 業務用 4L"
     brand: "P&G（ジョイ）"
     price: 2810
     capacity: "4L"
-    rating: 4.42
-    reviewCount: 38
+    rating: 4.41
+    reviewCount: 39
     features:
       - "コンパクト処方で少量でもよく落ちる"
       - "食洗機非対応・手洗い専用設計"
@@ -227,7 +227,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fte-4901301510778.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 5181
         rating: 0
         reviewCount: 0
@@ -318,7 +318,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbackyard%2Fkf741.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-11-28"
         price: 1765
         rating: 0
         reviewCount: 1
