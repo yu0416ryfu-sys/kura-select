@@ -27,10 +27,14 @@ import { parseRakutenItemUrl, toDirectItemUrl, toRakutenUrlKey, collectOtherProd
 import { stripCapacityForKeyword, buildProductMatchSearchKeywords, createCandidateSelector } from './lib/product-match-keywords.ts';
 import { CATEGORY_SEARCH_RULES, getAdditionSearchRule, resolveArticleSearchRule, checkAdditionCandidateCategory, getAdditionCandidateDiagnostics, scoreAdditionCandidate, isAllowedCapacityUnit, getPriceFrozenVariantNameReason } from './lib/search-rules.ts';
 import { isLikelySameProductName } from './lib/product-name-match.ts';
-import { appendPriceHistorySnapshot } from './lib/price-history.ts';
+import { appendPriceHistorySnapshot, buildProductKey } from './lib/price-history.ts';
+import { RAKUTEN_POINT_ELEMENTS, pickPointFields, buildObservation, diffAgainstState, buildRunSummary, readState, writeObservationRun, formatObservedAtJst } from './lib/price-observations.ts';
 import { capacityInputPath, additionReportPaths } from './lib/report-paths.ts';
 
 const DRY_RUN = process.argv.includes('--dry-run');
+// 記事を書き換えない観測モード（価格とポイント倍率を --observe-out のディレクトリに書くだけ）
+const OBSERVE_ONLY = process.argv.includes('--observe-only');
+const OBSERVE_OUT = process.argv.find(a => a.startsWith('--observe-out='))?.split('=').slice(1).join('=') || null;
 const VERBOSE = process.argv.includes('--verbose');
 // 記事への genreId 書き込みは既定で有効（2026-09-09 の初回一括投入をもって既定を反転）。
 // --no-write-genre-id で無効化できる。無効時も API からの取得（elements）と
@@ -1118,6 +1122,8 @@ async function fetchRakutenItem(shopCode, itemCode, productName) {
       'itemName', 'itemPrice', ...RAKUTEN_PRICE_RANGE_ELEMENTS, 'itemUrl', 'affiliateUrl',
       'mediumImageUrls', 'reviewCount', 'reviewAverage',
       'shopName', 'shopUrl', 'genreId',
+      // ポイント倍率は観測モードのときだけ要求する（普段の同期の要求は変えない）
+      ...(OBSERVE_ONLY ? RAKUTEN_POINT_ELEMENTS : []),
     ].join(','),
   });
 
@@ -1186,6 +1192,7 @@ async function fetchRakutenItem(shopCode, itemCode, productName) {
     imageUrl: target.mediumImageUrls?.[0] ?? null,
     affiliateUrl: target.affiliateUrl ?? null,
     genreId: target.genreId != null ? String(target.genreId) : null,
+    ...(OBSERVE_ONLY ? { _point: pickPointFields(target) } : {}),
   };
 }
 
@@ -1248,6 +1255,8 @@ async function fetchRakutenItemFallback(shopCode, itemCode, productName) {
         'itemName', 'itemPrice', ...RAKUTEN_PRICE_RANGE_ELEMENTS, 'itemUrl', 'affiliateUrl',
         'mediumImageUrls', 'reviewCount', 'reviewAverage',
         'shopName', 'shopUrl', 'genreId',
+        // ポイント倍率は観測モードのときだけ要求する（普段の同期の要求は変えない）
+        ...(OBSERVE_ONLY ? RAKUTEN_POINT_ELEMENTS : []),
       ].join(','),
     };
     if (keyword) paramObj.keyword = keyword;
@@ -1289,6 +1298,7 @@ async function fetchRakutenItemFallback(shopCode, itemCode, productName) {
       imageUrl: target.mediumImageUrls?.[0] ?? null,
       affiliateUrl: target.affiliateUrl ?? null,
       genreId: target.genreId != null ? String(target.genreId) : null,
+      ...(OBSERVE_ONLY ? { _point: pickPointFields(target) } : {}),
       _viafallback: true,
     };
   }
@@ -2323,7 +2333,7 @@ async function processArticle(file, articlesDir, zeroState, progress, index, { b
           if (!isLikelySameProductName(name, itemData.name ?? '')) {
             throw new Error(`既存rakutenUrlの商品名が現在の商品と一致しません（API商品名: ${itemData.name ?? '-'}）。更新をスキップ`);
           }
-          const { _viafallback: _, ...cleanItemData } = itemData;
+          const { _viafallback: _, _point: __, ...cleanItemData } = itemData;
           data = cleanItemData;
           method = '[Item/Get]';
         } else {
@@ -3055,7 +3065,93 @@ async function dumpItemNames() {
   console.log(`💾 出力: ${DUMP_ITEM_NAMES}`);
 }
 
-(DUMP_ITEM_NAMES ? dumpItemNames() : CHECK_REPLACEMENTS ? checkReplacements() : CHECK_ADDITIONS ? checkAdditions() : main()).catch(err => {
+/**
+ * --observe-only: 記事の楽天商品の価格とポイント倍率を観測し、--observe-out のディレクトリに書く。
+ * **記事ファイル・.bak・reports/・data/price-history/ には一切書かない**（main() の前処理も呼ばない）。
+ * 書くのは最後に1回だけ（途中で止まった回は何も残らない）。形式は scripts/lib/price-observations.ts。
+ *
+ * 使い方:
+ *   pnpm price-observe -- --observe-out=<ディレクトリ> [--slug=cotton-swab]
+ */
+async function observePrices() {
+  if (!OBSERVE_OUT) {
+    console.error('❌ --observe-only には --observe-out=<ディレクトリ> が必要です（何も書いていません）');
+    process.exit(1);
+  }
+  const outDir = resolve(process.cwd(), OBSERVE_OUT);
+  const observedAt = formatObservedAtJst(new Date());
+  const partial = FILE_FILTER != null;
+
+  const articlesDir = resolve(process.cwd(), 'src/content/articles');
+  const files = readdirSync(articlesDir)
+    .filter(f => f.endsWith('.md'))
+    .filter(f => matchesFileFilter(f));
+  if (files.length === 0) {
+    console.error(`❌ 対象ファイルがありません（--slug=${SLUG_FILTER ?? '-'} / --file=${FILE_FILTER ?? '-'}）。何も書いていません`);
+    process.exit(1);
+  }
+
+  // 同じ楽天商品が複数の記事に載っていても、取得は1回にまとめる
+  const targets = new Map();
+  let noUrl = 0;
+  for (const file of files) {
+    const content = readFileSync(join(articlesDir, file), 'utf-8');
+    if (!isProductManagedArticle(content)) continue;
+    if (extractArticleType(content) === 'review') continue;
+    const articleId = file.replace(/\.md$/, '');
+    for (const product of extractAllProductsData(content)) {
+      const parsed = parseRakutenItemUrl(product.rakutenUrl);
+      if (!parsed) { noUrl++; continue; }
+      const productKey = buildProductKey(product.rakutenUrl, product.name);
+      const existing = targets.get(productKey);
+      if (existing) existing.articleIds.push(articleId);
+      else targets.set(productKey, { parsed, name: product.name, articleIds: [articleId] });
+    }
+  }
+
+  console.log(`🔭 観測 ${observedAt}: 記事 ${files.length}本 / 商品 ${targets.size}件（記事は変更しません）`);
+
+  const records = [];
+  let index = 0;
+  for (const [productKey, target] of targets) {
+    index++;
+    let itemData = null;
+    try {
+      itemData = await fetchRakutenItem(target.parsed.shopCode, target.parsed.itemCode, target.name);
+    } catch {
+      itemData = null;
+    }
+    records.push(buildObservation({
+      observedAt,
+      productKey,
+      itemCode: `${target.parsed.shopCode}/${target.parsed.itemCode}`,
+      articleIds: target.articleIds,
+      apiItem: itemData ? {
+        price: itemData.price ?? null,
+        priceMin: itemData.priceMin ?? null,
+        priceMax: itemData.priceMax ?? null,
+        point: itemData._point ?? pickPointFields(null),
+        viaFallback: itemData._viafallback === true,
+      } : null,
+      nameMatches: itemData ? isLikelySameProductName(target.name, itemData.name ?? '') : true,
+    }));
+    if (index % 100 === 0) console.log(`   … ${index}/${targets.size}`);
+  }
+
+  const state = readState(outDir);
+  const { changes, nextState, degraded } = diffAgainstState(state, records, { partial });
+  const summary = buildRunSummary(observedAt, records, changes, { noUrl, partial, degraded });
+  const result = writeObservationRun(outDir, { summary, changes, nextState });
+
+  console.log(`📊 ${JSON.stringify(summary)}`);
+  console.log(result.written ? `💾 出力: ${outDir}（変化 ${result.changed}行）` : `⚠ 同じ observedAt の回が既にあるため書きませんでした`);
+  if (degraded) {
+    console.error(`❌ 取得の失敗が半分を超えました（unavailable ${summary.unavailable}/${summary.products}）。unavailable への変化は記録していません`);
+    process.exitCode = 1;
+  }
+}
+
+(OBSERVE_ONLY ? observePrices() : DUMP_ITEM_NAMES ? dumpItemNames() : CHECK_REPLACEMENTS ? checkReplacements() : CHECK_ADDITIONS ? checkAdditions() : main()).catch(err => {
   console.error('予期しないエラー:', err);
   process.exit(1);
 });

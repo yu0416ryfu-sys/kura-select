@@ -1,0 +1,85 @@
+name: 楽天の価格・ポイント倍率の観測
+
+# 記事に載っている楽天商品の表示価格とショップのポイント倍率を1日2回記録する。
+# 記事は書き換えない。データは孤立ブランチ price-observations に、前回から変わった商品だけを書く
+# （形式は scripts/lib/price-observations.ts）。無効化中の update-products.yml とは別の workflow。
+
+on:
+  schedule:
+    # 毎時0分の混雑を避けて37分にする（GitHub の定時実行は遅れることがある）
+    - cron: '37 23 * * *'   # 08:37 JST
+    - cron: '37 11 * * *'   # 20:37 JST
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: '1記事だけで試す（記事のスラッグ。空なら全記事を観測してデータ用ブランチにコミット）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: observe-prices
+  cancel-in-progress: false
+
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: データ用ブランチを取得
+        uses: actions/checkout@v4
+        with:
+          ref: price-observations
+          path: obs-data
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: 依存関係インストール
+        run: pnpm install --frozen-lockfile
+
+      - name: 観測
+        id: observe
+        continue-on-error: true
+        env:
+          RAKUTEN_APPLICATION_ID: ${{ secrets.RAKUTEN_APPLICATION_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          PUBLIC_RAKUTEN_AFFILIATE_ID: ${{ secrets.PUBLIC_RAKUTEN_AFFILIATE_ID }}
+          SLUG: ${{ inputs.slug }}
+        run: |
+          if [ -n "$SLUG" ]; then
+            # 入力はスラッグの形だけを受け付ける（コマンドへの混入を防ぐ）
+            if ! [[ "$SLUG" =~ ^[a-z0-9-]+$ ]]; then echo "slug の形が不正: $SLUG"; exit 1; fi
+            mkdir -p "$RUNNER_TEMP/obs-trial"
+            pnpm price-observe -- --slug="$SLUG" --observe-out="$RUNNER_TEMP/obs-trial"
+            cat "$RUNNER_TEMP"/obs-trial/runs/*.jsonl
+            head -n 20 "$RUNNER_TEMP"/obs-trial/observations/*.jsonl || true
+          else
+            pnpm price-observe -- --observe-out=obs-data
+          fi
+
+      - name: データ用ブランチへコミット
+        # 試し（slug あり）の回はコミットしない
+        if: always() && !inputs.slug
+        working-directory: obs-data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "書く変化なし"; exit 0; fi
+          git commit -m "観測 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
+          git push origin HEAD:price-observations
+
+      - name: 観測の失敗を workflow の失敗にする
+        if: steps.observe.outcome == 'failure'
+        run: exit 1

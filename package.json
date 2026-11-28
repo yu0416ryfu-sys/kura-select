@@ -34,6 +34,7 @@
     "price-report:dry": "node --experimental-strip-types scripts/build-price-report.mjs --dry-run",
     "price-history:backfill": "node --experimental-strip-types scripts/extract-price-history.mjs --backfill",
     "price-history:dry": "node --experimental-strip-types scripts/extract-price-history.mjs --dry-run",
+    "price-observe": "node --experimental-strip-types scripts/update-products.mjs --observe-only",
     "gsc:harvest": "node --experimental-strip-types scripts/gsc-harvest.mjs",
     "gsc:appearance": "node --experimental-strip-types scripts/search-appearance-check.mjs",
     "article-dashboard": "node scripts/article-dashboard.mjs",
