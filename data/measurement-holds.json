@@ -164,8 +164,8 @@
     },
     {
       "slug": "baby-bottle-sterilizer-comparison",
-      "releaseDate": "2026-12-08",
-      "releaseLabel": "2026-12-07（2週判定）。11-30〜 の7日の早期判定で離陸ならその日に解除",
+      "releaseDate": "2026-11-30",
+      "releaseLabel": "2026-11-30 早期判定で解除（✅離陸・⚠️暫定。確定は 12-22〜 の取り直し）",
       "note": "2026-11-21 ユーザー判断（kura-article-recommend の試験枠で採択。本線は表示0で不通過。試験枠の上限を同日に月2本→4本へ変えた後の11月4本目）。判定は公開7日の早期判定（11-30〜・窓 11-21〜11-27）、離陸しなければ公開2週後の順位帯＝判定日 12-07〜（哺乳瓶 消毒系クエリのどれかで10位以内なら離陸）。11月コアアップデートの影響期間と重なるので判定は暫定。起点日は main への push 日 ｜11-24: サイト全体のリンク色・Yahoo! ボタン色を #0369a1 に（CSS のみ・03f7b4c6・title/description/本文/商品は不変）。判定時に併記 ｜11-28: Product JSON-LD から aggregateRating を除去（計画書2 第2段・e80b55e2・title/description/本文/商品は不変・星の表示に作用しうる）。判定時に併記",
       "targetType": "new-article",
       "startedAt": "2026-11-21",
