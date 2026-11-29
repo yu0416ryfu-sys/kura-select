@@ -4,7 +4,7 @@ description: "トイレ掃除シートを1枚あたりのコストで比較。�
 category: "toilet-cleaner"
 publishedAt: "2026-06-02"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -212,40 +212,6 @@ products:
         available: true
     genreId: "216022"
   - rank: 7
-    name: "トイレクイックル トイレ掃除シート ジャンボパック 詰め替え 20枚"
-    brand: "花王（クイックル）"
-    price: 506
-    capacity: "20枚"
-    pricePerUnit: "約25円/枚"
-    rating: 5
-    reviewCount: 1
-    features:
-      - "トイレ用の掃除シート"
-      - "詰め替えやまとめ買い向けタイプ"
-      - "便器や便座まわりの拭き掃除向け"
-    pros:
-      - "日常掃除用をストックしやすい"
-      - "用途や香り違いで選びやすい"
-      - "流せるタイプを比較しやすい"
-    cons:
-      - "一度に流せる枚数を守る必要がある"
-      - "乾燥しにくい保管方法を確認したい"
-    recommendedFor: "トイレ掃除シートを枚数や香りで比較したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t1zjn.3rdw66fb.g00t1zjn.3rdw7ada/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupplyshop%2F4901301233424%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupplyshop%2Fi%2F10006692%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/supplyshop/cabinet/424/4901301233424.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jww8080/"
-        matchStatus: "pending"
-        updatedAt: "2026-11-28"
-        price: 1620
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jww8080"
-        available: true
-    genreId: "401619"
-  - rank: 8
     name: "トイレクイックル つめかえ用 ジャンボパック 20枚×6個"
     brand: "トイレクイックル（花王）"
     price: 3168
@@ -279,6 +245,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4901301308566"
         available: true
     genreId: "200821"
+  - rank: 8
+    name: "トイレクイックル 詰め替え ジャンボパック 20枚"
+    brand: "花王（クイックル）"
+    price: 548
+    capacity: "20枚"
+    pricePerUnit: "約27円/枚"
+    rating: 4
+    reviewCount: 1
+    features:
+      - "トイレ用の掃除シート"
+      - "詰め替えやまとめ買い向けタイプ"
+      - "便器や便座まわりの拭き掃除向け"
+    pros:
+      - "日常掃除用をストックしやすい"
+      - "用途や香り違いで選びやすい"
+      - "流せるタイプを比較しやすい"
+    cons:
+      - "一度に流せる枚数を守る必要がある"
+      - "乾燥しにくい保管方法を確認したい"
+    recommendedFor: "トイレ掃除シートを枚数や香りで比較したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q9bvn.3rdw67da.g00q9bvn.3rdw7d77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzagzag%2Fz4901301233424%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzagzag%2Fi%2F10010555%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/zagzag/cabinet/item1_01/4901301233424.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jww8080/"
+        matchStatus: "pending"
+        updatedAt: "2026-11-28"
+        price: 1620
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jww8080"
+        available: true
+    genreId: "101839"
   - rank: 9
     name: "トイレクイックル ストロング プレミアムローズ 詰替 16枚×4個"
     brand: "花王（クイックル）"

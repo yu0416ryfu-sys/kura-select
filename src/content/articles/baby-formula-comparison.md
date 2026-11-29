@@ -4,7 +4,7 @@ description: "乳児用粉ミルクのおすすめ8選を、大缶と詰め替�
 category: "baby-formula"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -48,7 +48,7 @@ products:
     capacity: "400g×2袋（800g）"
     pricePerUnit: "約3.1円/g"
     rating: 4.71
-    reviewCount: 100
+    reviewCount: 101
     features:
       - "400gの袋を専用ケースに袋ごと入れて使う詰め替えタイプ。中身は大缶と同じ"
       - "専用ケースへ入れたあとは1か月以内に使い切るよう表示"
@@ -247,11 +247,11 @@ products:
   - rank: 8
     name: "森永 E赤ちゃん 大缶 800g"
     brand: "森永乳業"
-    price: 4555
+    price: 3974
     capacity: "800g"
-    pricePerUnit: "約5.7円/g"
-    rating: 4.8
-    reviewCount: 40
+    pricePerUnit: "約5.0円/g"
+    rating: 4.58
+    reviewCount: 93
     features:
       - "すべての牛乳たんぱく質を酵素で分解したペプチドミルク（ミルクアレルギー疾患用ではない）"
       - "栄養成分は「はぐくみ」と同じで、乳児用調製粉乳として許可を受けているとメーカーが説明"
@@ -264,8 +264,8 @@ products:
       - "1缶の出品で、2缶セットより1gあたりが高くなりやすい"
       - "チーズのようなにおいがするという声がある"
     recommendedFor: "産院で E赤ちゃんを使っていて、退院後も同じものを続けたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tngpn.3rdw6074.g00tngpn.3rdw72be/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorinagamilk%2Febaby_kan_1set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorinagamilk%2Fi%2F10000193%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/morinagamilk/cabinet/item/milk/ebaby/ebaby_kan_1set_00_2.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qpdqn.3rdw67a5.g00qpdqn.3rdw7b85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-tano%2F462-0763%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2Fi%2F10115612%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/p-tano/cabinet/shohin400_05/462-0763.jpg?_ex=128x128"
     genreId: "401171"
     offers:
       - provider: "yahoo"

@@ -3,18 +3,18 @@ title: "無香空間と消臭力どっちがいい？【2026年版】無香料�
 description: "無香空間（小林製薬）と消臭力（エステー）はどっちがいい？置き型消臭剤の定番2ブランドを1gあたりの単価・無香料か香りか・持続力・詰め替えのしやすさの4軸で徹底比較。用途別の使い分けも解説します。価格は毎週自動更新。"
 category: "room-deodorizer"
 publishedAt: "2026-08-03"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 articleType: "comparison"
 draft: false
 products:
   - rank: 1
     name: "ドでか無香空間 無香料 つめ替用 1600g"
     brand: "小林製薬（無香空間）"
-    price: 950
+    price: 1089
     capacity: "1600g"
-    pricePerUnit: "約0.59円/g"
-    rating: 4.78
-    reviewCount: 9
+    pricePerUnit: "約0.68円/g"
+    rating: 4
+    reviewCount: 2
     features:
       - "香りを足さずにニオイ対策をする無香料タイプの消臭ビーズ"
       - "大容量の詰め替えパックで手持ちの容器に補充する形式"
@@ -27,8 +27,8 @@ products:
       - "詰め替え専用のため別途容器を用意する必要がある"
       - "パックが大きく、保管スペースを取りやすい"
     recommendedFor: "無香料にこだわりつつ、家じゅう複数か所に置いて単価も抑えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tw2qn.3rdw6f45.g00tw2qn.3rdw754f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprolabshop%2F4-1688-31%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fprolabshop%2Fi%2F10052550%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/prolabshop/cabinet/831/4168831.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s0vmn.3rdw6eed.g00s0vmn.3rdw7144/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4987072098912%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10156372%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/toryusha/toryusha2/4987072098912_00.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

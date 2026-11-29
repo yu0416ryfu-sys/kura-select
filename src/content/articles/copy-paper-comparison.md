@@ -4,7 +4,7 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -82,7 +82,7 @@ products:
     capacity: "500枚×5冊（2500枚）"
     pricePerUnit: "約0.89円/枚"
     rating: 4.51
-    reviewCount: 152
+    reviewCount: 153
     features:
       - "古紙パルプ配合率70%の再生紙（商品ページ表記）"
       - "グリーン購入法適合の表示がある"

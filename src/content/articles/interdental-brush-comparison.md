@@ -4,7 +4,7 @@ description: "デンタルプロ・GUMなど人気ブランドの歯間ブラシ
 category: "toothpaste"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "60本×3個"
     pricePerUnit: "約7.5円/本"
     rating: 4.79
-    reviewCount: 99
+    reviewCount: 100
     features:
       - "金属ワイヤーを使わないゴム（ラバー）タイプで、ブラシはエラストマー"
       - "SSS-S（極細）と SS-M（細い）から選び、組み合わせでも注文できる"

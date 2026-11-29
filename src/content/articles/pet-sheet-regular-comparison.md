@@ -1,5 +1,5 @@
 ---
-title: "ペットシーツ レギュラーサイズおすすめ10選【コスパ比較】"
+title: "ペットシーツ レギュラーサイズおすすめ9選【コスパ比較】"
 description: "犬猫用ペットシーツのレギュラーサイズを1枚あたりの単価で比較。薄型・厚型・まとめ買い向けから、交換頻度や保管場所に合う選び方を解説します。"
 category: "pet-sheet"
 publishedAt: "2026-05-31"
@@ -195,35 +195,12 @@ products:
         available: true
     genreId: "409755"
   - rank: 6
-    name: "ペットシーツ 薄型 レギュラー 業務用ケース"
-    brand: "Iampet"
-    price: 5500
-    capacity: "レギュラー 800枚"
-    pricePerUnit: "約6.9円/枚"
-    rating: 4.62
-    reviewCount: 5178
-    features:
-      - "レギュラーサイズのペット用トイレシート"
-      - "薄型のまとめ買い向けタイプ"
-      - "犬や猫のトイレまわりに使える"
-    pros:
-      - "こまめに交換する使い方に合わせやすい"
-      - "大容量でストックを用意しやすい"
-      - "日常使いの候補として比較しやすい"
-    cons:
-      - "吸収量を優先する場合は厚型も比較したい"
-      - "購入時にサイズと枚数を確認する必要がある"
-    recommendedFor: "薄型レギュラーをまとめて備えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t8k9n.3rdw6f51.g00t8k9n.3rdw7950/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiampet%2Fta223-521%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiampet%2Fi%2F10002445%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/iampet/cabinet/img/ps_600w.jpg?_ex=128x128"
-    genreId: "409755"
-  - rank: 7
     name: "ペットシーツ 薄型 レギュラー"
     brand: "Pet館"
     price: 4480
     capacity: "レギュラー 800枚"
     rating: 4.49
-    reviewCount: 45641
+    reviewCount: 45642
     features:
       - "薄型のペット用トイレシート"
       - "レギュラーサイズを選べる"
@@ -251,7 +228,7 @@ products:
         available: true
     priceMax: 9280
     genreId: "409755"
-  - rank: 8
+  - rank: 7
     name: "ペットシーツ 薄型 レギュラー まとめ買い"
     brand: "Pet World One"
     price: 4480
@@ -285,7 +262,7 @@ products:
         available: true
     priceMax: 9280
     genreId: "409755"
-  - rank: 9
+  - rank: 8
     name: "小林薬品 RABLISS 薄型ペットシーツ レギュラー 800枚"
     brand: "小林薬品"
     price: 6286
@@ -308,7 +285,7 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/matsuyoshi-web/cabinet/kaei/4573284126378_1.jpg?_ex=128x128"
     priceMax: 6600
     genreId: "203259"
-  - rank: 10
+  - rank: 9
     name: "ペットシーツ 厚型 レギュラー"
     brand: "Pet館"
     price: 4650

@@ -249,7 +249,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.58
-    reviewCount: 3889
+    reviewCount: 3890
     features:
       - "FDA認証取得の医療・食品衛生法対応ニトリル手袋"
       - "厚み0.1mmで耐穿刺性を確保した設計"

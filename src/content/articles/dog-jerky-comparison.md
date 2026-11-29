@@ -61,7 +61,7 @@ products:
     capacity: "150g×2個（300g）"
     pricePerUnit: "約15円/g"
     rating: 4.77
-    reviewCount: 196
+    reviewCount: 197
     features:
       - "原材料は山梨産鹿肉の赤身、製造国は日本"
       - "低温乾燥の無添加ジャーキーと説明"

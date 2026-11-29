@@ -212,6 +212,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/jetprice_bh4386"
         available: true
   - rank: 7
+    name: "ストリックスデザイン 抗菌ストッキング水切り袋 浅型 100枚"
+    brand: "ストリックスデザイン"
+    price: 767
+    capacity: "100枚"
+    pricePerUnit: "約7.7円/枚"
+    rating: 0
+    reviewCount: 0
+    features:
+      - "対象カテゴリの商品として比較しやすい基本仕様"
+      - "まとめ買いやストックに使いやすい構成"
+      - "用途や好みに合わせて選びやすいタイプ"
+    pros:
+      - "既存候補と比較して選択肢を広げやすい"
+      - "ストックや日常使いの候補として検討しやすい"
+      - "用途や好みに合わせて比較表で確認しやすい"
+    cons:
+      - "サイズや対応条件は購入前に確認したい"
+      - "価格や在庫は更新時点で変わる可能性がある"
+    recommendedFor: "選択肢を増やして用途に合う商品を比較したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rummn.3rdw60cd.g00rummn.3rdw75f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fofficeyu%2Fj23-1280%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fofficeyu%2Fi%2F10483057%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/officeyu/cabinet/202302/147304_01_220714.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax13762/"
+        matchStatus: "pending"
+        updatedAt: "2026-11-29"
+        price: 698
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ax13762"
+        available: true
+        rating: 4
+        reviewCount: 8
+    genreId: "301447"
+  - rank: 8
     name: "水切りネット ごみとり物語 三角コーナー用 不織布 50枚入"
     brand: "びーんず"
     price: 428
@@ -245,40 +279,6 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "301447"
-  - rank: 8
-    name: "ストリックスデザイン 水切りネット 抗菌 ストッキング 水切り袋 100枚 約32×"
-    brand: "ストリックスデザイン"
-    price: 944
-    capacity: "100枚"
-    pricePerUnit: "約9.4円/枚"
-    rating: 0
-    reviewCount: 0
-    features:
-      - "対象カテゴリの商品として比較しやすい基本仕様"
-      - "まとめ買いやストックに使いやすい構成"
-      - "用途や好みに合わせて選びやすいタイプ"
-    pros:
-      - "既存候補と比較して選択肢を広げやすい"
-      - "ストックや日常使いの候補として検討しやすい"
-      - "用途や好みに合わせて比較表で確認しやすい"
-    cons:
-      - "サイズや対応条件は購入前に確認したい"
-      - "価格や在庫は更新時点で変わる可能性がある"
-    recommendedFor: "選択肢を増やして用途に合う商品を比較したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ty83n.3rdw6a51.g00ty83n.3rdw71f7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsn-mart%2Fsncf7cdcbc11%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsn-mart%2Fi%2F10101317%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sn-mart/cabinet/onesell079/sncf7cdcbc11_0.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax13762/"
-        matchStatus: "pending"
-        updatedAt: "2026-11-29"
-        price: 698
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ax13762"
-        available: true
-        rating: 4
-        reviewCount: 8
-    genreId: "216012"
   - rank: 9
     name: "髪の毛トリトリ イージーネット 4枚×10袋（40枚）"
     brand: "ボンスター"

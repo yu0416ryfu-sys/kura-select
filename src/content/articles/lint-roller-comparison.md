@@ -4,7 +4,7 @@ description: "粘着クリーナー（コロコロ）を1巻あたりのコス�
 category: "lint-roller"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 products:
   - rank: 1
     name: "粘着クリーナー スペアテープ 粘着王 カーペット用 3巻入"
@@ -64,29 +64,6 @@ products:
         available: true
     genreId: "567230"
   - rank: 3
-    name: "3M スコッチ ブライト 衣類用粘着クリーナー ペタコロ用ス"
-    brand: "3M（スコッチ・ブライト）"
-    price: 426
-    capacity: "2巻"
-    pricePerUnit: "約213円/巻"
-    rating: 5
-    reviewCount: 2
-    features:
-      - "花粉・ハウスダストもキャッチする強粘着"
-      - "56周のロングタイプで長持ち"
-      - "ななめカットでスムーズにめくれる"
-    pros:
-      - "微細なホコリまで逃さない強力粘着"
-      - "4巻入りで程よいまとめ買いサイズ"
-      - "世界的ブランドの品質・信頼感"
-    cons:
-      - "粘着が強すぎてフローリングには不向き"
-      - "カーペット以外では使いにくい場面も"
-    recommendedFor: "花粉・ハウスダスト対策をしたい方・カーペット中心のお部屋の方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tiz9n.3rdw6353.g00tiz9n.3rdw771a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprotoolshop%2F4547452231119%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fprotoolshop%2Fi%2F10170127%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/protoolshop/cabinet/119/4547452231119.jpg?_ex=128x128"
-    genreId: "567230"
-  - rank: 4
     name: "アイム ミラクルくるsoujikko 粘着クリーナー"
     brand: "アイム"
     price: 4146
@@ -108,6 +85,29 @@ products:
     recommendedFor: "粘着クリーナーを本体・替えテープで比較したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406020464-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000004%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/compass1739768026.jpg?_ex=128x128"
+    genreId: "567230"
+  - rank: 4
+    name: "3M スコッチ・ブライト ペタコロ用スペアテープ 2巻"
+    brand: "3M（スコッチ・ブライト）"
+    price: 498
+    capacity: "2巻"
+    pricePerUnit: "約249円/巻"
+    rating: 5
+    reviewCount: 2
+    features:
+      - "花粉・ハウスダストもキャッチする強粘着"
+      - "56周のロングタイプで長持ち"
+      - "ななめカットでスムーズにめくれる"
+    pros:
+      - "微細なホコリまで逃さない強力粘着"
+      - "4巻入りで程よいまとめ買いサイズ"
+      - "世界的ブランドの品質・信頼感"
+    cons:
+      - "粘着が強すぎてフローリングには不向き"
+      - "カーペット以外では使いにくい場面も"
+    recommendedFor: "花粉・ハウスダスト対策をしたい方・カーペット中心のお部屋の方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00riavn.3rdw6071.g00riavn.3rdw7f3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasahiprocureace%2F294-8702%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasahiprocureace%2Fi%2F12108264%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/asahiprocureace/cabinet/2025_trusco_2/fd27/0005/294-8702.jpg?_ex=128x128"
     genreId: "567230"
   - rank: 5
     name: "ニトムズ コロコロ スペアテープ フロアクリン 3巻入り"

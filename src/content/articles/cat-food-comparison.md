@@ -4,7 +4,7 @@ description: "ロイヤルカナン・グレインフリーなど人気キャッ
 category: "cat-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -233,7 +233,7 @@ products:
     price: 5759
     capacity: "3.5kg"
     rating: 4.82
-    reviewCount: 155
+    reviewCount: 156
     features:
       - "7歳以上の、室内で暮らす中高齢猫用の総合栄養食"
       - "3.5kgのジッパー付きの袋。2個・4個のセットも選べる"
@@ -266,7 +266,7 @@ products:
     price: 5990
     capacity: "4kg"
     rating: 4.67
-    reviewCount: 731
+    reviewCount: 732
     features:
       - "室内で暮らす成猫用（生後12か月〜7歳）。10kgの袋と同じインドア"
       - "4kgの単品か2個セットを選ぶ"
@@ -299,7 +299,7 @@ products:
     price: 3980
     capacity: "2kg"
     rating: 4.72
-    reviewCount: 1113
+    reviewCount: 1115
     features:
       - "12種類から1つを選ぶ出品で、どれも2kg"
       - "室内猫アダルト・子猫用・エイジングケア・穀物フリー・毛玉ケア・減量用などがある"

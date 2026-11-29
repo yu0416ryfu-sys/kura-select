@@ -275,9 +275,9 @@ products:
   - rank: 9
     name: "アリエール ジェルボール4D 部屋干し用 詰め替え 92個"
     brand: "P&G（アリエール）"
-    price: 5056
+    price: 4300
     capacity: "92個（92回分）"
-    pricePerUnit: "約55円/個"
+    pricePerUnit: "約47円/個"
     rating: 4.75
     reviewCount: 8
     features:

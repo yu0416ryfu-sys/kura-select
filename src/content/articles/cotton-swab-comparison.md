@@ -4,7 +4,7 @@ description: "綿棒をコットン100%・紙軸・スパイラル・抗菌タ�
 category: "cotton-swab"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -76,39 +76,6 @@ products:
         reviewCount: 0
     genreId: "506400"
   - rank: 3
-    name: "コットン・ラボ スタンダード綿棒"
-    brand: "コットン・ラボ"
-    price: 161
-    capacity: "200本"
-    pricePerUnit: "約0.81円/本"
-    rating: 0
-    reviewCount: 0
-    features:
-      - "紙軸タイプ（メーカーの商品ページ）"
-      - "コットン100%の涙型の綿球"
-      - "天然抗菌剤キトサン使用と表示"
-    pros:
-      - "綿球の形（涙型）と素材がメーカーのページに書かれている"
-      - "抗菌剤の種類（キトサン）が表示されている"
-    cons:
-      - "抗菌加工をした部位（綿の表面か）は書かれていない"
-      - "ケースの形と使用上の注意はメーカーのページに無い"
-    recommendedFor: "涙型の綿球のスタンダードな綿棒を選びたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t1zjn.3rdw66fb.g00t1zjn.3rdw7ada/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupplyshop%2F204098%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupplyshop%2Fi%2F10042518%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/supplyshop/cabinet/285/4973202501285.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzaccaya%2F4973202501285.html"
-        matchStatus: "matched"
-        updatedAt: "2026-11-28"
-        price: 114
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/zaccaya_4973202501285"
-        available: true
-        rating: 0
-        reviewCount: 0
-    genreId: "505519"
-  - rank: 4
     name: "うさベビー 抗菌綿棒 ほそめ 250本"
     brand: "山洋"
     price: 217
@@ -141,7 +108,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/goodsania_4936613072409"
         available: true
     genreId: "213978"
-  - rank: 5
+  - rank: 4
     name: "ピップ 抗菌綿棒 3個セット"
     brand: "ピップ"
     price: 522
@@ -173,6 +140,39 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10155171"
         available: true
+    genreId: "506400"
+  - rank: 5
+    name: "コットン・ラボ スタンダード綿棒 200本×3個"
+    brand: "コットン・ラボ"
+    price: 613
+    capacity: "200本×3個（600本）"
+    pricePerUnit: "約1.0円/本"
+    rating: 5
+    reviewCount: 1
+    features:
+      - "紙軸タイプ（メーカーの商品ページ）"
+      - "コットン100%の涙型の綿球"
+      - "天然抗菌剤キトサン使用と表示"
+    pros:
+      - "綿球の形（涙型）と素材がメーカーのページに書かれている"
+      - "抗菌剤の種類（キトサン）が表示されている"
+    cons:
+      - "抗菌加工をした部位（綿の表面か）は書かれていない"
+      - "ケースの形と使用上の注意はメーカーのページに無い"
+    recommendedFor: "涙型の綿球のスタンダードな綿棒を選びたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F592551%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11301535%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/551/592551.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzaccaya%2F4973202501285.html"
+        matchStatus: "matched"
+        updatedAt: "2026-11-28"
+        price: 114
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/zaccaya_4973202501285"
+        available: true
+        rating: 0
+        reviewCount: 0
     genreId: "506400"
   - rank: 6
     name: "黒綿棒"

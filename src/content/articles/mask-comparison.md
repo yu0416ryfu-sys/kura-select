@@ -126,7 +126,7 @@ products:
     price: 264
     capacity: "50枚"
     rating: 4.2
-    reviewCount: 22270
+    reviewCount: 22271
     features:
       - "使い捨て不織布マスク"
       - "日常使いしやすい枚数"

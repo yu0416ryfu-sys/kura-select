@@ -249,11 +249,11 @@ products:
   - rank: 9
     name: "エルフォーレ ペーパータオルダブル 中判 200組×30パック"
     brand: "大王製紙（エリエール）"
-    price: 6210
+    price: 6797
     capacity: "200組×30パック"
-    pricePerUnit: "約1.0円/組"
-    rating: 4.76
-    reviewCount: 29
+    pricePerUnit: "約1.1円/組"
+    rating: 4.6
+    reviewCount: 10
     features:
       - "中判の2枚重ね・ソフトタイプ"
       - "エリエールの業務用エルフォーレシリーズ"
@@ -266,9 +266,9 @@ products:
       - "レビューがまだ多くなく、使い心地の評価は集まりきっていない"
       - "ケース単位の購入になるため、保管場所を見ておく必要がある"
     recommendedFor: "中判ホルダーで、メーカー品の柔らかい2枚重ねを選びたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tiz9n.3rdw6353.g00tiz9n.3rdw771a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprotoolshop%2F4902011619690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fprotoolshop%2Fi%2F10068195%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/protoolshop/cabinet/690/4902011619690.jpg?_ex=128x128"
-    genreId: "101842"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ql4fn.3rdw68d3.g00ql4fn.3rdw78df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmutsuura%2F10202982%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmutsuura%2Fi%2F10202982%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mutsuura/cabinet/orange2/no27/10048161.jpg?_ex=128x128"
+    genreId: "568271"
   - rank: 10
     name: "クレシア EFハンドタオル ソフトタイプ200 中判 200組×10袋"
     brand: "日本製紙クレシア"

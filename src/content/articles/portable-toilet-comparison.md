@@ -42,6 +42,40 @@ products:
         available: true
     genreId: "501137"
   - rank: 2
+    name: "トイレの女神 PREMIUM 簡易トイレ 100回分"
+    brand: "HACONO"
+    price: 6980
+    capacity: "100回分"
+    pricePerUnit: "約70円/回"
+    rating: 4.47
+    reviewCount: 731
+    features:
+      - "使い捨てパンツ10枚とポケットティッシュが付いた女性向けのセット"
+      - "凝固剤・排便袋・処理袋はすべて日本製で、凝固剤に防災士監修の表示"
+      - "凝固剤はアルミ包装で長期保管に対応"
+    pros:
+      - "トイレとあわせて身の回りの品も1箱でそろう"
+      - "処理袋が付き、販売ページでは二重の防臭をうたっている"
+      - "便座にかぶせるだけで取り付けが簡単"
+    cons:
+      - "セット内容に携帯トイレは含まれない"
+      - "付属品が多いぶん箱が大きめ（約26.7×20.6×18.3cm）"
+    recommendedFor: "女性の家族がいて、トイレと身の回りの品をまとめて備えたい世帯"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t1uon.3rdw6c61.g00t1uon.3rdw7c8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhacono%2Fmegami-100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhacono%2Fi%2F10000227%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hacono/cabinet/megami/megami-100-thum1-n.jpg?_ex=128x128"
+    genreId: "501137"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhacono%2Fftl010210102.html"
+        matchStatus: "matched"
+        updatedAt: "2026-11-24"
+        price: 7182
+        rating: 3.96
+        reviewCount: 27
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/hacono_ftl010210102"
+        available: true
+  - rank: 3
     name: "非常用トイレ 50回 防災セット シャットレット"
     brand: "シャットレット"
     price: 3960
@@ -64,47 +98,13 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rteun.3rdw658d.g00rteun.3rdw7974/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnice-shop%2F12-05000002_ha%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnice-shop%2Fi%2F10000198%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/nice-shop/cabinet/additional/11868220/11868221/imgrc0108424299.jpg?_ex=128x128"
     genreId: "501137"
-  - rank: 3
-    name: "トイレの女神 PREMIUM 簡易トイレ 女性用 100回分"
-    brand: "HACONO"
-    price: 7980
-    capacity: "100回分"
-    pricePerUnit: "約80円/回"
-    rating: 4.03
-    reviewCount: 33
-    features:
-      - "使い捨てパンツ10枚とポケットティッシュが付いた女性向けのセット"
-      - "凝固剤・排便袋・処理袋はすべて日本製で、凝固剤に防災士監修の表示"
-      - "凝固剤はアルミ包装で長期保管に対応"
-    pros:
-      - "トイレとあわせて身の回りの品も1箱でそろう"
-      - "処理袋が付き、販売ページでは二重の防臭をうたっている"
-      - "便座にかぶせるだけで取り付けが簡単"
-    cons:
-      - "セット内容に携帯トイレは含まれない"
-      - "付属品が多いぶん箱が大きめ（約26.7×20.6×18.3cm）"
-    recommendedFor: "女性の家族がいて、トイレと身の回りの品をまとめて備えたい世帯"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t1uon.3rdw6c61.g00t1uon.3rdw7c8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhacono%2Fftl010210105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhacono%2Fi%2F10000279%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hacono/cabinet/megami-g/gmegami-100-thum1-n.jpg?_ex=128x128"
-    genreId: "501137"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhacono%2Fftl010210102.html"
-        matchStatus: "matched"
-        updatedAt: "2026-11-24"
-        price: 7182
-        rating: 3.96
-        reviewCount: 27
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/hacono_ftl010210102"
-        available: true
   - rank: 4
     name: "簡易トイレ 半永久保存 非常用トイレセット"
     brand: "RONE_SHOP"
     price: 1080
     capacity: "60回分（50回＋10回）"
     rating: 4.5
-    reviewCount: 7911
+    reviewCount: 7913
     features:
       - "1箱は凝固剤60袋（50袋＋10袋）と黒い汚物袋60枚、防臭袋5枚"
       - "凝固剤1袋で500mlの水が約30秒で固まる表示"
@@ -172,7 +172,7 @@ products:
     price: 1580
     capacity: "50回分"
     rating: 4.6
-    reviewCount: 752
+    reviewCount: 753
     features:
       - "凝固剤50回分・黒の排泄用袋50枚・便座カバー2枚・防臭袋5枚・手袋100枚（50組）"
       - "15年保存と防災士監修の表示あり"
@@ -240,7 +240,7 @@ products:
     price: 1580
     capacity: "20回分"
     rating: 4.5
-    reviewCount: 7404
+    reviewCount: 7412
     features:
       - "凝固剤（10g入り）20回分・排泄用袋20枚・便座カバー1枚・防臭袋2枚・手袋50枚"
       - "20回分の箱は約19.5×30.5×3.2cmの薄い硬紙箱"

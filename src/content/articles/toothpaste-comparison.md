@@ -82,7 +82,7 @@ products:
     capacity: "100g"
     pricePerUnit: "約13円/g"
     rating: 4.3
-    reviewCount: 11111
+    reviewCount: 11113
     features:
       - "炭酸カルシウムとヒドロキシアパタイトを研磨剤に使うペースト（化粧品）"
       - "フッ素とラウリル硫酸ナトリウムを使わない処方"
@@ -117,7 +117,7 @@ products:
     capacity: "パウダー5g + ペースト15g（計20g）"
     pricePerUnit: "約16.4円/g"
     rating: 4.19
-    reviewCount: 4759
+    reviewCount: 4760
     features:
       - "キラルンのパウダー5gとペースト15gを試せるサンプルサイズ"
       - "どちらも炭酸カルシウムとヒドロキシアパタイトを研磨剤に使う"

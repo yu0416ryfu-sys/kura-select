@@ -4,7 +4,7 @@ description: "アイムス・ニュートロ・国産無添加など人気ドラ
 category: "dog-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -288,7 +288,7 @@ products:
     price: 3000
     capacity: "1kg"
     rating: 4.72
-    reviewCount: 2588
+    reviewCount: 2590
     features:
       - "国産の総合栄養食で、注文を受けてから製造し工場から届ける"
       - "防腐剤や抗酸化剤などの化学的な添加物は使っていないと販売ページに書かれている（ビタミン・ミネラルは補充）"

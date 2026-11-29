@@ -41,40 +41,6 @@ products:
         reviewCount: 1
     genreId: "501098"
   - rank: 2
-    name: "【最安値に挑戦中！】 トイレットペーパー シングル 業務用 ワンタッチ"
-    brand: "コアレックス（CORELEX）"
-    price: 4480
-    capacity: "150m×48ロール"
-    pricePerUnit: "約0.62円/m"
-    rating: 4.71
-    reviewCount: 104
-    features:
-      - "芯なし設計でゴミが出にくい環境配慮型"
-      - "150mの長尺ロールで交換頻度を減らせる"
-      - "国産・再生紙使用で日常使いしやすい"
-    pros:
-      - "150mの長尺で交換頻度が少ない"
-      - "芯なしでゴミが減り環境に優しい"
-      - "48ロール大容量でコスパが高い"
-    cons:
-      - "芯なしのためロール終盤が使いにくい場合がある"
-      - "大容量のため保管スペースが必要"
-    recommendedFor: "交換の手間を最小化したい方・環境意識が高い方・大容量まとめ買い派"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ttjtn.3rdw6711.g00ttjtn.3rdw7380/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcorelex%2Fgyoumuonetouchcoreress150ms6r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcorelex%2Fi%2F10000051%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/corelex/cabinet/toilet/10585247/gyoum1tchcoress150-1.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febarabo%2Febr-ppr-core-p2009.html"
-        matchStatus: "pending"
-        updatedAt: "2026-11-27"
-        price: 6675
-        rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ebarabo_ebr-ppr-core-p2009"
-        available: true
-    genreId: "501098"
-  - rank: 3
     name: "コアユース シングル 芯なし"
     brand: "コアユース"
     price: 5440
@@ -108,7 +74,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ikurun0810_101436"
         available: true
     genreId: "501098"
-  - rank: 4
+  - rank: 3
     name: "良い紙 業務用コアレス シングル"
     brand: "良い紙"
     price: 5086
@@ -131,7 +97,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00syqkn.3rdw6214.g00syqkn.3rdw7eef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frebirth-inc%2Fyoikami6r_150_108_s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frebirth-inc%2Fi%2F10000011%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rebirth-inc/cabinet/single/yoikami150/s_yoikami_150_th.jpg?_ex=128x128"
     genreId: "501098"
-  - rank: 5
+  - rank: 4
     name: "Comfy 芯なし トイレットペーパー シングル"
     brand: "イトマン"
     price: 3960
@@ -164,14 +130,14 @@ products:
         matchStatus: "review"
         matchNotes: "capacity不一致: 商品名トークン不一致"
     genreId: "501098"
-  - rank: 6
+  - rank: 5
     name: "イットコ スリム シングル 芯なし"
     brand: "イトマン"
     price: 5236
     capacity: "150m×48ロール"
     pricePerUnit: "約0.73円/m"
     rating: 4.67
-    reviewCount: 2888
+    reviewCount: 2889
     features:
       - "芯なしの長巻きタイプで交換頻度を抑えやすい"
       - "個包装仕様で保管時に汚れを防ぎやすい"
@@ -196,6 +162,40 @@ products:
         updatedAt: "2026-05-18"
         matchStatus: "review"
         matchNotes: "capacity不一致: capacity不一致"
+    genreId: "501098"
+  - rank: 6
+    name: "コアレックス 業務用 ワンタッチコアレス シングル 150m×48ロール"
+    brand: "コアレックス（CORELEX）"
+    price: 5480
+    capacity: "150m×48ロール"
+    pricePerUnit: "約0.76円/m"
+    rating: 4.54
+    reviewCount: 1011
+    features:
+      - "芯なし設計でゴミが出にくい環境配慮型"
+      - "150mの長尺ロールで交換頻度を減らせる"
+      - "国産・再生紙使用で日常使いしやすい"
+    pros:
+      - "150mの長尺で交換頻度が少ない"
+      - "芯なしでゴミが減り環境に優しい"
+      - "48ロール大容量でコスパが高い"
+    cons:
+      - "芯なしのためロール終盤が使いにくい場合がある"
+      - "大容量のため保管スペースが必要"
+    recommendedFor: "交換の手間を最小化したい方・環境意識が高い方・大容量まとめ買い派"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rfh6n.3rdw638c.g00rfh6n.3rdw7c3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-try%2F4902727005237%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fec-try%2Fi%2F10001076%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ec-try/cabinet/n4902727005237.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febarabo%2Febr-ppr-core-p2009.html"
+        matchStatus: "pending"
+        updatedAt: "2026-11-27"
+        price: 6675
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ebarabo_ebr-ppr-core-p2009"
+        available: true
     genreId: "501098"
   - rank: 7
     name: "トーヨ クリーンテックス シングル 個包装"
