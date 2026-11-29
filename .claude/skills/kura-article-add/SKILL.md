@@ -30,6 +30,7 @@ description: |
 1. `data/measurement-holds.json` の `holds[]`（`slug` / `slugs`）に対象記事があり `releaseDate > 今日` なら**編集しない**。解除日を添えてユーザーに確認する（対照群を含むコホート記事も同じ）。施策の中身はメモリ `project_measurement_holds` を見る
 2. `prohibitions[]` の `scope: "products"` に対象記事がある（frosch-vs-yashinomi / joy-vs-cucute / mukokukan-vs-shoshuriki / kireikirei-vs-biore などブランド一騎打ちの vs 記事）なら**商品を追加しない**。`pnpm check-additions` が「商品不足」と出しても無視する
 3. **順位が停滞している記事（GSC で 12〜20位帯）に商品是正を施策として打たない**（2026-08-27 ユーザー判断・案A）。laundry-bleach / sanitary-napkin / fabric-softener は正しい商品是正でも表示・クリックが減った。商品に触ってよいのは、未離陸記事（表示<30 かつクリック0）・リンク切れ差し替え（区分B）・誤表示の修正（区分C）
+   - **停滞帯（12〜20位）以外の記事には、同じカテゴリの商品の追加を通常作業として行ってよい（件数表記を同期する）。** ただし流入を上げる施策としては打たず、読者向けの保守として行う（測定・凍結はしない）。根拠は商品追加の複数記事検証（6本・共通窓 10-31〜11-27）が判定不能で、合算シェア -2.5%・下がった2本・安全装置の作動0本＝明確な害が見えなかったこと（`docs/IMPLEMENTATION_PLAN_PRODUCT_ADDITION_TEST_2026-10-28.md` §6 の2行目・§18。2026-11-30 ユーザー判断で暫定値のまま採用）。コアアップデートと窓が重なった暫定値なので、影響期間の外で取り直して「失敗」に動いたらこの行を外す
 4. 凍結していない記事への商品追加は、それ単独で主指標と成否基準を事前に決めない限り**新しい凍結を起こさず、台帳にも記帳しない**（2026-10-12 決定・CLAUDE.md §5.0.2 / §5.0.3 区分D）。区分C の是正など別の変更と同時に行ったときは、メモリ `project_measurement_holds` の「サイト横断の変更ログ」に起点日つきで注記するだけにする。商品を手動削除したら `data/deleted-products-history.jsonl` にも追記する
 
 ## Step 1: 既存ファイルの確認
