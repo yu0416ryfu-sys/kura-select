@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -84,8 +84,8 @@ products:
     price: 1800
     capacity: "110g"
     pricePerUnit: "約16円/g"
-    rating: 4.58
-    reviewCount: 57
+    rating: 4.59
+    reviewCount: 58
     features:
       - "原材料はカナダ産馬肉、製造国は日本"
       - "調味料・防腐剤を使っていないと表示"
@@ -152,7 +152,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkyusyusangyou%2Fdotwan-008.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 1199
         rating: 4.96
         reviewCount: 23

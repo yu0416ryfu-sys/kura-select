@@ -4,7 +4,7 @@ description: "ダブルのトイレットペーパーを1mあたりのコスト�
 category: "toilet-paper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 products:
   - rank: 1
     name: "再生紙トイレット12RW ダブル 12ロール×8パック"
@@ -82,7 +82,7 @@ products:
     capacity: "75m×4ロール×12袋"
     pricePerUnit: "約1.9円/m"
     rating: 4.63
-    reviewCount: 1554
+    reviewCount: 1555
     features:
       - "楽天市場で取り扱いのある追加候補"
       - "日用品として使いやすい定番タイプ"
@@ -134,13 +134,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4901750227302.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7169101.html"
         matchStatus: "pending"
-        updatedAt: "2026-10-31"
-        price: 776
-        rating: 4.75
-        reviewCount: 4
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/at-tree_101-r001-4901750227302"
+        updatedAt: "2026-11-29"
+        price: 6530
+        rating: 4.67
+        reviewCount: 86
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/petkan_7169101"
         available: true
     genreId: "501098"
   - rank: 6
@@ -204,7 +204,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4580287284745.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 7261
         rating: 0
         reviewCount: 0
@@ -238,7 +238,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9620775.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 6441
         rating: 4.78
         reviewCount: 73
@@ -305,7 +305,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F7666919.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 6124
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_7666919"
         available: true

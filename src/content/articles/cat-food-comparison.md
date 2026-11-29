@@ -132,7 +132,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftierheim-ps%2Fc-2799-800-2.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 6000
         rating: 0
         reviewCount: 0
@@ -220,7 +220,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4902201210980.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 3207
         rating: 0
         reviewCount: 0
@@ -250,13 +250,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsweet-pet%2F77687310.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905133.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-28"
-        price: 5759
-        rating: 4.67
-        reviewCount: 397
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sweet-pet_77687310"
+        updatedAt: "2026-11-29"
+        price: 5280
+        rating: 4.61
+        reviewCount: 97
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/familypet_52905133"
         available: true
     priceMax: 21598
     genreId: "565724"
@@ -318,7 +318,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnutro-galenus%2F841762198.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 3980
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/nutro-galenus_841762198"
         available: true

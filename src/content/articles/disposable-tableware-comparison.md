@@ -4,7 +4,7 @@ description: "紙コップ・紙皿など使い捨て食器のおすすめ10選�
 category: "disposable-tableware"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -81,8 +81,8 @@ products:
     price: 195
     capacity: "50個"
     pricePerUnit: "約3.9円/個"
-    rating: 4.56
-    reviewCount: 110
+    rating: 4.57
+    reviewCount: 111
     features:
       - "7オンス（約210cc）の紙コップ"
       - "無地ホワイトでシーンを選ばないデザイン"

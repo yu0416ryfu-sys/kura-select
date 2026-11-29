@@ -4,7 +4,7 @@ description: "ブリタのポット型浄水器に使えるマクストラ規格
 category: "mineral-water"
 publishedAt: "2026-10-25"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -53,6 +53,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uhs4n.3rdw6e20.g00uhs4n.3rdw714a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyj-planning%2Fs106-8set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyj-planning%2Fi%2F10000048%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yj-planning/cabinet/s106/s106-8set-bnr.jpg?_ex=128x128"
     genreId: "212495"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestar%2F230821c04.html"
+        matchStatus: "pending"
+        updatedAt: "2026-11-29"
+        price: 3390
+        rating: 4.17
+        reviewCount: 81
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/bestar_230821c04"
+        available: true
   - rank: 3
     name: "ブリタに使える互換性浄水カートリッジ マクストラ対応 12個セット"
     brand: "YUKI TRADING"
@@ -104,7 +115,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsky02%2Fbrggjk000.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 2490
         rating: 4.25
         reviewCount: 79
@@ -117,7 +128,7 @@ products:
     capacity: "8個"
     pricePerUnit: "約1079円/個"
     rating: 4.78
-    reviewCount: 27258
+    reviewCount: 27278
     features:
       - "ブリタ公式ショップが販売する日本仕様の純正カートリッジ"
       - "マクストラプロ規格のポット型浄水器に差し込んで使う"
@@ -161,7 +172,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4006387132774.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 4721
         rating: 0
         reviewCount: 0

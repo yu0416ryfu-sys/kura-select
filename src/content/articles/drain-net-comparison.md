@@ -4,7 +4,7 @@ description: "キッチンシンクの排水口ネット（水切りネット）
 category: "drain-net"
 publishedAt: "2026-05-29"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-11-29"
 draft: false
 products:
   - rank: 1
@@ -270,14 +270,14 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax13746/"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax13762/"
         matchStatus: "pending"
-        updatedAt: "2026-11-28"
-        price: 668
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ax13746"
+        updatedAt: "2026-11-29"
+        price: 698
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ax13762"
         available: true
-        rating: 4.31
-        reviewCount: 13
+        rating: 4
+        reviewCount: 8
     genreId: "216012"
   - rank: 9
     name: "髪の毛トリトリ イージーネット 4枚×10袋（40枚）"
@@ -286,7 +286,7 @@ products:
     capacity: "4枚×10袋（40枚）"
     pricePerUnit: "約59円/枚"
     rating: 4.65
-    reviewCount: 1104
+    reviewCount: 1105
     features:
       - "ポリプロピレン・ポリエステル製のヘアキャッチャー"
       - "台所・浴室どちらの排水口にも対応"

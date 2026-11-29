@@ -34,8 +34,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frakuwel%2F4987241105106.html"
-        matchStatus: "pending"
-        updatedAt: "2026-11-19"
+        matchStatus: "matched"
+        updatedAt: "2026-11-29"
         price: 205
         rating: 4.6
         reviewCount: 5
@@ -159,8 +159,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrug-yanagawa%2F4987316092676-mail.html"
-        matchStatus: "pending"
-        updatedAt: "2026-11-28"
+        matchStatus: "matched"
+        updatedAt: "2026-11-29"
         price: 752
         rating: 4.89
         reviewCount: 19
@@ -194,7 +194,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwlb%2Fav057.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-11-29"
         price: 968
         rating: 5
         reviewCount: 7
