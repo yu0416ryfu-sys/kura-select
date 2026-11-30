@@ -1,0 +1,177 @@
+{
+  "readme": "EC モール（楽天・Amazon・Yahoo!ショッピング）の大型セールの台帳。手で編集する。日付は JST・両端を含む（時刻つきの告知は開始時刻の日〜終了時刻の日）。scale は、そのモールが年に数回だけ開くモール全体のセール＝major、月1回前後の定例のセール＝regular（迷ったら regular）。ほぼ毎週ある販促（5と0のつく日など）は入れない。source に公式の告知か報道の URL を書く。coveredFrom〜coveredThrough は、その期間のセールを漏れなく登録したという範囲。coveredThrough は告知を確かめた日で、未来に置かない（告知済みの未来のセールは行として先に入れてよい）。毎週月曜の成果ログ記入のときに確かめて進める。扱いは CLAUDE.md §5.0.2 ルール7。",
+  "coveredFrom": "2026-08-01",
+  "coveredThrough": "2026-11-30",
+  "sales": [
+    {
+      "id": "rakuten-marathon-2026-08a",
+      "mall": "rakuten",
+      "name": "楽天お買い物マラソン",
+      "scale": "regular",
+      "start": "2026-08-04",
+      "end": "2026-08-11",
+      "source": "https://yokoppi.com/marathon-20260804/",
+      "note": "08-04 20:00〜08-11 1:59"
+    },
+    {
+      "id": "rakuten-marathon-2026-08b",
+      "mall": "rakuten",
+      "name": "楽天お買い物マラソン",
+      "scale": "regular",
+      "start": "2026-08-24",
+      "end": "2026-08-27",
+      "source": "https://event.rakuten.co.jp/campaign/point-up/marathon/20260824ndyxa/lastsale/",
+      "note": "08-24 20:00〜08-27 9:59"
+    },
+    {
+      "id": "amazon-smilesale-2026-08",
+      "mall": "amazon",
+      "name": "Amazon スマイルSALE",
+      "scale": "regular",
+      "start": "2026-08-28",
+      "end": "2026-09-03",
+      "source": "https://jp-3p.s3.ap-northeast-1.amazonaws.com/deals/pitch/2026_MDE5_3P_JP.pdf",
+      "note": "08-28 9:00〜09-03 23:59（2026年第5回・出品者向けの公式案内）"
+    },
+    {
+      "id": "rakuten-supersale-2026-09",
+      "mall": "rakuten",
+      "name": "楽天スーパーSALE",
+      "scale": "major",
+      "start": "2026-09-03",
+      "end": "2026-09-11",
+      "source": "https://event.rakuten.co.jp/campaign/supersale/20260904kahkt/bigsale/",
+      "note": "本番 09-04 20:00〜09-11 1:59。09-03 20:00〜09-04 19:59 は楽天モバイル契約者向けの先行（保守側に広げて開始日に含める）"
+    },
+    {
+      "id": "rakuten-marathon-2026-09",
+      "mall": "rakuten",
+      "name": "楽天お買い物マラソン",
+      "scale": "regular",
+      "start": "2026-09-19",
+      "end": "2026-09-24",
+      "source": "https://bestcalendar.jp/press/153742",
+      "note": "09-19 20:00〜09-24 1:59"
+    },
+    {
+      "id": "rakuten-marathon-2026-10a",
+      "mall": "rakuten",
+      "name": "楽天お買い物マラソン（ジャンル祭と同時開催）",
+      "scale": "regular",
+      "start": "2026-10-04",
+      "end": "2026-10-09",
+      "source": "https://corp.rakuten.co.jp/news/update/2026/1002_01.html",
+      "note": "10-04 20:00〜10-09 1:59。10月は3回開催"
+    },
+    {
+      "id": "amazon-primebigdeal-pre-2026",
+      "mall": "amazon",
+      "name": "Amazon プライム感謝祭 先行セール",
+      "scale": "major",
+      "start": "2026-10-13",
+      "end": "2026-10-15",
+      "source": "https://www.dazn.com/ja-JP/news/%E3%81%9D%E3%81%AE%E4%BB%96/amazon-prime-appreciation-sale-202610-pre-sale-period-fromto/1jluwbjcjnfwq178rzrkdcqr4l",
+      "note": "10-13 0:00〜10-15 23:59"
+    },
+    {
+      "id": "rakuten-marathon-2026-10b",
+      "mall": "rakuten",
+      "name": "楽天お買い物マラソン",
+      "scale": "regular",
+      "start": "2026-10-14",
+      "end": "2026-10-17",
+      "source": "https://event.rakuten.co.jp/campaign/point-up/marathon/schedule/",
+      "note": "10-14 20:00〜10-17 9:59（公式の10月ガイドの第二弾。ページは次回の告知で書き換わる）"
+    },
+    {
+      "id": "amazon-primebigdeal-2026",
+      "mall": "amazon",
+      "name": "Amazon プライム感謝祭",
+      "scale": "major",
+      "start": "2026-10-16",
+      "end": "2026-10-19",
+      "source": "https://www.dazn.com/ja-JP/news/%E3%81%9D%E3%81%AE%E4%BB%96/amazon-prime-appreciation-sale-202610-period-difference-from-the-pre-sale/5jv70vojlqaj1j8jacniiulme",
+      "note": "10-16 0:00〜10-19 23:59"
+    },
+    {
+      "id": "rakuten-marathon-2026-10c",
+      "mall": "rakuten",
+      "name": "楽天お買い物マラソン",
+      "scale": "regular",
+      "start": "2026-10-24",
+      "end": "2026-10-27",
+      "source": "https://event.rakuten.co.jp/campaign/point-up/marathon/schedule/",
+      "note": "10-24 20:00〜10-27 9:59（公式の10月ガイドの第三弾。ページは次回の告知で書き換わる）"
+    },
+    {
+      "id": "rakuten-marathon-2026-11",
+      "mall": "rakuten",
+      "name": "楽天お買い物マラソン（ジャンル祭と同時開催）",
+      "scale": "regular",
+      "start": "2026-11-04",
+      "end": "2026-11-11",
+      "source": "https://www.phileweb.com/sp/news/hobby/202611/04/8676.html",
+      "note": "11-04 20:00〜11-11 1:59"
+    },
+    {
+      "id": "amazon-smilesale-2026-11",
+      "mall": "amazon",
+      "name": "Amazon スマイルSALE",
+      "scale": "regular",
+      "start": "2026-11-04",
+      "end": "2026-11-12",
+      "source": "https://www.funq.jp/flick/article/1067491/",
+      "note": "11-04 9:00〜11-12 23:59"
+    },
+    {
+      "id": "rakuten-blackfriday-2026",
+      "mall": "rakuten",
+      "name": "楽天ブラックフライデー",
+      "scale": "major",
+      "start": "2026-11-19",
+      "end": "2026-11-25",
+      "source": "https://ecnomikata.com/ecnews/52158/",
+      "note": "11-19 20:00〜11-25 1:59"
+    },
+    {
+      "id": "yahoo-blackfriday-2026",
+      "mall": "yahoo",
+      "name": "Yahoo!ショッピング ブラックフライデー",
+      "scale": "major",
+      "start": "2026-11-22",
+      "end": "2026-11-30",
+      "source": "https://www.lycorp.co.jp/ja/news/release/020947/",
+      "note": "11-22 0:00〜11-30 1:59（11-29 25:59）"
+    },
+    {
+      "id": "amazon-blackfriday-pre-2026",
+      "mall": "amazon",
+      "name": "Amazon ブラックフライデー 先行セール",
+      "scale": "major",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "source": "https://www.aboutamazon.jp/news/retail/amazon-black-friday-2026",
+      "note": "11-27 0:00〜11-29 23:59"
+    },
+    {
+      "id": "amazon-blackfriday-2026",
+      "mall": "amazon",
+      "name": "Amazon ブラックフライデー",
+      "scale": "major",
+      "start": "2026-11-30",
+      "end": "2026-12-07",
+      "source": "https://www.aboutamazon.jp/news/retail/amazon-black-friday-2026",
+      "note": "11-30 0:00〜12-07 23:59"
+    },
+    {
+      "id": "rakuten-supersale-2026-12",
+      "mall": "rakuten",
+      "name": "楽天スーパーSALE",
+      "scale": "major",
+      "start": "2026-12-03",
+      "end": "2026-12-11",
+      "source": "https://game.watch.impress.co.jp/docs/news/2160097.html",
+      "note": "本番 12-04 20:00〜12-11 1:59。12-03 20:00〜12-04 19:59 は楽天モバイル契約者向けの先行（保守側に広げて開始日に含める）"
+    }
+  ]
+}

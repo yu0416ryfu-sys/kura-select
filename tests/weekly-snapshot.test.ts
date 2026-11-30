@@ -366,6 +366,52 @@ describe("buildDigest", () => {
     expect(digest).toContain("August 2026 spam update");
   });
 
+  it("EC モールのセール台帳があれば §0-2 を「成果ログの週」つきで §1 の前に出し、古いスナップショットでは出さない", () => {
+    expect(buildDigest(snapshot)).not.toContain("## 0-2. EC モールの大型セール");
+    const digest = buildDigest({
+      ...snapshot,
+      ecommerceSales: {
+        available: true,
+        affiliateWeek: { start: "2026-08-17", end: "2026-08-23" },
+        ledger: {
+          readme: "",
+          coveredFrom: "2026-08-01",
+          coveredThrough: "2026-08-24",
+          sales: [
+            {
+              id: "rakuten-marathon-2026-08b",
+              mall: "rakuten",
+              name: "楽天お買い物マラソン",
+              scale: "regular",
+              start: "2026-08-24",
+              end: "2026-08-27",
+              source: "https://event.rakuten.co.jp/",
+            },
+          ],
+        },
+      },
+    });
+    const salesAt = digest.indexOf("## 0-2. EC モールの大型セール");
+    expect(salesAt).toBeGreaterThan(0);
+    expect(salesAt).toBeLessThan(digest.indexOf("## 1. サイト全体"));
+    expect(digest).toContain("| 成果ログの週 | 2026-08-17〜2026-08-23 | 影響なし | なし |");
+    expect(digest).toContain("| 今週窓 |");
+    expect(digest).toContain("| 直近28日窓 |");
+  });
+
+  it("EC モールのセール台帳を読めなかったときは警告を出す", () => {
+    const digest = buildDigest({
+      ...snapshot,
+      ecommerceSales: {
+        available: false,
+        error: "JSON を解釈できません: Unexpected token",
+        affiliateWeek: { start: "2026-08-17", end: "2026-08-23" },
+      },
+    });
+    expect(digest).toContain("台帳を読めなかった: JSON を解釈できません");
+    expect(digest).not.toContain("| 成果ログの週 |");
+  });
+
   it("GA4 / Bing が取れなかった場合は理由を出す", () => {
     const digest = buildDigest(snapshot);
     expect(digest).toContain("鍵が無い");

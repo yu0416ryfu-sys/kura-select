@@ -47,6 +47,7 @@ import {
 } from './lib/cohort-crawl.ts';
 import { findOverlaps, holdWindows, toJstDate } from './lib/google-search-status.ts';
 import { loadSearchStatus } from './lib/google-search-status-store.mjs';
+import { lastFullWeek, readSalesLedger } from './lib/ecommerce-sales.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUTPUT_DIR = path.resolve(__dirname, '../reports/weekly');
@@ -646,6 +647,14 @@ async function main() {
     console.log(`Google 検索ステータス: ${o.title}（${o.overlapStart}〜${o.overlapEnd}）が直近28日窓に重なる`);
   }
 
+  // EC モールの大型セールと窓の重なり（CLAUDE.md §5.0.2 ルール7）。読めなくても止めない
+  const salesLedger = readSalesLedger();
+  if (!salesLedger.available) console.warn(`⚠️ セール台帳を読めませんでした: ${salesLedger.error}`);
+  const ecommerceSales = {
+    ...salesLedger,
+    affiliateWeek: lastFullWeek(asOf),
+  };
+
   const snapshot = {
     generatedAt: new Date().toISOString(),
     siteUrl: SITE_URL,
@@ -666,6 +675,7 @@ async function main() {
     bing,
     cohortCrawl,
     searchStatus,
+    ecommerceSales,
   };
 
   mkdirSync(OUTPUT_DIR, { recursive: true });

@@ -1,6 +1,7 @@
 # 収益改善レビュー <実行日>
 
 **データ源**: `reports/affiliate-performance-log.md`（直近<N>週）／ `docs/ACCESS_ANALYSIS_<日付>.md`
+**大型セールが重なった週**: <pnpm sales-calendar の結果。週と セール名。無ければ「なし」・台帳の範囲外なら「確認できず」>
 **GSC の最新確定日**: YYYY-MM-DD
 
 ---

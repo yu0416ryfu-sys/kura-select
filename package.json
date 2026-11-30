@@ -41,6 +41,7 @@
     "rotation:candidates": "node --experimental-strip-types scripts/rotation-candidates.mjs",
     "weekly:snapshot": "node --experimental-strip-types scripts/weekly-snapshot.mjs",
     "search-status": "node --experimental-strip-types scripts/google-search-status.mjs",
+    "sales-calendar": "node --experimental-strip-types scripts/ecommerce-sales.mjs",
     "cohort:crawl-check": "node --experimental-strip-types scripts/cohort-crawl-check.mjs",
     "generate-popular": "node --experimental-strip-types scripts/generate-popular-articles.mjs",
     "generate-popular:dry": "node --experimental-strip-types scripts/generate-popular-articles.mjs --dry-run",

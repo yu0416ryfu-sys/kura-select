@@ -15,6 +15,7 @@ import {
   type DateWindow,
   type SearchStatusIncident,
 } from "./google-search-status.ts";
+import { formatSalesSection, type SalesLedger, type SalesWindow } from "./ecommerce-sales.ts";
 
 /** クリック実数がこの値未満の比較は判定に使わない（CLAUDE.md §10「実数一桁は判定しない」） */
 export const JUDGEABLE_MIN_CLICKS = 10;
@@ -358,6 +359,10 @@ export interface SnapshotForDigest {
     incidents: SearchStatusIncident[];
     holds?: Array<{ slug: string; label: string; window: DateWindow }>;
   };
+  /** EC モールの大型セール台帳。古いスナップショットには無い */
+  ecommerceSales?:
+    | { available: true; ledger: SalesLedger; affiliateWeek: DateWindow }
+    | { available: false; error: string; affiliateWeek: DateWindow };
 }
 
 /**
@@ -419,6 +424,21 @@ export function buildDigest(
         ],
         holds: snapshot.searchStatus.holds,
       }),
+    );
+  }
+
+  if (snapshot.ecommerceSales) {
+    const s = snapshot.ecommerceSales;
+    const salesWindows: SalesWindow[] = [
+      { label: "成果ログの週", ...s.affiliateWeek },
+      { label: "今週窓", ...windows.current },
+      { label: "前週窓", ...windows.previous },
+      { label: "直近28日窓", ...windows.month },
+    ];
+    lines.push(
+      ...(s.available
+        ? formatSalesSection({ available: true, ledger: s.ledger, windows: salesWindows })
+        : formatSalesSection({ available: false, error: s.error, windows: salesWindows })),
     );
   }
 
