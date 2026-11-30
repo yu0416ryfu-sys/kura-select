@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 780" width="600" height="780" font-family="'Hiragino Sans','Noto Sans JP',system-ui,sans-serif">
+  <title>大判のペットシーツは、まず寸法の系統で分ける</title>
+  <rect width="600" height="780" fill="#ffffff"/>
+  <text x="300" y="44" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">大判のペットシーツは、まず寸法で分ける</text>
+  <text x="300" y="76" text-anchor="middle" font-size="17" fill="#6b7280">単価は、同じ寸法・同じ厚みの中だけで比べる</text>
+
+  <rect x="20" y="100" width="560" height="250" rx="14" fill="#eef5fc" stroke="#8db6e3" stroke-width="2"/>
+  <text x="40" y="136" font-size="20" font-weight="700" fill="#1f4f87">トレーやサークルに敷く</text>
+  <text x="40" y="172" font-size="22" font-weight="700" fill="#1f2937">60×90cm前後（スーパーワイド・ダブルワイド）</text>
+  <text x="40" y="202" font-size="16" fill="#6b7280">呼び名が違っても、寸法を確かめた掲載品は60×90cm前後</text>
+  <rect x="40" y="218" width="250" height="114" rx="10" fill="#ffffff" stroke="#8db6e3" stroke-width="1.5"/>
+  <text x="56" y="248" font-size="17" font-weight="700" fill="#1f4f87">1回ごとに替えられる</text>
+  <text x="56" y="280" font-size="21" font-weight="700" fill="#1f2937">薄型</text>
+  <text x="56" y="310" font-size="15" fill="#374151">「1回使い切り」の表示が多い</text>
+  <rect x="310" y="218" width="250" height="114" rx="10" fill="#ffffff" stroke="#8db6e3" stroke-width="1.5"/>
+  <text x="326" y="248" font-size="17" font-weight="700" fill="#1f4f87">留守番・夜に替えられない</text>
+  <text x="326" y="280" font-size="21" font-weight="700" fill="#1f2937">厚型</text>
+  <text x="326" y="310" font-size="15" fill="#374151">1日の枚数を減らす設計</text>
+
+  <rect x="20" y="370" width="560" height="120" rx="14" fill="#fdf6ec" stroke="#e7b874" stroke-width="2"/>
+  <text x="40" y="406" font-size="20" font-weight="700" fill="#8a5a14">ワイドでは小さく、正方形のほうが置きやすい</text>
+  <text x="40" y="442" font-size="22" font-weight="700" fill="#1f2937">60×60cm（スクエア）</text>
+  <text x="40" y="472" font-size="16" fill="#374151">60×90cmより短い。トレーの寸法と合うかを先に確かめる</text>
+
+  <rect x="20" y="510" width="560" height="150" rx="14" fill="#eef8f1" stroke="#86c29b" stroke-width="2"/>
+  <text x="40" y="546" font-size="20" font-weight="700" fill="#1f6b3a">床・サークル・介護・車に広く敷く</text>
+  <text x="40" y="582" font-size="22" font-weight="700" fill="#1f2937">98×128cm（超大判）</text>
+  <text x="40" y="612" font-size="16" fill="#374151">販売ページは介護・多頭飼い・車内・サークルでの使用を勧める</text>
+  <text x="40" y="638" font-size="16" fill="#374151">吸収体の端では漏れることがある、と販売ページに注意</text>
+
+  <rect x="20" y="680" width="560" height="80" rx="14" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+  <text x="40" y="714" font-size="18" font-weight="700" fill="#1f2937">どの寸法でも、吸収するのは内側だけ</text>
+  <text x="40" y="742" font-size="16" fill="#374151">外寸ではなく吸収面が、愛犬の使う範囲を覆うかで見る</text>
+</svg>
