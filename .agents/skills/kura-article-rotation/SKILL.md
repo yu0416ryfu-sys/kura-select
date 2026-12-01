@@ -103,6 +103,11 @@ description: |
 
 記事ごとの疑問リストと H2 の対応、事実の照合で直した点、localhost の 375px 表示の確認結果、コミットの単位（§1-3 で取り直した Google 検索ステータスがあればそれで1コミット、§6 で記入した判定に伴う `data/measurement-holds.json` の変更で1コミット、noindex で1コミット、記事は1本1コミットで新規記事の凍結台帳への記帳はその記事のコミットに含める）を示し、承認を得てからコミット → push する。push 後は `gh run` で deploy の成功を確かめ、本番は変更したページだけを開いて確かめる（多数のページを開かない）。
 
+deploy が成功したら、新規記事ごとに次の2つを送る（2026-12-02 に drip-coffee で漏れたため追加）。結果は §9 の ROTATION_LOG の新規記事の行と、メモリ `project_measurement_holds` の記事の節に「公開日の送信」として書く。
+
+1. IndexNow: 新規記事・新設したカテゴリ・本文リンクを足したリンク元の記事の URL を絶対 URL で送る（`MSYS_NO_PATHCONV=1 pnpm indexnow -- --url=https://www.kura-select.com/articles/<slug>/ --url=…`。Git Bash では `/articles/…` の形が壊れる・メモリ `feedback_gitbash_regex_file_filter`）。HTTP 200 を確かめる
+2. GSC の登録リクエスト: Claude in Chrome で Search Console（URL プレフィックス型 `https://www.kura-select.com/`）を開き、上の検索ボックスで新規記事の URL を検査 →「インデックス登録をリクエスト」→「リクエスト済み」を確かめる（メモリ `feedback_gsc_use_chrome`）。カテゴリとリンク元の記事はリクエストしない
+
 ## 9. 記録
 
 - `docs/ROTATION_LOG.md`: 新規記事の行（公開日・型・採択時の表示と測ったクエリ・「MM-DD 早期判定」＝公開日＋9日）、外した記事の行（実施日・区分・数字）、累計の行と月の行。成長枠で出した記事は型の欄に「成長枠」と書く（例:「比較記事（試験枠・成長枠）」）。累計の行には、外した本数・確定離陸の本数・入れ替え枠を使った新規本数・成長枠を使った新規本数を分けて書く。早期判定で離陸しなかった記事は、その記入のときに「MM-DD 判定」（公開日＋16日）に書き換える
