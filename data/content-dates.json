@@ -92,8 +92,8 @@
     "contentUpdatedAt": "2026-11-07"
   },
   "coffee-filter-comparison": {
-    "hash": "e6b52bb0003e7b826f1b828824f57732c0609315d8d3430440cd799ebe3eedc3",
-    "contentUpdatedAt": "2026-09-05"
+    "hash": "3f2bc36d42801df7b5898025b9ed0bb075803caa2f5734bfb2a50584dd550986",
+    "contentUpdatedAt": "2026-12-02"
   },
   "conditioner-comparison": {
     "hash": "9bb7979fa8a011f169db9e69b11ff958d64e245ce31523f84be536374ffbcf14",
@@ -206,6 +206,10 @@
   "drain-net-comparison": {
     "hash": "89b5a67933cb057f42b7131fd95fad917fce5f5ac89b81608540f3b656ec9e16",
     "contentUpdatedAt": "2026-09-02"
+  },
+  "drip-coffee-comparison": {
+    "hash": "f65a86aaf70403fe7407585b4ff70fabff01709a22477c2373d8c6f1b57adfab",
+    "contentUpdatedAt": "2026-12-02"
   },
   "electric-toothbrush-head-comparison": {
     "hash": "bdfa2378546e30b398c70ee68d54e4e06065d65953c2043c83435bc32f8d655c",
