@@ -4,7 +4,7 @@ description: "洗濯ネットおすすめ10選をコスパ・用途別に比較�
 category: "laundry-net"
 publishedAt: "2026-05-29"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -70,8 +70,8 @@ products:
     price: 1480
     capacity: "6枚"
     pricePerUnit: "約247円/枚"
-    rating: 4.41
-    reviewCount: 112
+    rating: 4.42
+    reviewCount: 113
     features:
       - "6枚セットでサイズを自由に組み合わせて選べる"
       - "ファスナー開閉式でネット内への衣類の出し入れがしやすい"

@@ -4,14 +4,14 @@ description: "シングルのトイレットペーパーを1mあたりの単価�
 category: "toilet-paper"
 publishedAt: "2024-11-01"
 articleType: "comparison"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "コアユース 無包装 シングル 芯なし"
     brand: "春日製紙"
-    price: 4825
+    price: 5135
     capacity: "170m×48ロール"
-    pricePerUnit: "約0.59円/m"
+    pricePerUnit: "約0.63円/m"
     rating: 4.6
     reviewCount: 850
     features:
@@ -35,19 +35,52 @@ products:
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fikurun0810%2F101436.html"
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ikurun0810_101436"
         available: true
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-02"
         matchStatus: "matched"
         rating: 0
         reviewCount: 1
     genreId: "501098"
   - rank: 2
+    name: "イットコ スリム シングル 芯なし"
+    brand: "イトマン"
+    price: 4711
+    capacity: "150m×48ロール"
+    pricePerUnit: "約0.65円/m"
+    rating: 4.67
+    reviewCount: 2893
+    features:
+      - "芯なしの長巻きタイプで交換頻度を抑えやすい"
+      - "個包装仕様で保管時に汚れを防ぎやすい"
+      - "無漂白の再生紙を使用した無香料タイプ"
+    pros:
+      - "家庭用と業務用のどちらにも選びやすい"
+      - "流せる包装紙で開封後の処理がしやすい"
+      - "ストック管理をまとめて済ませたい場合に向いている"
+    cons:
+      - "個包装の開封が手間に感じる場合がある"
+      - "芯なしタイプの使い切り感は好みが分かれる"
+    recommendedFor: "交換頻度を減らしつつ個包装で清潔に保管したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q242n.3rdw6f72.g00q242n.3rdw7b52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fitoman%2Fcoreself150eco%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fitoman%2Fi%2F10000023%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/itoman/cabinet/toiletroll/ittoco_10150008/10150008.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        price: 4980
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feconvecoco%2F0417005.html"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/econvecoco_0417005"
+        available: false
+        updatedAt: "2026-05-18"
+        matchStatus: "review"
+        matchNotes: "capacity不一致: capacity不一致"
+    genreId: "501098"
+  - rank: 3
     name: "コアユース シングル 芯なし"
     brand: "コアユース"
     price: 5440
     capacity: "170m×48ロール"
     pricePerUnit: "約0.67円/m"
     rating: 4.52
-    reviewCount: 2064
+    reviewCount: 2066
     features:
       - "芯なしのロングタイプで交換の手間を減らしやすい"
       - "再生紙を使用した家庭用にも業務用にも使える仕様"
@@ -74,14 +107,14 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ikurun0810_101436"
         available: true
     genreId: "501098"
-  - rank: 3
+  - rank: 4
     name: "良い紙 業務用コアレス シングル"
     brand: "良い紙"
     price: 5086
     capacity: "150m×48ロール"
     pricePerUnit: "約0.71円/m"
     rating: 4.78
-    reviewCount: 1085
+    reviewCount: 1086
     features:
       - "太穴コアレスのシングルトイレットペーパー"
       - "再生紙を使用した長巻きタイプ"
@@ -97,7 +130,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00syqkn.3rdw6214.g00syqkn.3rdw7eef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frebirth-inc%2Fyoikami6r_150_108_s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frebirth-inc%2Fi%2F10000011%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rebirth-inc/cabinet/single/yoikami150/s_yoikami_150_th.jpg?_ex=128x128"
     genreId: "501098"
-  - rank: 4
+  - rank: 5
     name: "Comfy 芯なし トイレットペーパー シングル"
     brand: "イトマン"
     price: 3960
@@ -129,39 +162,6 @@ products:
         updatedAt: "2026-05-18"
         matchStatus: "review"
         matchNotes: "capacity不一致: 商品名トークン不一致"
-    genreId: "501098"
-  - rank: 5
-    name: "イットコ スリム シングル 芯なし"
-    brand: "イトマン"
-    price: 5236
-    capacity: "150m×48ロール"
-    pricePerUnit: "約0.73円/m"
-    rating: 4.67
-    reviewCount: 2889
-    features:
-      - "芯なしの長巻きタイプで交換頻度を抑えやすい"
-      - "個包装仕様で保管時に汚れを防ぎやすい"
-      - "無漂白の再生紙を使用した無香料タイプ"
-    pros:
-      - "家庭用と業務用のどちらにも選びやすい"
-      - "流せる包装紙で開封後の処理がしやすい"
-      - "ストック管理をまとめて済ませたい場合に向いている"
-    cons:
-      - "個包装の開封が手間に感じる場合がある"
-      - "芯なしタイプの使い切り感は好みが分かれる"
-    recommendedFor: "交換頻度を減らしつつ個包装で清潔に保管したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q242n.3rdw6f72.g00q242n.3rdw7b52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fitoman%2Fcoreself150eco%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fitoman%2Fi%2F10000023%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/itoman/cabinet/toiletroll/ittoco_10150008/10150008.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        price: 4980
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feconvecoco%2F0417005.html"
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/econvecoco_0417005"
-        available: false
-        updatedAt: "2026-05-18"
-        matchStatus: "review"
-        matchNotes: "capacity不一致: capacity不一致"
     genreId: "501098"
   - rank: 6
     name: "コアレックス 業務用 ワンタッチコアレス シングル 150m×48ロール"

@@ -29,6 +29,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rzxdn.3rdw6568.g00rzxdn.3rdw787c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4932707030683%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsoukaidrink%2Fi%2F10012308%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/soukaidrink/cabinet/683/4932707030683.jpg?_ex=128x128"
     genreId: "506539"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F4628501.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-02"
+        price: 3780
+        rating: 4.7
+        reviewCount: 275
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_4628501"
+        available: true
   - rank: 2
     name: "澤井珈琲 ドリップバッグ ビタークラシック ビターゴールド 2種"
     brand: "澤井珈琲"
@@ -139,6 +150,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qsftn.3rdw6d43.g00qsftn.3rdw7010/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F50680429%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaumall%2Fi%2F10031764%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kaumall/cabinet/500_382/k4039858sl.jpg?_ex=128x128"
     genreId: "506539"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyukariya-enya%2Fagf-drip-special100.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-02"
+        price: 4980
+        rating: 4.78
+        reviewCount: 9
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/yukariya-enya_agf-drip-special100"
+        available: true
   - rank: 7
     name: "モンカフェ プレミアムブレンド"
     brand: "片岡物産"
@@ -161,6 +183,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901305213422%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11131610%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/422/4901305213422.jpg?_ex=128x128"
     genreId: "506539"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6646891.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-02"
+        price: 2283
+        rating: 0
+        reviewCount: 2
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6646891"
+        available: true
   - rank: 8
     name: "小川珈琲店 小川プレミアムブレンド ドリップコーヒー"
     brand: "小川珈琲"
@@ -183,6 +216,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rzxdn.3rdw6568.g00rzxdn.3rdw787c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4970690969511%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsoukaidrink%2Fi%2F10013870%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/soukaidrink/cabinet/511/4970690969511.jpg?_ex=128x128"
     genreId: "506539"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6608381.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-02"
+        price: 3689
+        rating: 4.6
+        reviewCount: 63
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6608381"
+        available: true
 tags:
   - "ドリップコーヒー おすすめ"
   - "ドリップバッグ コスパ"

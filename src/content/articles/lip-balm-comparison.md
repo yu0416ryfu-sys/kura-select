@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frakuwel%2F4987241105106.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 205
         rating: 4.6
         reviewCount: 5
@@ -98,6 +98,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F573899%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11238734%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/899/573899.jpg?_ex=128x128"
     genreId: "405206"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonline-3%2Ft1259-03.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-02"
+        price: 1277
+        rating: 5
+        reviewCount: 7
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/online-3_t1259-03"
+        available: true
   - rank: 4
     name: "キュレル リップケアクリーム 4.2g"
     brand: "キュレル"
@@ -160,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrug-yanagawa%2F4987316092676-mail.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 752
         rating: 4.89
         reviewCount: 19
@@ -194,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwlb%2Fav057.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 968
         rating: 5
         reviewCount: 7
@@ -251,7 +262,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/8366417/"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-02"
         price: 738
         rating: 4.66
         reviewCount: 149

@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/x915604/"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-01"
         price: 6080
         rating: 0
         reviewCount: 0

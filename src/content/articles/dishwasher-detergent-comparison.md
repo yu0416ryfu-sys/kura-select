@@ -4,7 +4,7 @@ description: "食洗機用洗剤を1回あたりのコストで徹底比較。�
 category: "dishwasher-detergent"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "緑の魔女 オートキッチン 食洗機用洗剤 800g"
@@ -67,7 +67,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7078356.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-22"
+        updatedAt: "2026-12-02"
         price: 930
         rating: 4.67
         reviewCount: 3
@@ -304,9 +304,9 @@ products:
   - rank: 10
     name: "フィニッシュ パワーキューブ ビッグパック"
     brand: "フィニッシュ（Finish）"
-    price: 5500
+    price: 5780
     capacity: "450個"
-    pricePerUnit: "約12円/個"
+    pricePerUnit: "約13円/個"
     rating: 4.81
     reviewCount: 241
     features:

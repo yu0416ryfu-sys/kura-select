@@ -4,7 +4,7 @@ description: "Sサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "ムーニー マシュマロ肌ごこち テープ Sサイズ 70枚×4袋"
@@ -99,14 +99,14 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitsumomart%2F1-pp-134295-case.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jwn1020/"
         matchStatus: "pending"
-        updatedAt: "2026-06-25"
-        price: 7020
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/itsumomart_1-pp-134295-case"
+        updatedAt: "2026-12-02"
+        price: 2050
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jwn1020"
         available: true
-        rating: 4.79
-        reviewCount: 140
+        rating: 0
+        reviewCount: 0
     genreId: "205198"
     pricePerUnit: "約30円/枚"
   - rank: 4
@@ -116,7 +116,7 @@ products:
     capacity: "54枚×4個セット"
     pricePerUnit: "約33円/枚"
     rating: 4.75
-    reviewCount: 541
+    reviewCount: 542
     features:
       - "香料・ラテックス・合成着色料の3つが無添加・弱酸性のシート"
       - "アレルギーテスト実施済みの表示（すべての子にアレルギーが起こらないわけではない）"
@@ -171,13 +171,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901301437709.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn34257/"
         matchStatus: "pending"
-        updatedAt: "2026-11-24"
-        price: 1980
+        updatedAt: "2026-12-02"
+        price: 2019
         rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4901301437709"
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_xn34257"
         available: true
   - rank: 6
     name: "メリーズ ファーストプレミアム テープ Sサイズ 54枚×4パック"
@@ -203,6 +203,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ry2gn.3rdw68e3.g00ry2gn.3rdw7ac3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseims-r%2F4901301448385-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseims-r%2Fi%2F10087196%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/seims-r/cabinet/image23/4901301448385-4.jpg?_ex=128x128"
     genreId: "205198"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/u216486/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-02"
+        price: 6780
+        rating: 4.74
+        reviewCount: 39
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_u216486"
+        available: true
   - rank: 7
     name: "パンパース はじめての肌へのいちばん テープ Sサイズ 132枚"
     brand: "P&G（パンパース）"

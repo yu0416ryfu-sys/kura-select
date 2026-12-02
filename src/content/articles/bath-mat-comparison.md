@@ -4,7 +4,7 @@ description: "吸水性と速乾性で選ぶバスマット比較。マイクロ
 category: "bath-mat"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -83,7 +83,7 @@ products:
     capacity: "42×67cm 1枚"
     pricePerUnit: "約1970円/枚"
     rating: 4.61
-    reviewCount: 2157
+    reviewCount: 2158
     features:
       - "今治タオルブランド認定の綿100%バスマット（約42×67cm・約305g）"
       - "日本製（愛媛県今治市）"
@@ -118,7 +118,7 @@ products:
     capacity: "50×80cm 1枚"
     pricePerUnit: "約6050円/枚"
     rating: 4.65
-    reviewCount: 1255
+    reviewCount: 1256
     features:
       - "アクリル100%の吸水繊維「乾度良好」（抗菌防臭加工）"
       - "約50×80cmの大判で、高さ約29mmの厚手"
@@ -186,7 +186,7 @@ products:
     price: 1170
     capacity: "40×60cm 1枚"
     rating: 4.33
-    reviewCount: 1117
+    reviewCount: 1121
     features:
       - "マイクロファイバーのマット（素材表示はポリエステル、裏面はTRP樹脂）"
       - "40×60cm・50×80cmと、それぞれ毛足短めのタイプがある"
@@ -244,7 +244,7 @@ products:
     price: 7480
     capacity: "1枚"
     rating: 4.59
-    reviewCount: 29452
+    reviewCount: 29453
     features:
       - "国産珪藻土・消石灰・パルプ繊維などの板状バスマット（約42.5×57.5cm・厚さ9mm・約1.8kg）"
       - "日本製・発売開始以来アスベスト不使用"
@@ -268,7 +268,7 @@ products:
     price: 2070
     capacity: "60×40cm / 70×50cm"
     rating: 4.43
-    reviewCount: 2748
+    reviewCount: 2750
     features:
       - "珪藻土パウダーを使った、やわらかいソフトタイプ（硬い板ではない）"
       - "厚さ5mm・60×40cmと70×50cm"

@@ -4,7 +4,7 @@ description: "絆創膏（ばんそうこう）のおすすめ8選を1枚あた�
 category: "bandage"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10008242.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 188
         rating: 3.92
         reviewCount: 12
@@ -69,7 +69,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fn-yakuhin%2F4560309820687-1kea.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 440
         rating: 0
         reviewCount: 0
@@ -103,7 +103,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3331455/"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 698
         rating: 4.57
         reviewCount: 53
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987059002680.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 778
         rating: 5
         reviewCount: 7
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wxj9152/"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 1071
         rating: 0
         reviewCount: 0
@@ -204,7 +204,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10092408.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 1022
         rating: 4.93
         reviewCount: 98
@@ -212,11 +212,45 @@ products:
         available: true
     genreId: "402796"
   - rank: 7
+    name: "白十字 ファミリーケア ワンタッチパット Mサイズ 22枚"
+    brand: "白十字（ファミリーケア）"
+    price: 580
+    capacity: "22枚"
+    pricePerUnit: "約26円/枚"
+    rating: 4.6
+    reviewCount: 5
+    features:
+      - "広めのパッドでキズを覆うワンタッチパッドタイプ"
+      - "Mサイズ22枚入りの中容量パック"
+      - "貼りやすいワンタッチ設計"
+    pros:
+      - "広い範囲のキズを覆いたい用途に向く"
+      - "パッド面が大きく擦りキズなどに使いやすい"
+      - "常備用として少量から試しやすい"
+    cons:
+      - "1枚あたりの単価は標準タイプより高め"
+      - "ピンポイントの小さなキズには大きい場合がある"
+    recommendedFor: "広めのキズをしっかり覆いたい方・中容量で試したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s0vmn.3rdw6eed.g00s0vmn.3rdw7144/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4987603464520%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10049828%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/09516818/4987603464520.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987603464520.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-02"
+        price: 580
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4987603464520"
+        available: true
+    genreId: "204748"
+  - rank: 8
     name: "ケアリーヴ 防水タイプ Mサイズ 40枚"
     brand: "ニチバン（ケアリーヴ）"
-    price: 1012
+    price: 1041
     capacity: "40枚"
-    pricePerUnit: "約25円/枚"
+    pricePerUnit: "約26円/枚"
     rating: 4.79
     reviewCount: 19
     features:
@@ -245,40 +279,6 @@ products:
         reviewCount: 6
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10053802"
         available: true
-  - rank: 8
-    name: "白十字 ファミリーケア ワンタッチパット Mサイズ 22枚"
-    brand: "白十字（ファミリーケア）"
-    price: 580
-    capacity: "22枚"
-    pricePerUnit: "約26円/枚"
-    rating: 4.6
-    reviewCount: 5
-    features:
-      - "広めのパッドでキズを覆うワンタッチパッドタイプ"
-      - "Mサイズ22枚入りの中容量パック"
-      - "貼りやすいワンタッチ設計"
-    pros:
-      - "広い範囲のキズを覆いたい用途に向く"
-      - "パッド面が大きく擦りキズなどに使いやすい"
-      - "常備用として少量から試しやすい"
-    cons:
-      - "1枚あたりの単価は標準タイプより高め"
-      - "ピンポイントの小さなキズには大きい場合がある"
-    recommendedFor: "広めのキズをしっかり覆いたい方・中容量で試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s0vmn.3rdw6eed.g00s0vmn.3rdw7144/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4987603464520%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10049828%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/09516818/4987603464520.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987603464520.html"
-        matchStatus: "matched"
-        updatedAt: "2026-11-29"
-        price: 580
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4987603464520"
-        available: true
-    genreId: "204748"
 tags:
   - "絆創膏 おすすめ"
   - "絆創膏 コスパ"

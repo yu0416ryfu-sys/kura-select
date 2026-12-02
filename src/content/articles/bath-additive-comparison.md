@@ -4,7 +4,7 @@ description: "入浴剤を1回あたりのコストで徹底比較。バスク�
 category: "bath-additive"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "入浴剤 バラエティ詰め合わせ 100個セット"
@@ -301,7 +301,7 @@ products:
     price: 1400
     capacity: "500ml"
     rating: 4.22
-    reviewCount: 6124
+    reviewCount: 6125
     features:
       - "紀州備長炭の炭焼きで採れた原液の木酢液"
       - "主成分は酢酸で、添加物なしとショップが説明"

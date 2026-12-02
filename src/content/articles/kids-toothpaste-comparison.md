@@ -4,7 +4,7 @@ description: "子ども用歯磨き粉をフッ素濃度・年齢別に徹底比
 category: "toothpaste"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "ライオン クリニカキッズ ジェルハミガキ いちご 60g×10点セット"
@@ -36,7 +36,7 @@ products:
     capacity: "60g×3本（180g）"
     pricePerUnit: "約7.3円/g"
     rating: 4.7
-    reviewCount: 370
+    reviewCount: 371
     features:
       - "フッ素950ppm（メーカー公表。グレープ・ストロベリー・アップル。ぶどう味の kodomo 500 は500ppm）"
       - "低研磨・低発泡・低香味のソフトペースト"
@@ -216,7 +216,7 @@ products:
     price: 550
     capacity: "48ml"
     rating: 4.28
-    reviewCount: 262
+    reviewCount: 263
     features:
       - "フッ素無添加の泡歯磨き粉（医薬部外品。有効成分は CPC とグリチルリチン酸ジカリウム）。ぶどう味・48mL"
       - "メーカーの目安は3歳から。付属のU字型歯ブラシ「ゆらしー」は2〜7歳向け"

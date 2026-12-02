@@ -4,7 +4,7 @@ description: "VT・G9SKIN・夜用タイプなど人気ニキビパッチを1枚
 category: "acne-patch"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 1490
     capacity: "108枚"
     pricePerUnit: "約14円/枚"
-    rating: 4.64
-    reviewCount: 14
+    rating: 4.67
+    reviewCount: 15
     features:
       - "10mmと12mmが54枚ずつ入った108枚入りのハイドロコロイドパッチ"
       - "厚さ0.37mm・縁を0.15mmに薄くした、肌の色に近いパッチ"
@@ -49,7 +49,7 @@ products:
     capacity: "144枚"
     pricePerUnit: "約14円/枚"
     rating: 4.68
-    reviewCount: 1081
+    reviewCount: 1082
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの3個セット（計144枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -95,7 +95,7 @@ products:
     capacity: "96枚"
     pricePerUnit: "約15円/枚"
     rating: 4.65
-    reviewCount: 223
+    reviewCount: 224
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの2個セット（計96枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -231,7 +231,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4580173961811.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-01"
         price: 1078
         rating: 0
         reviewCount: 0
@@ -278,7 +278,7 @@ products:
     price: 880
     capacity: "48枚"
     rating: 4.51
-    reviewCount: 1586
+    reviewCount: 1587
     features:
       - "1個48枚（10mm×18枚・12mm×30枚）の2サイズ入り。素材はハイドロコロイド"
       - "ツボクサ由来の成分配合とうたう化粧品（韓国製）。全成分にアシアチコシド・マデカシン酸・アシアチン酸"

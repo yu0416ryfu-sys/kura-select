@@ -4,7 +4,7 @@ description: "箱なしで省スペースなソフトパックティッシュを
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "150組×100個"
     pricePerUnit: "約0.35円/組"
     rating: 4.59
-    reviewCount: 757
+    reviewCount: 758
     features:
       - "1パック150組（300枚）の2枚重ね・5個×20パックの100個"
       - "シートは210×172mm（表示）"
@@ -52,6 +52,30 @@ products:
         matchNotes: "capacity不一致: capacity不一致"
     genreId: "100670"
   - rank: 2
+    name: "フルール ソフトパックティッシュ 200組×80個"
+    brand: "フルール"
+    price: 6480
+    capacity: "200組×80個"
+    rating: 4.66
+    reviewCount: 1318
+    features:
+      - "1パック200組（400枚）・5個×16パックの80個"
+      - "シートは189×195mmで、この記事の中では大きめ"
+      - "フレッシュパルプ100%・蛍光染料不使用（販売元の表示）"
+      - "販売元は丸紅フォレストリンクス・中国製"
+    pros:
+      - "シートの面積が表示上ネピアより1割ほど大きい"
+      - "箱をたたんで捨てる手間がない"
+      - "フィルム包装で水まわりでも濡れにくいと表示"
+    cons:
+      - "アウトレット品で、輸送用の段ボールに傷や変形がある（中身は問題なしと表示）"
+      - "袋がきつく、取り出すときに破れたという声がある"
+    recommendedFor: "1枚の大きさを重視してまとめ買いしたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tnhsn.3rdw6b0b.g00tnhsn.3rdw755e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarubeni-pps%2Ffleur200w_out%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarubeni-pps%2Fi%2F10000013%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/marubeni-pps/cabinet/biiino/item/main-image/1697420273121_1.jpg?_ex=128x128"
+    genreId: "100670"
+    pricePerUnit: "約0.41円/組"
+  - rank: 3
     name: "ネピア ソフトパックティッシュ 240組 25パック（5パック×5個）"
     brand: "王子ネピア"
     price: 5000
@@ -73,7 +97,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u86dn.3rdw6459.g00u86dn.3rdw7d28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpippi-store%2F7lvyenu7hbg4ggursbs4q3wade%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpippi-store%2Fi%2F10783059%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/pippi-store/cabinet/12166924/37269783_1.jpg?_ex=128x128"
     genreId: "112779"
-  - rank: 3
+  - rank: 4
     name: "ネピア ソフトパックティッシュ 200組 5パック×18個"
     brand: "王子ネピア"
     price: 5980
@@ -96,7 +120,7 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tooitsuka1/7254701.jpg?_ex=128x128"
     genreId: "100670"
     priceMax: 6480
-  - rank: 4
+  - rank: 5
     name: "ネピア ソフトパックティッシュ 200組 90個"
     brand: "王子ネピア"
     price: 5980
@@ -127,7 +151,7 @@ products:
         matchedCapacity: "400枚（200組）×90パック"
         updatedAt: "2026-07-16T00:00:00.000Z"
     genreId: "100670"
-  - rank: 5
+  - rank: 6
     name: "ネピア ソフトパックティッシュ 200組 80パック"
     brand: "王子ネピア"
     price: 5980
@@ -150,7 +174,7 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/enetanmin/cabinet/tooitsuka1/7254701.jpg?_ex=128x128"
     priceMax: 6480
     genreId: "100670"
-  - rank: 6
+  - rank: 7
     name: "Smart Yell ソフトパックティッシュ 150組×50個"
     brand: "スマートエール"
     price: 3050
@@ -182,30 +206,6 @@ products:
         matchNotes: "入数違い採用（楽天は150組×50個）"
         updatedAt: "2026-07-16T00:00:00.000Z"
     priceMax: 4980
-    genreId: "100670"
-  - rank: 7
-    name: "フルール ソフトパックティッシュ 200組×80個"
-    brand: "フルール"
-    price: 5980
-    capacity: "200組×80個"
-    rating: 4.66
-    reviewCount: 1318
-    features:
-      - "1パック200組（400枚）・5個×16パックの80個"
-      - "シートは189×195mmで、この記事の中では大きめ"
-      - "フレッシュパルプ100%・蛍光染料不使用（販売元の表示）"
-      - "販売元は丸紅フォレストリンクス・中国製"
-    pros:
-      - "シートの面積が表示上ネピアより1割ほど大きい"
-      - "箱をたたんで捨てる手間がない"
-      - "フィルム包装で水まわりでも濡れにくいと表示"
-    cons:
-      - "アウトレット品で、輸送用の段ボールに傷や変形がある（中身は問題なしと表示）"
-      - "袋がきつく、取り出すときに破れたという声がある"
-    recommendedFor: "1枚の大きさを重視してまとめ買いしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tnhsn.3rdw6b0b.g00tnhsn.3rdw755e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarubeni-pps%2Ffleur200w_out%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarubeni-pps%2Fi%2F10000013%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/marubeni-pps/cabinet/biiino/item/main-image/1697420273121_1.jpg?_ex=128x128"
-    priceMax: 6480
     genreId: "100670"
 tags:
   - "ソフトパックティッシュ"

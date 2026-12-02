@@ -4,10 +4,33 @@ description: "普段使いのティッシュペーパーを1組あたりの価�
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
+    name: "スコッティ ティッシュ 200組 60箱"
+    brand: "日本製紙クレシア（スコッティ）"
+    price: 5299
+    capacity: "200組×60箱（12,000組）"
+    pricePerUnit: "約0.44円/組"
+    rating: 4.8
+    reviewCount: 1625
+    features:
+      - "1箱400枚（200組）・5箱パック×12の60箱入り"
+      - "シートサイズ198×206mm（2023年10月に198×216mmから変更）"
+      - "パルプと紙パックリサイクルパルプを使った日本製"
+    pros:
+      - "1〜2日以内の発送予定と販売ページに明記"
+      - "送料無料で60箱がまとめて届く"
+      - "段ボールの大きさ（46.9×34.2×46.8cm）が書かれていて置き場所を測りやすい"
+    cons:
+      - "60箱の段ボールを置く場所が要る"
+      - "紙が薄い・ペラペラと感じたという声がある"
+    recommendedFor: "置き場所を測ってから、スコッティをケースで買いたい家庭"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pui9n.3rdw6af3.g00pui9n.3rdw7b1b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F13336%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10024833%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/020/main-13336_t.jpg?_ex=128x128"
+    genreId: "100670"
+  - rank: 2
     name: "スコッティ ティッシュ 200組 60箱セット"
     brand: "日本製紙クレシア（スコッティ）"
     price: 5460
@@ -30,14 +53,14 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqlbn.3rdw622d.g00rqlbn.3rdw72ca/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-home%2F7162877%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-home%2Fi%2F10077529%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/k-home/cabinet/06135991/09551991/7162877.jpg?_ex=128x128"
     genreId: "100670"
-  - rank: 2
+  - rank: 3
     name: "スコッティ ティッシュ ホワイトパッケージ 60箱"
     brand: "日本製紙クレシア（スコッティ）"
     price: 5460
     capacity: "400枚（200組）×60箱"
     pricePerUnit: "約0.46円/組"
     rating: 4.75
-    reviewCount: 564
+    reviewCount: 566
     features:
       - "1箱400枚（200組）の2枚重ね"
       - "5箱パック×12の60箱入り"
@@ -63,29 +86,6 @@ products:
         reviewCount: 36
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kyoto23_10001789"
         available: true
-    genreId: "100670"
-  - rank: 3
-    name: "スコッティ ティッシュ 200組 60箱"
-    brand: "日本製紙クレシア（スコッティ）"
-    price: 5499
-    capacity: "200組×60箱（12,000組）"
-    pricePerUnit: "約0.46円/組"
-    rating: 4.8
-    reviewCount: 1624
-    features:
-      - "1箱400枚（200組）・5箱パック×12の60箱入り"
-      - "シートサイズ198×206mm（2023年10月に198×216mmから変更）"
-      - "パルプと紙パックリサイクルパルプを使った日本製"
-    pros:
-      - "1〜2日以内の発送予定と販売ページに明記"
-      - "送料無料で60箱がまとめて届く"
-      - "段ボールの大きさ（46.9×34.2×46.8cm）が書かれていて置き場所を測りやすい"
-    cons:
-      - "60箱の段ボールを置く場所が要る"
-      - "紙が薄い・ペラペラと感じたという声がある"
-    recommendedFor: "置き場所を測ってから、スコッティをケースで買いたい家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pui9n.3rdw6af3.g00pui9n.3rdw7b1b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F13336%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10024833%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/020/main-13336_t.jpg?_ex=128x128"
     genreId: "100670"
   - rank: 4
     name: "スコッティ ティッシュペーパー 200組5箱×12パック"
@@ -113,9 +113,9 @@ products:
   - rank: 5
     name: "スコッティ ティッシュペーパー フラワーボックス"
     brand: "日本製紙クレシア（スコッティ）"
-    price: 7699
+    price: 7999
     capacity: "500枚×60箱"
-    pricePerUnit: "約0.51円/組"
+    pricePerUnit: "約0.53円/組"
     rating: 4.71
     reviewCount: 887
     features:

@@ -4,7 +4,7 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "500枚×10冊（5000枚）"
     pricePerUnit: "約0.86円/枚"
     rating: 4.62
-    reviewCount: 178
+    reviewCount: 179
     features:
       - "白色度92%・坪量67g/m²・紙厚約90μm（商品ページ表記）"
       - "PEFC認証材を原料にした高白色タイプ"
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F550592.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 4598
         rating: 4.68
         reviewCount: 3645
@@ -205,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy40138.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 4730
         rating: 4.65
         reviewCount: 110
@@ -218,7 +218,7 @@ products:
     capacity: "500枚×5冊（2500枚）"
     pricePerUnit: "約0.96円/枚"
     rating: 4.64
-    reviewCount: 266
+    reviewCount: 267
     features:
       - "10冊入りと同じ銘柄の5冊入り"
       - "白色度92%で、PEFC認証材を使った用紙"
@@ -239,7 +239,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficetrust%2F014001.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 2286
         rating: 4.57
         reviewCount: 269
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9i2113.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 498
         rating: 4.28
         reviewCount: 39
@@ -282,9 +282,9 @@ products:
   - rank: 9
     name: "王子製紙 リサイクルコピー用紙 Newやまゆり100 A4 500枚×5冊"
     brand: "王子製紙"
-    price: 3051
+    price: 2838
     capacity: "500枚×5冊（2500枚）"
-    pricePerUnit: "約1.2円/枚"
+    pricePerUnit: "約1.1円/枚"
     rating: 4.46
     reviewCount: 59
     features:

@@ -4,7 +4,7 @@ description: "敏感肌・赤ちゃん向け柔軟剤を成分・安全性で徹
 category: "fabric-softener"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "さらさ 柔軟剤 詰替 超ジャンボ 1350ml×6袋"
@@ -13,7 +13,7 @@ products:
     capacity: "1350ml×6袋"
     pricePerUnit: "約0.87円/mL"
     rating: 4.78
-    reviewCount: 101
+    reviewCount: 102
     features:
       - "植物由来成分配合の低刺激処方"
       - "着色料無添加"
@@ -127,7 +127,7 @@ products:
     capacity: "960mL×3個"
     pricePerUnit: "約1.2円/mL"
     rating: 4.88
-    reviewCount: 102
+    reviewCount: 103
     features:
       - "シリコンフリー・アルコールフリー処方"
       - "赤ちゃん・敏感肌向けの低刺激設計"
@@ -249,7 +249,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaturelab-store%2F4582469492764-5.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-02"
         price: 6325
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/naturelab-store_4582469492764-5"
         available: true

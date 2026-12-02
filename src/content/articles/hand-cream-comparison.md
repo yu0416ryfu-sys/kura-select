@@ -4,7 +4,7 @@ description: "ハンドクリームをコスパ・保湿力・成分で徹底比
 category: "hand-cream"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "ユースキン ハンドクリーム つけかえパウチ 180g"
@@ -159,7 +159,7 @@ products:
   - rank: 6
     name: "卵殻膜 ハンドクリーム OVO 5g お試し"
     brand: "コラーゲンのルウ研究所"
-    price: 253
+    price: 330
     capacity: "5g"
     rating: 4.24
     reviewCount: 1096
@@ -188,7 +188,7 @@ products:
         available: true
         rating: 4.27
         reviewCount: 15
-    priceMax: 374
+    priceMax: 440
     genreId: "304759"
   - rank: 7
     name: "ALLNA ORGANIC ハンドクリーム 43g"
@@ -210,7 +210,7 @@ products:
       - "精油の香りがあり、仕事中は残り香が気になるという声がある"
     recommendedFor: "オーガニック・自然派コスメを好む方・ギフト用途を検討している方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t45pn.3rdw68a0.g00t45pn.3rdw796e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2F905b072wnfzkl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10000265%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/allna/top/905b072wnfzkl.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/event/20261204ss/905b072wnfzkl-50.jpg?_ex=128x128"
     priceMax: 4400
     genreId: "304759"
   - rank: 8

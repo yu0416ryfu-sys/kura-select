@@ -4,7 +4,7 @@ description: "ハンドソープはどれが殺菌力とコスパを両立する
 category: "hand-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 products:
   - rank: 1
     name: "ビオレu 薬用 泡ハンドソープ つめかえ用 2L"
@@ -147,7 +147,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-depart%2F409774.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-02"
         price: 440
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kenko-depart_409774"
         available: true
@@ -215,9 +215,9 @@ products:
   - rank: 8
     name: "ジェームズマーティン 薬用泡ハンドソープ 詰め替え用"
     brand: "ジェームズマーティン"
-    price: 737
+    price: 848
     capacity: "350ml"
-    pricePerUnit: "約2.1円/mL"
+    pricePerUnit: "約2.4円/mL"
     rating: 4.78
     reviewCount: 23
     features:
@@ -239,8 +239,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsantelabo%2Fj0030012.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
-        price: 737
+        updatedAt: "2026-12-02"
+        price: 848
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/santelabo_j0030012"
         available: true
         rating: 4.67
@@ -249,9 +249,9 @@ products:
   - rank: 9
     name: "ジェームズマーティン 薬用泡ハンドソープ 400ml"
     brand: "ジェームズマーティン"
-    price: 1254
+    price: 1405
     capacity: "400ml"
-    pricePerUnit: "約3.1円/mL"
+    pricePerUnit: "約3.5円/mL"
     rating: 4.77
     reviewCount: 26
     features:

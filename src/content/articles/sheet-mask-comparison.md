@@ -4,7 +4,7 @@ description: "毎日使える大容量シートマスクのおすすめ8選を1�
 category: "sheet-mask"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -58,7 +58,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/9824670/"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-02"
         price: 980
         rating: 4.39
         reviewCount: 551
@@ -92,7 +92,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbijinsyokunin%2F5gf-40-mail.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-02"
         price: 1160
         rating: 0
         reviewCount: 1
@@ -126,7 +126,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3432411/"
         matchStatus: "pending"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-02"
         price: 898
         rating: 4.44
         reviewCount: 438
@@ -208,7 +208,7 @@ products:
     capacity: "21枚×2袋（42枚）"
     pricePerUnit: "約99円/枚"
     rating: 4.54
-    reviewCount: 8524
+    reviewCount: 8523
     features:
       - "5種のヒト型セラミドなど12種の美容成分を配合と表示"
       - "香料・パラベン・アルコールなど7つを使わない処方と表示"
@@ -229,10 +229,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fluire%2Fpxed12.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
-        price: 2280
+        updatedAt: "2026-12-02"
+        price: 4160
         rating: 4.62
-        reviewCount: 177
+        reviewCount: 178
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/luire_pxed12"
         available: true
 tags:

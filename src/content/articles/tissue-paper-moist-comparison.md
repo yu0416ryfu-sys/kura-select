@@ -4,7 +4,7 @@ description: "ローション配合の保湿ティッシュを肌あたりとコ
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 651
     capacity: "360枚（180組）×5箱"
     pricePerUnit: "約0.72円/組"
-    rating: 4.69
-    reviewCount: 13
+    rating: 4.71
+    reviewCount: 14
     features:
       - "保湿成分配合のローションティッシュ"
       - "やわらかな2枚重ねで日常の鼻かみにも対応"

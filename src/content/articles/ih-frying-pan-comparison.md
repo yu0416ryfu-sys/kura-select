@@ -57,7 +57,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco3/item/ua39641/"
         matchStatus: "pending"
-        updatedAt: "2026-11-27"
+        updatedAt: "2026-12-02"
         price: 2178
         rating: 0
         reviewCount: 0
