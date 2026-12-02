@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760" font-family="'Hiragino Sans','Noto Sans JP',system-ui,sans-serif">
+  <title>洗濯槽クリーナーは、先に洗濯機のタイプで分ける</title>
+  <rect width="600" height="760" fill="#ffffff"/>
+  <text x="300" y="44" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">洗濯槽クリーナーは、先に洗濯機で分ける</text>
+  <text x="300" y="76" text-anchor="middle" font-size="17" fill="#6b7280">「最強」は1つに決まらない。使える種類が洗濯機で変わる</text>
+
+  <rect x="20" y="100" width="560" height="190" rx="14" fill="#eef5fc" stroke="#8db6e3" stroke-width="2"/>
+  <text x="40" y="136" font-size="20" font-weight="700" fill="#1f4f87">ドラム式洗濯機</text>
+  <text x="40" y="172" font-size="23" font-weight="700" fill="#1f2937">塩素系を選ぶ</text>
+  <text x="40" y="204" font-size="16" fill="#374151">酸素系は泡が多く、排水の異常や故障の原因になるとして</text>
+  <text x="40" y="228" font-size="16" fill="#374151">パナソニック・日立・シャープが使用を勧めていない</text>
+  <text x="40" y="266" font-size="16" font-weight="700" fill="#1f4f87">掲載品：洗たく槽カビキラー／WASHMANIA／パナソニック</text>
+
+  <rect x="20" y="310" width="560" height="270" rx="14" fill="#f2f8ef" stroke="#9cc68a" stroke-width="2"/>
+  <text x="40" y="346" font-size="20" font-weight="700" fill="#2f6b1f">縦型・二槽式の洗濯機</text>
+  <text x="40" y="378" font-size="16" fill="#374151">パナソニック・日立は酸素系を勧めていない。説明書を確認</text>
+  <rect x="40" y="396" width="250" height="166" rx="10" fill="#ffffff" stroke="#9cc68a" stroke-width="1.5"/>
+  <text x="56" y="428" font-size="17" font-weight="700" fill="#2f6b1f">手間を減らしたい</text>
+  <text x="56" y="462" font-size="22" font-weight="700" fill="#1f2937">塩素系</text>
+  <text x="56" y="492" font-size="15" fill="#374151">カビを溶かして流す</text>
+  <text x="56" y="516" font-size="15" fill="#374151">においが強いので換気する</text>
+  <text x="56" y="540" font-size="15" fill="#374151">浮いた汚れが残りにくい</text>
+  <rect x="310" y="396" width="250" height="166" rx="10" fill="#ffffff" stroke="#9cc68a" stroke-width="1.5"/>
+  <text x="326" y="428" font-size="17" font-weight="700" fill="#2f6b1f">汚れを目で見て取りたい</text>
+  <text x="326" y="462" font-size="22" font-weight="700" fill="#1f2937">酸素系</text>
+  <text x="326" y="492" font-size="15" fill="#374151">はがして浮かせる</text>
+  <text x="326" y="516" font-size="15" fill="#374151">ぬるま湯で数時間つけおく</text>
+  <text x="326" y="540" font-size="15" fill="#374151">浮いた汚れはすくって取る</text>
+
+  <rect x="20" y="600" width="560" height="136" rx="14" fill="#fff7e8" stroke="#e5b866" stroke-width="2"/>
+  <text x="40" y="636" font-size="20" font-weight="700" fill="#8a5a00">毎回の洗濯に入れておくもの（洗濯槽快）</text>
+  <text x="40" y="670" font-size="16" fill="#374151">ネットに入れて洗濯物と一緒に回す使い方で、</text>
+  <text x="40" y="694" font-size="16" fill="#374151">つけおきで槽を洗うクリーナーとは使い方が違う</text>
+  <text x="40" y="718" font-size="15" fill="#6b7280">単価は「1個」なので、ほかの商品と横に並べて比べない</text>
+</svg>
