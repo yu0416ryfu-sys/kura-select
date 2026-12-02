@@ -1,3 +1,4 @@
 {"observedAt":"2026-12-01T09:19+09:00","partial":false,"products":1078,"ok":1069,"nameMismatch":2,"unavailable":7,"noUrl":0,"changed":34,"degraded":false}
 {"observedAt":"2026-12-01T21:06+09:00","partial":false,"products":1078,"ok":1068,"nameMismatch":2,"unavailable":8,"noUrl":0,"changed":17,"degraded":false}
 {"observedAt":"2026-12-02T18:23+09:00","partial":false,"products":1086,"ok":1074,"nameMismatch":2,"unavailable":10,"noUrl":0,"changed":59,"degraded":false}
+{"observedAt":"2026-12-03T03:26+09:00","partial":false,"products":1086,"ok":1072,"nameMismatch":2,"unavailable":12,"noUrl":0,"changed":13,"degraded":false}
