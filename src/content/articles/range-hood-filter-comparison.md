@@ -154,17 +154,18 @@ products:
     rating: 4.91
     reviewCount: 23
     features:
-      - "ダスキンのガラス繊維タイプ（お試し向けの入数）"
-      - "RF297S サイズの少量パック"
-      - "同じサイズの10枚入りもある"
+      - "ダスキンのガラス繊維タイプ"
+      - "RF297S サイズの10枚入り"
+      - "まとめて買い置きできる入数"
     pros:
-      - "ダスキンのフィルターが自宅の枠に合うか少量で試せる"
-      - "枠が2枚のレンジフードなら1回分をちょうど替えられる"
+      - "10枚あれば交換のたびに買い足さずに済む"
+      - "枠が2枚のレンジフードなら5回分の交換に使える"
       - "RF297S の型番で探せるので同じ品を買い直しやすい"
     cons:
-      - "まとめ買いより1枚あたりが高くなる"
+      - "不織布タイプより1枚あたりが高い"
+      - "10枚入りなので、自宅の枠に合うかを先に確かめてから買いたい"
       - "同じシリーズの RF297M・RF297L と型番が似ている"
-    recommendedFor: "ダスキンのガラス繊維タイプをまず1回分だけ試したい人"
+    recommendedFor: "ダスキンのガラス繊維タイプを使い続けると決めていて、まとめて買い置きしたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uf75n.3rdw66be.g00uf75n.3rdw7753/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fresco%2F358780000018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fresco%2Fi%2F10001272%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/resco/cabinet/13052763/compass1793928879.jpg?_ex=128x128"
     genreId: "565537"
