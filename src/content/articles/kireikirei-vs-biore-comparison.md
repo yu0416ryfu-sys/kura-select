@@ -3,14 +3,14 @@ title: "キレイキレイとビオレuどっちがいい？【2026年版】殺�
 description: "キレイキレイ（ライオン）とビオレu（花王）のハンドソープはどっちがいい？定番2ブランドの違いを、薬用殺菌成分の位置づけ・泡と液体の選択肢・1mLあたりの単価・肌あたりの4軸で徹底比較。用途別の使い分けも解説します。価格は毎週自動更新。"
 category: "hand-soap"
 publishedAt: "2026-08-31"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 articleType: "comparison"
 draft: false
 products:
   - rank: 1
     name: "ビオレu 泡ハンドソープ つめかえ用 770mL"
     brand: "花王（ビオレu）"
-    price: 415
+    price: 550
     capacity: "770mL"
     rating: 5
     reviewCount: 2
@@ -40,7 +40,7 @@ products:
         reviewCount: 6
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yamada-denki_2874540019"
         available: true
-    pricePerUnit: "約0.54円/mL"
+    pricePerUnit: "約0.71円/mL"
   - rank: 2
     name: "ビオレu 薬用 泡ハンドソープ つめかえ用 2L"
     brand: "花王（ビオレu）"
@@ -96,13 +96,13 @@ products:
       - "液体のため泡立てる手間がかかる"
     recommendedFor: "手洗いの回数が多い家庭や、液体タイプを使い慣れている方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po93n.3rdw6ce8.g00po93n.3rdw7d35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fi-order%2F426723%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fi-order%2Fi%2F10000830%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/2024/426723.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/261204/426723.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawarikikaku%2F4-kireikireix1.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 2440
         rating: 4.86
         reviewCount: 7
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901301446404.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 1149
         rating: 0
         reviewCount: 0
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3112833/"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 4180
         rating: 4.81
         reviewCount: 73
@@ -205,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3242257/"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 535
         rating: 4.65
         reviewCount: 210
@@ -261,7 +261,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/2787233/"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 720
         rating: 4.69
         reviewCount: 95

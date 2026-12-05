@@ -4,7 +4,7 @@ description: "VT・G9SKIN・夜用タイプなど人気ニキビパッチを1枚
 category: "acne-patch"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -49,7 +49,7 @@ products:
     capacity: "144枚"
     pricePerUnit: "約14円/枚"
     rating: 4.68
-    reviewCount: 1082
+    reviewCount: 1083
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの3個セット（計144枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -196,7 +196,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaturelab-store%2F4580173961293.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-14"
+        updatedAt: "2026-12-04"
         price: 550
         rating: 0
         reviewCount: 2
@@ -231,7 +231,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4580173961811.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-01"
+        updatedAt: "2026-12-04"
         price: 1078
         rating: 0
         reviewCount: 0
@@ -278,7 +278,7 @@ products:
     price: 880
     capacity: "48枚"
     rating: 4.51
-    reviewCount: 1587
+    reviewCount: 1590
     features:
       - "1個48枚（10mm×18枚・12mm×30枚）の2サイズ入り。素材はハイドロコロイド"
       - "ツボクサ由来の成分配合とうたう化粧品（韓国製）。全成分にアシアチコシド・マデカシン酸・アシアチン酸"

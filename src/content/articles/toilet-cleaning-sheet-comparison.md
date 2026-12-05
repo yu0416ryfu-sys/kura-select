@@ -272,7 +272,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jww8080/"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 1539
         rating: 0
         reviewCount: 0

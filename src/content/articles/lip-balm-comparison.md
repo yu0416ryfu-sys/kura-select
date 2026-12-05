@@ -4,7 +4,7 @@ description: "リップクリームのおすすめ10選を、薬用（医薬部�
 category: "lip-balm"
 publishedAt: "2026-11-12"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "4g×2本（8g）"
     pricePerUnit: "約19円/g"
     rating: 4.81
-    reviewCount: 42
+    reviewCount: 43
     features:
       - "医薬部外品。有効成分はl-メントール・dl-カンフル"
       - "黄色ワセリン・精製ラノリンを配合し、香料も入っている"
@@ -150,7 +150,7 @@ products:
     capacity: "4g"
     pricePerUnit: "約191円/g"
     rating: 4.87
-    reviewCount: 38
+    reviewCount: 39
     features:
       - "化粧品。シア脂・ルリジサ種子油・ヒアルロン酸Na・ミツロウを配合"
       - "成分に酢酸トコフェロール・グリチルレチン酸ステアリルを含む（化粧品なので有効成分の表示ではない）"
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrug-yanagawa%2F4987316092676-mail.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 752
         rating: 4.89
         reviewCount: 19
@@ -183,8 +183,8 @@ products:
     price: 1210
     capacity: "4g"
     pricePerUnit: "約303円/g"
-    rating: 4.67
-    reviewCount: 181
+    rating: 4.66
+    reviewCount: 183
     features:
       - "医薬部外品。有効成分は酢酸DL-α-トコフェロール・グリチルレチン酸ステアリル"
       - "アベンヌ温泉水（整肌成分）・ミツロウ・シア脂・植物性スクワランを配合"
@@ -205,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwlb%2Fav057.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 968
         rating: 5
         reviewCount: 7
@@ -262,7 +262,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/8366417/"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 738
         rating: 4.66
         reviewCount: 149

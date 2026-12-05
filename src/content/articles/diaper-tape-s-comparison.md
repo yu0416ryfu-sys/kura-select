@@ -4,7 +4,7 @@ description: "Sサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "ムーニー マシュマロ肌ごこち テープ Sサイズ 70枚×4袋"
@@ -100,8 +100,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jwn1020/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        matchStatus: "matched"
+        updatedAt: "2026-12-04"
         price: 2050
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jwn1020"
         available: true
@@ -116,7 +116,7 @@ products:
     capacity: "54枚×4個セット"
     pricePerUnit: "約33円/枚"
     rating: 4.75
-    reviewCount: 542
+    reviewCount: 543
     features:
       - "香料・ラテックス・合成着色料の3つが無添加・弱酸性のシート"
       - "アレルギーテスト実施済みの表示（すべての子にアレルギーが起こらないわけではない）"
@@ -173,7 +173,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn34257/"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 2019
         rating: 0
         reviewCount: 0
@@ -208,7 +208,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/u216486/"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 6780
         rating: 4.74
         reviewCount: 39

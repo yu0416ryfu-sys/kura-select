@@ -4,7 +4,7 @@ description: "防災・災害備蓄用の簡易トイレおすすめ8選を1回�
 category: "portable-toilet"
 publishedAt: "2026-07-10"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fozoneassocia%2Ftoilet100.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 3980
         rating: 4.25
         reviewCount: 208
@@ -104,7 +104,7 @@ products:
     price: 1080
     capacity: "60回分（50回＋10回）"
     rating: 4.5
-    reviewCount: 7918
+    reviewCount: 7923
     features:
       - "1箱は凝固剤60袋（50袋＋10袋）と黒い汚物袋60枚、防臭袋5枚"
       - "凝固剤1袋で500mlの水が約30秒で固まる表示"
@@ -118,7 +118,7 @@ products:
       - "販売ページの価格は回数の選択で変わるため、60回分の箱を選んでいるか確かめる必要がある"
     recommendedFor: "凝固剤と袋を同じ数だけ、箱単位でまとめて備えたい世帯"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ue8bn.3rdw65ff.g00ue8bn.3rdw7b7c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr1-shop%2Fcsd-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr1-shop%2Fi%2F10000062%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/r1-shop/cabinet/09975530/09975535/csdgai/zt.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/r1-shop/cabinet/10018776/10165018/14328123/csd-64.jpg?_ex=128x128"
     priceMax: 22980
     genreId: "501137"
     offers:
@@ -138,7 +138,7 @@ products:
     price: 2652
     capacity: "120回分（100回＋20回）"
     rating: 4.32
-    reviewCount: 176
+    reviewCount: 177
     features:
       - "1箱は凝固剤（6g入り）50袋＋10袋・汚物袋60枚・防臭袋5枚・ポリ手袋120枚"
       - "15年保存と防災士監修の表示あり"
@@ -158,10 +158,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenton-store%2Fportabletoilet01f2.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
-        price: 5280
-        rating: 4.67
-        reviewCount: 118
+        updatedAt: "2026-12-05"
+        price: 5227
+        rating: 4.66
+        reviewCount: 120
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tenton-store_portabletoilet01f2"
         available: true
     priceMax: 21138
@@ -186,13 +186,13 @@ products:
       - "販売ページの価格は回数の選択で変わるため、50回分を選んでいるか確かめる必要がある"
     recommendedFor: "便座カバーと手袋まで含めた一式で、はじめて備える家庭"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ttlin.3rdw62eb.g00ttlin.3rdw7fe0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokyohiromi%2Fmkdj-easycs60%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftokyohiromi%2Fi%2F10004913%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tokyohiromi/cabinet/mkdj-easycs/imgrc0121094239.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tokyohiromi/cabinet/mkdj-easycs/imgrc0124245611.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoco-yasashisaya%2Fsaimol01.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 3980
         rating: 4.5
         reviewCount: 801
@@ -228,7 +228,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faquatalk%2F10000314.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 3000
         rating: 4.34
         reviewCount: 382
@@ -240,7 +240,7 @@ products:
     price: 1580
     capacity: "20回分"
     rating: 4.5
-    reviewCount: 7418
+    reviewCount: 7426
     features:
       - "凝固剤（10g入り）20回分・排泄用袋20枚・便座カバー1枚・防臭袋2枚・手袋50枚"
       - "20回分の箱は約19.5×30.5×3.2cmの薄い硬紙箱"
@@ -254,13 +254,13 @@ products:
       - "製造国の表示が販売ページに見当たらない"
     recommendedFor: "1人暮らしの備えや、まず少ない回数で使い方を試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u49fn.3rdw6725.g00u49fn.3rdw7bf8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhiromifashionhouse%2Fmkhrm60f%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhiromifashionhouse%2Fi%2F10005004%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hiromifashionhouse/cabinet/12169031/12169039/imgrc0134736558.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hiromifashionhouse/cabinet/12169031/12169039/imgrc0133129252.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyandk%2Fportable-toilet.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 3480
         rating: 0
         reviewCount: 0

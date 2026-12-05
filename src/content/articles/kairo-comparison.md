@@ -4,10 +4,44 @@ description: "使い捨てカイロのおすすめ10選を1個あたり単価で
 category: "kairo"
 publishedAt: "2026-09-23"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
+    name: "アイリスオーヤマ ぽかぽか家族 貼るカイロ ミニ 120枚"
+    brand: "アイリスオーヤマ"
+    price: 2280
+    capacity: "120個"
+    pricePerUnit: "約19円/個"
+    rating: 4.78
+    reviewCount: 126
+    features:
+      - "約9.6×7cmのミニサイズで衣類に貼るタイプ"
+      - "10時間持続タイプ（メーカー表示）"
+      - "ぽかぽか家族シリーズのミニ"
+    pros:
+      - "子どもの背中やインナーの上にも貼りやすい大きさ"
+      - "日中だけ使う人には持続時間がちょうどよい"
+      - "レギュラーと併用して貼る場所で使い分けやすい"
+    cons:
+      - "1枚で腰全体を温めるには小さい"
+      - "夜まで続く外出では途中で交換が要る"
+    recommendedFor: "日中の通勤・通学でかさばらないカイロを使いたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pjh9n.3rdw6262.g00pjh9n.3rdw7cf0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funidy%2F1900434-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funidy%2Fi%2F11162354%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/unidy/cabinet/11076768/12004294/12027472/1900434-1.jpg?_ex=128x128"
+    genreId: "506417"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ej35309/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-05"
+        price: 2889
+        rating: 0
+        reviewCount: 2
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ej35309"
+        available: true
+  - rank: 2
     name: "ホッカイロ ぬくぬく日和 貼るミニ 30個入×16個"
     brand: "興和"
     price: 9431
@@ -34,14 +68,14 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-ex%2F1197-4987067830008x16.html"
-        matchStatus: "pending"
-        updatedAt: "2026-11-27"
+        matchStatus: "matched"
+        updatedAt: "2026-12-05"
         price: 9431
         rating: 4.94
         reviewCount: 16
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kenko-ex_1197-4987067830008x16"
         available: true
-  - rank: 2
+  - rank: 3
     name: "ホッカイロ ぬくぬく日和 貼るレギュラー 30個入×8個"
     brand: "興和"
     price: 5573
@@ -69,13 +103,13 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-ex%2F1197-4987067829705x8.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 5573
         rating: 4.38
         reviewCount: 8
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kenko-ex_1197-4987067829705x8"
         available: true
-  - rank: 3
+  - rank: 4
     name: "ホッカイロ ぬくぬく日和 貼らないレギュラー 30個入×8個"
     brand: "興和"
     price: 5573
@@ -103,45 +137,11 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-ex%2F1197-4987067829309x8.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 5573
         rating: 5
         reviewCount: 9
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kenko-ex_1197-4987067829309x8"
-        available: true
-  - rank: 4
-    name: "アイリスオーヤマ ぽかぽか家族 貼るカイロ ミニ 120枚"
-    brand: "アイリスオーヤマ"
-    price: 2850
-    capacity: "120個"
-    pricePerUnit: "約24円/個"
-    rating: 4.78
-    reviewCount: 126
-    features:
-      - "約9.6×7cmのミニサイズで衣類に貼るタイプ"
-      - "10時間持続タイプ（メーカー表示）"
-      - "ぽかぽか家族シリーズのミニ"
-    pros:
-      - "子どもの背中やインナーの上にも貼りやすい大きさ"
-      - "日中だけ使う人には持続時間がちょうどよい"
-      - "レギュラーと併用して貼る場所で使い分けやすい"
-    cons:
-      - "1枚で腰全体を温めるには小さい"
-      - "夜まで続く外出では途中で交換が要る"
-    recommendedFor: "日中の通勤・通学でかさばらないカイロを使いたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pjh9n.3rdw6262.g00pjh9n.3rdw7cf0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funidy%2F1900434-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funidy%2Fi%2F11162354%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/unidy/cabinet/11076768/12004294/12027472/1900434-1.jpg?_ex=128x128"
-    genreId: "506417"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ej35309/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-02"
-        price: 2889
-        rating: 0
-        reviewCount: 2
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ej35309"
         available: true
   - rank: 5
     name: "アイリスオーヤマ ぽかぽか家族 貼るカイロ レギュラー 120枚"
@@ -149,8 +149,8 @@ products:
     price: 2981
     capacity: "120個"
     pricePerUnit: "約25円/個"
-    rating: 4.76
-    reviewCount: 169
+    rating: 4.75
+    reviewCount: 170
     features:
       - "ぽかぽか家族シリーズの衣類に貼るレギュラーサイズ"
       - "12時間持続タイプ（メーカー表示）"
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ej35309/"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 2889
         rating: 0
         reviewCount: 2

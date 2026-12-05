@@ -4,7 +4,7 @@ description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？
 category: "laundry-detergent"
 publishedAt: "2024-11-15"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "ファーファ 液体洗剤 ベビーフローラル 1100g×8個"
@@ -81,7 +81,7 @@ products:
     capacity: "2300g"
     pricePerUnit: "約0.97円/g"
     rating: 4.78
-    reviewCount: 36
+    reviewCount: 37
     features:
       - "濃縮タイプの液体洗剤（アタック抗菌EX比で使用量1/3）"
       - "抗菌・消臭と、洗たく槽の除菌・防カビをうたうシリーズ"
@@ -316,7 +316,7 @@ products:
   - rank: 10
     name: "ナノックス ワン スタンダード 詰め替え 1400g×6袋セット"
     brand: "ライオン（ナノックス ワン）"
-    price: 7980
+    price: 7000
     capacity: "1400g×6袋（8,400g）"
     rating: 4.61
     reviewCount: 38
@@ -335,7 +335,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qhoan.3rdw6e00.g00qhoan.3rdw73e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7174421%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10198614%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/11663202/12603758/7262632.jpg?_ex=128x128"
     genreId: "210182"
-    priceMax: 9220
+    priceMax: 8180
 tags:
   - "洗濯洗剤"
   - "コスパ"

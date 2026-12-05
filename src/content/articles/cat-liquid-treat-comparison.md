@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901133719240.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-04"
         price: 5425
         rating: 4.79
         reviewCount: 14
@@ -68,8 +68,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk6015-a2511.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-29"
-        price: 1679
+        updatedAt: "2026-12-04"
+        price: 1753
         rating: 0
         reviewCount: 2
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/bestone1_yk6015-a2511"
@@ -124,7 +124,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F359535.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-04"
         price: 3478
         rating: 0
         reviewCount: 2
@@ -185,7 +185,7 @@ products:
       - "20本が同じ味（ささみ・かつお・まぐろなどから選ぶ）"
     recommendedFor: "1本のカロリーが低いものを、少しずつあげたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rxfqn.3rdw6fcb.g00rxfqn.3rdw79d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpeppyshop%2Fra01654%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpeppyshop%2Fi%2F10002925%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/peppyshop/cabinet/cat/05494741/ra01654.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/peppyshop/cabinet/thum/2612-02/ra01654.jpg?_ex=128x128"
     genreId: "565724"
 tags:
   - "猫 おやつ おすすめ"

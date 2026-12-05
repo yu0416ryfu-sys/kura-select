@@ -36,7 +36,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_60000000002751"
         available: true
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         rating: 4
         reviewCount: 3
     genreId: "205198"

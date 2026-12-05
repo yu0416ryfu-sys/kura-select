@@ -4,7 +4,7 @@ description: "ロイヤルカナン・グレインフリーなど人気キャッ
 category: "cat-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "10kg"
     pricePerUnit: "約1.3円/g"
     rating: 4.73
-    reviewCount: 834
+    reviewCount: 835
     features:
       - "生後12か月から7歳までの、室内で暮らす成猫用の総合栄養食"
       - "10kgの1袋。小分けされていなかったという購入者の声がある"
@@ -132,7 +132,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftierheim-ps%2Fc-2799-800-2.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-04"
         price: 6000
         rating: 0
         reviewCount: 0
@@ -201,7 +201,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2614円/個"
     rating: 4.65
-    reviewCount: 926
+    reviewCount: 929
     features:
       - "16種類から1つを選ぶ出品（インドア・グレインフリー・7歳以上・子ねこ用など）"
       - "内容量は種類によって1.6kg・2kg・2.2kg"
@@ -220,7 +220,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4902201210980.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-04"
         price: 3207
         rating: 0
         reviewCount: 0
@@ -230,7 +230,7 @@ products:
   - rank: 8
     name: "ロイヤルカナン インドア 7+ 室内中高齢猫用 3.5kg"
     brand: "ロイヤルカナン"
-    price: 5759
+    price: 5553
     capacity: "3.5kg"
     rating: 4.82
     reviewCount: 156
@@ -252,18 +252,18 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffamilypet%2F52905133.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-04"
         price: 5280
         rating: 4.61
         reviewCount: 97
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/familypet_52905133"
         available: true
-    priceMax: 21598
+    priceMax: 21029
     genreId: "565724"
   - rank: 9
     name: "ロイヤルカナン インドア 4kg"
     brand: "ロイヤルカナン"
-    price: 5990
+    price: 6178
     capacity: "4kg"
     rating: 4.67
     reviewCount: 733
@@ -291,7 +291,7 @@ products:
         available: true
         rating: 4.75
         reviewCount: 1388
-    priceMax: 11900
+    priceMax: 11877
     genreId: "565724"
   - rank: 10
     name: "ニュートロ ナチュラルチョイス キャット"
@@ -299,7 +299,7 @@ products:
     price: 3980
     capacity: "2kg"
     rating: 4.72
-    reviewCount: 1119
+    reviewCount: 1125
     features:
       - "12種類から1つを選ぶ出品で、どれも2kg"
       - "室内猫アダルト・子猫用・エイジングケア・穀物フリー・毛玉ケア・減量用などがある"
@@ -318,7 +318,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnutro-galenus%2F841762198.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-04"
         price: 3980
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/nutro-galenus_841762198"
         available: true

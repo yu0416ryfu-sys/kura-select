@@ -4,7 +4,7 @@ description: "おむつ・生ゴミ用の防臭袋おすすめ9選をコスパ�
 category: "deodorizing-bag"
 publishedAt: "2026-07-28"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -68,10 +68,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamazenyamaya%2F49017554468143.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 1100
         rating: 4.86
-        reviewCount: 245
+        reviewCount: 246
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yamazenyamaya_49017554468143"
         available: true
     genreId: "550088"
@@ -96,7 +96,7 @@ products:
       - "サイズ展開が限られるため用途に合わせた選択がしにくい"
     recommendedFor: "おむつと生ゴミをまとめて1種類の袋で済ませたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00twlwn.3rdw6927.g00twlwn.3rdw72f3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifehouse%2Fg6021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifehouse%2Fi%2F10000005%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/lifehouse/cabinet/bag/imgrc0132481490.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/lifehouse/cabinet/bag/imgrc0131608556.jpg?_ex=128x128"
     genreId: "212441"
   - rank: 4
     name: "BOS 防臭袋 ストライプパッケージ SSサイズ"
@@ -105,7 +105,7 @@ products:
     capacity: "200枚"
     pricePerUnit: "約8.1円/枚"
     rating: 4.85
-    reviewCount: 5647
+    reviewCount: 5648
     features:
       - "医療向け開発素材を使ったクリロン化成の防臭袋シリーズ"
       - "新生児のおむつやペットのうんちを想定した小さめサイズ"
@@ -193,7 +193,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbos-shop%2Fbos-b012a.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 1815
         rating: 4.91
         reviewCount: 138
@@ -207,7 +207,7 @@ products:
     capacity: "200枚"
     pricePerUnit: "約9.5円/枚"
     rating: 4.85
-    reviewCount: 3802
+    reviewCount: 3803
     features:
       - "SSサイズより一回り大きい標準サイズ"
       - "テープ型からパンツ型まで幅広いおむつサイズを想定した寸法"
@@ -227,7 +227,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbos-shop%2Fbos-b002a.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 1909
         rating: 4.86
         reviewCount: 790
@@ -241,7 +241,7 @@ products:
     capacity: "180枚"
     pricePerUnit: "約12円/枚"
     rating: 4.57
-    reviewCount: 198
+    reviewCount: 199
     features:
       - "多層ポリエチレンフィルムを用いた防臭袋"
       - "おむつ1回分を想定した中間サイズ"
@@ -261,7 +261,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnioi-byebye-shop%2Fsk6588.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 2227
         rating: 0
         reviewCount: 2
@@ -295,7 +295,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbos-shop%2Fbos-b003a.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 1375
         rating: 4.83
         reviewCount: 397

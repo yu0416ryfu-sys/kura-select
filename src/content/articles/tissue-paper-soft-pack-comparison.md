@@ -4,15 +4,15 @@ description: "箱なしで省スペースなソフトパックティッシュを
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
     name: "ハロー ソフトパックティッシュ 150組×100個"
     brand: "ハロー"
-    price: 5280
+    price: 5150
     capacity: "150組×100個"
-    pricePerUnit: "約0.35円/組"
+    pricePerUnit: "約0.34円/組"
     rating: 4.59
     reviewCount: 758
     features:
@@ -125,8 +125,8 @@ products:
     brand: "王子ネピア"
     price: 5980
     capacity: "200組×90個"
-    rating: 4.68
-    reviewCount: 50
+    rating: 4.69
+    reviewCount: 51
     features:
       - "1パック200組（400枚）の2枚重ね・5パック単位"
       - "同じページで80個と90個を選ぶ出品"
@@ -179,8 +179,8 @@ products:
     brand: "スマートエール"
     price: 3050
     capacity: "150組×50個（7500組）"
-    rating: 4.74
-    reviewCount: 19
+    rating: 4.75
+    reviewCount: 20
     features:
       - "スマートエールのソフトパック・1パック150組（300枚）"
       - "5パック×10個の50パック（同じページで90個も選べる）"

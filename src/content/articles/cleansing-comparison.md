@@ -4,7 +4,7 @@ description: "クレンジングを1mLあたりのコストで徹底比較。DHC
 category: "cleansing"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "レステモ クレンジングオイル プロサイズ 480mL"
@@ -125,7 +125,7 @@ products:
     capacity: "500mL"
     pricePerUnit: "約32円/mL"
     rating: 4.93
-    reviewCount: 3289
+    reviewCount: 3290
     features:
       - "クレンジング兼洗顔の1本（W洗顔不要の表示・日本製・化粧品）"
       - "ポンプ式で1プッシュ約3mL、メイクを落とすときは2〜3プッシュ"
@@ -268,7 +268,7 @@ products:
       - "濃いメイクや重ね付けのマスカラは残るという声がある"
     recommendedFor: "さっぱりした洗い上がりが好きな方・ナチュラルメイクの方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u6mzn.3rdw632b.g00u6mzn.3rdw764e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanuajapan%2Fanua00061%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanuajapan%2Fi%2F10000149%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/anuajapan/cabinet/anua00061/oil_new_thum.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/anuajapan/cabinet/deal/anua00061_20.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -280,7 +280,7 @@ products:
         available: true
         rating: 4.65
         reviewCount: 49
-    priceMax: 6428
+    priceMax: 6900
     genreId: "405061"
   - rank: 10
     name: "KINS クレンジングオイル 100mL"

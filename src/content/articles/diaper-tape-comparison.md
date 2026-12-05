@@ -4,7 +4,7 @@ description: "紙おむつを新生児用、Sサイズ、Mサイズ、BIG以上�
 category: "diaper"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "ムーニー テープ S マシュマロ肌ごこち"
@@ -13,7 +13,7 @@ products:
     capacity: "70枚×4袋"
     pricePerUnit: "約26円/枚"
     rating: 4.85
-    reviewCount: 241
+    reviewCount: 242
     features:
       - "テープタイプの乳幼児向け紙おむつ"
       - "月齢や体重に合わせてサイズを選べる"
@@ -151,7 +151,7 @@ products:
       - "赤ちゃんの体型や肌との相性で合う商品が分かれる"
     recommendedFor: "乳幼児向けのテープ型おむつをサイズ別に比較したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uj4hn.3rdw623e.g00uj4hn.3rdw7baf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faguichant-shop%2Fcsc-018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faguichant-shop%2Fi%2F10000058%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/aguichant-shop/cabinet/10892317/imgrc0116430911.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/aguichant-shop/cabinet/14352659/csc-018.jpg?_ex=128x128"
     priceMax: 5650
     genreId: "205198"
   - rank: 6
@@ -160,7 +160,7 @@ products:
     price: 8279
     capacity: "新生児336枚/S336枚/M248枚/L216枚"
     rating: 4.68
-    reviewCount: 4003
+    reviewCount: 4005
     features:
       - "テープタイプの乳幼児向け紙おむつ"
       - "全方向に伸びるストレッチ設計でフィットしやすい"

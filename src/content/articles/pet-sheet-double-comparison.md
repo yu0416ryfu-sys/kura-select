@@ -4,32 +4,10 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
-    name: "Famy ペットシーツ うす型 JPPMA認証 スーパーワイド 204枚"
-    brand: "Famy"
-    price: 4480
-    capacity: "スーパーワイド 204枚"
-    pricePerUnit: "約22円/枚"
-    rating: 4.56
-    reviewCount: 15170
-    features:
-      - "薄型スーパーワイド204枚（同じページで厚型スーパーワイド104枚も選べる）"
-      - "商品名に薄型は「1回使い切り」、厚型は「3回吸収」と表示"
-      - "JPPMA認証・W消臭をうたう犬猫用のシーツ"
-    pros:
-      - "1回ごとに替えるなら大型犬でも足りた、という購入者の声がある"
-      - "ワイド2枚を並べる代わりにスーパーワイドにしたらちょうどよかった、という声がある"
-    cons:
-      - "薄型はおしっこが広がる・爪で破れる、という声がある"
-      - "寸法や吸収量は販売ページの文字情報では読めず、画像や包装で確かめたい"
-    recommendedFor: "1回ごとに替えられる環境で、薄型を多めに使いたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s5lzn.3rdw67b4.g00s5lzn.3rdw7923/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryouhin-monogatari%2F10000024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fryouhin-monogatari%2Fi%2F10000024%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ryouhin-monogatari/cabinet/renewal2025/thumbnail_sheet2/petsheets-small_main.jpg?_ex=128x128"
-    genreId: "409755"
-  - rank: 2
     name: "薄型ペットシーツ スーパーワイド"
     brand: "小林薬品"
     price: 4680
@@ -63,7 +41,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/diy-tool_k825-0016"
         available: true
     genreId: "409755"
-  - rank: 3
+  - rank: 2
     name: "ペットシーツ スーパーワイド 2ケース"
     brand: "ペットスタジオ"
     price: 9380
@@ -96,7 +74,7 @@ products:
         rating: 4.8
         reviewCount: 5
     genreId: "409755"
-  - rank: 4
+  - rank: 3
     name: "コスパがいいペットシーツ スーパーワイド"
     brand: "charm"
     price: 5280
@@ -129,12 +107,12 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "409755"
-  - rank: 5
+  - rank: 4
     name: "厚型ペットシーツ スーパーワイド"
     brand: "HAMI PET"
-    price: 4380
+    price: 4180
     capacity: "スーパーワイド 100枚（25枚×4パック）"
-    pricePerUnit: "約44円/枚"
+    pricePerUnit: "約42円/枚"
     rating: 4.35
     reviewCount: 1872
     features:
@@ -151,7 +129,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u5tcn.3rdw6b04.g00u5tcn.3rdw7baa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkingbridge%2Fpdt003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkingbridge%2Fi%2F10000221%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kingbridge/cabinet/08719472/08755630/pdt003a.jpg?_ex=128x128"
     genreId: "409755"
-  - rank: 6
+  - rank: 5
     name: "ペットシーツ 薄型 ダブルワイド 200枚 大容量"
     brand: "ペットシーツ"
     price: 9980
@@ -184,14 +162,14 @@ products:
         rating: 4.3
         reviewCount: 820
     genreId: "409755"
-  - rank: 7
+  - rank: 6
     name: "超薄型ペットシーツ 超大判"
     brand: "StylePlus"
     price: 5000
     capacity: "超大判 64枚（16枚×4袋）"
     pricePerUnit: "約78円/枚"
-    rating: 4.72
-    reviewCount: 129
+    rating: 4.7
+    reviewCount: 120
     features:
       - "超大判（約98×128cm）、1枚の重さ約104g"
       - "対象は体重約40kgまで（約40kgまでの子で約2回分を吸収する表示）"
@@ -206,7 +184,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qup5n.3rdw613f.g00qup5n.3rdw7be1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstyleplus%2F31052%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstyleplus%2Fi%2F10011055%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/styleplus/cabinet/brand/sa/styleplus/style_ooban.jpg?_ex=128x128"
     genreId: "409755"
-  - rank: 8
+  - rank: 7
     name: "超吸収厚型プレミアムペットシート 猛吸くんPREMIUM"
     brand: "ALIVE"
     price: 10956
@@ -228,13 +206,35 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qvikn.3rdw6aa7.g00qvikn.3rdw7fd4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetking%2F9-0014-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpetking%2Fi%2F10000570%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/petking/cabinet/17/09-0017-3.jpg?_ex=128x128"
     genreId: "409755"
+  - rank: 8
+    name: "Famy ペットシーツ うす型 JPPMA認証 スーパーワイド 204枚"
+    brand: "Famy"
+    price: 3880
+    capacity: "スーパーワイド 204枚"
+    rating: 4.56
+    reviewCount: 15181
+    features:
+      - "薄型スーパーワイド204枚（同じページで厚型スーパーワイド104枚も選べる）"
+      - "商品名に薄型は「1回使い切り」、厚型は「3回吸収」と表示"
+      - "JPPMA認証・W消臭をうたう犬猫用のシーツ"
+    pros:
+      - "1回ごとに替えるなら大型犬でも足りた、という購入者の声がある"
+      - "ワイド2枚を並べる代わりにスーパーワイドにしたらちょうどよかった、という声がある"
+    cons:
+      - "薄型はおしっこが広がる・爪で破れる、という声がある"
+      - "寸法や吸収量は販売ページの文字情報では読めず、画像や包装で確かめたい"
+    recommendedFor: "1回ごとに替えられる環境で、薄型を多めに使いたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s5lzn.3rdw67b4.g00s5lzn.3rdw7923/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryouhin-monogatari%2F10000024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fryouhin-monogatari%2Fi%2F10000024%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ryouhin-monogatari/cabinet/sale/salethumb/petsheets-s_sale.jpg?_ex=128x128"
+    genreId: "409755"
+    priceMax: 4180
   - rank: 9
     name: "ペットシーツ 60×60cm 業務用 まとめ買い"
     brand: "ナイス物屋"
     price: 3680
     capacity: "60×60cm 300枚"
     rating: 4.42
-    reviewCount: 1567
+    reviewCount: 1569
     features:
       - "約60×60cmのスクエア形、1枚約30g、体重目安は約25kgまで"
       - "厚さ約0.5cmの薄型、6層構造"
@@ -286,7 +286,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frocky%2Far603011.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-05"
         price: 17090
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rocky_ar603011"
         available: true

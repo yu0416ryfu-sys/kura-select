@@ -4,7 +4,7 @@ description: "ヘアボーテ・レフィーネ・KUROなど市販の白髪染�
 category: "hair-color"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -38,7 +38,7 @@ products:
     capacity: "350g"
     pricePerUnit: "約7.8円/g"
     rating: 4.28
-    reviewCount: 3182
+    reviewCount: 3187
     features:
       - "シャンプー・トリートメント・白髪染めを1本にしたクリームシャンプー（350g）"
       - "塩基性染料・HC染料に炭を配合（成分表示）"
@@ -71,7 +71,7 @@ products:
     capacity: "100g×2袋"
     pricePerUnit: "約7.9円/g"
     rating: 4.42
-    reviewCount: 3187
+    reviewCount: 3188
     features:
       - "化粧品（染毛料）のヘナ粉末。100g×2袋の初回限定セット"
       - "ナチュラル・インディゴ・ブラウン・ダークブラウンの4種類"
@@ -90,11 +90,11 @@ products:
   - rank: 4
     name: "エムズハーブカラートリートメント彩 500g"
     brand: "エムズハーブ（ピュール）"
-    price: 6600
+    price: 5940
     capacity: "500g"
-    pricePerUnit: "約13円/g"
+    pricePerUnit: "約12円/g"
     rating: 4.54
-    reviewCount: 716
+    reviewCount: 717
     features:
       - "化粧品のマニキュアタイプ染毛料で、髪の表面に色をつける（HC染料・塩基性染料・天然色素）"
       - "パラフェニレンジアミンなどの酸化染料は使っていないと表示"
@@ -127,7 +127,7 @@ products:
     price: 5808
     capacity: "400g"
     rating: 4
-    reviewCount: 2
+    reviewCount: 3
     features:
       - "化粧品の白髪染めシャンプー。泡立たない黒いクリームで洗う"
       - "HC染料と4種の天然由来染料（ベニバナ・ウコン・シコン・クチナシ）で色をつける"
@@ -186,7 +186,7 @@ products:
     capacity: "3個"
     pricePerUnit: "約5808円/個"
     rating: 4.53
-    reviewCount: 1766
+    reviewCount: 1769
     features:
       - "KUROクリームシャンプー400gの3本セット（メーカー公式店）"
       - "黒3本・茶3本・黒2本と茶1本・茶2本と黒1本の4通りから選べる"
@@ -207,8 +207,8 @@ products:
     price: 11000
     capacity: "2本"
     pricePerUnit: "約5500円/本"
-    rating: 4.41
-    reviewCount: 34
+    rating: 4.37
+    reviewCount: 35
     features:
       - "医薬部外品の白髪用ヘアカラー（パラフェニレンジアミンなどの酸化染料を含む）"
       - "缶から出したムースを乾いた髪に塗り、5〜15分おいて洗い流す"
@@ -230,7 +230,7 @@ products:
     price: 4380
     capacity: "300g"
     rating: 4.04
-    reviewCount: 2701
+    reviewCount: 2702
     features:
       - "化粧品の白髪用カラートリートメント（髪の表面に色をつける・HC染料と塩基性染料）"
       - "乾いた髪なら15〜30分、濡れた髪なら10〜15分おく（メーカーの説明）"
@@ -243,7 +243,7 @@ products:
       - "使った日に育毛剤を使うと、色落ちや定着の弱さにつながることがあると注意書きがある"
     recommendedFor: "ジアミンを避けたく、乾いた髪に塗って時間をとれる方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q7o0n.3rdw64e7.g00q7o0n.3rdw7976/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgardenia%2Fhsrfl_001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgardenia%2Fi%2F10000696%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/yahoo_hsrf260915.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/imgrc0126871519.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

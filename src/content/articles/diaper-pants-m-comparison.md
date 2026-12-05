@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p648079/"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 4884
         rating: 4.78
         reviewCount: 296
@@ -102,8 +102,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4901301443502-2.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
-        price: 12498
+        updatedAt: "2026-12-04"
+        price: 11980
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/try3_4901301443502-2"
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftravel-depart%2Fc144-oki.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 8480
         rating: 0
         reviewCount: 0
@@ -170,7 +170,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/au51038/"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 7122
         rating: 4.92
         reviewCount: 12
@@ -203,13 +203,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F2871710019.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F2871710019.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-04"
         price: 1929
-        rating: 5
-        reviewCount: 6
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/yamada-denki_2871710019"
+        rating: 4
+        reviewCount: 3
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/best-denki_2871710019"
         available: true
   - rank: 7
     name: "パンパース さらさらケア パンツ Mサイズ 52枚"

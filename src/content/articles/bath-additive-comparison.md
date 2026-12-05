@@ -4,7 +4,7 @@ description: "入浴剤を1回あたりのコストで徹底比較。バスク�
 category: "bath-additive"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "入浴剤 バラエティ詰め合わせ 100個セット"
@@ -36,7 +36,7 @@ products:
     capacity: "100個セット"
     pricePerUnit: "約40円/個"
     rating: 4.56
-    reviewCount: 9978
+    reviewCount: 9982
     features:
       - "日本製の入浴剤を100個詰め合わせた福袋"
       - "商品ページの区分は化粧品"
@@ -129,7 +129,7 @@ products:
     capacity: "150g×6個（900g）"
     pricePerUnit: "約1.6円/g"
     rating: 4.43
-    reviewCount: 4354
+    reviewCount: 4355
     features:
       - "純度99%以上の硫酸マグネシウム配合"
       - "好みの香りを6種類から自由に選べる個包装"
@@ -162,7 +162,7 @@ products:
     price: 4400
     capacity: "1L"
     rating: 4.66
-    reviewCount: 1577
+    reviewCount: 1578
     features:
       - "60種類以上の鉱物ミネラルをうたう液体の入浴剤"
       - "無香料・無着色"
@@ -298,7 +298,7 @@ products:
   - rank: 10
     name: "木酢液 紀州備長炭 原液"
     brand: "紀州びお和歌山"
-    price: 1400
+    price: 1350
     capacity: "500ml"
     rating: 4.22
     reviewCount: 6125
@@ -328,7 +328,7 @@ products:
         available: true
         rating: 4.43
         reviewCount: 7
-    priceMax: 2800
+    priceMax: 2700
     genreId: "214816"
 tags:
   - "入浴剤"

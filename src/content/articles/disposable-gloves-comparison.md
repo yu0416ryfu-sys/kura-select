@@ -4,7 +4,7 @@ description: "使い捨て手袋を1枚あたりのコストで徹底比較。�
 category: "disposable-gloves"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "PVC手袋 粉なし 2000枚（100枚×20箱）"
@@ -112,9 +112,9 @@ products:
   - rank: 4
     name: "ウイルカット プラスチックグローブ 100枚"
     brand: "ウイルカット"
-    price: 1310
+    price: 2550
     capacity: "100枚"
-    pricePerUnit: "約13円/枚"
+    pricePerUnit: "約26円/枚"
     rating: 4.75
     reviewCount: 266
     features:
@@ -249,7 +249,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.58
-    reviewCount: 3898
+    reviewCount: 3902
     features:
       - "FDA認証取得の医療・食品衛生法対応ニトリル手袋"
       - "厚み0.1mmで耐穿刺性を確保した設計"
@@ -272,7 +272,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.7
-    reviewCount: 1633
+    reviewCount: 1638
     features:
       - "食品衛生法適合のパウダーフリーニトリル手袋"
       - "SS/S/M/Lサイズ展開と青・白のカラー選択"
@@ -298,7 +298,7 @@ products:
         reviewCount: 2351
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tenka-shop_glove001"
         available: true
-    priceMax: 32400
+    priceMax: 31900
     genreId: "401632"
   - rank: 10
     name: "調理用ビニール使いきり極薄手袋"

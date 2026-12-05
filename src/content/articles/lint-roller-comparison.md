@@ -4,14 +4,14 @@ description: "粘着クリーナー（コロコロ）を1巻あたりのコス�
 category: "lint-roller"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "粘着クリーナー スペアテープ 粘着王 カーペット用 3巻入"
     brand: "Life-do.Plus（粘着王）"
-    price: 236
+    price: 242
     capacity: "3巻入り（幅160mm）"
-    pricePerUnit: "約79円/巻"
+    pricePerUnit: "約81円/巻"
     rating: 5
     reviewCount: 1
     features:

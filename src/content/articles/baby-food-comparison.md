@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -62,6 +62,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s0vmn.3rdw6eed.g00s0vmn.3rdw7144/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4987244600691x12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10121369%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/sugito1/4987244600691.jpg?_ex=128x128"
     genreId: "213980"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987244600691x12.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-04"
+        price: 1440
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4987244600691x12"
+        available: true
   - rank: 3
     name: "和光堂 具たっぷりグーグーキッチン しらすとわかめの煮込みうどん 80g×12個"
     brand: "和光堂"
@@ -204,7 +215,7 @@ products:
       - "温め方は商品ページの文字では確かめられなかった（パッケージで確認）"
     recommendedFor: "主食・おかず・副菜を少しずつそろえた1食分を試したい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00udj0n.3rdw673b.g00udj0n.3rdw76d5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthekindest%2Fmall-bfmmp06-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthekindest%2Fi%2F10000016%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/thekindest/cabinet/09782643/09782644/mall-bfmmp06-b.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/thekindest/cabinet/2616ss/mall-bfmmp06-b_15off.jpg?_ex=128x128"
     genreId: "213980"
 tags:
   - "ベビーフード 7ヶ月 おすすめ"

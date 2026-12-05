@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
     rating: 4.65
-    reviewCount: 521
+    reviewCount: 524
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -33,11 +33,11 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F4628501.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        matchStatus: "matched"
+        updatedAt: "2026-12-05"
         price: 3780
-        rating: 4.7
-        reviewCount: 275
+        rating: 4.69
+        reviewCount: 284
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_4628501"
         available: true
   - rank: 2
@@ -47,7 +47,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約40円/袋"
     rating: 4.72
-    reviewCount: 425
+    reviewCount: 426
     features:
       - "ビタークラシックとビターゴールドを50袋ずつ詰めた2種の箱"
       - "全種1袋7gで、賞味期限は330日以上と表示"
@@ -155,10 +155,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyukariya-enya%2Fagf-drip-special100.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 4980
-        rating: 4.78
-        reviewCount: 9
+        rating: 4.7
+        reviewCount: 10
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yukariya-enya_agf-drip-special100"
         available: true
   - rank: 7
@@ -187,8 +187,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6646891.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        matchStatus: "matched"
+        updatedAt: "2026-12-05"
         price: 2283
         rating: 0
         reviewCount: 2

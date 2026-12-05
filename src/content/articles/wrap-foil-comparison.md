@@ -4,7 +4,7 @@ description: "ラップ・アルミホイルを1mあたりの価格で徹底比�
 category: "wrap-foil"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 products:
   - rank: 1
     name: "NEWクレラップ ミニミニ 15cm"
@@ -101,7 +101,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901422153502.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 490
         rating: 4.86
         reviewCount: 7
@@ -111,9 +111,9 @@ products:
   - rank: 4
     name: "旭化成 サランラップ 家庭用 22cm×50m"
     brand: "旭化成（サランラップ）"
-    price: 510
+    price: 498
     capacity: "50m"
-    pricePerUnit: "約10円/m"
+    pricePerUnit: "約10.0円/m"
     rating: 4.78
     reviewCount: 9
     features:
@@ -169,7 +169,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9649965.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 1379
         rating: 5
         reviewCount: 3
@@ -249,7 +249,7 @@ products:
     capacity: "22cm×50m×3本"
     pricePerUnit: "約13円/m"
     rating: 4.74
-    reviewCount: 84
+    reviewCount: 85
     features:
       - "食品用ラップフィルムの定番ブランド"
       - "中皿サイズに使いやすい幅"
@@ -270,7 +270,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j662098/"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-05"
         price: 1298
         rating: 4.69
         reviewCount: 678

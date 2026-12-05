@@ -4,7 +4,7 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "500枚×10冊（5000枚）"
     pricePerUnit: "約0.86円/枚"
     rating: 4.62
-    reviewCount: 179
+    reviewCount: 180
     features:
       - "白色度92%・坪量67g/m²・紙厚約90μm（商品ページ表記）"
       - "PEFC認証材を原料にした高白色タイプ"
@@ -239,10 +239,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficetrust%2F014001.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 2286
         rating: 4.57
-        reviewCount: 269
+        reviewCount: 270
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/officetrust_014001"
         available: true
   - rank: 8
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9i2113.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-04"
         price: 498
         rating: 4.28
         reviewCount: 39
