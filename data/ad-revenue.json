@@ -581,6 +581,174 @@
       "spotId": "1951639",
       "impressions": 2,
       "revenue": 0
+    },
+    {
+      "date": "2026-11-30",
+      "spotId": "1951618",
+      "impressions": 3,
+      "revenue": 0
+    },
+    {
+      "date": "2026-11-30",
+      "spotId": "1951620",
+      "impressions": 16,
+      "revenue": 0
+    },
+    {
+      "date": "2026-11-30",
+      "spotId": "1951635",
+      "impressions": 16,
+      "revenue": 0
+    },
+    {
+      "date": "2026-11-30",
+      "spotId": "1951639",
+      "impressions": 2,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-01",
+      "spotId": "1951618",
+      "impressions": 2,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-01",
+      "spotId": "1951620",
+      "impressions": 14,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-01",
+      "spotId": "1951635",
+      "impressions": 9,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-01",
+      "spotId": "1951639",
+      "impressions": 1,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-02",
+      "spotId": "1951618",
+      "impressions": 2,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-02",
+      "spotId": "1951620",
+      "impressions": 19,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-02",
+      "spotId": "1951635",
+      "impressions": 19,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-02",
+      "spotId": "1951639",
+      "impressions": 0,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-03",
+      "spotId": "1951618",
+      "impressions": 3,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-03",
+      "spotId": "1951620",
+      "impressions": 14,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-03",
+      "spotId": "1951635",
+      "impressions": 7,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-03",
+      "spotId": "1951639",
+      "impressions": 3,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-04",
+      "spotId": "1951618",
+      "impressions": 5,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-04",
+      "spotId": "1951620",
+      "impressions": 7,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-04",
+      "spotId": "1951635",
+      "impressions": 10,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-04",
+      "spotId": "1951639",
+      "impressions": 2,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-05",
+      "spotId": "1951618",
+      "impressions": 3,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-05",
+      "spotId": "1951620",
+      "impressions": 15,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-05",
+      "spotId": "1951635",
+      "impressions": 14,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-05",
+      "spotId": "1951639",
+      "impressions": 1,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-06",
+      "spotId": "1951618",
+      "impressions": 3,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-06",
+      "spotId": "1951620",
+      "impressions": 11,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-06",
+      "spotId": "1951635",
+      "impressions": 10,
+      "revenue": 0
+    },
+    {
+      "date": "2026-12-06",
+      "spotId": "1951639",
+      "impressions": 1,
+      "revenue": 0
     }
   ]
 }

@@ -16,6 +16,7 @@ import {
   type SearchStatusIncident,
 } from "./google-search-status.ts";
 import { formatSalesSection, type SalesLedger, type SalesWindow } from "./ecommerce-sales.ts";
+import { formatAdSection } from "./ad-revenue.ts";
 
 /** クリック実数がこの値未満の比較は判定に使わない（CLAUDE.md §10「実数一桁は判定しない」） */
 export const JUDGEABLE_MIN_CLICKS = 10;
@@ -363,6 +364,8 @@ export interface SnapshotForDigest {
   ecommerceSales?:
     | { available: true; ledger: SalesLedger; affiliateWeek: DateWindow }
     | { available: false; error: string; affiliateWeek: DateWindow };
+  /** 広告（i-mobile）の枠別実績。古いスナップショットには無い */
+  adRevenue?: Parameters<typeof formatAdSection>[0];
 }
 
 /**
@@ -440,6 +443,10 @@ export function buildDigest(
         ? formatSalesSection({ available: true, ledger: s.ledger, windows: salesWindows })
         : formatSalesSection({ available: false, error: s.error, windows: salesWindows })),
     );
+  }
+
+  if (snapshot.adRevenue) {
+    lines.push(...formatAdSection(snapshot.adRevenue));
   }
 
   lines.push("## 1. サイト全体（GSC・`dimensions: []`）");

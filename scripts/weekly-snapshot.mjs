@@ -48,6 +48,7 @@ import {
 import { findOverlaps, holdWindows, toJstDate } from './lib/google-search-status.ts';
 import { loadSearchStatus } from './lib/google-search-status-store.mjs';
 import { lastFullWeek, readSalesLedger } from './lib/ecommerce-sales.ts';
+import { buildAdSnapshot } from './lib/ad-revenue.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUTPUT_DIR = path.resolve(__dirname, '../reports/weekly');
@@ -655,6 +656,10 @@ async function main() {
     affiliateWeek: lastFullWeek(asOf),
   };
 
+  // 広告（i-mobile）の枠別実績（計画書 PLAN_IMPRESSION_ADS_2026-11-03_V3 §5 #6）。読めなくても止めない
+  const adRevenue = buildAdSnapshot(ecommerceSales.affiliateWeek);
+  if (!adRevenue.available) console.warn(`⚠️ 広告の実績を読めませんでした: ${adRevenue.error}`);
+
   const snapshot = {
     generatedAt: new Date().toISOString(),
     siteUrl: SITE_URL,
@@ -676,6 +681,7 @@ async function main() {
     cohortCrawl,
     searchStatus,
     ecommerceSales,
+    adRevenue,
   };
 
   mkdirSync(OUTPUT_DIR, { recursive: true });
