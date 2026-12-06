@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700" font-family="'Hiragino Sans','Noto Sans JP',system-ui,sans-serif">
+  <title>断熱シートは、先に窓ガラスの種類で貼り方を決める</title>
+  <rect width="600" height="700" fill="#ffffff"/>
+  <text x="300" y="44" text-anchor="middle" font-size="25" font-weight="700" fill="#1f2937">先に窓ガラスの種類を確かめる</text>
+  <text x="300" y="76" text-anchor="middle" font-size="17" fill="#6b7280">ガラスの種類で、使える貼り方が変わる</text>
+
+  <rect x="20" y="100" width="560" height="200" rx="14" fill="#fdf0ee" stroke="#e3a294" stroke-width="2"/>
+  <text x="40" y="136" font-size="20" font-weight="700" fill="#9a3412">網入り・Low-E・熱線反射/吸収・真空二重</text>
+  <text x="40" y="172" font-size="23" font-weight="700" fill="#1f2937">ガラスに直接貼らない</text>
+  <text x="40" y="204" font-size="16" fill="#374151">熱割れのおそれがあるとして、水貼りシートは使えない</text>
+  <text x="40" y="228" font-size="16" fill="#374151">（ニトムズのよくある質問）</text>
+  <text x="40" y="266" font-size="17" font-weight="700" fill="#9a3412">→ サッシ枠にテープで貼る透明フィルム</text>
+
+  <rect x="20" y="320" width="560" height="170" rx="14" fill="#fdf8e8" stroke="#e0c46c" stroke-width="2"/>
+  <text x="40" y="356" font-size="20" font-weight="700" fill="#854d0e">すりガラス・凹凸のある型板ガラス</text>
+  <text x="40" y="392" font-size="23" font-weight="700" fill="#1f2937">水だけでは貼れない</text>
+  <text x="40" y="424" font-size="16" fill="#374151">両面の透明シールを使う（6か月を目安に貼り替え）</text>
+  <text x="40" y="460" font-size="17" font-weight="700" fill="#854d0e">→ シール付きのシートか、サッシに貼るフィルム</text>
+
+  <rect x="20" y="510" width="560" height="170" rx="14" fill="#eef5fc" stroke="#8db6e3" stroke-width="2"/>
+  <text x="40" y="546" font-size="20" font-weight="700" fill="#1f4f87">平らな透明の1枚ガラス</text>
+  <text x="40" y="582" font-size="23" font-weight="700" fill="#1f2937">水貼りシートが使える</text>
+  <text x="40" y="614" font-size="16" fill="#374151">冷えが強い窓は厚手、景色を残すならフィルム</text>
+  <text x="40" y="650" font-size="17" font-weight="700" fill="#1f4f87">→ 厚みと見え方で選ぶ</text>
+</svg>
