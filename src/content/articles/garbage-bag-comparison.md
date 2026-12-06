@@ -4,7 +4,7 @@ description: "ゴミ袋はどれがコスパよくお得？45L・20Lの人気8�
 category: "garbage-bag"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 products:
   - rank: 1
     name: "TANOSEE　ゴミ袋エコノミー　乳白半透明"
@@ -149,8 +149,8 @@ products:
     price: 5780
     capacity: "50枚×4冊（200枚）"
     pricePerUnit: "約29円/枚"
-    rating: 3.81
-    reviewCount: 16
+    rating: 3.88
+    reviewCount: 17
     features:
       - "対象カテゴリの商品として比較しやすい基本仕様"
       - "まとめ買いやストックに使いやすい構成"

@@ -57,7 +57,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco3/item/ua39641/"
         matchStatus: "pending"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-06"
         price: 2178
         rating: 0
         reviewCount: 0
@@ -215,7 +215,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkj6918/"
         matchStatus: "pending"
-        updatedAt: "2026-11-19"
+        updatedAt: "2026-12-06"
         price: 6180
         rating: 0
         reviewCount: 0

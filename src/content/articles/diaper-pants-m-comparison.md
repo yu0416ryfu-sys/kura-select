@@ -4,7 +4,7 @@ description: "パンツ型おむつのMサイズを1枚あたりの価格で比�
 category: "diaper"
 publishedAt: "2026-08-14"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-06"
 draft: false
 products:
   - rank: 1
@@ -149,8 +149,8 @@ products:
     price: 1807
     capacity: "46枚"
     pricePerUnit: "約39円/枚"
-    rating: 4.92
-    reviewCount: 13
+    rating: 4.93
+    reviewCount: 14
     features:
       - "メリーズの上位ライン"
       - "肌に触れる面を薄くやわらかく設計"

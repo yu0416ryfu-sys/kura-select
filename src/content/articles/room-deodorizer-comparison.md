@@ -222,13 +222,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhanaxhanadrug-ds%2F4901301388544.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal%2F20260619202540-00359.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
-        price: 1430
+        updatedAt: "2026-12-06"
+        price: 1287
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/hanaxhanadrug-ds_4901301388544"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/worldglobal_20260619202540-00359"
         available: true
     genreId: "401619"
   - rank: 8
@@ -258,7 +258,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhal-industry%2Fhs01.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-06"
         price: 1485
         rating: 4.74
         reviewCount: 57

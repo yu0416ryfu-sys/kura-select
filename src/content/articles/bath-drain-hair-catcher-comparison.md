@@ -4,7 +4,7 @@ description: "浴室排水口ヘアキャッチャーを1個あたりのコス�
 category: "bath-drain-hair-catcher"
 publishedAt: "2026-06-04"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 draft: false
 products:
   - rank: 1
@@ -53,6 +53,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s0w7n.3rdw68ea.g00s0w7n.3rdw7982/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fysmya%2F80002296%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fysmya%2Fi%2F10012656%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ysmya/cabinet/wang1/80002296logo00.jpg?_ex=128x128"
     genreId: "101838"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fysmya%2F80002096.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 470
+        rating: 4.52
+        reviewCount: 21
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ysmya_80002096"
+        available: true
   - rank: 3
     name: "Magico かくれんぼネットホルダー"
     brand: "Magico"
@@ -129,7 +140,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2420円/個"
     rating: 4.7
-    reviewCount: 2786
+    reviewCount: 2790
     features:
       - "TOTO対応サイズのヘアーキャッチャー"
       - "浴室排水口向けのステンレス製"
@@ -152,7 +163,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2530円/個"
     rating: 4.63
-    reviewCount: 5571
+    reviewCount: 5580
     features:
       - "浴室排水口向けのステンレス製"
       - "マグネット式のヘアーキャッチャー"

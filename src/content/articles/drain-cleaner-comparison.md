@@ -4,7 +4,7 @@ description: "排水口クリーナーを容量あたりのコストで比較。
 category: "drain-cleaner"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 draft: false
 products:
   - rank: 1
@@ -57,7 +57,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fatlife%2F101-12085.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-06"
         price: 331
         rating: 0
         reviewCount: 1
@@ -194,10 +194,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fosharecafe%2F6038803.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-26"
+        updatedAt: "2026-12-06"
         price: 3740
         rating: 4.66
-        reviewCount: 326
+        reviewCount: 327
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/osharecafe_6038803"
         available: true
     genreId: "565623"
@@ -208,7 +208,7 @@ products:
     capacity: "600g"
     pricePerUnit: "約4.0円/g"
     rating: 4.52
-    reviewCount: 1022
+    reviewCount: 1023
     features:
       - "粉末（白色細粒状）の業務用排水管洗浄剤（600g）"
       - "1回100〜150gを撒き、温水で流し入れて置くタイプ"
@@ -228,7 +228,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4560275310151.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-26"
+        updatedAt: "2026-12-06"
         price: 2290
         rating: 4.5
         reviewCount: 8

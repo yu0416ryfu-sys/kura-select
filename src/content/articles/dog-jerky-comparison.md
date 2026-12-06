@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 draft: false
 products:
   - rank: 1
@@ -124,29 +124,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/inuya/cabinet/deer-slice.jpg?_ex=128x128"
     genreId: "409651"
   - rank: 6
-    name: "やしろのめぐみ 鹿肉ジャーキー スネ肉 70g"
-    brand: "やしろのめぐみ"
-    price: 1168
-    capacity: "70g"
-    pricePerUnit: "約17円/g"
-    rating: 4.86
-    reviewCount: 276
-    features:
-      - "兵庫県豊岡市の本州鹿のスネ肉だけを使用、製造国は日本"
-      - "香料・着色料・保存料・酸化防止剤を使っていないと表示"
-      - "天然の鹿のため、形や色にばらつきがあり、毛が混ざることがあると説明"
-    pros:
-      - "噛みごたえがあり、夢中で食べるという声が多い"
-      - "縦には裂けるという声"
-    cons:
-      - "横はハサミでないと切りにくく、破片が散るという声がある"
-      - "丸のみする癖のある犬には注意するよう表示している"
-      - "硬すぎるのか吐いてしまうという声もある"
-    recommendedFor: "噛む時間を長くしたい中型犬以上や、硬めのおやつに慣れている犬"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u02rn.3rdw658e.g00u02rn.3rdw7179/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyashironomegumi%2Fshankjerky%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyashironomegumi%2Fi%2F10000049%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yashironomegumi/cabinet/biiino/item/main-image/shankjerky_01.jpg?_ex=128x128"
-    genreId: "409651"
-  - rank: 7
     name: "ドットわん ササミジャーキー 70g"
     brand: "ピュアボックス"
     price: 1199
@@ -175,13 +152,13 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkyusyusangyou%2Fdotwan-008.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-06"
         price: 1199
         rating: 4.96
         reviewCount: 23
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kyusyusangyou_dotwan-008"
         available: true
-  - rank: 8
+  - rank: 7
     name: "馬肉ジャーキー スライス 30g×3パック"
     brand: "安井商店"
     price: 1500
@@ -204,6 +181,29 @@ products:
     recommendedFor: "小型犬に、小袋で馬肉のジャーキーを試したい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqp4n.3rdw65e4.g00rqp4n.3rdw7841/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyasui829%2Fbaniku001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyasui829%2Fi%2F10000075%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yasui829/cabinet/banikuoyatu/baniku-siba1.jpg?_ex=128x128"
+    genreId: "409651"
+  - rank: 8
+    name: "やしろのめぐみ 鹿肉ジャーキー スネ肉 70g"
+    brand: "やしろのめぐみ"
+    price: 1230
+    capacity: "70g"
+    pricePerUnit: "約18円/g"
+    rating: 4.86
+    reviewCount: 276
+    features:
+      - "兵庫県豊岡市の本州鹿のスネ肉だけを使用、製造国は日本"
+      - "香料・着色料・保存料・酸化防止剤を使っていないと表示"
+      - "天然の鹿のため、形や色にばらつきがあり、毛が混ざることがあると説明"
+    pros:
+      - "噛みごたえがあり、夢中で食べるという声が多い"
+      - "縦には裂けるという声"
+    cons:
+      - "横はハサミでないと切りにくく、破片が散るという声がある"
+      - "丸のみする癖のある犬には注意するよう表示している"
+      - "硬すぎるのか吐いてしまうという声もある"
+    recommendedFor: "噛む時間を長くしたい中型犬以上や、硬めのおやつに慣れている犬"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u02rn.3rdw658e.g00u02rn.3rdw7179/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyashironomegumi%2Fshankjerky%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyashironomegumi%2Fi%2F10000049%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yashironomegumi/cabinet/biiino/item/main-image/shankjerky_01.jpg?_ex=128x128"
     genreId: "409651"
 tags:
   - "犬 ジャーキー おすすめ"

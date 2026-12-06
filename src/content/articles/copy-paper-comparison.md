@@ -4,10 +4,44 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 draft: false
 products:
   - rank: 1
+    name: "APP リサイクルコピー用紙 A4 5000枚 500枚×10冊 PPR101"
+    brand: "APP"
+    price: 3990
+    capacity: "500枚×10冊（5000枚）"
+    pricePerUnit: "約0.80円/枚"
+    rating: 4.28
+    reviewCount: 68
+    features:
+      - "古紙パルプ配合率70%の再生紙（商品ページ表記）"
+      - "グリーン購入法適合の表示がある"
+      - "坪量65g/m²・白色度82%（商品ページ表記）"
+    pros:
+      - "再生紙を選びたい職場や家庭で、高すぎない銘柄を探している人に向く"
+      - "落ち着いた紙色で、文字中心の書類に使いやすい"
+      - "アイリスオーヤマ公式の楽天店で買える"
+    cons:
+      - "高白色タイプと比べると紙の色は落ち着いている"
+      - "写真やグラフの多いカラー印刷には白い紙のほうが向く"
+    recommendedFor: "再生紙で、日常の書類を印刷したい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t3ztn.3rdw6b30.g00t3ztn.3rdw7dc2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F7263847%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10155212%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/10063456/imgrc0105370989.jpg?_ex=128x128"
+    genreId: "303145"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7263846.html"
+        matchStatus: "pending"
+        updatedAt: "2026-11-29"
+        price: 2220
+        rating: 4.57
+        reviewCount: 14
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/irisplaza_7263846"
+        available: true
+  - rank: 2
     name: "ペーパーワン コピー用紙 A4 5000枚 500枚×10冊 高白色"
     brand: "PaperOne"
     price: 4299
@@ -35,13 +69,13 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficetrust%2F014000.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-06"
         price: 3979
-        rating: 4.68
-        reviewCount: 1915
+        rating: 4.67
+        reviewCount: 1926
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/officetrust_014000"
         available: true
-  - rank: 2
+  - rank: 3
     name: "Blanco コピー用紙 A4 5000枚 500枚×10冊"
     brand: "Blanco"
     price: 4310
@@ -75,40 +109,6 @@ products:
         reviewCount: 71
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/petkan_9122182"
         available: true
-  - rank: 3
-    name: "APP リサイクルコピー用紙 A4 2500枚 500枚×5冊 PPR101"
-    brand: "APP"
-    price: 2220
-    capacity: "500枚×5冊（2500枚）"
-    pricePerUnit: "約0.89円/枚"
-    rating: 4.51
-    reviewCount: 153
-    features:
-      - "古紙パルプ配合率70%の再生紙（商品ページ表記）"
-      - "グリーン購入法適合の表示がある"
-      - "坪量65g/m²・白色度82%（商品ページ表記）"
-    pros:
-      - "再生紙を選びたい職場や家庭で、高すぎない銘柄を探している人に向く"
-      - "落ち着いた紙色で、文字中心の書類に使いやすい"
-      - "アイリスオーヤマ公式の楽天店で買える"
-    cons:
-      - "高白色タイプと比べると紙の色は落ち着いている"
-      - "写真やグラフの多いカラー印刷には白い紙のほうが向く"
-    recommendedFor: "再生紙で、日常の書類を印刷したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t3ztn.3rdw6b30.g00t3ztn.3rdw7dc2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F7263846%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10155208%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/10063456/7263846.jpg?_ex=128x128"
-    genreId: "303145"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F7263846.html"
-        matchStatus: "pending"
-        updatedAt: "2026-11-29"
-        price: 2220
-        rating: 4.57
-        reviewCount: 14
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/irisplaza_7263846"
-        available: true
   - rank: 4
     name: "カウコレ プレミアム スタンダード高白色 A4 500枚×10冊"
     brand: "カウネット"
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaumall%2F50122592.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-06"
         price: 4510
         rating: 4.4
         reviewCount: 55
@@ -171,10 +171,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F550592.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-06"
         price: 4598
         rating: 4.68
-        reviewCount: 3645
+        reviewCount: 3646
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/cocodecow_550592"
         available: true
   - rank: 6
@@ -205,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy40138.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-06"
         price: 4730
         rating: 4.65
         reviewCount: 110
@@ -239,10 +239,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficetrust%2F014001.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-06"
         price: 2286
         rating: 4.57
-        reviewCount: 270
+        reviewCount: 271
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/officetrust_014001"
         available: true
   - rank: 8

@@ -135,13 +135,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j974081/"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4573177599678.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-02"
-        price: 640
-        rating: 4.04
-        reviewCount: 56
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_j974081"
+        updatedAt: "2026-12-06"
+        price: 269
+        rating: 0
+        reviewCount: 2
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4573177599678"
         available: true
   - rank: 5
     name: "トイレクイックル つめかえ用 10枚×12パック"
@@ -204,7 +204,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhome-life%2F101-30881.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-06"
         price: 333
         rating: 0
         reviewCount: 0
@@ -272,7 +272,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jww8080/"
         matchStatus: "pending"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-06"
         price: 1539
         rating: 0
         reviewCount: 0

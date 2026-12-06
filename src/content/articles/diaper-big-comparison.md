@@ -4,7 +4,7 @@ description: "BIGサイズ・スーパービッグサイズの紙おむつを1�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-06"
 products:
   - rank: 1
     name: "エリエール　グーン　スーパービッグ　テープ止めタイプ"
@@ -36,11 +36,45 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_60000000002751"
         available: true
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-06"
         rating: 4
         reviewCount: 3
     genreId: "205198"
   - rank: 2
+    name: "グーンプラス テープ BIGサイズ 38枚"
+    brand: "大王製紙（グーンプラス）"
+    price: 2607
+    capacity: "38枚（BIGサイズ・12〜20kg）"
+    rating: 0
+    reviewCount: 0
+    features:
+      - "敏感肌向けのやわらかタッチ素材を採用"
+      - "BIGサイズ12〜20kg対応で長く使える"
+      - "エリエール公式ストアで品質保証"
+    pros:
+      - "敏感肌の赤ちゃんに配慮したやさしい肌触り"
+      - "BIGサイズまで使えるシリーズで成長に合わせて選択可能"
+      - "グーンプラス上位ラインで品質が高い"
+    cons:
+      - "38枚と少なめのため頻繁に購入が必要"
+      - "通常のグーンと比べて価格が高め"
+    recommendedFor: "肌荒れやかぶれが気になる敏感肌の赤ちゃん・BIGサイズをお探しの方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uw8wn.3rdw60d0.g00uw8wn.3rdw767c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturestock%2Faj4801824e4479a8%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturestock%2Fi%2F10016629%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturestock/cabinet/onesell030/aj4801824e4479a8_0.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        price: 2745
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcompmoto-y%2F4902011102871.html"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/compmoto-y_4902011102871"
+        available: true
+        matchStatus: "matched"
+        updatedAt: "2026-10-17"
+        rating: 0
+        reviewCount: 0
+    genreId: "551689"
+    pricePerUnit: "約69円/枚"
+  - rank: 3
     name: "グーン スーパーBIG テープ"
     brand: "グーン（大王製紙）"
     price: 2020
@@ -67,47 +101,13 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhashbaby%2Fw875019-1008--.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-06"
         price: 12051
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/hashbaby_w875019-1008--"
         available: true
     genreId: "205198"
-  - rank: 3
-    name: "グーンプラス テープ BIGサイズ 38枚×4パック"
-    brand: "大王製紙（グーンプラス）"
-    price: 11640
-    capacity: "152枚（38枚×4・BIGサイズ・12〜20kg）"
-    rating: 0
-    reviewCount: 0
-    features:
-      - "敏感肌向けのやわらかタッチ素材を採用"
-      - "BIGサイズ12〜20kg対応で長く使える"
-      - "エリエール公式ストアで品質保証"
-    pros:
-      - "敏感肌の赤ちゃんに配慮したやさしい肌触り"
-      - "BIGサイズまで使えるシリーズで成長に合わせて選択可能"
-      - "グーンプラス上位ラインで品質が高い"
-    cons:
-      - "38枚と少なめのため頻繁に購入が必要"
-      - "通常のグーンと比べて価格が高め"
-    recommendedFor: "肌荒れやかぶれが気になる敏感肌の赤ちゃん・BIGサイズをお探しの方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uo8ln.3rdw6fa9.g00uo8ln.3rdw77ac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwonder-depo%2Fwd0dk3l66nf%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwonder-depo%2Fi%2F10976834%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/wonder-depo/cabinet/wonderpic/systempic1321/b0dk3l66nf-00.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        price: 2745
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcompmoto-y%2F4902011102871.html"
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/compmoto-y_4902011102871"
-        available: true
-        matchStatus: "matched"
-        updatedAt: "2026-10-17"
-        rating: 0
-        reviewCount: 0
-    genreId: "205198"
-    pricePerUnit: "約77円/枚"
   - rank: 4
     name: "グーン スーパーBIG テープ 3個セット"
     brand: "グーン（大王製紙）"
@@ -131,6 +131,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4902011745009-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F10136975%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/renewal02/4902011745009.jpg?_ex=128x128"
     genreId: "205198"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/nj05490/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 8526
+        rating: 4.45
+        reviewCount: 20
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_nj05490"
+        available: true
 tags:
   - "BIGサイズ おむつ"
   - "ビッグより大きい おむつ"

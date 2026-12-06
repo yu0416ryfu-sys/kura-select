@@ -27,6 +27,18 @@ products:
     recommendedFor: "家族で同じシャンプーを使い、詰め替えをまとめて買いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F601321%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11330342%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/321/601321.jpg?_ex=128x128"
+    genreId: "210677"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-0032672.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 3680
+        rating: 5
+        reviewCount: 3
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/shop-ypp_3799-0032672"
+        available: true
   - rank: 2
     name: "TSUBAKI プレミアム モイスト＆リペア シャンプー つめかえ用 900mL"
     brand: "ファイントゥデイ（TSUBAKI）"
@@ -48,6 +60,18 @@ products:
     recommendedFor: "パサつく髪を、しっとりまとめたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4550516486080%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10034536%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/080/4550516486080.jpg?_ex=128x128"
+    genreId: "210677"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4550516487117.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 1234
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/at-tree_101-r001-4550516487117"
+        available: true
   - rank: 3
     name: "ケンラックス プルミエ シャンプー 800mL 詰め替え"
     brand: "インターコスメ（ケンラックス）"
@@ -69,6 +93,18 @@ products:
     recommendedFor: "頭皮をさっぱり洗えて、香りも楽しめる大容量がほしい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qxwtn.3rdw642e.g00qxwtn.3rdw77a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-azzuro-%2F10024344%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-azzuro-%2Fi%2F10024211%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-azzuro-/cabinet/product_img6/10024344.jpg?_ex=128x128"
+    genreId: "210677"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fazzurro%2F10024344.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 840
+        rating: 4.63
+        reviewCount: 156
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/azzurro_10024344"
+        available: true
   - rank: 4
     name: "エッセンシャル しっとりまとまる シャンプー つめかえ用 1080mL×2セット"
     brand: "花王（エッセンシャル）"
@@ -90,6 +126,18 @@ products:
     recommendedFor: "広がりやすい髪をしっとりまとめ、詰め替えをまとめて買いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ufaun.3rdw6841.g00ufaun.3rdw78e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F651637%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10055541%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24-cosmetics/cabinet/637/651637.jpg?_ex=128x128"
+    genreId: "567538"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F651637.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 2299
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_651637"
+        available: true
   - rank: 5
     name: "h&s モイスチャー シャンプー 詰替 超特大サイズ 2200mL"
     brand: "P&G（h&s）"
@@ -111,6 +159,7 @@ products:
     recommendedFor: "フケ・かゆみが気になる家族と、大容量で1本を共有したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ufaun.3rdw6841.g00ufaun.3rdw78e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4987176143105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10035903%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24-cosmetics/cabinet/105/4987176143105.jpg?_ex=128x128"
+    genreId: "210677"
   - rank: 6
     name: "パンテーン エクストラダメージケア シャンプー つめかえ特大サイズ 600mL"
     brand: "P&G（パンテーン）"
@@ -132,6 +181,18 @@ products:
     recommendedFor: "広がり・パサつきが気になり、指通りのよさを重視する方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqszn.3rdw6b20.g00rqszn.3rdw7361/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4987176100306%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsukiyo%2Fi%2F10539002%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/matsukiyo/cabinet/d0077/4987176100306_1.jpg?_ex=128x128"
+    genreId: "101878"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4987176100306.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 710
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4987176100306"
+        available: true
   - rank: 7
     name: "キュレル シャンプー つめかえ用 340mL"
     brand: "花王（キュレル）"
@@ -153,6 +214,18 @@ products:
     recommendedFor: "頭皮が乾燥しやすい・かゆくなりやすい家族がいる方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rbnvn.3rdw6e69.g00rbnvn.3rdw7dd2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10130196%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsuruha%2Fi%2F10070015%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsuruha/cabinet/shouhin70/10130196.jpg?_ex=128x128"
+    genreId: "210677"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4901301367938.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 590
+        rating: 4.68
+        reviewCount: 73
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_4901301367938"
+        available: true
   - rank: 8
     name: "ディアボーテ オイルインシャンプー リッチ＆リペア 詰替用 400mL×3点セット"
     brand: "クラシエ（ディアボーテ）"
@@ -174,6 +247,18 @@ products:
     recommendedFor: "くせ毛・うねりで広がる髪をまとめたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4901417700032%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F10016844%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/d/ddd/imgrc0088578628.jpg?_ex=128x128"
+    genreId: "210677"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fimprove-your-qol%2F49014177017013.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-06"
+        price: 2080
+        rating: 4.81
+        reviewCount: 52
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/improve-your-qol_49014177017013"
+        available: true
 tags:
   - "シャンプー"
   - "コスパ"

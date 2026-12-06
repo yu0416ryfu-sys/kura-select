@@ -1,10 +1,10 @@
 ---
 title: "歯磨き粉 おすすめランキング【2026年版】虫歯予防・ホワイトニング・歯周病ケア"
-description: "歯磨き粉をフッ素濃度・成分・コスパで徹底比較。虫歯予防・ホワイトニング・歯周病ケアのおすすめ10選を紹介。目的に合った歯磨き粉が楽天で見つかります。"
+description: "歯磨き粉をフッ素濃度・成分・コスパで徹底比較。虫歯予防・ホワイトニング・歯周病ケアのおすすめ9選を紹介。目的に合った歯磨き粉が楽天で見つかります。"
 category: "toothpaste"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 products:
   - rank: 1
     name: "クリニカ アドバンテージ ハミガキ クールミント 130g×3本"
@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F65916.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-06"
         price: 1322
         rating: 0
         reviewCount: 0
@@ -68,7 +68,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/1898149/"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-06"
         price: 740
         rating: 4.58
         reviewCount: 26
@@ -82,7 +82,7 @@ products:
     capacity: "100g"
     pricePerUnit: "約13円/g"
     rating: 4.3
-    reviewCount: 11117
+    reviewCount: 11120
     features:
       - "炭酸カルシウムとヒドロキシアパタイトを研磨剤に使うペースト（化粧品）"
       - "フッ素とラウリル硫酸ナトリウムを使わない処方"
@@ -103,7 +103,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fru-collagen%2F007.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-06"
         price: 1001
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ru-collagen_007"
         available: true
@@ -162,7 +162,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fru-collagen%2F008.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-06"
         price: 1254
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ru-collagen_008"
         available: true
@@ -170,13 +170,13 @@ products:
         reviewCount: 254
     genreId: "204759"
   - rank: 6
-    name: "だいじょうぶなもの ホワイトニングトゥースペースト シルクパウダー"
+    name: "だいじょうぶなもの ホワイトニングトゥースペースト シルクパウダー 100g"
     brand: "だいじょうぶなもの"
     price: 1760
     capacity: "100g"
     pricePerUnit: "約18円/g"
-    rating: 4.5
-    reviewCount: 137
+    rating: 4.55
+    reviewCount: 49
     features:
       - "塩化マグネシウムとシルクを配合したゼリー状のペースト（化粧品）"
       - "研磨剤不使用をうたう、泡立たないタイプ"
@@ -190,8 +190,8 @@ products:
       - "全成分にフッ素の記載はない"
       - "チューブから出しにくいという声があり、開封後は6か月以内に使う表示がある"
     recommendedFor: "研磨剤不使用で泡立たない歯磨き粉を探している方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qf6in.3rdw6cdf.g00qf6in.3rdw72b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmugigokoro%2Fmade_whiteningtooth75%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmugigokoro%2Fi%2F10001120%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mugigokoro/cabinet/bytakakura/daiji-whtp-700.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pqgun.3rdw61a0.g00pqgun.3rdw7026/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcandy%2F073-4628%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcandy%2Fi%2F10454203%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/candy/cabinet/event_thum/1/4628-thum1ann.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -205,13 +205,38 @@ products:
         available: true
     genreId: "204759"
   - rank: 7
+    name: "WHITH WHITE 薬用歯磨き 120g"
+    brand: "WHITH WHITE"
+    price: 2580
+    capacity: "120g"
+    rating: 4.48
+    reviewCount: 2448
+    features:
+      - "モノフルオロリン酸ナトリウムなど3つの有効成分を配合した薬用歯磨き（医薬部外品）"
+      - "炭酸カルシウムと無水ケイ酸を清掃剤に使う、やや硬めのペースト"
+      - "ハーブミントの香味"
+    pros:
+      - "商品ページで有効成分と清掃剤を確かめられる"
+      - "刺激が少ない、えづきにくいという声がある"
+      - "個数を増やすと1本あたりが割安になる"
+    cons:
+      - "フッ素濃度（ppm）の表示が商品ページに見当たらない"
+      - "歯磨き粉とジェル、個数で選択が分かれるので、注文時に確かめる必要がある"
+      - "注文者の名前で発送されて驚いたという声がある"
+    recommendedFor: "フッ素入りの薬用ペーストで着色の手入れも考えたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tknln.3rdw6c40.g00tknln.3rdw7e6d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhithwhite%2F906b07qzwqjrm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhithwhite%2Fi%2F10000130%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/whithwhite/cabinet/salesamune/20261204ss/imgrc0113613185.jpg?_ex=128x128"
+    priceMax: 6840
+    genreId: "204759"
+    pricePerUnit: "約22円/g"
+  - rank: 8
     name: "アパガードリナメル"
     brand: "アパガード"
     price: 2870
     capacity: "120g"
     pricePerUnit: "約24円/g"
     rating: 4.61
-    reviewCount: 835
+    reviewCount: 836
     features:
       - "薬用ハイドロキシアパタイトを配合した薬用ハミガキ（医薬部外品）"
       - "全成分にフッ素の記載はない"
@@ -226,7 +251,7 @@ products:
       - "おまけが入っていなかったという声が店のレビューにある"
     recommendedFor: "フッ素ではなく薬用ハイドロキシアパタイトの歯磨き粉を選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F84449%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10005817%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1205_100b/kirikae2/df8853_sam2.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1204_p5/kirikae2/df8853_sam2.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -239,7 +264,7 @@ products:
         rating: 4.51
         reviewCount: 1088
     genreId: "204759"
-  - rank: 8
+  - rank: 9
     name: "しろえ ホワイトニングパウダー"
     brand: "しろえ"
     price: 1798
@@ -262,54 +287,6 @@ products:
     recommendedFor: "フッ素と発泡剤を避けた粉タイプを試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rx8qn.3rdw6a27.g00rx8qn.3rdw73bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizenshop%2Fwhitening-powder%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizenshop%2Fi%2F10000299%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/shizenshop/cabinet/whitening-powder/powder_0519.jpg?_ex=128x128"
-    genreId: "204759"
-  - rank: 9
-    name: "WHITH WHITE 薬用歯磨き 120g"
-    brand: "WHITH WHITE"
-    price: 2580
-    capacity: "120g"
-    rating: 4.48
-    reviewCount: 2441
-    features:
-      - "モノフルオロリン酸ナトリウムなど3つの有効成分を配合した薬用歯磨き（医薬部外品）"
-      - "炭酸カルシウムと無水ケイ酸を清掃剤に使う、やや硬めのペースト"
-      - "ハーブミントの香味"
-    pros:
-      - "商品ページで有効成分と清掃剤を確かめられる"
-      - "刺激が少ない、えづきにくいという声がある"
-      - "個数を増やすと1本あたりが割安になる"
-    cons:
-      - "フッ素濃度（ppm）の表示が商品ページに見当たらない"
-      - "歯磨き粉とジェル、個数で選択が分かれるので、注文時に確かめる必要がある"
-      - "注文者の名前で発送されて驚いたという声がある"
-    recommendedFor: "フッ素入りの薬用ペーストで着色の手入れも考えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tknln.3rdw6c40.g00tknln.3rdw7e6d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhithwhite%2F906b07qzwqjrm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhithwhite%2Fi%2F10000130%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/whithwhite/cabinet/whith/top/00/906b07qzwqjrm.jpg?_ex=128x128"
-    priceMax: 6840
-    genreId: "204759"
-  - rank: 10
-    name: "薬用しろえ 歯磨きジェル"
-    brand: "しろえ"
-    price: 2200
-    capacity: "50g"
-    rating: 4.37
-    reviewCount: 2262
-    features:
-      - "グリチルリチン酸ジカリウムを有効成分とする薬用ジェル（医薬部外品）"
-      - "泡立たないジェルで、清掃剤に炭酸水素Naと含水ケイ酸を使う"
-      - "全成分にフッ素の記載はない"
-    pros:
-      - "泡が少なく、すすぎが1回で済むという声がある"
-      - "効能に歯周炎・歯肉炎の予防と「歯を白くする」が表示されている"
-      - "2本購入で1本贈呈などの本数特典がある"
-    cons:
-      - "容量が少なく、1gあたりは高くなりやすい"
-      - "味や磨いた感じが合わないという声がある"
-      - "フッ素濃度で比べたい人には向かない"
-    recommendedFor: "泡立たないジェルで歯ぐきと着色の手入れを考えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rx8qn.3rdw6a27.g00rx8qn.3rdw73bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizenshop%2Fshiroewhitening%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizenshop%2Fi%2F10000095%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/shizenshop/cabinet/04836660/shiroe_260525.jpg?_ex=128x128"
-    priceMax: 3700
     genreId: "204759"
 tags:
   - "歯磨き粉"

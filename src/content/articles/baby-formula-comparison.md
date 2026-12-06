@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j303146/"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-06"
         price: 4580
         rating: 4.65
         reviewCount: 223
@@ -69,7 +69,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/9634209/"
         matchStatus: "matched"
-        updatedAt: "2026-11-18"
+        updatedAt: "2026-12-06"
         price: 2598
         rating: 4.72
         reviewCount: 256
@@ -103,10 +103,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4902720109123.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-28"
+        updatedAt: "2026-12-06"
         price: 4980
         rating: 4.69
-        reviewCount: 124
+        reviewCount: 127
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4902720109123"
         available: true
   - rank: 4
@@ -137,10 +137,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4903050509638x2.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-18"
+        updatedAt: "2026-12-06"
         price: 7900
-        rating: 4.88
-        reviewCount: 32
+        rating: 4.89
+        reviewCount: 35
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4903050509638x2"
         available: true
   - rank: 5
@@ -171,10 +171,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4987386071243.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-18"
+        updatedAt: "2026-12-06"
         price: 6480
-        rating: 4.81
-        reviewCount: 129
+        rating: 4.82
+        reviewCount: 136
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4987386071243"
         available: true
   - rank: 6
@@ -205,10 +205,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4987493000785-73-30000285.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-18"
+        updatedAt: "2026-12-06"
         price: 6580
-        rating: 0
-        reviewCount: 2
+        rating: 5
+        reviewCount: 3
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/joshin_4987493000785-73-30000285"
         available: true
   - rank: 7
@@ -236,13 +236,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusurinofukutaro%2F10183591.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902705129566-73-30000285.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-22"
-        price: 6188
+        updatedAt: "2026-12-06"
+        price: 6380
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kusurinofukutaro_10183591"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/joshin_4902705129566-73-30000285"
         available: true
   - rank: 8
     name: "森永 E赤ちゃん 大缶 800g"
@@ -272,10 +272,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmorinaga-milk%2Fppeakan0ba00no04.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-22"
+        updatedAt: "2026-12-06"
         price: 15960
-        rating: 4.86
-        reviewCount: 43
+        rating: 4.87
+        reviewCount: 45
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/morinaga-milk_ppeakan0ba00no04"
         available: true
 tags:

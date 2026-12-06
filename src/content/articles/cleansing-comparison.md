@@ -4,7 +4,7 @@ description: "クレンジングを1mLあたりのコストで徹底比較。DHC
 category: "cleansing"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 products:
   - rank: 1
     name: "レステモ クレンジングオイル プロサイズ 480mL"
@@ -31,6 +31,42 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/lesthemo/cabinet/shg/cleansing480ml_27.jpg?_ex=128x128"
     genreId: "405061"
   - rank: 2
+    name: "manyo ピュアクレンジングオイル 200mL"
+    brand: "manyo"
+    price: 2250
+    capacity: "200mL"
+    rating: 4.75
+    reviewCount: 8
+    features:
+      - "大豆油・ヘーゼルナッツ種子油などの植物油を主成分にしたオイルタイプ（化粧品・韓国製）"
+      - "公式店の出品で、200mLを2個・4個のセットから選ぶ形式（同じページに洗顔料など別の商品も並ぶ）"
+      - "商品名に「ダブル洗顔不要」の表示"
+    pros:
+      - "まとめ買いでストックしやすい"
+      - "つっぱらない、家族と一緒に使えるという声がある"
+      - "洗顔料を省ける表示がある"
+    cons:
+      - "韓国から個人輸入で直送され、届くまで2週間程度かかり関税がかかる場合がある"
+      - "使用期限が1年未満の商品が届く場合があると販売ページに記載"
+      - "匂いがロットで違うという声がある（よく振ると和らぐとショップが回答）"
+      - "2026-11-07 の確認ではピュアクレンジングオイルが売り切れの表示だった"
+    recommendedFor: "manyo のオイルをまとめて買い置きしたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ttfqn.3rdw6749.g00ttfqn.3rdw728e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F683street%2Fman_oil200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F683street%2Fi%2F10001315%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/683street/cabinet/manyofactory/13028679/imgrc0128856003.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkscojp%2F960120670.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-02"
+        price: 2380
+        rating: 4.45
+        reviewCount: 71
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kscojp_960120670"
+        available: true
+    genreId: "405061"
+    pricePerUnit: "約11円/mL"
+  - rank: 3
     name: "manyo ピュアクレンジングオイル ディープクリーン 200mL"
     brand: "manyo"
     price: 2420
@@ -61,7 +97,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/begirl_541203699"
         available: true
     genreId: "405061"
-  - rank: 3
+  - rank: 4
     name: "DHC ディープクレンジングオイル 200mL"
     brand: "DHC"
     price: 2717
@@ -95,7 +131,7 @@ products:
         rating: 0
         reviewCount: 1
     genreId: "405061"
-  - rank: 4
+  - rank: 5
     name: "Bioré ビオレ素肌つるるんクレンジングウォーター詰替"
     brand: "花王（ビオレ）"
     price: 6116
@@ -118,7 +154,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ujrwn.3rdw65e1.g00ujrwn.3rdw73b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorro%2F20250623203939_94%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorro%2Fi%2F10047472%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/morro/cabinet/r_2025062255/20250623203939_94_1.jpg?_ex=128x128"
     genreId: "101876"
-  - rank: 5
+  - rank: 6
     name: "PINCHER マルチクレンズ 500mL"
     brand: "PINCHER"
     price: 15980
@@ -153,42 +189,6 @@ products:
         rating: 4.94
         reviewCount: 481
     genreId: "405091"
-  - rank: 6
-    name: "manyo ピュアクレンジングオイル 200mL"
-    brand: "manyo"
-    price: 2000
-    capacity: "200mL"
-    rating: 4.45
-    reviewCount: 1190
-    features:
-      - "大豆油・ヘーゼルナッツ種子油などの植物油を主成分にしたオイルタイプ（化粧品・韓国製）"
-      - "公式店の出品で、200mLを2個・4個のセットから選ぶ形式（同じページに洗顔料など別の商品も並ぶ）"
-      - "商品名に「ダブル洗顔不要」の表示"
-    pros:
-      - "まとめ買いでストックしやすい"
-      - "つっぱらない、家族と一緒に使えるという声がある"
-      - "洗顔料を省ける表示がある"
-    cons:
-      - "韓国から個人輸入で直送され、届くまで2週間程度かかり関税がかかる場合がある"
-      - "使用期限が1年未満の商品が届く場合があると販売ページに記載"
-      - "匂いがロットで違うという声がある（よく振ると和らぐとショップが回答）"
-      - "2026-11-07 の確認ではピュアクレンジングオイルが売り切れの表示だった"
-    recommendedFor: "manyo のオイルをまとめて買い置きしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tdwjn.3rdw6201.g00tdwjn.3rdw7cc5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmanyo-official%2Fma105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmanyo-official%2Fi%2F10000089%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/manyo-official/cabinet/13371190/13371231/imgrc0134386875.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkscojp%2F960120670.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-02"
-        price: 2380
-        rating: 4.45
-        reviewCount: 71
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kscojp_960120670"
-        available: true
-    genreId: "405061"
-    priceMax: 8000
   - rank: 7
     name: "キュレル 潤浸保湿 乳液ケアメイク落とし つめかえ用/ キュレル"
     brand: "花王（キュレル）"
@@ -288,7 +288,7 @@ products:
     price: 4378
     capacity: "100mL"
     rating: 4.57
-    reviewCount: 1714
+    reviewCount: 1715
     features:
       - "乳酸桿菌／豆乳発酵液などを配合したオイルタイプ（日本製・化粧品）"
       - "W洗顔不要・マツエクOKの表示"

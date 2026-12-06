@@ -4,7 +4,7 @@ description: "毎日使える大容量シートマスクのおすすめ8選を1�
 category: "sheet-mask"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "50枚"
     pricePerUnit: "約18円/枚"
     rating: 4.56
-    reviewCount: 991
+    reviewCount: 992
     features:
       - "チャック付きの大袋に入った化粧品区分のマスク"
       - "香料・着色料・アルコールなどを使わない処方と表示"
@@ -58,7 +58,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/9824670/"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-06"
         price: 980
         rating: 4.39
         reviewCount: 551

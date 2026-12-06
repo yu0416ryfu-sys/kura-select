@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901133719240.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-06"
         price: 5425
         rating: 4.79
         reviewCount: 14
@@ -66,13 +66,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk6015-a2511.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk4775-a2511.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-06"
         price: 1753
         rating: 0
-        reviewCount: 2
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/bestone1_yk6015-a2511"
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/bestone1_yk4775-a2511"
         available: true
   - rank: 3
     name: "ねこぴゅ～れ 無添加ピュア PureValue5 バラエティボックス 鮪鰹 13g×60本"
@@ -80,8 +80,8 @@ products:
     price: 2908
     capacity: "13g×60本（780g）"
     pricePerUnit: "約3.7円/g"
-    rating: 4.5
-    reviewCount: 18
+    rating: 4.53
+    reviewCount: 19
     features:
       - "まぐろ・まぐろかつおミックス・かつおの3種で、原材料は魚と米粉だけ"
       - "増粘剤・着色料・甘味料・調味料を使っていないと表示"
@@ -124,7 +124,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F359535.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-06"
         price: 3478
         rating: 0
         reviewCount: 2

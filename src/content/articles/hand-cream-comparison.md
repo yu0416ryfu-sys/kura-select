@@ -4,7 +4,7 @@ description: "ハンドクリームをコスパ・保湿力・成分で徹底比
 category: "hand-cream"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 products:
   - rank: 1
     name: "ユースキン ハンドクリーム つけかえパウチ 180g"
@@ -32,13 +32,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4987353190618.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987353190618.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-29"
-        price: 1211
-        rating: 4.7
-        reviewCount: 10
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_4987353190618"
+        updatedAt: "2026-12-06"
+        price: 1210
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4987353190618"
         available: true
   - rank: 2
     name: "ユースキンAa ポンプつけかえパウチ 180g×2個"
@@ -219,7 +219,7 @@ products:
     price: 3069
     capacity: "60g"
     rating: 4.58
-    reviewCount: 389
+    reviewCount: 391
     features:
       - "手肌と甘皮まで塗り込むハンドクリーム（商品区分は化粧品）"
       - "カメリア油やシア脂など植物性の油を多く使う処方"
