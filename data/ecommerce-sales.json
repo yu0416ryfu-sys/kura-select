@@ -1,7 +1,7 @@
 {
   "readme": "EC モール（楽天・Amazon・Yahoo!ショッピング）の大型セールの台帳。手で編集する。日付は JST・両端を含む（時刻つきの告知は開始時刻の日〜終了時刻の日）。scale は、そのモールが年に数回だけ開くモール全体のセール＝major、月1回前後の定例のセール＝regular（迷ったら regular）。ほぼ毎週ある販促（5と0のつく日など）は入れない。source に公式の告知か報道の URL を書く。coveredFrom〜coveredThrough は、その期間のセールを漏れなく登録したという範囲。coveredThrough は告知を確かめた日で、未来に置かない（告知済みの未来のセールは行として先に入れてよい）。毎週月曜の成果ログ記入のときに確かめて進める。扱いは CLAUDE.md §5.0.2 ルール7。",
   "coveredFrom": "2026-08-01",
-  "coveredThrough": "2026-11-30",
+  "coveredThrough": "2026-12-07",
   "sales": [
     {
       "id": "rakuten-marathon-2026-08a",
@@ -172,6 +172,16 @@
       "end": "2026-12-11",
       "source": "https://game.watch.impress.co.jp/docs/news/2160097.html",
       "note": "本番 12-04 20:00〜12-11 1:59。12-03 20:00〜12-04 19:59 は楽天モバイル契約者向けの先行（保守側に広げて開始日に含める）"
+    },
+    {
+      "id": "yahoo-ppf-2026-12",
+      "mall": "yahoo",
+      "name": "Yahoo!ショッピング 超PayPay祭",
+      "scale": "major",
+      "start": "2026-12-18",
+      "end": "2026-12-21",
+      "source": "https://shopping.yahoo.co.jp/promotion/sale/ppf/",
+      "note": "12-18 0:00〜12-21 1:59（12-20 25:59）。12-07 時点の公式特設ページの告知"
     }
   ]
 }
