@@ -150,6 +150,7 @@ rg '"articleFile":"{確認したarticleFile}"' data/rag/capacity-patterns.jsonl
 title: ""           # 最大60文字
 description: ""     # 最大160文字
 category: category-slug
+articleType: comparison   # 必須（スキーマの discriminatedUnion。比較記事は comparison）
 publishedAt: YYYY-MM-DD
 updatedAt: YYYY-MM-DD
 draft: true            # update-products / build 後に問題なければ false へ変更
