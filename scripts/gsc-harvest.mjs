@@ -110,7 +110,10 @@ async function main() {
     ctr: row.ctr ?? 0,
     position: row.position ?? 0,
   }));
-  console.log(`✓ 取得: ${rows.length} 行（query×page）`);
+  // baseline の rows は判定で過去分と突き合わせる生データなので、アンカー行も残して保存する。
+  // 候補・カニバリ側（scripts/lib/gsc-harvest.ts）でアンカー行を外し、その行数を meta に記す。
+  const excludedFragmentQueryRows = excludeFragmentPages(rows).excludedCount;
+  console.log(`✓ 取得: ${rows.length} 行（query×page・うちアンカー ${excludedFragmentQueryRows} 行は候補から除外）`);
 
   // ページ単位のクリックは query×page の合算では出せない（匿名化クエリが行ごと落ち、
   // 実測でクリックが約 -75% ズレる。CLAUDE.md §5.0.2 ルール2）。
@@ -184,6 +187,7 @@ async function main() {
     runDate,
     minImpressions: options.minImpressions,
     totalRows: rows.length,
+    excludedFragmentQueryRows,
     totalPageRows: pageRows.length,
     excludedFragmentRows,
     excludedFragmentImpressions,

@@ -207,3 +207,61 @@ describe("buildHarvestReport", () => {
     expect(report.match(/該当なし/g)).toHaveLength(2);
   });
 });
+
+describe("見出しアンカー付き URL の除外", () => {
+  const anchor = (hash: string, partial: Partial<GscQueryRow> = {}) =>
+    row({ page: `${BASE}/articles/hand-soap/#${encodeURIComponent(hash)}`, impressions: 40, position: 10, ...partial });
+
+  it("classifyRow はアンカー付き URL の行を候補にしない", () => {
+    expect(classifyRow(anchor("選び方"))).toBeNull();
+  });
+
+  it("同じ記事のアンカー行が混ざっても候補ページは1件にまとまる", () => {
+    const rows = classifyRows([
+      row({ impressions: 50, position: 10 }),
+      anchor("選び方"),
+      anchor("よくある質問"),
+    ]);
+    const pages = summarizeByPage(rows);
+    expect(pages).toHaveLength(1);
+    expect(pages[0].rows).toHaveLength(1);
+  });
+
+  it("親ページとアンカー行だけのクエリはカニバリにしない", () => {
+    const groups = detectCannibalization(
+      [row({ impressions: 50 }), anchor("選び方", { impressions: 50 })],
+      { minTotalImpressions: 1 },
+    );
+    expect(groups).toHaveLength(0);
+  });
+
+  it("別記事が混ざればアンカー行を除いたうえでカニバリとして残る", () => {
+    const groups = detectCannibalization(
+      [
+        row({ impressions: 50 }),
+        anchor("選び方", { impressions: 50 }),
+        row({ page: `${BASE}/category/hand-soap/`, impressions: 30 }),
+      ],
+      { minTotalImpressions: 1 },
+    );
+    expect(groups).toHaveLength(1);
+    expect(groups[0].pages).toHaveLength(2);
+  });
+
+  it("除外行数が meta にあればレポート冒頭に書く", () => {
+    const report = buildHarvestReport(
+      {
+        startDate: "2026-11-06",
+        endDate: "2026-12-03",
+        fetchedAt: "2026-12-06T00:00:00.000Z",
+        runDate: "2026-12-06",
+        minImpressions: 15,
+        totalRows: 7257,
+        excludedFragmentQueryRows: 2062,
+      },
+      [],
+      [],
+    );
+    expect(report).toContain("取得行数: 7257 行（うちアンカー付き URL の 2062 行は候補・カニバリから除外）");
+  });
+});

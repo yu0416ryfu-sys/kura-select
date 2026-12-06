@@ -4,6 +4,8 @@
 // テスト側でロジックを再実装しないこと。
 // 計画書: docs/IMPLEMENTATION_PLAN_GSC_HARVEST_2026-08-07.md
 
+import { isFragmentPage } from "./gsc-pages.ts";
+
 export type HarvestBand = "A" | "B" | "C";
 
 export interface GscQueryRow {
@@ -104,11 +106,16 @@ export function toPagePath(page: string): string {
   }
 }
 
-/** 1行を分類する。候補外なら null。 */
+/**
+ * 1行を分類する。候補外なら null。
+ * 見出しアンカー付き URL（`.../#見出し`）の行は親ページの表示の重複なので候補にしない
+ * （残すと同じ記事が別候補として何度も並ぶ。2026-12-06 の harvest で 173 件中 92 件が重複）。
+ */
 export function classifyRow(
   row: GscQueryRow,
   options: HarvestOptions = {},
 ): ClassifiedRow | null {
+  if (isFragmentPage(row.page)) return null;
   const minImpressions = options.minImpressions ?? DEFAULT_MIN_IMPRESSIONS;
   if (row.impressions < minImpressions) return null;
   const band = classifyPosition(row.position);
@@ -178,6 +185,8 @@ export function detectCannibalization(
   const byQuery = new Map<string, GscQueryRow[]>();
 
   for (const row of rows) {
+    // アンカー付き URL は親ページと同じ記事なので、自サイト内の別 URL として数えない
+    if (isFragmentPage(row.page)) continue;
     const list = byQuery.get(row.query);
     if (list) list.push(row);
     else byQuery.set(row.query, [row]);
@@ -243,6 +252,8 @@ export interface HarvestMeta {
   runDate: string;
   minImpressions: number;
   totalRows: number;
+  /** query×page の行のうち、候補・カニバリから外したアンカー付き URL の行数 */
+  excludedFragmentQueryRows?: number;
   /** page 次元の行数（アンカー除外後） */
   totalPageRows?: number;
   /** 除外したアンカー付き URL の行数 */
@@ -271,7 +282,9 @@ export function buildHarvestReport(
   lines.push(`実行日: ${meta.runDate}`);
   lines.push(`データ期間: ${meta.startDate} 〜 ${meta.endDate}`);
   lines.push(`取得時刻: ${meta.fetchedAt}`);
-  lines.push(`取得行数: ${meta.totalRows} 行`);
+  lines.push(
+    `取得行数: ${meta.totalRows} 行${meta.excludedFragmentQueryRows ? `（うちアンカー付き URL の ${meta.excludedFragmentQueryRows} 行は候補・カニバリから除外）` : ""}`,
+  );
   lines.push(`最小表示回数: ${meta.minImpressions}`);
   if (meta.searchStatus) {
     const overlapText = meta.searchStatus.overlaps
