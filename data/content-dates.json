@@ -92,8 +92,8 @@
     "contentUpdatedAt": "2026-11-07"
   },
   "coffee-filter-comparison": {
-    "hash": "3f2bc36d42801df7b5898025b9ed0bb075803caa2f5734bfb2a50584dd550986",
-    "contentUpdatedAt": "2026-12-02"
+    "hash": "7588fb7eda2214c8bf0cfdb6047f2f26ce62a22f1524d7e16434cb8065700435",
+    "contentUpdatedAt": "2026-12-08"
   },
   "conditioner-comparison": {
     "hash": "3ba1bdf8c44f816d00bd797c960060c86ffc68f8fa3ea5c25af45cf53ac9908c",
@@ -282,6 +282,10 @@
   "insect-repellent-comparison": {
     "hash": "935f524c297f09803ae744d923739ed73b3309e98d877a5efc4eaeb903c1e6f6",
     "contentUpdatedAt": "2026-09-02"
+  },
+  "instant-coffee-comparison": {
+    "hash": "6b4a1b33fedfdc5f9a7b42da977c219d1cd57701d0393b9c6699706b9b3e5fe5",
+    "contentUpdatedAt": "2026-12-08"
   },
   "insulation-sheet-comparison": {
     "hash": "c05febf95d720c429784c00ab54ce3a29be656e007dc49f22ae296f55f446715",
