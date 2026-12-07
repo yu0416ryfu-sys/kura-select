@@ -52,6 +52,33 @@
       "notBefore": "2026-11-07",
       "returnedAt": null,
       "note": "施策の前に localhost で比較表・CTA のリンクに data-ga-* 属性が出ているかを確かめる（送客 0 は計測切れの疑い）"
+    },
+    {
+      "slug": "mukokukan-vs-shoshuriki-comparison",
+      "group": "improve",
+      "assignedAt": "2026-12-07",
+      "selection": { "organicSessions": 284, "sends": 9 },
+      "notBefore": null,
+      "returnedAt": null,
+      "note": "12-07 選び直し（窓 2026-11-09..2026-12-06・サイト 12.3%・閾値 3.69%・流入の下限 50）。§2 では広告群だが §4-2-1 により改善群（計画書 §2-6）。2択ボタンは 09-17 に実施済みなので別の原因を探す"
+    },
+    {
+      "slug": "hand-soap-comparison",
+      "group": "improve",
+      "assignedAt": "2026-12-07",
+      "selection": { "organicSessions": 111, "sends": 2 },
+      "notBefore": "2027-01-06",
+      "returnedAt": null,
+      "note": "12-07 選び直し（窓 2026-11-09..2026-12-06）。§2 では広告群（奇数のあふれ）だが §4-2-1 により改善群（計画書 §2-6）。着手は 2027-01-05 の Amazon 送客の観測（REVENUE_REVIEW_2026-12-04 §3）の後"
+    },
+    {
+      "slug": "laundry-bleach-comparison",
+      "group": "improve",
+      "assignedAt": "2026-12-07",
+      "selection": { "organicSessions": 54, "sends": 1 },
+      "notBefore": "2027-01-06",
+      "returnedAt": null,
+      "note": "12-07 選び直し（窓 2026-11-09..2026-12-06）。着手は 2027-01-05 の Amazon 送客の観測（REVENUE_REVIEW_2026-12-04 §3）の後"
     }
   ]
 }
