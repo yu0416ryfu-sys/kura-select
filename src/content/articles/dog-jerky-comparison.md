@@ -152,7 +152,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkyusyusangyou%2Fdotwan-008.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-08"
         price: 1199
         rating: 4.96
         reviewCount: 23

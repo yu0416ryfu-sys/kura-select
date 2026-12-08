@@ -4,7 +4,7 @@ description: "入れ歯洗浄剤のおすすめ9選を1錠あたりの単価で�
 category: "denture-cleaner"
 publishedAt: "2026-06-14"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 products:
   - rank: 1
     name: "スッキリデント 部分入れ歯総入れ歯兼用 120錠"
@@ -56,7 +56,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuzuberu%2F20260917030817-00989.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-08"
         price: 828
         rating: 0
         reviewCount: 1
@@ -192,7 +192,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faisare-gal%2Fkirari03.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-08"
         price: 3189
         rating: 0
         reviewCount: 1
@@ -262,8 +262,8 @@ products:
     price: 3600
     capacity: "90錠"
     pricePerUnit: "約40円/錠"
-    rating: 4.34
-    reviewCount: 29
+    rating: 4.32
+    reviewCount: 31
     features:
       - "部分入れ歯・総入れ歯に対応するタブレットタイプ"
       - "過酸化尿素を配合した洗浄設計"
@@ -283,7 +283,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmymouthpeace%2F98.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-08"
         price: 3780
         rating: 4.36
         reviewCount: 11

@@ -4,7 +4,7 @@ description: "使い捨ての流せるトイレブラシを1個あたりのコ�
 category: "flushable-toilet-brush"
 publishedAt: "2026-06-12"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/6172915/"
         matchStatus: "pending"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-08"
         price: 2577
         rating: 4.58
         reviewCount: 104
@@ -42,40 +42,6 @@ products:
         available: true
     genreId: "215999"
   - rank: 2
-    name: "スクラビングバブル 流せるトイレブラシ 本体+替え16個"
-    brand: "スクラビングバブル"
-    price: 1269
-    capacity: "本体+替え16個"
-    pricePerUnit: "約79円/個"
-    rating: 4
-    reviewCount: 3
-    features:
-      - "持ち手の本体と使い捨てブラシのセット"
-      - "ブラシに洗剤が含まれた使い切りタイプ"
-      - "使用後はブラシをそのままトイレに流せる"
-    pros:
-      - "本体付きで届いてすぐに掃除を始められる"
-      - "本体セットの中では替えの量が中程度で試しやすい"
-      - "ブラシに触れずに付け外しできて衛生的"
-    cons:
-      - "本体代を含むため1個あたりは付替のみより割高になりやすい"
-      - "掃除の頻度が高い家庭では早めに買い足しが必要になる"
-    recommendedFor: "本体と替えをほどよい量でそろえたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00um6vn.3rdw6969.g00um6vn.3rdw7cd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzakkastore365%2F20241229094709_179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzakkastore365%2Fi%2F10009878%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/zakkastore365/cabinet/r_2024101029/20241229094709_179_1.jpg?_ex=128x128"
-    genreId: "215999"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhatuki%2Fhb00001454.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-05"
-        price: 1991
-        rating: 4.86
-        reviewCount: 14
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/hatuki_hb00001454"
-        available: true
-  - rank: 3
     name: "スクラビングバブル 流せるトイレブラシ 本体+替え28個"
     brand: "スクラビングバブル"
     price: 2392
@@ -109,6 +75,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/maya-to_20260917004134-01434"
         available: true
     genreId: "215999"
+  - rank: 3
+    name: "スクラビングバブル 流せるトイレブラシ 本体+替え16個"
+    brand: "スクラビングバブル"
+    price: 1603
+    capacity: "本体+替え16個"
+    pricePerUnit: "約100円/個"
+    rating: 4
+    reviewCount: 3
+    features:
+      - "持ち手の本体と使い捨てブラシのセット"
+      - "ブラシに洗剤が含まれた使い切りタイプ"
+      - "使用後はブラシをそのままトイレに流せる"
+    pros:
+      - "本体付きで届いてすぐに掃除を始められる"
+      - "本体セットの中では替えの量が中程度で試しやすい"
+      - "ブラシに触れずに付け外しできて衛生的"
+    cons:
+      - "本体代を含むため1個あたりは付替のみより割高になりやすい"
+      - "掃除の頻度が高い家庭では早めに買い足しが必要になる"
+    recommendedFor: "本体と替えをほどよい量でそろえたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00um6vn.3rdw6969.g00um6vn.3rdw7cd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzakkastore365%2F20241229094709_179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzakkastore365%2Fi%2F10009878%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/zakkastore365/cabinet/r_2024101029/20241229094709_179_1.jpg?_ex=128x128"
+    genreId: "215999"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhatuki%2Fhb00001454.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-08"
+        price: 1991
+        rating: 4.86
+        reviewCount: 14
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/hatuki_hb00001454"
+        available: true
   - rank: 4
     name: "スクラビングバブル 流せるトイレブラシ 本体+替え4個"
     brand: "スクラビングバブル"
@@ -136,7 +136,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F9612078018.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-08"
         price: 579
         rating: 0
         reviewCount: 2

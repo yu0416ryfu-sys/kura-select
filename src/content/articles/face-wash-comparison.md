@@ -4,7 +4,7 @@ description: "洗顔料を1gあたりのコストで徹底比較。ビオレ・�
 category: "face-wash"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 products:
   - rank: 1
     name: "ダヴ ビューティモイスチャー 洗顔料 130g"
@@ -72,7 +72,7 @@ products:
     capacity: "110g"
     pricePerUnit: "約9.0円/g"
     rating: 4.6
-    reviewCount: 2073
+    reviewCount: 2079
     features:
       - "ベントナイトやカオリンなどのクレイを配合した洗顔料"
       - "泡立てネットで泡立てて使う"
@@ -93,7 +93,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyua-shop%2Fl01-045.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-08"
         price: 2500
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yua-shop_l01-045"
         available: true
@@ -107,7 +107,7 @@ products:
     capacity: "150g×2点（300g）"
     pricePerUnit: "約10円/g"
     rating: 4.46
-    reviewCount: 3846
+    reviewCount: 3847
     features:
       - "スプレー缶から炭酸泡が出る洗顔・パック兼用品"
       - "泡を顔全体に広げて約1分置き、洗い流す"
@@ -152,7 +152,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flesthemo%2Fsoap150g.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-08"
         price: 2680
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/lesthemo_soap150g"
         available: true
@@ -189,8 +189,8 @@ products:
     price: 1320
     capacity: "150ml"
     pricePerUnit: "約8.8円/ml"
-    rating: 4.4
-    reviewCount: 5
+    rating: 4.5
+    reviewCount: 6
     features:
       - "押すだけで泡が出るプッシュ式の泡洗顔料"
       - "セラミドとアミノ酸系洗浄成分を配合した弱酸性"

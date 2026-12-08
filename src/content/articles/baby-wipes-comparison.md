@@ -4,7 +4,7 @@ description: "赤ちゃん用おしりふきを1枚当たり価格で比較。�
 category: "baby-wipes"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "80枚×40個（3200枚）"
     pricePerUnit: "約1.3円/枚"
     rating: 4.78
-    reviewCount: 8631
+    reviewCount: 8644
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"
@@ -143,7 +143,7 @@ products:
     capacity: "80枚×15個（1200枚）"
     pricePerUnit: "約2.0円/枚"
     rating: 4.7
-    reviewCount: 5058
+    reviewCount: 5064
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"
@@ -177,7 +177,7 @@ products:
     capacity: "72枚×20個（1440枚）"
     pricePerUnit: "約2.4円/枚"
     rating: 4.62
-    reviewCount: 417
+    reviewCount: 418
     features:
       - "水流でほぐれやすくトイレに流せるシート"
       - "ふんわり厚手のやわらかい素材"
@@ -278,8 +278,8 @@ products:
     price: 3180
     capacity: "56枚×12個（672枚）"
     pricePerUnit: "約4.7円/枚"
-    rating: 4.89
-    reviewCount: 27
+    rating: 4.75
+    reviewCount: 28
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"

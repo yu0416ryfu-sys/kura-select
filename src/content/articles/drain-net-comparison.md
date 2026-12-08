@@ -238,7 +238,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ax13746/"
         matchStatus: "pending"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-08"
         price: 668
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ax13746"
         available: true

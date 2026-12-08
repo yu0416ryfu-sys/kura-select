@@ -4,7 +4,7 @@ description: "シャンプーを1mLあたりの価格と仕上がりで比較。
 category: "shampoo"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 products:
   - rank: 1
     name: "メリット シャンプー つめかえ用 1800mL×2セット"
@@ -32,8 +32,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-0032672.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        matchStatus: "matched"
+        updatedAt: "2026-12-08"
         price: 3680
         rating: 5
         reviewCount: 3
@@ -66,7 +66,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4550516487117.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-08"
         price: 1234
         rating: 0
         reviewCount: 0
@@ -98,8 +98,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fazzurro%2F10024344.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        matchStatus: "matched"
+        updatedAt: "2026-12-08"
         price: 840
         rating: 4.63
         reviewCount: 156
@@ -144,8 +144,8 @@ products:
     price: 2508
     capacity: "2200mL"
     pricePerUnit: "約1.1円/mL"
-    rating: 4.88
-    reviewCount: 26
+    rating: 4.89
+    reviewCount: 27
     features:
       - "医薬部外品（有効成分ジンクピリチオン液）"
       - "地肌の乾燥・かゆみ・フケとパサつく髪に、と表示。弱酸性"

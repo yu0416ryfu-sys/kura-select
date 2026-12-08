@@ -4,7 +4,7 @@ description: "クッキングシートを1mあたりの価格で比較。家庭�
 category: "cooking-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-08"
 products:
   - rank: 1
     name: "フジ クッキングシート 業務用 33cm×30m"
@@ -205,7 +205,7 @@ products:
     price: 1980
     capacity: "100枚入り"
     rating: 4.71
-    reviewCount: 237
+    reviewCount: 238
     features:
       - "PFASフリー・ノンフッ素と表示された未晒（無漂白）のシート"
       - "1枚30×40cmのカット済みで、切らずに使える"
@@ -219,7 +219,7 @@ products:
       - "保管や取り出しに工夫がいるというレビューがある"
     recommendedFor: "切る手間を省きたい方、PFASフリー表示の無漂白シートを選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ukv2n.3rdw65ce.g00ukv2n.3rdw7589/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnewbigace%2Fcompass1717137133%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnewbigace%2Fi%2F10000026%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/newbigace/cabinet/biiino/item/main-image/cs3040-main261110.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/newbigace/cabinet/biiino/item/main-image/cs3040-main261207.jpg?_ex=128x128"
     genreId: "401532"
     priceMax: 2700
 tags:

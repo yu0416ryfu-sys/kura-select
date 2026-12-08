@@ -4,7 +4,7 @@ description: "ハンドクリームをコスパ・保湿力・成分で徹底比
 category: "hand-cream"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 products:
   - rank: 1
     name: "ユースキン ハンドクリーム つけかえパウチ 180g"
@@ -33,8 +33,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987353190618.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        matchStatus: "matched"
+        updatedAt: "2026-12-08"
         price: 1210
         rating: 0
         reviewCount: 1
@@ -105,7 +105,7 @@ products:
     capacity: "80g"
     pricePerUnit: "約25円/g"
     rating: 4.61
-    reviewCount: 1992
+    reviewCount: 1993
     features:
       - "80g入りのジャータイプ（商品区分は化粧品）"
       - "無香料で香りが苦手な方も使いやすい"
@@ -196,7 +196,7 @@ products:
     price: 2200
     capacity: "43g"
     rating: 4.7
-    reviewCount: 749
+    reviewCount: 750
     features:
       - "合成香料・合成着色料不使用をうたうハンドクリーム（商品区分は化粧品）"
       - "コラーゲン・ヒアルロン酸・セラミドを保湿成分として配合"
@@ -218,8 +218,8 @@ products:
     brand: "ミロビーナ"
     price: 3069
     capacity: "60g"
-    rating: 4.58
-    reviewCount: 391
+    rating: 4.57
+    reviewCount: 392
     features:
       - "手肌と甘皮まで塗り込むハンドクリーム（商品区分は化粧品）"
       - "カメリア油やシア脂など植物性の油を多く使う処方"

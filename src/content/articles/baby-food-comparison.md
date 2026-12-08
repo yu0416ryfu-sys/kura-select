@@ -66,8 +66,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987244600691x12.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-04"
+        matchStatus: "matched"
+        updatedAt: "2026-12-08"
         price: 1440
         rating: 0
         reviewCount: 0
@@ -132,13 +132,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F85074.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwellness-web%2F10167976.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-23"
-        price: 792
+        updatedAt: "2026-12-08"
+        price: 605
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_85074"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/wellness-web_10167976"
         available: true
   - rank: 5
     name: "有機まるごとベビーフード 7ヶ月頃から 4種類12食"
