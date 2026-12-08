@@ -17,6 +17,7 @@ import {
   buildYahooSupplementalSearchQuery,
   resolveOfferTargetUrl,
   findExcludedListingTerms,
+  findUnaccountedPackQuantities,
 } from "../scripts/lib/yahoo-matching";
 
 /**
@@ -1063,5 +1064,78 @@ ${matchStatus === null ? "" : `        matchStatus: "${matchStatus}"
   it("matchStatus なし（legacy）+ 同一URL は更新される", () => {
     const result = upsertYahooOfferInFrontmatter(fm(null), "商品A", candidate(SAME), "2026-09-06", opts);
     expect(result.changed).toBe(true);
+  });
+});
+
+describe("入数ゲート（容量に反映されていない入数）", () => {
+  const candidate = (name: string, url = "https://example.com/item") => ({
+    provider: "yahoo" as const,
+    label: "Yahoo!",
+    name,
+    price: 1000,
+    url,
+    imageUrl: null,
+    available: true,
+    sellerName: null,
+  });
+
+  it("2026-12-08 の再現: 「1600g 2個 ×3個セット」は入数が曖昧なので 1600g と照合しない", () => {
+    const result = evaluateYahooCandidate(
+      { name: "ドでか無香空間 無香料 つめ替用 1600g", capacity: "1600g", brand: "小林製薬（無香空間）" },
+      candidate("ドでか無香空間 無香料つめ替用1600g 2個  ×3個セット |  お得な2個パック")
+    );
+    expect(result.ok).toBe(false);
+    expect(result.reason).toContain("入数が曖昧");
+  });
+
+  it("容量と離れて書かれた入数（300ml ２本セット）は単品の容量と照合しない", () => {
+    const result = evaluateYahooCandidate(
+      { name: "フィス ホワイト マウスウォッシュ 300mL", capacity: "300mL", brand: null },
+      candidate("フィス ホワイト 口臭清涼剤 ホワイトニング マウスウォッシュ300ml ２本セット 美白")
+    );
+    expect(result.ok).toBe(false);
+    expect(result.reason).toContain("入数×2考慮");
+  });
+
+  it("記事の容量がセットの総量なら、入数を掛けた容量で照合できる", () => {
+    const result = evaluateYahooCandidate(
+      { name: "シャボン玉石けん 洗たく槽クリーナー", capacity: "1000g", brand: null },
+      candidate("シャボン玉石けん 洗たく槽クリーナー 500g 2個 洗濯槽クリーナー")
+    );
+    expect(result.ok).toBe(true);
+  });
+
+  it("入数1・購入条件（お一人様4個まで・3個ご購入毎に）は入数に数えない", () => {
+    expect(findUnaccountedPackQuantities("無香空間 本体 315g 1個 玄関用", "315g")).toEqual([]);
+    expect(
+      findUnaccountedPackQuantities("ロイヤルカナン インドア 3.5kg ※お一人様4個まで", "3.5kg")
+    ).toEqual([]);
+    expect(
+      findUnaccountedPackQuantities("消臭ミスト 20mL 3個ご購入毎に、クリーナー20mL×1", "20mL")
+    ).toEqual([]);
+  });
+
+  it("容量・URL 倍率・内訳に入っている入数は反映済みとみなす", () => {
+    // 容量の文字列に入っている
+    expect(findUnaccountedPackQuantities("メリーズ 186枚×2個セット Mサイズ 372枚 62枚x6セット", "186枚×2個")).toEqual([]);
+    // URL の数量倍率と同じ
+    expect(findUnaccountedPackQuantities("ペットキレイ ニオイをとる砂 5L 【4個セット】", "5L", 4)).toEqual([]);
+    // 内訳表記（672枚 = 56枚×12個・20本 = 4P×5・72個 = 24個入×3個）
+    expect(findUnaccountedPackQuantities("おしりふき 672枚 1ケース（56枚×12個）", "672枚")).toEqual([]);
+    expect(findUnaccountedPackQuantities("アルカリ乾電池 20本セット 単3 金パナ4P×5", "20本")).toEqual([]);
+    expect(
+      findUnaccountedPackQuantities("流せるトイレブラシ 1セット(付替ブラシ72個：24個入×3個)", "72個")
+    ).toEqual([]);
+    // 入数どうしが内訳（5箱×12パック＝60箱）
+    expect(
+      findUnaccountedPackQuantities("スコッティ 500枚(250組)5箱 ×12パック(60箱) まとめ買い", "500枚×60箱")
+    ).toEqual([]);
+  });
+
+  it("寸法・型番・組数を入数と読まない", () => {
+    expect(findUnaccountedPackQuantities("NEWクレラップ ミニ 15cm×50m プラ刃 1本", "50m")).toEqual([]);
+    expect(findUnaccountedPackQuantities("スペアテープ 幅240mm×40周巻 （3巻）", "3巻")).toEqual([]);
+    expect(findUnaccountedPackQuantities("ソニッケアー 3本組 HX9043/14 HX9043/91", "3本")).toEqual([]);
+    expect(findUnaccountedPackQuantities("スコッティ 400枚 (200組) 5箱×12パック 60箱", "400枚×60箱")).toEqual([]);
   });
 });

@@ -424,6 +424,108 @@ export function findExcludedListingTerms(name: string): string[] {
   );
 }
 
+/**
+ * 候補名にある「入数（パック数）」のうち、抽出した容量に反映されていないものを返す。
+ *
+ * extractCapacityFromItemName() は「1600g 2個」「52枚 【4個セット販売】」のように
+ * 容量と入数が離れて書かれた出品名から入数を落とし、単品の容量だけを返す。
+ * そのまま capacity 一致とすると、セット品を単品として照合してしまう
+ * （2026-12-08: mukokukan rank1 が「1600g 2個 ×3個セット」¥5,577 に 1600g として matched）。
+ *
+ * 次のどれかに当たる入数は「反映済み」として返さない:
+ *   - 抽出した容量の文字列に同じ入数がある（例: 容量「186枚×2個」と「2個セット」）
+ *   - URL の数量倍率と同じ（例: 「【4個セット】」と URL の x4）
+ *   - 出品名にある別の容量 M が M×N＝抽出容量 になる内訳表記（例: 「672枚 1ケース（56枚×12個）」）
+ * 「お一人様4個まで」「3個ご購入毎に」のような購入条件と、入数1は数えない。
+ */
+// 「組」はティッシュの「400枚(200組)」のように容量の言い換えに使われるので入れない
+const PACK_UNIT_SOURCE = "(?:個|袋|本|箱|パック|ケース|コ|缶)";
+// 「×」「*」はそのまま、英字の x は型番（HX9043）を拾わないよう英字の直後では数えない
+const TIMES_SOURCE = "(?:×|\\*|(?<![a-zA-Z])[xX])";
+const PACK_QUANTITY_PATTERNS: readonly RegExp[] = [
+  // 2個 / 4袋 / 60本入 / 3個セット / 2個パック
+  new RegExp(`(?<![\\d.,])(\\d+)\\s*${PACK_UNIT_SOURCE}(?:入り?)?(?:セット|パック)?`, "g"),
+  // 2セット
+  /(?<![\d.,])(\d+)\s*セット/g,
+  // ×3個 / x6セット / (1個×5) / ×15 — 直後が容量・寸法の単位なら入数ではない（22cm×50m・×40周巻）
+  new RegExp(
+    `${TIMES_SOURCE}\\s*(\\d+)(?![\\d.])(?=\\s*(?:${PACK_UNIT_SOURCE}|セット|入|[)）\\]】|｜/、,]|\\s|$))`,
+    "g"
+  ),
+];
+const PURCHASE_CONDITION_AFTER = /^\s*(?:まで|ご購入|購入|以上|毎|ごと)/;
+const PURCHASE_CONDITION_BEFORE = /(?:お一人様|一人|おひとり様)\s*$/;
+// 内訳の照合に使う「数＋単位」。x の直前（15gx4・62枚x6）でも単位として読む
+const NAME_AMOUNT_PATTERN =
+  /(\d+(?:\.\d+)?)\s*(kg|g|ml|l|m|枚|錠|ロール|包|回|個|本|袋|箱|パック|p)(?![a-wyz])/gi;
+const COUNT_UNITS = new Set(["枚", "錠", "ロール", "包", "回", "個", "本", "袋", "箱", "パック", "p"]);
+
+/** 内訳照合用に「数＋単位」を正規化する。数を数える単位は同じ "count" にまとめる */
+function toBreakdownAmount(value: number, unit: string): { total: number; unit: string } | null {
+  const lower = unit.toLowerCase();
+  if (COUNT_UNITS.has(lower)) return { total: value, unit: "count" };
+  return toComparableCapacity(`${value}${unit}`);
+}
+
+export function findUnaccountedPackQuantities(
+  candidateName: string,
+  candidateCapacity: string | null,
+  urlMultiplier = 1
+): number[] {
+  if (!candidateCapacity) return [];
+  const name = candidateName.normalize("NFKC");
+  const capacityText = candidateCapacity.normalize("NFKC");
+  const rawCapacityTotal = toComparableCapacity(capacityText);
+  const capacityTotal = rawCapacityTotal
+    ? toBreakdownAmount(rawCapacityTotal.total, rawCapacityTotal.unit)
+    : null;
+
+  const quantities = new Set<number>();
+  for (const pattern of PACK_QUANTITY_PATTERNS) {
+    for (const m of name.matchAll(pattern)) {
+      const n = parseInt(m[1], 10);
+      if (!Number.isFinite(n) || n < 2) continue;
+      const start = m.index ?? 0;
+      const end = start + m[0].length;
+      if (PURCHASE_CONDITION_BEFORE.test(name.slice(Math.max(0, start - 8), start))) continue;
+      if (PURCHASE_CONDITION_AFTER.test(name.slice(end))) continue;
+      quantities.add(n);
+    }
+  }
+
+  // 出品名にある「数＋単位」（内訳の候補）。「4P×5」「24個入×3個」のような数える単位も含める
+  const nameMeasures = [...name.matchAll(NAME_AMOUNT_PATTERN)]
+    .map((m) => toBreakdownAmount(parseFloat(m[1]), m[2]))
+    .filter((v): v is NonNullable<typeof v> => Boolean(v));
+
+  const unaccounted = [...quantities].filter((n) => {
+    if (n === urlMultiplier) return false;
+    const inCapacity =
+      new RegExp(`${TIMES_SOURCE}\\s*${n}(?!\\d)`).test(capacityText) ||
+      new RegExp(`(?<![\\d.])${n}\\s*(?:${PACK_UNIT_SOURCE}|セット)`).test(capacityText);
+    if (inCapacity) return false;
+    if (
+      capacityTotal &&
+      nameMeasures.some(
+        (m) =>
+          m.unit.toLowerCase() === capacityTotal.unit.toLowerCase() &&
+          Math.abs(m.total * n - capacityTotal.total) < 1e-6
+      )
+    ) {
+      return false;
+    }
+    return true;
+  });
+
+  // 入数どうしが内訳になっている（「5箱 ×12パック(60箱)」で容量が60箱）なら、積が容量側の入数と一致する
+  if (unaccounted.length > 1) {
+    const product = unaccounted.reduce((acc, n) => acc * n, 1);
+    const capacityNumbers = (capacityText.match(/\d+/g) ?? []).map((v) => parseInt(v, 10));
+    if (capacityNumbers.includes(product)) return [];
+  }
+  return unaccounted;
+}
+
 export function evaluateYahooCandidate(
   product: ProductForMatching,
   candidate: YahooOfferCandidate
@@ -468,6 +570,43 @@ export function evaluateYahooCandidate(
         effectiveCandidateCapacity = `${extracted.total * urlMultiplier}${extracted.unit}`;
       }
     }
+  }
+  // 入数ゲート: 容量に反映されていない入数が出品名にあれば、セット品として容量を掛け直す。
+  // 入数が2種類以上（「2個 ×3個セット」）なら総量を決められないので採用しない。
+  const unaccountedQuantities = findUnaccountedPackQuantities(
+    candidate.name,
+    candidateCapacity,
+    urlMultiplier
+  );
+  if (unaccountedQuantities.length > 1) {
+    return {
+      ok: false,
+      reason: `入数が曖昧（${unaccountedQuantities.map((n) => `×${n}`).join("・")}）`,
+      candidateCapacity: effectiveCandidateCapacity,
+      urlMultiplier,
+    };
+  }
+  if (unaccountedQuantities.length === 1 && effectiveCandidateCapacity) {
+    const packQuantity = unaccountedQuantities[0];
+    const extracted = extractCapacityTotal(effectiveCandidateCapacity);
+    if (!extracted) {
+      return {
+        ok: false,
+        reason: `入数×${packQuantity}を容量に反映できない`,
+        candidateCapacity: effectiveCandidateCapacity,
+        urlMultiplier,
+      };
+    }
+    const packCapacity = `${extracted.total * packQuantity}${extracted.unit}`;
+    if (!isSameComparableCapacity(currentCapacity, packCapacity)) {
+      return {
+        ok: false,
+        reason: `capacity不一致（入数×${packQuantity}考慮: ${packCapacity} vs ${currentCapacity}）`,
+        candidateCapacity: packCapacity,
+        urlMultiplier,
+      };
+    }
+    effectiveCandidateCapacity = packCapacity;
   }
   if (
     !dimensionMatch &&
