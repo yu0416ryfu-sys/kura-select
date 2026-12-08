@@ -104,8 +104,8 @@ products:
         matchStatus: "matched"
         updatedAt: "2026-12-08"
         price: 1780
-        rating: 4.47
-        reviewCount: 49
+        rating: 4.46
+        reviewCount: 50
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/wagonsale_4988787090024-10"
         available: true
     genreId: "508447"
@@ -236,13 +236,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jww8080/"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jww8043/"
         matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 1539
+        price: 442
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jww8080"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jww8043"
         available: true
     genreId: "101839"
   - rank: 8

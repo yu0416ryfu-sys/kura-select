@@ -154,6 +154,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rbcon.3rdw6193.g00rbcon.3rdw7b41/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikaiteki-shop%2F10001449%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikaiteki-shop%2Fi%2F10010471%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikaiteki-shop/cabinet/imgrc0091507900.jpg?_ex=128x128"
     genreId: "568344"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fas-store%2Fshabondama-sentakuso-cleaner-2.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-08"
+        price: 1299
+        rating: 4.75
+        reviewCount: 4
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/as-store_shabondama-sentakuso-cleaner-2"
+        available: true
   - rank: 6
     name: "エスケー石鹸 すっきり洗濯槽クリーナー 3箱"
     brand: "エスケー石鹸"
@@ -227,7 +238,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurashikaiteki-pro%2F10000168.html"
         matchStatus: "pending"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-08"
         price: 4345
         rating: 4.21
         reviewCount: 34

@@ -30,6 +30,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rh2yn.3rdw6f5a.g00rh2yn.3rdw7514/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbp-shop%2F20240702%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbp-shop%2Fi%2F10030414%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/bp-shop/cabinet/goq013/coolsheet_x10.gif?_ex=128x128"
     genreId: "507854"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakakabeshop%2F4589506156948-10.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-08"
+        price: 2580
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/akakabeshop_4589506156948-10"
+        available: true
   - rank: 2
     name: "ハッピーデオ ボディシート 極冷 シャープミント"
     brand: "マンダム"
@@ -193,7 +204,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecomarche%2F100003175.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-08"
         price: 660
         rating: 4.2
         reviewCount: 5
@@ -294,7 +305,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4550516475473.html"
         matchStatus: "pending"
-        updatedAt: "2026-10-31"
+        updatedAt: "2026-12-08"
         price: 458
         rating: 5
         reviewCount: 4

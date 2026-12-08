@@ -33,13 +33,14 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p648079/"
-        matchStatus: "matched"
+        matchStatus: "review"
         updatedAt: "2026-12-08"
         price: 4884
         rating: 4.78
         reviewCount: 296
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_p648079"
-        available: true
+        available: false
+        matchNotes: "capacity不一致: capacity不一致（入数×3考慮: 156枚 vs 52枚）"
     genreId: "205198"
   - rank: 2
     name: "メリーズ パンツ 素肌さらさらエアスルー Mサイズ"
@@ -168,13 +169,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/au51038/"
-        matchStatus: "matched"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fv-drug%2F0270030-4901301396549-1.html"
+        matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 7122
-        rating: 4.92
-        reviewCount: 12
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_au51038"
+        price: 1518
+        rating: 4.75
+        reviewCount: 4
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/v-drug_0270030-4901301396549-1"
         available: true
     genreId: "205198"
   - rank: 6

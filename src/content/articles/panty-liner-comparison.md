@@ -125,7 +125,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4903111375677.html"
         matchStatus: "matched"
-        updatedAt: "2026-08-26"
+        updatedAt: "2026-12-08"
         price: 328
         rating: 0
         reviewCount: 0
@@ -225,13 +225,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/e471971/"
-        matchStatus: "matched"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/1440325/"
+        matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 2230
-        rating: 4.73
-        reviewCount: 41
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_e471971"
+        price: 886
+        rating: 4.7
+        reviewCount: 197
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_1440325"
         available: true
     genreId: "214860"
 tags:

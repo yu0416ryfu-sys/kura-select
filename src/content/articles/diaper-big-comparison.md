@@ -100,13 +100,14 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhashbaby%2Fw875019-1008--.html"
-        matchStatus: "matched"
+        matchStatus: "review"
         updatedAt: "2026-12-08"
         price: 12051
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/hashbaby_w875019-1008--"
-        available: true
+        available: false
+        matchNotes: "capacity不一致: capacity不一致（入数×4考慮: 112枚 vs 28枚（Bigより大きいサイズ・15〜35kg））"
     genreId: "205198"
   - rank: 4
     name: "グーン スーパーBIG テープ 3個セット"

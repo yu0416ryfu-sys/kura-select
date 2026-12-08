@@ -203,13 +203,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjex%2F1215822-3.html"
-        matchStatus: "matched"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4973210994536-73-21251304.html"
+        matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 5441
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/jex_1215822-3"
+        price: 1400
+        rating: 4.75
+        reviewCount: 4
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/joshin_4973210994536-73-21251304"
         available: true
   - rank: 7
     name: "ミルトンCP タブレット 60錠"

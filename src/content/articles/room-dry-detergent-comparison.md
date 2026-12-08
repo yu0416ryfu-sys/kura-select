@@ -40,13 +40,13 @@ products:
         updatedAt: "2026-07-16T00:00:00.000Z"
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsgline%2Fkao-attack-heya-2130g-4.html"
-        matchStatus: "matched"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsgline%2Fkao-attack-heya-2130g.html"
+        matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 7160
-        rating: 4.87
-        reviewCount: 15
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sgline_kao-attack-heya-2130g-4"
+        price: 2160
+        rating: 4.4
+        reviewCount: 10
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sgline_kao-attack-heya-2130g"
         available: true
     genreId: "210182"
   - rank: 2

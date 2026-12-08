@@ -32,13 +32,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987072094686-3.html"
-        matchStatus: "matched"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4987072098912-73-30001387.html"
+        matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 5577
+        price: 1030
         rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4987072094686-3"
+        reviewCount: 2
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/joshin_4987072098912-73-30001387"
         available: true
     genreId: "401619"
   - rank: 2
@@ -66,13 +66,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/x808238/"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j976230/"
         matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 1655
-        rating: 4.66
-        reviewCount: 41
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_x808238"
+        price: 864
+        rating: 4.58
+        reviewCount: 69
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_j976230"
         available: true
     genreId: "401619"
   - rank: 3

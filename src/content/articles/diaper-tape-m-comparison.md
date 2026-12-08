@@ -32,13 +32,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F2875571012.html"
-        matchStatus: "matched"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901301437716.html"
+        matchStatus: "pending"
         updatedAt: "2026-12-08"
-        price: 8712
+        price: 1980
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/yamada-denki_2875571012"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4901301437716"
         available: true
   - rank: 2
     name: "ムーニー 低刺激であんしん テープ Mサイズ"
