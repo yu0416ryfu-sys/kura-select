@@ -8,17 +8,17 @@ updatedAt: "2026-12-08"
 draft: false
 products:
   - rank: 1
-    name: "ディール エコノミー ペーパータオル 小判 200枚×49袋"
-    brand: "トーヨ"
-    price: 5280
+    name: "ライトパールクイーンS エコノミー ペーパータオル 小判 200枚×49袋"
+    brand: "四国中央加工紙"
+    price: 7007
     capacity: "200枚×49袋"
-    pricePerUnit: "約0.54円/枚"
-    rating: 4.78
-    reviewCount: 292
+    pricePerUnit: "約0.72円/枚"
+    rating: 4.72
+    reviewCount: 18
     features:
-      - "小判サイズの1枚もの（シングル）"
-      - "国産の業務用ペーパータオル"
-      - "エコノミーグレードの再生紙系タオル"
+      - "小判サイズ（220×170mm・商品ページ表記）の1枚もの"
+      - "国内生産の業務用ペーパータオル"
+      - "再生紙を使ったハードタイプ"
     pros:
       - "小判ホルダーを使っている家庭や店舗で、まとめて備蓄したい人に向く"
       - "1回に1枚ずつ引き出すので使う量を把握しやすい"
@@ -27,8 +27,8 @@ products:
       - "1ケースの量が多く、置き場所を先に確保する必要がある"
       - "中判ホルダーではすき間ができて引き出しにくい"
     recommendedFor: "小判ホルダーで、まとめ買いの単価を優先したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tgo7n.3rdw64d9.g00tgo7n.3rdw7646/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoreka%2F242920%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcoreka%2Fi%2F10000064%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/coreka/cabinet/2428600/imgrc0106334650.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s2tvn.3rdw6255.g00s2tvn.3rdw73fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjci-1000nen%2F18s2113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjci-1000nen%2Fi%2F10001044%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jci-1000nen/cabinet/mem_item/imgrc0090700525.jpg?_ex=128x128"
     genreId: "568271"
   - rank: 2
     name: "業務用 ペーパータオル 小判 ピュアソフトECO 200枚×40袋"
