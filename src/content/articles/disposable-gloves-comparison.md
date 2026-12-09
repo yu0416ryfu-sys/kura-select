@@ -4,7 +4,7 @@ description: "使い捨て手袋を1枚あたりのコストで徹底比較。�
 category: "disposable-gloves"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 products:
   - rank: 1
     name: "PVC手袋 粉なし 2000枚（100枚×20箱）"
@@ -31,13 +31,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbetter-tech-life%2Fpvc-2000.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbetter-tech-life%2Fpvc-2000-plan.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
-        price: 6775
-        rating: 4.72
-        reviewCount: 75
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/better-tech-life_pvc-2000"
+        updatedAt: "2026-12-09"
+        price: 6785
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/better-tech-life_pvc-2000-plan"
         available: true
   - rank: 2
     name: "PVCグローブ 100枚×20箱"
@@ -65,7 +65,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-gunte%2Fyh734020.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 6776
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/e-gunte_yh734020"
         available: true
@@ -156,13 +156,13 @@ products:
       - "着けるときに強く引っぱると破れたという声もある"
     recommendedFor: "掃除や介護用のビニール手袋を1箱から試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rwlsn.3rdw6a75.g00rwlsn.3rdw7b43/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwaste%2F8451-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwaste%2Fi%2F10000119%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/waste/cabinet/07401256/7340-100.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/waste/cabinet/07401256/imgrc0143567715.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-gunte%2Fyh8451-1.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 418
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/e-gunte_yh8451-1"
         available: true
@@ -242,7 +242,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.58
-    reviewCount: 3903
+    reviewCount: 3907
     features:
       - "ニトリルゴム製・粉なしで、指先にすべり止め加工"
       - "厚さは指先0.1mm・手のひら0.08mmと表示"
@@ -264,7 +264,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.7
-    reviewCount: 1641
+    reviewCount: 1645
     features:
       - "ニトリルゴム製・粉なしの左右兼用（1箱100枚）"
       - "SS〜LL の5サイズ、白・青・黒"
@@ -283,10 +283,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenka-shop%2Fglove001.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-09"
         price: 1038
         rating: 4.59
-        reviewCount: 2361
+        reviewCount: 2363
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tenka-shop_glove001"
         available: true
     priceMax: 31900

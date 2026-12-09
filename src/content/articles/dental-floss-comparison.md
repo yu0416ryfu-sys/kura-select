@@ -4,7 +4,7 @@ description: "デンタルフロスを1回あたりのコストで比較した�
 category: "toothpaste"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 products:
   - rank: 1
     name: "REACH リーチ デンタルフロス 55ヤード 6個入り"
@@ -245,7 +245,7 @@ products:
     capacity: "250m"
     pricePerUnit: "約12円/m"
     rating: 4.44
-    reviewCount: 240
+    reviewCount: 241
     features:
       - "384本の細い繊維を束ねた高密度フロス設計"
       - "詰め替え用でホルダーを再利用できるエコ設計"

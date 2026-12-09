@@ -4,7 +4,7 @@ description: "普段使いのティッシュペーパーを1組あたりの価�
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "200組×60箱"
     pricePerUnit: "約0.43円/組"
     rating: 4.69
-    reviewCount: 326
+    reviewCount: 327
     features:
       - "1箱400枚（200組）の2枚重ね"
       - "5箱パック×12の60箱入り"
@@ -195,8 +195,8 @@ products:
     price: 6999
     capacity: "180組×5箱×12パック（60箱）"
     pricePerUnit: "約0.65円/組"
-    rating: 4.63
-    reviewCount: 145
+    rating: 4.62
+    reviewCount: 146
     features:
       - "1箱360枚（180組）・5箱パック×12の60箱入り"
       - "パルプ100％の日本製"
@@ -235,13 +235,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kaicom-pack/cabinet/adsum1/190942.jpg?_ex=128x128"
     genreId: "100670"
   - rank: 10
-    name: "スコッティ カシミヤ ティッシュペーパー"
+    name: "スコッティ カシミヤ ティッシュペーパー 220組×20箱"
     brand: "日本製紙クレシア（スコッティ）"
-    price: 3476
-    capacity: "220組×20箱"
-    pricePerUnit: "約0.79円/組"
-    rating: 4.83
-    reviewCount: 273
+    price: 6499
+    capacity: "220組×20箱（4400組）"
+    pricePerUnit: "約1.5円/組"
+    rating: 4.96
+    reviewCount: 23
     features:
       - "1箱440枚（220組）を1箱ずつ20箱でお届け"
       - "塗工をしていない、ふんわり感とやわらかさが特長と販売ページで説明"
@@ -254,8 +254,8 @@ products:
       - "1箱が約24.8×10.9×12.1cmと大きく、置き場所が要る"
       - "北海道・沖縄県・離島には配送できない"
     recommendedFor: "肌ざわりを重視して普段使いのティッシュを選びたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qcsnn.3rdw6570.g00qcsnn.3rdw762b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto23%2F10000506%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyoto23%2Fi%2F10000506%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kyoto23/cabinet/img3/10000506.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pui9n.3rdw6af3.g00pui9n.3rdw7b1b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F11214%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10027314%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/012/main-40478.jpg?_ex=128x128"
     genreId: "100670"
 tags:
   - "ティッシュペーパー"

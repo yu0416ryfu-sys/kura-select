@@ -204,7 +204,7 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4973210994536-73-21251304.html"
-        matchStatus: "pending"
+        matchStatus: "matched"
         updatedAt: "2026-12-08"
         price: 1400
         rating: 4.75

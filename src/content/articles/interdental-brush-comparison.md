@@ -4,7 +4,7 @@ description: "デンタルプロ・GUMなど人気ブランドの歯間ブラシ
 category: "toothpaste"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -206,8 +206,8 @@ products:
     price: 1980
     capacity: "10本×4セット"
     pricePerUnit: "約50円/本"
-    rating: 4.69
-    reviewCount: 26
+    rating: 4.7
+    reviewCount: 27
     features:
       - "L字型で、SSSS〜L の6サイズから1つ選べる"
       - "ステンレスのワイヤーにナイロンの毛。毛に抗菌剤（クロルヘキシジン）"

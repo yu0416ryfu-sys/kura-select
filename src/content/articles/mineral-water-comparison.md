@@ -4,7 +4,7 @@ description: "サントリー・アサヒ・エビアンなど人気の天然水
 category: "mineral-water"
 publishedAt: "2026-05-23"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -60,7 +60,7 @@ products:
     capacity: "500mL×24本（12L）"
     pricePerUnit: "約104円/L"
     rating: 4.69
-    reviewCount: 2614
+    reviewCount: 2619
     features:
       - "飲み切りやすい500mLサイズ・24本入り"
       - "楽天市場限定販売のオリジナル天然水"
@@ -196,8 +196,8 @@ products:
     price: 2980
     capacity: "500mL×24本（12L）"
     pricePerUnit: "約248円/L"
-    rating: 4.37
-    reviewCount: 110
+    rating: 4.34
+    reviewCount: 111
     features:
       - "フランス・アルプス山脈の氷河を水源とする硬水（硬度304mg/L）"
       - "正規輸入品、pH7.2"

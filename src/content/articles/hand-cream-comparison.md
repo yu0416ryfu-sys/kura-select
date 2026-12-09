@@ -4,7 +4,7 @@ description: "ハンドクリームをコスパ・保湿力・成分で徹底比
 category: "hand-cream"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 products:
   - rank: 1
     name: "ユースキン ハンドクリーム つけかえパウチ 180g"
@@ -77,9 +77,9 @@ products:
   - rank: 3
     name: "オーガニックシアバター 精製 35g 選べる9種類の香り"
     brand: "SH"
-    price: 650
+    price: 750
     capacity: "35g"
-    pricePerUnit: "約19円/g"
+    pricePerUnit: "約21円/g"
     rating: 4.52
     reviewCount: 433
     features:
@@ -105,7 +105,7 @@ products:
     capacity: "80g"
     pricePerUnit: "約25円/g"
     rating: 4.61
-    reviewCount: 1993
+    reviewCount: 1994
     features:
       - "80g入りのジャータイプ（商品区分は化粧品）"
       - "無香料で香りが苦手な方も使いやすい"
@@ -251,7 +251,7 @@ products:
   - rank: 9
     name: "ヴァセリン インテンシブケア ハンドローション 60mL"
     brand: "ユニリーバ（ヴァセリン）"
-    price: 380
+    price: 450
     capacity: "60mL"
     features:
       - "ケラチン配合をうたうヴァセリンのハンドローション"
@@ -296,12 +296,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeautyhoney%2Fm-c-lt-040.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-09"
         price: 1480
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/beautyhoney_m-c-lt-040"
         available: true
         rating: 4.69
-        reviewCount: 736
+        reviewCount: 737
     priceMax: 1480
     genreId: "304759"
 tags:

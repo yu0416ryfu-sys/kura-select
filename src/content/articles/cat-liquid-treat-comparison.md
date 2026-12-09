@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 5280
     capacity: "14g×120本（1680g）"
     pricePerUnit: "約3.1円/g"
-    rating: 4.34
-    reviewCount: 116
+    rating: 4.35
+    reviewCount: 117
     features:
       - "メーカー公式の目的表示は「おやつ（総合栄養食タイプ）」"
       - "ビタミン・ミネラル・タウリンなどを加えている"
@@ -46,8 +46,8 @@ products:
     price: 2068
     capacity: "14g×40本（560g）"
     pricePerUnit: "約3.7円/g"
-    rating: 4.81
-    reviewCount: 145
+    rating: 4.82
+    reviewCount: 146
     features:
       - "まぐろ単品と、まぐろにほたて貝柱・タラバガニ・まぐろ節を合わせた味の4種が10本ずつ"
       - "原材料に増粘剤・調味料・緑茶エキス・紅麹色素などを使用"

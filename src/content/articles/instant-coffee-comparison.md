@@ -30,6 +30,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00usdzn.3rdw6099.g00usdzn.3rdw7f54/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosdmarket%2Fny0100261%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosdmarket%2Fi%2F10000283%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/osdmarket/cabinet/imgrc0106419717.jpg?_ex=128x128"
     genreId: "303017"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2Ftk0479.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
+        price: 2510
+        rating: 4.92
+        reviewCount: 13
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tksports82_tk0479"
+        available: true
   - rank: 2
     name: "UCC ザブレンド インスタントコーヒー 袋 135g×2袋"
     brand: "UCC上島珈琲"
@@ -76,6 +87,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F636805%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11397540%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/805/636805.jpg?_ex=128x128"
     genreId: "303017"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wjx9865/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
+        price: 1945
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wjx9865"
+        available: true
   - rank: 4
     name: "AGF ブレンディ インスタントコーヒー 袋 200g×3袋"
     brand: "味の素AGF"
@@ -99,6 +121,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rzxdn.3rdw6568.g00rzxdn.3rdw787c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F530266%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsoukaidrink%2Fi%2F10011308%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/soukaidrink/cabinet/266/530266.jpg?_ex=128x128"
     genreId: "303017"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsgline%2Fagf-blendy-200g-3.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
+        price: 5543
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sgline_agf-blendy-200g-3"
+        available: true
   - rank: 5
     name: "ネスカフェ ゴールドブレンド エコシステムパック 95g×5本"
     brand: "ネスカフェ"
@@ -122,6 +155,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sa3qn.3rdw64a4.g00sa3qn.3rdw76a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopavail%2F221%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopavail%2Fi%2F10000266%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/shopavail/cabinet/syokuhin/compass1738552668.jpg?_ex=128x128"
     genreId: "303017"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawarikikaku%2Fcos-nescafe-x5a.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
+        price: 5880
+        rating: 0
+        reviewCount: 2
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/himawarikikaku_cos-nescafe-x5a"
+        available: true
   - rank: 6
     name: "AGF ちょっと贅沢な珈琲店 スペシャルブレンド 袋 200g×2袋"
     brand: "味の素AGF"
@@ -168,6 +212,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901111806269%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11104677%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/269/4901111806269.jpg?_ex=128x128"
     genreId: "303017"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6650384.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
+        price: 1598
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6650384"
+        available: true
 tags:
   - "インスタントコーヒー おすすめ"
   - "インスタントコーヒー コスパ"

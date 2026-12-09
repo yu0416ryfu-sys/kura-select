@@ -36,7 +36,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_60000000002751"
         available: true
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         rating: 4
         reviewCount: 3
     genreId: "205198"
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/nj05490/"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 8526
         rating: 4.45
         reviewCount: 20

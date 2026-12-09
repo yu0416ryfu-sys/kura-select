@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -61,7 +61,7 @@ products:
     capacity: "150g×2個（300g）"
     pricePerUnit: "約15円/g"
     rating: 4.77
-    reviewCount: 197
+    reviewCount: 198
     features:
       - "原材料は山梨産鹿肉の赤身、製造国は日本"
       - "低温乾燥の無添加ジャーキーと説明"

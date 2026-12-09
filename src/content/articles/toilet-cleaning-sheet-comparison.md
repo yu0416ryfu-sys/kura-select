@@ -4,7 +4,7 @@ description: "トイレ掃除シートを1枚あたりのコストで比較。�
 category: "toilet-cleaner"
 publishedAt: "2026-06-02"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -102,7 +102,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwagonsale%2F4988787090024-10.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 1780
         rating: 4.46
         reviewCount: 50
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j974081/"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 640
         rating: 4.04
         reviewCount: 56
@@ -238,7 +238,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jww8043/"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 442
         rating: 0
         reviewCount: 0
@@ -280,10 +280,10 @@ products:
         available: true
     genreId: "216022"
   - rank: 9
-    name: "トイレクイックル ストロング プレミアムローズ 詰替 16枚×4個"
+    name: "トイレクイックル ストロング プレミアムローズ 詰替 16枚"
     brand: "花王（クイックル）"
-    price: 2611
-    capacity: "16枚×4個（64枚）"
+    price: 770
+    capacity: "16枚"
     rating: 0
     reviewCount: 0
     features:
@@ -298,10 +298,21 @@ products:
       - "無香料を好む人には香りが強く感じる場合がある"
       - "一度に流せる枚数を守る必要がある"
     recommendedFor: "除菌力と香りの両方を重視したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u5nyn.3rdw649e.g00u5nyn.3rdw7766/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnrfonline%2Fnrfc62ee2607a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnrfonline%2Fi%2F10119823%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/nrfonline/cabinet/onesell660/nrfc62ee2607a.jpg?_ex=128x128"
-    genreId: "401619"
-    pricePerUnit: "約41円/枚"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sou3n.3rdw6595.g00sou3n.3rdw7d34/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyusetsupro%2F410000905%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyusetsupro%2Fi%2F10673348%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jyusetsupro/cabinet/kao/410000905-1.jpg?_ex=128x128"
+    genreId: "216022"
+    pricePerUnit: "約48円/枚"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Floupe%2Fak-00050927.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
+        price: 603
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/loupe_ak-00050927"
+        available: true
 tags:
   - "トイレ掃除シート おすすめ"
   - "トイレ掃除シート コスパ"

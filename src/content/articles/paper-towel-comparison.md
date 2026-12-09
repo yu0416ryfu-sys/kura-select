@@ -4,33 +4,10 @@ description: "手拭き用ペーパータオルのおすすめ10選を、1枚（
 category: "kitchen-paper"
 publishedAt: "2026-10-14"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
-    name: "ライトパールクイーンS エコノミー ペーパータオル 小判 200枚×49袋"
-    brand: "四国中央加工紙"
-    price: 7007
-    capacity: "200枚×49袋"
-    pricePerUnit: "約0.72円/枚"
-    rating: 4.72
-    reviewCount: 18
-    features:
-      - "小判サイズ（220×170mm・商品ページ表記）の1枚もの"
-      - "国内生産の業務用ペーパータオル"
-      - "再生紙を使ったハードタイプ"
-    pros:
-      - "小判ホルダーを使っている家庭や店舗で、まとめて備蓄したい人に向く"
-      - "1回に1枚ずつ引き出すので使う量を把握しやすい"
-      - "袋ごとに補充できるのでホルダーへの詰め替えが手早い"
-    cons:
-      - "1ケースの量が多く、置き場所を先に確保する必要がある"
-      - "中判ホルダーではすき間ができて引き出しにくい"
-    recommendedFor: "小判ホルダーで、まとめ買いの単価を優先したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s2tvn.3rdw6255.g00s2tvn.3rdw73fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjci-1000nen%2F18s2113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjci-1000nen%2Fi%2F10001044%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jci-1000nen/cabinet/mem_item/imgrc0090700525.jpg?_ex=128x128"
-    genreId: "568271"
-  - rank: 2
     name: "業務用 ペーパータオル 小判 ピュアソフトECO 200枚×40袋"
     brand: "ピュアソフト"
     price: 5060
@@ -58,13 +35,13 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-miyaco%2F2012611.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 5060
         rating: 4.33
         reviewCount: 27
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/e-miyaco_2012611"
         available: true
-  - rank: 3
+  - rank: 2
     name: "ペーパータオル エコタイプ 中判 200枚×30袋"
     brand: "ベクストミル"
     price: 3875
@@ -92,12 +69,35 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhanico%2F1228689.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 3970
         rating: 4.59
         reviewCount: 44
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/hanico_1228689"
         available: true
+  - rank: 3
+    name: "ライトパールクイーンS エコノミー ペーパータオル 小判 200枚×49袋"
+    brand: "四国中央加工紙"
+    price: 7007
+    capacity: "200枚×49袋"
+    pricePerUnit: "約0.71円/枚"
+    rating: 4.72
+    reviewCount: 18
+    features:
+      - "小判サイズ（220×170mm・商品ページ表記）の1枚もの"
+      - "国内生産の業務用ペーパータオル"
+      - "再生紙を使ったハードタイプ"
+    pros:
+      - "小判ホルダーを使っている家庭や店舗で、まとめて備蓄したい人に向く"
+      - "1回に1枚ずつ引き出すので使う量を把握しやすい"
+      - "袋ごとに補充できるのでホルダーへの詰め替えが手早い"
+    cons:
+      - "1ケースの量が多く、置き場所を先に確保する必要がある"
+      - "中判ホルダーではすき間ができて引き出しにくい"
+    recommendedFor: "小判ホルダーで、まとめ買いの単価を優先したい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s2tvn.3rdw6255.g00s2tvn.3rdw73fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjci-1000nen%2F18s2113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjci-1000nen%2Fi%2F10001044%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jci-1000nen/cabinet/mem_item/imgrc0090700525.jpg?_ex=128x128"
+    genreId: "112843"
   - rank: 4
     name: "イットコ ライトタオル L200 ハード 中判 200枚×30パック"
     brand: "イトマン（イットコ）"
@@ -124,13 +124,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgion%2Ft4970570444213.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitoman%2F50200041.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
-        price: 6080
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/gion_t4970570444213"
+        updatedAt: "2026-12-09"
+        price: 3641
+        rating: 4.46
+        reviewCount: 13
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/itoman_50200041"
         available: true
   - rank: 5
     name: "ペーパータオル レナージュ レギュラー 中判 200枚×30パック"
@@ -160,7 +160,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F529287.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 4598
         rating: 4.51
         reviewCount: 35
@@ -194,7 +194,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-miyaco%2F2012621.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 4785
         rating: 4.11
         reviewCount: 9
@@ -230,7 +230,7 @@ products:
     capacity: "200組×30パック"
     pricePerUnit: "約0.88円/組"
     rating: 4.77
-    reviewCount: 356
+    reviewCount: 357
     features:
       - "中判（レギュラーサイズ）の2枚重ね・ソフトタイプ"
       - "牛乳パック類を配合した再生紙（商品ページ表記）"

@@ -4,7 +4,7 @@ description: "絆創膏（ばんそうこう）のおすすめ8選を1枚あた�
 category: "bandage"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -110,6 +110,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_3331455"
         available: true
   - rank: 4
+    name: "ニチバン ケアリーヴ 素肌タイプ Mサイズ 100枚"
+    brand: "ニチバン（ケアリーヴ）"
+    price: 1037
+    capacity: "100枚"
+    pricePerUnit: "約10円/枚"
+    rating: 4.87
+    reviewCount: 78
+    features:
+      - "肌になじみやすい素肌タイプの絆創膏"
+      - "Mサイズ100枚入りの定番パック"
+      - "低刺激性をうたう粘着設計"
+    pros:
+      - "肌当たりのやさしさを重視する人に向く"
+      - "100枚入りで日常使いのコスパが取りやすい"
+      - "目立ちにくい素肌カラーで使いやすい"
+    cons:
+      - "業務用大容量より1枚単価は上がる"
+      - "サイズ展開を使い分けたい場合は別途必要"
+    recommendedFor: "肌へのやさしさと定番の安心感を求める方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rbnvn.3rdw6e69.g00rbnvn.3rdw7dd2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10092408%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsuruha%2Fi%2F10038590%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsuruha/cabinet/shouhin84/10092408.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10092408.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-08"
+        price: 1025
+        rating: 4.93
+        reviewCount: 98
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10092408"
+        available: true
+    genreId: "204748"
+  - rank: 5
     name: "キズリバテープ ウレタンタイプ 伸縮自在 ST60 60枚"
     brand: "キズリバテープ（共立薬品工業）"
     price: 778
@@ -143,7 +177,7 @@ products:
         reviewCount: 7
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4987059002680"
         available: true
-  - rank: 5
+  - rank: 6
     name: "バンドエイド 超フィット Mサイズ 100枚"
     brand: "バンドエイド（BAND-AID）"
     price: 1530
@@ -177,40 +211,6 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wxj9152"
         available: true
-  - rank: 6
-    name: "ニチバン ケアリーヴ 素肌タイプ Mサイズ 100枚"
-    brand: "ニチバン（ケアリーヴ）"
-    price: 1650
-    capacity: "100枚"
-    pricePerUnit: "約17円/枚"
-    rating: 5
-    reviewCount: 3
-    features:
-      - "肌になじみやすい素肌タイプの絆創膏"
-      - "Mサイズ100枚入りの定番パック"
-      - "低刺激性をうたう粘着設計"
-    pros:
-      - "肌当たりのやさしさを重視する人に向く"
-      - "100枚入りで日常使いのコスパが取りやすい"
-      - "目立ちにくい素肌カラーで使いやすい"
-    cons:
-      - "業務用大容量より1枚単価は上がる"
-      - "サイズ展開を使い分けたい場合は別途必要"
-    recommendedFor: "肌へのやさしさと定番の安心感を求める方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4987167035464%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F10075164%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/pic02/4987167035464.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10092408.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-08"
-        price: 1022
-        rating: 4.93
-        reviewCount: 98
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10092408"
-        available: true
-    genreId: "402796"
   - rank: 7
     name: "白十字 ファミリーケア ワンタッチパット Mサイズ 22枚"
     brand: "白十字（ファミリーケア）"

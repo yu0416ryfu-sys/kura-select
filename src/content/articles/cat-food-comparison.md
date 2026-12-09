@@ -4,17 +4,17 @@ description: "ロイヤルカナン・グレインフリーなど人気キャッ
 category: "cat-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
     name: "ロイヤルカナン インドア 室内で生活する成猫用 10kg"
     brand: "ロイヤルカナン"
-    price: 12983
+    price: 13000
     capacity: "10kg"
     pricePerUnit: "約1.3円/g"
-    rating: 4.73
-    reviewCount: 835
+    rating: 4.75
+    reviewCount: 59
     features:
       - "生後12か月から7歳までの、室内で暮らす成猫用の総合栄養食"
       - "10kgの1袋。小分けされていなかったという購入者の声がある"
@@ -26,8 +26,8 @@ products:
       - "体重4kgの猫1匹だと使い切るまで約半年かかり、開封後1〜1.5か月の目安を大きく超える"
       - "7歳を過ぎたらインドア 7+ をメーカーがすすめている"
     recommendedFor: "室内で暮らす成猫が4匹前後いて、インドアを食べ慣れている家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qufsn.3rdw6149.g00qufsn.3rdw719a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-105176-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10013214%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/w-105176-00-00.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pw7an.3rdw6acf.g00pw7an.3rdw72c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpets-kojima%2F02706940%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpets-kojima%2Fi%2F10052029%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/pets-kojima/cabinet/02/02706940.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -299,7 +299,7 @@ products:
     price: 3980
     capacity: "2kg"
     rating: 4.72
-    reviewCount: 1133
+    reviewCount: 1135
     features:
       - "12種類から1つを選ぶ出品で、どれも2kg"
       - "室内猫アダルト・子猫用・エイジングケア・穀物フリー・毛玉ケア・減量用などがある"

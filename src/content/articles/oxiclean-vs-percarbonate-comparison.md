@@ -4,7 +4,7 @@ description: "過炭酸ナトリウムとオキシクリーンは何が違う？
 category: "laundry-detergent"
 publishedAt: "2026-07-28"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "3kg"
     pricePerUnit: "約0.38円/g"
     rating: 4.78
-    reviewCount: 869
+    reviewCount: 870
     features:
       - "過炭酸ナトリウム100%の大容量パック"
       - "洗濯槽掃除と衣類の漂白を想定した汎用タイプ"
@@ -212,13 +212,13 @@ products:
         available: true
     genreId: "564510"
   - rank: 7
-    name: "オキシクリーン 1500g×3個 業務用"
+    name: "オキシクリーン 1500g×3個"
     brand: "グラフィコ（日本版）"
-    price: 3980
+    price: 4662
     capacity: "1500g×3個（4500g）"
-    pricePerUnit: "約0.88円/g"
-    rating: 4.67
-    reviewCount: 72
+    pricePerUnit: "約1.0円/g"
+    rating: 4.82
+    reviewCount: 34
     features:
       - "日本版オキシクリーンのまとめ買いセット"
       - "無香料の粉末タイプ"
@@ -231,9 +231,9 @@ products:
       - "一度の支払額はまとまる"
       - "保管スペースを確保する必要がある"
     recommendedFor: "日常的にオキシ漬けをする方・買い置きしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqlbn.3rdw622d.g00rqlbn.3rdw72ca/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-home%2F7112916%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-home%2Fi%2F10072715%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/k-home/cabinet/thum/naosi/7112916.jpg?_ex=128x128"
-    genreId: "564510"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4582107953718-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F10131608%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/03455230/gg/i33rr3mage.jpg?_ex=128x128"
+    genreId: "210182"
   - rank: 8
     name: "オキシクリーン つめかえ用 2000g 粉末タイプ"
     brand: "グラフィコ（日本版）"

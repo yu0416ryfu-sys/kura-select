@@ -4,7 +4,7 @@ description: "犬猫用ペットシーツのレギュラーサイズを1枚あ�
 category: "pet-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "レギュラー 1200枚"
     pricePerUnit: "約4.0円/枚"
     rating: 4.65
-    reviewCount: 648
+    reviewCount: 651
     features:
       - "超薄型のレギュラー（約33×45cm）"
       - "1枚使ったらすぐ替える使い方を想定した業務用シーツ（販売ページの説明）"
@@ -163,10 +163,10 @@ products:
   - rank: 5
     name: "ペットシーツ 厚型 レギュラー"
     brand: "Pet館"
-    price: 3800
+    price: 4180
     capacity: "レギュラー 400枚"
     rating: 4.31
-    reviewCount: 6654
+    reviewCount: 6655
     features:
       - "厚型のレギュラー（約33×44cm）400枚"
       - "同じ店の1回使い捨ての薄型より厚く、留守にすることが多い家庭向け（販売ページの説明）"
@@ -192,7 +192,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/irisplaza_p315349"
         available: true
     genreId: "409755"
-    pricePerUnit: "約9.5円/枚"
+    pricePerUnit: "約10円/枚"
   - rank: 6
     name: "ペットシーツ 薄型 レギュラー 大容量"
     brand: "Dogland"
@@ -232,7 +232,7 @@ products:
     price: 4350
     capacity: "レギュラー 800枚"
     rating: 4.49
-    reviewCount: 45653
+    reviewCount: 45658
     features:
       - "1回使い捨ての薄型（レギュラー800枚は約33×44cm・200枚×4パック）"
       - "不織布・吸水紙・ポリマー・パルプ・吸水紙・バックシートの6層構造（販売ページの説明）"

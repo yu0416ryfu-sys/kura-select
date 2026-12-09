@@ -4,7 +4,7 @@ description: "ボディソープを1mLあたりのコストで比較。hadakara�
 category: "body-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 products:
   - rank: 1
     name: "hadakara ボディソープ サラサラfeel 詰め替え 大型 750mL×2袋"
@@ -154,11 +154,11 @@ products:
   - rank: 5
     name: "みんなでみらいを 米ぬか酵素 ボディウォッシュ 詰替用 115g"
     brand: "みんなでみらいを"
-    price: 1396
+    price: 1310
     capacity: "115g"
-    pricePerUnit: "約12円/g"
-    rating: 4.79
-    reviewCount: 362
+    pricePerUnit: "約11円/g"
+    rating: 4.84
+    reviewCount: 45
     features:
       - "ボディソープとして使える洗浄料"
       - "継続利用しやすい定番構成"
@@ -171,7 +171,7 @@ products:
       - "香りや洗い上がりの好みを確認したい"
       - "購入時は最新の販売条件を確認したい"
     recommendedFor: "毎日の入浴ケアに取り入れやすい"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pvhpn.3rdw61d2.g00pvhpn.3rdw7ef2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnakashop%2Fmndmrw-kbwt0%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnakashop%2Fi%2F10014821%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pvhpn.3rdw61d2.g00pvhpn.3rdw7ef2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnakashop%2Fmndmrw-kbwt%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnakashop%2Fi%2F10014012%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/nakashop/cabinet/esl/mndmrw-kbwt01.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"

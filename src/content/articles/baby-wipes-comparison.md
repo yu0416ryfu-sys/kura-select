@@ -4,7 +4,7 @@ description: "赤ちゃん用おしりふきを1枚当たり価格で比較。�
 category: "baby-wipes"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "80枚×40個（3200枚）"
     pricePerUnit: "約1.3円/枚"
     rating: 4.78
-    reviewCount: 8644
+    reviewCount: 8651
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"
@@ -83,8 +83,8 @@ products:
     price: 3980
     capacity: "90枚×24個（2160枚）"
     pricePerUnit: "約1.8円/枚"
-    rating: 4.65
-    reviewCount: 51
+    rating: 4.63
+    reviewCount: 52
     features:
       - "超純水を主成分にした日本製のおしりふき"
       - "パラベンとPGを配合しない処方"
@@ -101,49 +101,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/akachanhonpo-official/cabinet/11076180/13836421/0000012073_01.jpg?_ex=128x128"
     genreId: "205194"
   - rank: 4
-    name: "グーン 肌にやさしいおしりふき 70枚×12袋"
-    brand: "グーン"
-    price: 1657
-    capacity: "70枚×12袋（840枚）"
-    pricePerUnit: "約2.0円/枚"
-    rating: 4.6
-    reviewCount: 10
-    features:
-      - "純粋99%成分で肌負担が少ない"
-      - "パラベン無配合で化学物質に配慮"
-      - "ノンアルコール処方で肌に優しい"
-      - "くまのプーさんデザインで子どもに人気"
-    pros:
-      - "バランスの取れた価格と品質"
-      - "肌に優しい成分を厳選"
-      - "デザインがかわいくおむつ替えの時間が楽しくなる"
-      - "ふんわりした手触り"
-    cons:
-      - "香りがやや強いと感じる人もいる"
-      - "パッケージのサイズが大きめ"
-    recommendedFor: "肌への優しさと価格のバランスを重視する方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2Fppp883%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10013808%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/itemimg/799655_sam.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        price: 1800
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpackage-marche%2F20661.html"
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/package-marche_20661"
-        available: true
-        matchStatus: "matched"
-        updatedAt: "2026-07-13"
-        rating: 0
-        reviewCount: 0
-    genreId: "205194"
-  - rank: 5
     name: "レック 水99.9％ 手口ふき おしりふき 80枚×15個"
     brand: "レック"
     price: 2390
     capacity: "80枚×15個（1200枚）"
     pricePerUnit: "約2.0円/枚"
     rating: 4.7
-    reviewCount: 5064
+    reviewCount: 5065
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"
@@ -170,7 +134,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/lecdirect_e242"
         available: true
     genreId: "505416"
-  - rank: 6
+  - rank: 5
     name: "トイレに流せるおしりナップ ふんわり厚手 72枚×20個"
     brand: "ピジョン"
     price: 3414
@@ -204,7 +168,7 @@ products:
         reviewCount: 121
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pigeon-shop_1039900"
         available: true
-  - rank: 7
+  - rank: 6
     name: "レック 水99.9% 水分たっぷりおしりふき 厚手 54枚×3個"
     brand: "レック"
     price: 438
@@ -238,6 +202,42 @@ products:
         rating: 0
         reviewCount: 1
     genreId: "112779"
+  - rank: 7
+    name: "グーン 肌にやさしいおしりふき 70枚×12個"
+    brand: "グーン"
+    price: 2520
+    capacity: "70枚×12個（840枚）"
+    pricePerUnit: "約3.0円/枚"
+    rating: 4.72
+    reviewCount: 18
+    features:
+      - "純粋99%成分で肌負担が少ない"
+      - "パラベン無配合で化学物質に配慮"
+      - "ノンアルコール処方で肌に優しい"
+      - "くまのプーさんデザインで子どもに人気"
+    pros:
+      - "バランスの取れた価格と品質"
+      - "肌に優しい成分を厳選"
+      - "デザインがかわいくおむつ替えの時間が楽しくなる"
+      - "ふんわりした手触り"
+    cons:
+      - "香りがやや強いと感じる人もいる"
+      - "パッケージのサイズが大きめ"
+    recommendedFor: "肌への優しさと価格のバランスを重視する方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s7yrn.3rdw6ed5.g00s7yrn.3rdw7990/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmedefun%2F10013809%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmedefun%2Fi%2F10013809%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/cosmedefun/cabinet/08878106/4902011831931.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        price: 1800
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpackage-marche%2F20661.html"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/package-marche_20661"
+        available: true
+        matchStatus: "matched"
+        updatedAt: "2026-07-13"
+        rating: 0
+        reviewCount: 0
+    genreId: "205194"
   - rank: 8
     name: "レック 純水99.9% トイレに流せるおしりふき 保湿成分配合 60枚×15個"
     brand: "Lec.Be"

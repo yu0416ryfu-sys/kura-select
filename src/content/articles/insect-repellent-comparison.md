@@ -4,7 +4,7 @@ description: "蚊・マダニ対策の虫除けスプレーをコスパ・成分
 category: "insect-repellent"
 publishedAt: "2026-05-22"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -189,7 +189,7 @@ products:
     capacity: "100mL"
     pricePerUnit: "約19円/mL"
     rating: 4.49
-    reviewCount: 546
+    reviewCount: 545
     features:
       - "天然アロマ100%配合・合成殺虫成分不使用の処方"
       - "6種類のハーバル成分を配合した自然由来スプレー"
@@ -244,7 +244,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbrhouse%2F4573331719959-2.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 7460
         rating: 4.67
         reviewCount: 3

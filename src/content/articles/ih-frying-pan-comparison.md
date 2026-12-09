@@ -4,7 +4,7 @@ description: "IH対応フライパンを26cm中心に7製品比較。軽量タ�
 category: "cooking-pot"
 publishedAt: "2026-06-06"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -101,9 +101,9 @@ products:
   - rank: 4
     name: "ティファール IHハードチタニウム・アンリミテッド フライパン 26cm"
     brand: "ティファール"
-    price: 5516
+    price: 6156
     capacity: "1個"
-    pricePerUnit: "約5516円/個"
+    pricePerUnit: "約6156円/個"
     rating: 4.47
     reviewCount: 144
     features:
@@ -118,8 +118,8 @@ products:
       - "サイズや仕様は購入前に確認が必要"
       - "ショップにより在庫や配送条件が変わる"
     recommendedFor: "既存候補以外も比較して選びたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00scpcn.3rdw6fd2.g00scpcn.3rdw7abf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjetprice%2Fx838sr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjetprice%2Fi%2F10726657%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jetprice/cabinet/cl8/j011ww.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uumsn.3rdw6722.g00uumsn.3rdw709c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsuryouhinkan%2Fb08vn92wgd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseikatsuryouhinkan%2Fi%2F10117116%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/seikatsuryouhinkan/cabinet/ys011/b08vn92wgd_1.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -131,15 +131,15 @@ products:
         reviewCount: 2
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_3168430306424"
         available: true
-    genreId: "215927"
+    genreId: "112928"
   - rank: 5
     name: "ティファール インジニオ・ネオ IHルージュ・アンリミテッド フライパン 26cm"
     brand: "ティファール"
     price: 6980
     capacity: "1個"
     pricePerUnit: "約6980円/個"
-    rating: 4.67
-    reviewCount: 3
+    rating: 4.44
+    reviewCount: 84
     features:
       - "楽天市場で取り扱いのある追加候補"
       - "日用品として使いやすい定番タイプ"
@@ -152,8 +152,8 @@ products:
       - "サイズや仕様は購入前に確認が必要"
       - "ショップにより在庫や配送条件が変わる"
     recommendedFor: "既存候補以外も比較して選びたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q0n1n.3rdw6d9c.g00q0n1n.3rdw734a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaily-3%2Ftfa3114-26%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaily-3%2Fi%2F10334842%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/daily-3/cabinet/tfa/tfa3114-26.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q1q9n.3rdw69c5.g00q1q9n.3rdw75df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Ft-fal-158%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10154937%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/0000/tfal1012/s1/t-fal-158_s1.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -195,7 +195,7 @@ products:
     price: 1998
     capacity: "1個"
     rating: 4.5
-    reviewCount: 344
+    reviewCount: 346
     features:
       - "楽天市場で取り扱いのある追加候補"
       - "日用品として使いやすい定番タイプ"

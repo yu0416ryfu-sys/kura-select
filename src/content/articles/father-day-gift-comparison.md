@@ -158,13 +158,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaido-selection%2F014-209.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fundieshop%2Fpr53-827480pkz3.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-06"
-        price: 4380
-        rating: 4.67
-        reviewCount: 3
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/maido-selection_014-209"
+        updatedAt: "2026-12-09"
+        price: 5830
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/undieshop_pr53-827480pkz3"
         available: true
     genreId: "408907"
   - rank: 7

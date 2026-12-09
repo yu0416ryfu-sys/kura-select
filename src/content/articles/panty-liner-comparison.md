@@ -226,8 +226,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/1440325/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        matchStatus: "matched"
+        updatedAt: "2026-12-09"
         price: 886
         rating: 4.7
         reviewCount: 197

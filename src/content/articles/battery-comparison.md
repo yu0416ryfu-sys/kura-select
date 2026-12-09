@@ -4,7 +4,7 @@ description: "Panasonic・富士通など主要ブランドの乾電池を1本�
 category: "battery"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -32,57 +32,23 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftabemore%2Flr6n-03ns4.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F1913969.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
         price: 1250
-        rating: 4.8
-        reviewCount: 161
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tabemore_lr6n-03ns4"
+        rating: 4.92
+        reviewCount: 13
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/insdenki-y_1913969"
         available: true
     genreId: "212634"
   - rank: 2
-    name: "富士通 アルカリ乾電池 プレミアムS 単3形 16本"
-    brand: "富士通（FDK）"
-    price: 963
-    capacity: "16本"
-    pricePerUnit: "約60円/本"
-    rating: 0
-    reviewCount: 0
-    features:
-      - "富士通プレミアムSシリーズの単3形アルカリ電池"
-      - "12+4本構成でまとめ買いと少量補充を兼ねた使いやすいパック"
-      - "国内外の標準規格対応でほぼ全ての単3使用機器に対応"
-    pros:
-      - "Panasonicとは異なる富士通ブランドを好む方に選ばれやすい"
-      - "プレミアムSグレードで通常アルカリより高い性能が期待できる"
-      - "12+4本の柔軟な構成で購入量を調整しやすい"
-    cons:
-      - "Panasonicアルカリと比べると購入できる店舗・販路が限られる場合がある"
-      - "12+4本パックは形状上まとめ保管が若干手間になる"
-    recommendedFor: "富士通ブランドの電池を愛用している方・高品質アルカリを16本まとめて購入したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sjs2n.3rdw66d7.g00sjs2n.3rdw7ac9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb-surprise2%2F4976680250058%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fb-surprise2%2Fi%2F10123347%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/b-surprise2/cabinet/cm102/4976680250058.jpg?_ex=128x128"
-    genreId: "212634"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisiadenki%2F4976680250058.html"
-        matchStatus: "matched"
-        updatedAt: "2026-11-22"
-        price: 1188
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisiadenki_4976680250058"
-        available: true
-  - rank: 3
     name: "パナソニック アルカリ乾電池 10年保存 20本セット"
     brand: "Panasonic"
     price: 1280
     capacity: "20本"
     pricePerUnit: "約64円/本"
     rating: 4.66
-    reviewCount: 1256
+    reviewCount: 1257
     features:
       - "10年長期保存対応のパナソニック製アルカリ電池"
       - "1パック4本×5パック構成で使いやすい量を分割して管理できる"
@@ -102,14 +68,14 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftop1-price%2F20161219-16denchi.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 1280
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/top1-price_20161219-16denchi"
         available: true
         rating: 4.51
         reviewCount: 3538
     genreId: "212634"
-  - rank: 4
+  - rank: 3
     name: "Panasonic アルカリ乾電池 単3形 20本パック"
     brand: "Panasonic"
     price: 1545
@@ -143,6 +109,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4984824889071"
         available: true
     genreId: "212634"
+  - rank: 4
+    name: "富士通 アルカリ乾電池 プレミアムS 単3形 8本×4パック"
+    brand: "富士通（FDK）"
+    price: 2859
+    capacity: "8本×4パック（32本）"
+    pricePerUnit: "約89円/本"
+    rating: 0
+    reviewCount: 0
+    features:
+      - "富士通プレミアムSシリーズの単3形アルカリ電池"
+      - "12+4本構成でまとめ買いと少量補充を兼ねた使いやすいパック"
+      - "国内外の標準規格対応でほぼ全ての単3使用機器に対応"
+    pros:
+      - "Panasonicとは異なる富士通ブランドを好む方に選ばれやすい"
+      - "プレミアムSグレードで通常アルカリより高い性能が期待できる"
+      - "12+4本の柔軟な構成で購入量を調整しやすい"
+    cons:
+      - "Panasonicアルカリと比べると購入できる店舗・販路が限られる場合がある"
+      - "12+4本パックは形状上まとめ保管が若干手間になる"
+    recommendedFor: "富士通ブランドの電池を愛用している方・高品質アルカリを16本まとめて購入したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sxaln.3rdw610a.g00sxaln.3rdw7f93/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoikenkou%2F4976680272753-4mail%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyoikenkou%2Fi%2F10274367%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yoikenkou/cabinet/2019b/4976680272753.jpg?_ex=128x128"
+    genreId: "212634"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisiadenki%2F4976680250058.html"
+        matchStatus: "matched"
+        updatedAt: "2026-11-22"
+        price: 1188
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisiadenki_4976680250058"
+        available: true
   - rank: 5
     name: "Panasonic エボルタNEO 乾電池 単3形 16本"
     brand: "Panasonic（エボルタNEO）"
@@ -170,7 +170,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodmedia-wholesale%2F20180822-000006.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 1699
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/goodmedia-wholesale_20180822-000006"
         available: true
@@ -204,7 +204,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoroya%2Fset92116.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 3150
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/coroya_set92116"
         available: true
@@ -238,7 +238,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoroya%2Fset92116.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 3150
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/coroya_set92116"
         available: true
@@ -328,10 +328,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoroya%2F3r-eva420-2y.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 1000
-        rating: 4.67
-        reviewCount: 3
+        rating: 4.25
+        reviewCount: 4
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/coroya_3r-eva420-2y"
         available: true
     priceMax: 6680

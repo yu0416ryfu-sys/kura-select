@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
@@ -132,13 +132,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwellness-web%2F10167976.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10167976.html"
         matchStatus: "pending"
         updatedAt: "2026-12-08"
         price: 605
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/wellness-web_10167976"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10167976"
         available: true
   - rank: 5
     name: "有機まるごとベビーフード 7ヶ月頃から 4種類12食"
@@ -165,9 +165,9 @@ products:
   - rank: 6
     name: "地球畑 有機野菜のおかゆ 7ヶ月 80g"
     brand: "地球畑"
-    price: 473
+    price: 450
     capacity: "80g"
-    pricePerUnit: "約5.9円/g"
+    pricePerUnit: "約5.6円/g"
     rating: 5
     reviewCount: 1
     features:
@@ -181,8 +181,8 @@ products:
       - "1袋ずつの出品で、送料が別にかかる"
       - "開封後はその日のうちに食べきるよう案内している"
     recommendedFor: "有機の素材だけのおかゆを、まず1袋から試したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qf6in.3rdw6cdf.g00qf6in.3rdw72b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmugigokoro%2F4513280245239%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmugigokoro%2Fi%2F10007660%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mugigokoro/cabinet/muso/kago-yyoka-700.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u7q7n.3rdw6f2c.g00u7q7n.3rdw7284/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiople%2F4513280245239%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiople%2Fi%2F10003645%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/biople/cabinet/point/p10/4513280245239.jpg?_ex=128x128"
     genreId: "213980"
     offers:
       - provider: "yahoo"

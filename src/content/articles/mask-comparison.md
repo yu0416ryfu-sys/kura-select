@@ -4,7 +4,7 @@ description: "使い捨て不織布マスクを1枚あたりで比較。大容�
 category: "mask"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 products:
   - rank: 1
     name: "WEIMALL 不織布カラーマスク 立体3D 50枚"
@@ -30,13 +30,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/classort/cabinet/shouhin-image/bwm1yp50.jpg?_ex=128x128"
     genreId: "402788"
   - rank: 2
-    name: "【50枚入×2箱セット】大王製紙 大王製紙 エリエール サー"
+    name: "エリエール サージカルマスク ふつうサイズ 50枚×2箱"
     brand: "大王製紙（エリエール）"
-    price: 2600
-    capacity: "50枚×2"
-    pricePerUnit: "約26円/枚"
-    rating: 4.71
-    reviewCount: 169
+    price: 2980
+    capacity: "50枚×2箱（100枚）"
+    pricePerUnit: "約30円/枚"
+    rating: 4.72
+    reviewCount: 18
     features:
       - "高密度エレクトレット不織布でウイルス飛沫・花粉をブロック"
       - "肌に触れる内側に柔らかな素材を使用"
@@ -49,9 +49,20 @@ products:
       - "1枚単価はやや高め"
       - "プリーツタイプで立体感はやや少ない"
     recommendedFor: "ウイルス・花粉対策を重視する方・高機能マスクを試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00trvxn.3rdw692d.g00trvxn.3rdw77c2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frunnrunn-shop%2Fdaiomask-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frunnrunn-shop%2Fi%2F10000121%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/runnrunn-shop/cabinet/10802269/imgrc0107306132.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tsftn.3rdw6857.g00tsftn.3rdw7527/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnekogoroshop%2Felleoirmask-100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnekogoroshop%2Fi%2F10000075%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/nekogoroshop/cabinet/compass1648014226.jpg?_ex=128x128"
     genreId: "402788"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnekogoro-2022%2Felleoirmask-surgical100.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-09"
+        price: 3580
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/nekogoro-2022_elleoirmask-surgical100"
+        available: true
   - rank: 3
     name: "ユニ・チャーム 超快適マスク プリーツタイプ ふつう 50枚"
     brand: "ユニ・チャーム"
@@ -79,7 +90,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonline-3%2Ft0090-01-a.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-09"
         price: 2039
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/online-3_t0090-01-a"
         available: true
@@ -126,7 +137,7 @@ products:
     price: 264
     capacity: "50枚"
     rating: 4.2
-    reviewCount: 22278
+    reviewCount: 22280
     features:
       - "使い捨て不織布マスク"
       - "日常使いしやすい枚数"
@@ -205,7 +216,7 @@ products:
     price: 276
     capacity: "20枚"
     rating: 4.06
-    reviewCount: 9297
+    reviewCount: 9298
     features:
       - "使い捨て不織布マスク"
       - "日常使いしやすい枚数"

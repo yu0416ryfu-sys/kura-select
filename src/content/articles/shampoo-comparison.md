@@ -33,7 +33,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-0032672.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 3680
         rating: 5
         reviewCount: 3
@@ -64,13 +64,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4550516487117.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4550516487117.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
-        price: 1234
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/at-tree_101-r001-4550516487117"
+        updatedAt: "2026-12-09"
+        price: 1000
+        rating: 4.86
+        reviewCount: 7
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4550516487117"
         available: true
   - rank: 3
     name: "ケンラックス プルミエ シャンプー 800mL 詰め替え"
@@ -99,7 +99,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fazzurro%2F10024344.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 840
         rating: 4.63
         reviewCount: 156
@@ -131,8 +131,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F651637.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        matchStatus: "matched"
+        updatedAt: "2026-12-09"
         price: 2299
         rating: 0
         reviewCount: 0
@@ -219,8 +219,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4901301367938.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        matchStatus: "matched"
+        updatedAt: "2026-12-09"
         price: 590
         rating: 4.68
         reviewCount: 73

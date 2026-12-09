@@ -1,10 +1,10 @@
 ---
 title: "粘着クリーナー コスパ最強ランキング【2026年版】1巻あたり最安で比較"
-description: "粘着クリーナー（コロコロ）を1巻あたりのコストで徹底比較。ニトムズ・アイリスオーヤマ・3M・レックなど人気9選を粘着力・コスパで解説します。"
+description: "粘着クリーナー（コロコロ）を1巻あたりのコストで徹底比較。ニトムズ・アイリスオーヤマ・3M・レックなど人気8選を粘着力・コスパで解説します。"
 category: "lint-roller"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 products:
   - rank: 1
     name: "粘着クリーナー スペアテープ 粘着王 カーペット用 3巻入"
@@ -30,40 +30,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/vic202403/4991087869993.jpg?_ex=128x128"
     genreId: "567230"
   - rank: 2
-    name: "レック 激コロくん スゴ技ななめカット スジ塗り強粘 70周 3巻入り"
-    brand: "レック（LEC）"
-    price: 500
-    capacity: "3巻（1巻70周）"
-    pricePerUnit: "約167円/巻"
-    rating: 3
-    reviewCount: 1
-    features:
-      - "コロコロ本体用の替え粘着テープ"
-      - "斜めカットで切れ目を見つけやすい設計"
-      - "まとめ買い向けの複数巻セット"
-    pros:
-      - "替えテープでコスパよく使える"
-      - "斜めカットでめくりやすい"
-      - "まとめ買いで補充しやすい"
-    cons:
-      - "対応する本体が必要"
-      - "テープ幅が合う本体か確認が必要"
-    recommendedFor: "コロコロの替えテープをまとめ買いしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pymin.3rdw6e02.g00pymin.3rdw7e2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhc7%2F4903320587120%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhc7%2Fi%2F12341142%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hc7/cabinet/2019-10/4903320587120.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4903320592193.html"
-        matchStatus: "matched"
-        updatedAt: "2026-08-02"
-        price: 876
-        rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4903320592193"
-        available: true
-    genreId: "567230"
-  - rank: 3
     name: "アイム ミラクルくるsoujikko 粘着クリーナー"
     brand: "アイム"
     price: 4146
@@ -86,7 +52,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406020464-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000004%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/20261201-1.jpg?_ex=128x128"
     genreId: "567230"
-  - rank: 4
+  - rank: 3
     name: "3M スコッチ・ブライト ペタコロ用スペアテープ 2巻"
     brand: "3M（スコッチ・ブライト）"
     price: 498
@@ -120,7 +86,7 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/newfrontier_ob-2948702"
         available: true
-  - rank: 5
+  - rank: 4
     name: "ニトムズ コロコロ スペアテープ フロアクリン 3巻入り"
     brand: "ニトムズ"
     price: 4580
@@ -154,7 +120,7 @@ products:
         rating: 0
         reviewCount: 1
     genreId: "567230"
-  - rank: 6
+  - rank: 5
     name: "b2c カーペットクリーナー"
     brand: "sarasa design"
     price: 3080
@@ -177,7 +143,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r1osn.3rdw6db5.g00r1osn.3rdw76c6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsarasa-designstore%2Fcr001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsarasa-designstore%2Fi%2F10000901%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sarasa-designstore/cabinet/c01/cr001-cr002.jpg?_ex=128x128"
     genreId: "567230"
-  - rank: 7
+  - rank: 6
     name: "LIFELEX 伸縮タイプ 粘着クリーナー"
     brand: "LIFELEX"
     price: 1990
@@ -200,7 +166,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u7mtn.3rdw60c8.g00u7mtn.3rdw7b25/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhihirose%2F090102024522831996070%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhihirose%2Fi%2F10015591%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hihirose/cabinet/11747284/4522831996070_01.jpg?_ex=128x128"
     genreId: "567230"
-  - rank: 8
+  - rank: 7
     name: "アイム ミラクルくる 替えテープ 抗菌加工 70周 1袋"
     brand: "アイム"
     price: 598
@@ -223,7 +189,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406022581-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000042%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/compass1726808768.jpg?_ex=128x128"
     genreId: "567230"
-  - rank: 9
+  - rank: 8
     name: "アイリスオーヤマ 粘着クリーナー スペアテープ 90巻入り"
     brand: "アイリスオーヤマ"
     price: 730

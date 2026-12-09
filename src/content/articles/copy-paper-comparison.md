@@ -4,17 +4,17 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 draft: false
 products:
   - rank: 1
     name: "APP リサイクルコピー用紙 A4 5000枚 500枚×10冊 PPR101"
     brand: "APP"
-    price: 3990
+    price: 3999
     capacity: "500枚×10冊（5000枚）"
     pricePerUnit: "約0.80円/枚"
-    rating: 4.28
-    reviewCount: 68
+    rating: 5
+    reviewCount: 2
     features:
       - "古紙パルプ配合率70%の再生紙（商品ページ表記）"
       - "グリーン購入法適合の表示がある"
@@ -27,8 +27,8 @@ products:
       - "高白色タイプと比べると紙の色は落ち着いている"
       - "写真やグラフの多いカラー印刷には白い紙のほうが向く"
     recommendedFor: "再生紙で、日常の書類を印刷したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t3ztn.3rdw6b30.g00t3ztn.3rdw7dc2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F7263847%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10155212%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/10063456/imgrc0105370989.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqktn.3rdw6378.g00rqktn.3rdw74b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feleking%2F7263847%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feleking%2Fi%2F10048359%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/eleking/cabinet/tasya141/samune_2.jpg?_ex=128x128"
     genreId: "303145"
     offers:
       - provider: "yahoo"
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F550592.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 4598
         rating: 4.68
         reviewCount: 3646
@@ -205,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy40138.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 4730
         rating: 4.65
         reviewCount: 110
@@ -239,7 +239,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficetrust%2F014001.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 2286
         rating: 4.57
         reviewCount: 271
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9i2113.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-09"
         price: 498
         rating: 4.28
         reviewCount: 39
