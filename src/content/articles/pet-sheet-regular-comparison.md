@@ -127,39 +127,27 @@ products:
         matchNotes: "capacity不一致: capacity不一致"
     genreId: "409755"
   - rank: 4
-    name: "ペットシーツ 超薄型 レギュラー"
-    brand: "ユニフリー"
-    price: 4980
+    name: "コスパがいい ペットシーツ 薄型 レギュラー 800枚"
+    brand: "PET THREE"
+    price: 4950
     capacity: "レギュラー 800枚"
     pricePerUnit: "約6.2円/枚"
-    rating: 0
-    reviewCount: 0
+    rating: 4.62
+    reviewCount: 5178
     features:
-      - "ハニーケアの超薄型シリーズ（レギュラーは約33×45cm・200枚×4袋）"
-      - "表面はポリプロピレン不織布、吸収剤は綿状パルプ・ポリマー・ティッシュ、防水材はPEフィルム"
-      - "中国の自社工場で製造（販売ページの表示）"
+      - "PET THREE の薄型（レギュラーは幅33×奥行き45cm・200枚×4パック）"
+      - "1回分のおしっこ（小型犬で約30cc）を吸う1回使い捨て（販売ページの表示）"
+      - "生産国は中国（販売ページの表示）"
     pros:
-      - "超薄型でストックがかさばりにくい"
-      - "200枚ずつの小分け包装"
-      - "切らずに使う・1日1回は替えるなど、使い方の注意が販売ページに書かれている"
+      - "200枚ずつの小分けパックで、開けたパックから順に使える"
+      - "表面が白く、おしっこの色を確かめやすい（販売ページの説明）"
+      - "購入者レビューでは、枚数が多く気にせず替えられる点を挙げる声がある"
     cons:
-      - "同じ店の薄型より薄く、尿の量が多い子には厚型も比べたい"
-      - "リンク先の販売ページは、2026年12月9日の時点でスーパーワイドだけになっていて、レギュラーを選べなかった"
-    recommendedFor: "超薄型で、ストックの置き場所を小さくしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tc52n.3rdw606c.g00tc52n.3rdw7153/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funifree%2Fj-%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funifree%2Fi%2F10000308%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/unifree/cabinet/08062462/10895393/800.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpet-studio%2F4562461715412.html"
-        matchStatus: "matched"
-        updatedAt: "2026-09-07"
-        price: 3950
-        rating: 4.09
-        reviewCount: 32
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/pet-studio_4562461715412"
-        available: true
-    genreId: "409755"
+      - "購入者レビューにも「それなりに薄い」とあり、すぐに替えられない時間には厚型も比べたい"
+      - "固定用のテープは付いていない"
+    recommendedFor: "1回ごとに替える前提で、薄型を大容量でまとめて買いたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t8k9n.3rdw6f51.g00t8k9n.3rdw7950/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiampet%2Fta223-521%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiampet%2Fi%2F10002445%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/iampet/cabinet/img/ps_600w.jpg?_ex=128x128"
   - rank: 5
     name: "ペットシーツ 厚型 レギュラー"
     brand: "Pet館"
@@ -412,7 +400,7 @@ faqs:
 選ぶときは、次の順で見てください。
 
 - <strong>回数やccの表示がある商品</strong>は、その数字で比べます。呼び名より確かです
-- 表示がない商品は、「1回使い捨て」「1回使い切り」と書かれていれば1回分の薄型と考えます。この記事の薄型・超薄型の8商品は、販売ページの多くがこうした書き方で、ccや回数の表示はどれにもありませんでした
+- 表示がない商品は、「1回使い捨て」「1回使い切り」と書かれていれば1回分の薄型と考えます。この記事の薄型・超薄型の8商品は、販売ページの多くがこうした書き方で、ccの表示があったのは「コスパがいい ペットシーツ 薄型 レギュラー 800枚」の「1回分のオシッコ（小型犬約30cc）」だけでした
 - 「中厚型」は、薄型では足りないが厚型ほどはいらない家庭向けの中間です（第一衛材は「うす型ではもの足りない方に」と説明しています）。この記事の商品には中厚型はありません
 
 1回ごとに替えられるなら、薄型の「モビィ 超薄型 ペットシーツ レギュラー 1200枚」や「スーパースリムシーツ」、留守番の時間をまかなうなら「ペットシーツ 厚型 レギュラー」が候補です。[比較表](#comparison-table)で厚みの違う商品を同じ列に並べているので、厚みをそろえて見比べてください。
@@ -421,7 +409,7 @@ faqs:
 
 「国産のペットシーツがいい」と考えて探す人は多いですが、<strong>商品名や検索用の語に「国産」とあっても、日本製とは限りません</strong>。2026年12月9日にこの記事の9商品の販売ページを確かめた結果は次のとおりです。
 
-- 製造国を「中国」と書いているもの：「スーパースリムシーツ」と、「ペットシーツ 超薄型 レギュラー」のユニフリー（ハニーケアの超薄型シリーズとして表示）
+- 製造国を「中国」と書いているもの：「スーパースリムシーツ」と、PET THREE の「コスパがいい ペットシーツ 薄型 レギュラー 800枚」
 - 製造国の記載がないもの：残りの7商品
 - 「日本製」と書いているもの：ありませんでした
 
