@@ -4,7 +4,7 @@ description: "ヘアボーテ・レフィーネ・KUROなど市販の白髪染�
 category: "hair-color"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 draft: false
 products:
   - rank: 1
@@ -32,39 +32,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/dime/cabinet/04387001/imgrc0075072432.gif?_ex=128x128"
     genreId: "507833"
   - rank: 2
-    name: "クリームシャンプー Mee color 白髪染め"
-    brand: "Mee color（ミーカラー）"
-    price: 2739
-    capacity: "350g"
-    pricePerUnit: "約7.8円/g"
-    rating: 4.28
-    reviewCount: 3200
-    features:
-      - "シャンプー・トリートメント・白髪染めを1本にしたクリームシャンプー（350g）"
-      - "塩基性染料・HC染料に炭を配合（成分表示）"
-      - "ダークブラウン・ナチュラルブラウン・ブラック・グレーブラウンの4色"
-    pros:
-      - "毎日のシャンプーを置き換える使い方ができる"
-      - "ハッカ油・メントールを配合（成分表示）"
-    cons:
-      - "区分・使い方・パッチテストの記載が販売ページの文字情報では確認できない（画像の説明で確かめたい）"
-      - "購入者レビューでは、1回目は薄く、回数を重ねて濃くなったという声がある（染まり方は髪質やダメージで個人差があるとページに注記）"
-    recommendedFor: "白髪が少なめで、シャンプーの置き換えで目立ちにくくしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s6b6n.3rdw6797.g00s6b6n.3rdw7ada/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fibiki-kenkyujyo%2Faz-711%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fibiki-kenkyujyo%2Fi%2F10000575%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ibiki-kenkyujyo/cabinet/08691637/1_260911_50off.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fibiki-kenkyujyo%2Faz711.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-09"
-        price: 5478
-        rating: 4.18
-        reviewCount: 1235
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ibiki-kenkyujyo_az711"
-        available: true
-    genreId: "507833"
-  - rank: 3
     name: "ヘナ初回限定セット 100g×2袋特Aランクヘナプレゼント＆使用手順書付き白髪染め "
     brand: "マハロ（ムーンデュー）"
     price: 1580
@@ -87,7 +54,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s02cn.3rdw6b13.g00s02cn.3rdw7b73/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmahalohalo%2F10000044%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmahalohalo%2Fi%2F10000044%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mahalohalo/cabinet/itemimage/re_first_press.jpg?_ex=128x128"
     genreId: "210726"
-  - rank: 4
+  - rank: 3
     name: "エムズハーブカラートリートメント彩 500g"
     brand: "エムズハーブ（ピュール）"
     price: 5940
@@ -121,7 +88,7 @@ products:
         rating: 4.92
         reviewCount: 48
     genreId: "507833"
-  - rank: 5
+  - rank: 4
     name: "バランローズ KUROクリームシャンプー ナチュラルブラック 400g"
     brand: "バランローズ"
     price: 5808
@@ -156,6 +123,39 @@ products:
         reviewCount: 1896
     genreId: "507833"
     pricePerUnit: "約15円/g"
+  - rank: 5
+    name: "クリームシャンプー Mee color 白髪染め"
+    brand: "Mee color（ミーカラー）"
+    price: 5478
+    capacity: "350g"
+    pricePerUnit: "約16円/g"
+    rating: 4.28
+    reviewCount: 3214
+    features:
+      - "シャンプー・トリートメント・白髪染めを1本にしたクリームシャンプー（350g）"
+      - "塩基性染料・HC染料に炭を配合（成分表示）"
+      - "ダークブラウン・ナチュラルブラウン・ブラック・グレーブラウンの4色"
+    pros:
+      - "毎日のシャンプーを置き換える使い方ができる"
+      - "ハッカ油・メントールを配合（成分表示）"
+    cons:
+      - "区分・使い方・パッチテストの記載が販売ページの文字情報では確認できない（画像の説明で確かめたい）"
+      - "購入者レビューでは、1回目は薄く、回数を重ねて濃くなったという声がある（染まり方は髪質やダメージで個人差があるとページに注記）"
+    recommendedFor: "白髪が少なめで、シャンプーの置き換えで目立ちにくくしたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s6b6n.3rdw6797.g00s6b6n.3rdw7ada/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fibiki-kenkyujyo%2Faz-711%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fibiki-kenkyujyo%2Fi%2F10000575%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ibiki-kenkyujyo/cabinet/08691637/1_260911_49off.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fibiki-kenkyujyo%2Faz711.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-09"
+        price: 5478
+        rating: 4.18
+        reviewCount: 1235
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ibiki-kenkyujyo_az711"
+        available: true
+    genreId: "507833"
   - rank: 6
     name: "リーゼ 泡ヘアカラー 3個セット"
     brand: "花王（リーゼ）"
@@ -186,7 +186,7 @@ products:
     capacity: "3個"
     pricePerUnit: "約5808円/個"
     rating: 4.53
-    reviewCount: 1775
+    reviewCount: 1777
     features:
       - "KUROクリームシャンプー400gの3本セット（メーカー公式店）"
       - "黒3本・茶3本・黒2本と茶1本・茶2本と黒1本の4通りから選べる"
@@ -243,7 +243,7 @@ products:
       - "使った日に育毛剤を使うと、色落ちや定着の弱さにつながることがあると注意書きがある"
     recommendedFor: "ジアミンを避けたく、乾いた髪に塗って時間をとれる方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q7o0n.3rdw64e7.g00q7o0n.3rdw7976/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgardenia%2Fhsrfl_001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgardenia%2Fi%2F10000696%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/yahoo_hsrf260915.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/imgrc0129010853.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

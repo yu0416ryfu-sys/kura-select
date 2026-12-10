@@ -4,7 +4,7 @@ description: "コンタクトレンズ洗浄液を1mLあたりのコストで徹
 category: "contact-lens"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 products:
   - rank: 1
     name: "ロートCキューブ ソフトワン モイストa"
@@ -33,7 +33,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcontact-clean%2F284.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 3230
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/contact-clean_284"
         available: true
@@ -68,7 +68,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmeasis%2F4987241150236-6.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 3530
         rating: 4.84
         reviewCount: 693
@@ -81,7 +81,7 @@ products:
     capacity: "355mL×10本"
     pricePerUnit: "約1.1円/mL"
     rating: 4.78
-    reviewCount: 2402
+    reviewCount: 2403
     features:
       - "ソフトコンタクトレンズ向けの洗浄・すすぎ・消毒・保存に対応"
       - "レニューフレッシュをまとめて備えられる10本セット"
@@ -115,7 +115,7 @@ products:
     capacity: "355mL×12本"
     pricePerUnit: "約1.1円/mL"
     rating: 4.81
-    reviewCount: 3040
+    reviewCount: 3042
     features:
       - "ソフトコンタクトレンズ用の洗浄・保存液セット"
       - "ボシュロムのレニューフレッシュを大容量で用意できる"
@@ -274,7 +274,7 @@ products:
     capacity: "120mL×12本"
     pricePerUnit: "約2.8円/mL"
     rating: 4.86
-    reviewCount: 5267
+    reviewCount: 5268
     features:
       - "ハードコンタクトレンズ向けの洗浄・保存ケア"
       - "小さめボトルを複数本そろえられるセット"
@@ -307,7 +307,7 @@ products:
     price: 3180
     capacity: "300mL×6本"
     rating: 4.7
-    reviewCount: 622
+    reviewCount: 623
     features:
       - "コンセプトワンステップのトリプルパック構成"
       - "ソフトコンタクトレンズ向けの洗浄・保存・消毒ケア"

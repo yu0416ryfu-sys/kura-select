@@ -4,7 +4,7 @@ description: "使い捨てカイロのおすすめ10選を1個あたり単価で
 category: "kairo"
 publishedAt: "2026-09-23"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 draft: false
 products:
   - rank: 1
@@ -149,8 +149,8 @@ products:
     price: 2981
     capacity: "120個"
     pricePerUnit: "約25円/個"
-    rating: 4.76
-    reviewCount: 173
+    rating: 4.75
+    reviewCount: 175
     features:
       - "ぽかぽか家族シリーズの衣類に貼るレギュラーサイズ"
       - "12時間持続タイプ（メーカー表示）"
@@ -239,7 +239,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flivingut%2F4970520461383set.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 6480
         rating: 4.91
         reviewCount: 11
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flivingut%2F4970520461338set.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 6480
         rating: 5
         reviewCount: 3
@@ -306,8 +306,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10165872.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 1058
         rating: 0
         reviewCount: 1

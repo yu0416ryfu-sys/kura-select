@@ -67,7 +67,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987244600691x12.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-10"
         price: 1440
         rating: 0
         reviewCount: 0
@@ -133,8 +133,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10167976.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 605
         rating: 0
         reviewCount: 0

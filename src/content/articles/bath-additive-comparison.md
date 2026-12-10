@@ -4,7 +4,7 @@ description: "入浴剤を1回あたりのコストで徹底比較。バスク�
 category: "bath-additive"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 products:
   - rank: 1
     name: "入浴剤 バラエティ詰め合わせ 100個セット"
@@ -36,7 +36,7 @@ products:
     capacity: "100個セット"
     pricePerUnit: "約40円/個"
     rating: 4.56
-    reviewCount: 9983
+    reviewCount: 9984
     features:
       - "日本製の入浴剤を100個詰め合わせた福袋"
       - "商品ページの区分は化粧品"
@@ -129,7 +129,7 @@ products:
     capacity: "150g×6個（900g）"
     pricePerUnit: "約1.6円/g"
     rating: 4.43
-    reviewCount: 4359
+    reviewCount: 4360
     features:
       - "純度99%以上の硫酸マグネシウム配合"
       - "好みの香りを6種類から自由に選べる個包装"
@@ -232,7 +232,7 @@ products:
     price: 1900
     capacity: "750g（30回分）"
     rating: 4.68
-    reviewCount: 7194
+    reviewCount: 7208
     features:
       - "水素化ホウ素Na・炭酸水素Naなどを配合した水素入浴料"
       - "無香料の国産品で、商品区分は化粧品"
@@ -301,7 +301,7 @@ products:
     price: 1350
     capacity: "500ml"
     rating: 4.22
-    reviewCount: 6125
+    reviewCount: 6126
     features:
       - "紀州備長炭の炭焼きで採れた原液の木酢液"
       - "主成分は酢酸で、添加物なしとショップが説明"

@@ -4,7 +4,7 @@ description: "リップクリームのおすすめ10選を、薬用（医薬部�
 category: "lip-balm"
 publishedAt: "2026-11-12"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-10"
 draft: false
 products:
   - rank: 1
@@ -183,8 +183,8 @@ products:
     price: 1210
     capacity: "4g"
     pricePerUnit: "約303円/g"
-    rating: 4.66
-    reviewCount: 184
+    rating: 4.65
+    reviewCount: 186
     features:
       - "医薬部外品。有効成分は酢酸DL-α-トコフェロール・グリチルレチン酸ステアリル"
       - "アベンヌ温泉水（整肌成分）・ミツロウ・シア脂・植物性スクワランを配合"

@@ -34,8 +34,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4902424427134.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
-        price: 1440
+        updatedAt: "2026-12-10"
+        price: 1968
         rating: 0
         reviewCount: 2
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/at-tree_101-r001-4902424427134"
@@ -68,8 +68,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901080121011.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 1919
         rating: 4.75
         reviewCount: 4
@@ -160,8 +160,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4901080124517-73-30001176.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 1774
         rating: 4.83
         reviewCount: 6

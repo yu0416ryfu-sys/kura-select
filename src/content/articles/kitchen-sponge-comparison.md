@@ -4,7 +4,7 @@ description: "食器用スポンジ・キッチンスポンジを1個あたり�
 category: "kitchen-sponge"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 products:
   - rank: 1
     name: "ダスキン 台所用スポンジ 抗菌タイプ 6個セット"
@@ -13,7 +13,7 @@ products:
     capacity: "6個（約6ヶ月分）"
     pricePerUnit: "約183円/個"
     rating: 4.78
-    reviewCount: 9911
+    reviewCount: 9912
     features:
       - "3層構造で泡立ち・水切れ・耐久性を両立"
       - "楽天レビュー数トップクラスの圧倒的人気"
@@ -47,8 +47,8 @@ products:
     price: 630
     capacity: "3個"
     pricePerUnit: "約210円/個"
-    rating: 4.65
-    reviewCount: 46
+    rating: 4.45
+    reviewCount: 83
     features:
       - "ポリウレタンフォーム＋ナイロン不織布＋ポリエステルの3素材構造"
       - "ブラック・グレー・ホワイトのモノトーン3色展開"
@@ -61,8 +61,8 @@ products:
       - "ハードタイプのためデリケートなコーティングには注意が必要"
       - "単価が高めでコスパ重視の方には不向き"
     recommendedFor: "キッチンの見た目にこだわる方・硬い汚れを落としたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sxc7n.3rdw6ae4.g00sxc7n.3rdw7171/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fduskin100504%2F03300200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fduskin100504%2Fi%2F10000350%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/duskin100504/cabinet/itempic202604/03300200.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sxc7n.3rdw6ae4.g00sxc7n.3rdw7171/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fduskin100504%2Fnm014%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fduskin100504%2Fi%2F10000388%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/duskin100504/cabinet/itemmain202403/staff202403/nm014.jpg?_ex=128x128"
     genreId: "401520"
     offers:
       - provider: "yahoo"
@@ -82,7 +82,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約220円/個"
     rating: 4.76
-    reviewCount: 504
+    reviewCount: 505
     features:
       - "天然素材のセルロース＋綿で環境にやさしい"
       - "速乾性が高く雑菌が繁殖しにくい"
@@ -136,10 +136,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvape-land%2Fjj220125-1056.html"
         matchStatus: "matched"
-        updatedAt: "2026-06-24"
+        updatedAt: "2026-12-10"
         price: 2380
-        rating: 4.93
-        reviewCount: 91
+        rating: 4.94
+        reviewCount: 95
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/vape-land_jj220125-1056"
         available: true
     genreId: "401520"
@@ -204,7 +204,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunsunsponge%2Ftss08b.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 3073
         rating: 4.86
         reviewCount: 292

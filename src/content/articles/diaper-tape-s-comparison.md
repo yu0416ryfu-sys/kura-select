@@ -101,7 +101,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/jwn1020/"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-10"
         price: 2050
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jwn1020"
         available: true
@@ -171,13 +171,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901301437709.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xn34257/"
         matchStatus: "pending"
-        updatedAt: "2026-12-06"
-        price: 1980
+        updatedAt: "2026-12-10"
+        price: 2019
         rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4901301437709"
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_xn34257"
         available: true
   - rank: 6
     name: "メリーズ ファーストプレミアム テープ Sサイズ 54枚×4パック"
@@ -208,7 +208,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/u216486/"
         matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-10"
         price: 6780
         rating: 4.74
         reviewCount: 39

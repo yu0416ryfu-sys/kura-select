@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901133719240.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-10"
         price: 5425
         rating: 4.79
         reviewCount: 14
@@ -67,8 +67,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbestone1%2Fyk5769-a2511.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 1753
         rating: 5
         reviewCount: 3

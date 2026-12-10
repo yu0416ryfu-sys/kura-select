@@ -4,7 +4,7 @@ description: "アイムス・ニュートロ・国産無添加など人気ドラ
 category: "dog-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-10"
 draft: false
 products:
   - rank: 1
@@ -33,14 +33,14 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokimekiya777%2Fcos01590.html"
-        matchStatus: "matched"
-        updatedAt: "2026-11-24"
-        price: 5690
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tokimekiya777_cos01590"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkameyamastore%2Fcos-992187.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-10"
+        price: 5955
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kameyamastore_cos-992187"
         available: true
-        rating: 4.55
-        reviewCount: 40
+        rating: 4.47
+        reviewCount: 19
     genreId: "565715"
   - rank: 2
     name: "アイムス 成犬用 体重管理 チキン 5kg"
@@ -138,7 +138,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkoji%2F3182550746076-s.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-10"
         price: 17226
         rating: 0
         reviewCount: 1
@@ -171,12 +171,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F1096dog%2F50663.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
-        price: 5087
+        updatedAt: "2026-12-10"
+        price: 4692
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/1096dog_50663"
         available: true
-        rating: 4.63
-        reviewCount: 19
+        rating: 4.65
+        reviewCount: 20
     genreId: "565715"
     pricePerUnit: "約1689円/kg"
   - rank: 6
@@ -186,7 +186,7 @@ products:
     capacity: "3kg"
     pricePerUnit: "約1943円/kg"
     rating: 4.88
-    reviewCount: 40
+    reviewCount: 41
     features:
       - "小型犬の成犬用の総合栄養食（原産国アメリカ）"
       - "原材料の先頭はフレッシュチキン・ドライチキン・フレッシュターキー"
@@ -206,7 +206,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdogparadise-2%2F0813369001904.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-10"
         price: 5830
         rating: 4.71
         reviewCount: 107
@@ -241,12 +241,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F259137.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-10"
         price: 9534
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/chanet_259137"
         available: true
-        rating: 4.7
-        reviewCount: 189
+        rating: 4.71
+        reviewCount: 193
     genreId: "565715"
   - rank: 8
     name: "ナチュラルハーベスト メンテナンス ラム (大粒) ドッグフード 犬 ドライフード"
@@ -268,13 +268,13 @@ products:
       - "容量を選ぶ販売ページで、比較表の価格と単価は1.1kgのもの"
     recommendedFor: "中型〜大型犬の成犬・シニアに、ラムを主原料にした大粒のフードを選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q2ujn.3rdw6097.g00q2ujn.3rdw7276/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falbiot%2Fnh_main_4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falbiot%2Fi%2F10000275%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/albiot/cabinet/n_nh/nh-dry/nh-ml-pkimgomk.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/albiot/cabinet/event-bn/pb-omake/nh-ml-pb.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjohn-coco%2Fnhd0100260-1.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-10"
         price: 3080
         rating: 4.81
         reviewCount: 27
@@ -309,7 +309,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetnext%2Fg3600a.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-10"
         price: 3000
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/petnext_g3600a"
         available: true

@@ -4,7 +4,7 @@ description: "お米を1kgあたりの価格で比較。無洗米・コシヒカ
 category: "rice"
 publishedAt: "2026-05-09"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-10"
 products:
   - rank: 1
     name: "国内産 ブレンド米 白米 10kg（訳あり）"
@@ -59,7 +59,7 @@ products:
     recommendedFor: "産地重視で新潟県産コシヒカリを選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q4ksn.3rdw606a.g00q4ksn.3rdw7324/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmnnk005-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhseason%2Fi%2F10000180%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     rating: 4.64
-    reviewCount: 3562
+    reviewCount: 3563
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hseason/cabinet/00208353/04348418/muniigata_10k.jpg?_ex=128x128"
     pricePerUnit: "約500円/kg"
     offers:
@@ -127,7 +127,7 @@ products:
     recommendedFor: "新潟県産コシヒカリを無洗米で使いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q3eon.3rdw616f.g00q3eon.3rdw7349/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakizawa%2F2019090073%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakizawa%2Fi%2F10000227%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     rating: 4.88
-    reviewCount: 164
+    reviewCount: 165
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/takizawa/cabinet/syouhinn/08533100/musenmai10kgver3.jpg?_ex=128x128"
     pricePerUnit: "約620円/kg"
     offers:
@@ -182,10 +182,10 @@ products:
       - "通常の白米セットより価格が高くなる場合がある"
       - "注文時に精米方法の選択を確認したい"
     recommendedFor: "産地や栽培方法にこだわってお米を選びたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qll1n.3rdw6927.g00qll1n.3rdw75a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-syokunosado%2F10000229%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-syokunosado%2Fi%2F10000251%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    rating: 4.77
-    reviewCount: 31
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-syokunosado/cabinet/1/r-toki-g-sku.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qll1n.3rdw6927.g00qll1n.3rdw75a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-syokunosado%2F10000218%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-syokunosado%2Fi%2F10000219%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    rating: 4.58
+    reviewCount: 55
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-syokunosado/cabinet/1/r-toki-hm7-sku.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -197,7 +197,7 @@ products:
         available: true
         rating: 0
         reviewCount: 0
-    priceMax: 8480
+    priceMax: 8680
     genreId: "201184"
   - rank: 7
     name: "秋田県産 あきたこまち 18kg〜20kg"
@@ -205,7 +205,7 @@ products:
     price: 9980
     capacity: "18kg〜20kg"
     rating: 4.74
-    reviewCount: 45869
+    reviewCount: 45871
     features:
       - "楽天市場で取り扱いのある追加候補"
       - "日用品として使いやすい定番タイプ"

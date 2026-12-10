@@ -4,7 +4,7 @@ description: "新生児用の紙おむつを1枚あたりの価格で比較。�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-10"
 products:
   - rank: 1
     name: "ムーニー マシュマロ肌ごこち テープ 新生児"
@@ -135,7 +135,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901301437693x4.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 6920
         rating: 4.9
         reviewCount: 21
@@ -169,7 +169,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetbaby%2F4903111123247.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 4494
         rating: 0
         reviewCount: 1
@@ -216,8 +216,8 @@ products:
     price: 4969
     capacity: "144枚"
     pricePerUnit: "約35円/枚"
-    rating: 4.67
-    reviewCount: 3
+    rating: 4.75
+    reviewCount: 4
     features:
       - "コットンのようなふかふか感をうたう新生児向けテープタイプ"
       - "大容量のウルトラジャンボパック"
@@ -235,13 +235,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftigtig%2F25062704.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/rx43369/"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
-        price: 5580
+        updatedAt: "2026-12-10"
+        price: 4750
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tigtig_25062704"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_rx43369"
         available: true
     genreId: "205198"
   - rank: 8

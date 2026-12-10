@@ -4,7 +4,7 @@ description: "トイレ用洗剤9商品を塩素系・酸性・中性の液性�
 category: "toilet-cleaner"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-10-23"
+updatedAt: "2026-12-10"
 products:
   - rank: 1
     name: "ドメスト 除菌クリーナー 500ml×3個セット"
@@ -13,7 +13,7 @@ products:
     capacity: "500ml×3個（1500ml）"
     pricePerUnit: "約0.79円/ml"
     rating: 4.69
-    reviewCount: 84
+    reviewCount: 85
     features:
       - "次亜塩素酸ナトリウムを配合した塩素系の除菌クリーナー"
       - "便器のふち裏のカーブに合わせた、かけやすいボトル"

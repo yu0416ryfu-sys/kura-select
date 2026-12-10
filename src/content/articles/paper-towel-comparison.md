@@ -4,7 +4,7 @@ description: "手拭き用ペーパータオルのおすすめ10選を、1枚（
 category: "kitchen-paper"
 publishedAt: "2026-10-14"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 draft: false
 products:
   - rank: 1
@@ -48,7 +48,7 @@ products:
     capacity: "200枚×30袋（6000枚）"
     pricePerUnit: "約0.65円/枚"
     rating: 4.62
-    reviewCount: 323
+    reviewCount: 325
     features:
       - "中判サイズの1枚もの（シングル）"
       - "業務用・家庭用兼用のエコタイプ"
@@ -135,9 +135,9 @@ products:
   - rank: 5
     name: "ペーパータオル レナージュ レギュラー 中判 200枚×30パック"
     brand: "太洋紙業"
-    price: 4600
+    price: 4415
     capacity: "200枚×30パック"
-    pricePerUnit: "約0.77円/枚"
+    pricePerUnit: "約0.74円/枚"
     rating: 4.67
     reviewCount: 403
     features:
@@ -276,7 +276,7 @@ products:
     capacity: "200組×10袋"
     pricePerUnit: "約1.8円/組"
     rating: 4.72
-    reviewCount: 376
+    reviewCount: 377
     features:
       - "中判の2枚重ね・ソフトタイプ"
       - "厚手で蛍光染料不使用"

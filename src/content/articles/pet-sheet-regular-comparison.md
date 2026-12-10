@@ -4,7 +4,7 @@ description: "犬猫用ペットシーツのレギュラーサイズを1枚あ�
 category: "pet-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "レギュラー 1200枚"
     pricePerUnit: "約4.0円/枚"
     rating: 4.65
-    reviewCount: 651
+    reviewCount: 654
     features:
       - "超薄型のレギュラー（約33×45cm）"
       - "1枚使ったらすぐ替える使い方を想定した業務用シーツ（販売ページの説明）"
@@ -84,10 +84,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F55102162ku.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-10"
         price: 4280
         rating: 4.51
-        reviewCount: 2603
+        reviewCount: 2604
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kurosu_55102162ku"
         available: true
     genreId: "409755"
@@ -148,13 +148,25 @@ products:
     recommendedFor: "1回ごとに替える前提で、薄型を大容量でまとめて買いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t8k9n.3rdw6f51.g00t8k9n.3rdw7950/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiampet%2Fta223-521%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiampet%2Fi%2F10002445%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/iampet/cabinet/img/ps_600w.jpg?_ex=128x128"
+    genreId: "409755"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdogwithme%2Fta223-521.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-10"
+        price: 5500
+        rating: 4.57
+        reviewCount: 633
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/dogwithme_ta223-521"
+        available: true
   - rank: 5
     name: "ペットシーツ 厚型 レギュラー"
     brand: "Pet館"
     price: 4180
     capacity: "レギュラー 400枚"
     rating: 4.31
-    reviewCount: 6655
+    reviewCount: 6657
     features:
       - "厚型のレギュラー（約33×44cm）400枚"
       - "同じ店の1回使い捨ての薄型より厚く、留守にすることが多い家庭向け（販売ページの説明）"
@@ -173,10 +185,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fp315349.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-10"
         price: 4980
         rating: 4.37
-        reviewCount: 948
+        reviewCount: 950
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/irisplaza_p315349"
         available: true
     genreId: "409755"
@@ -206,10 +218,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpickupplazashop%2Fpsar0800.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
-        price: 3780
-        rating: 4.48
-        reviewCount: 648
+        updatedAt: "2026-12-10"
+        price: 3980
+        rating: 4.47
+        reviewCount: 650
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pickupplazashop_psar0800"
         available: true
     genreId: "409755"
@@ -220,7 +232,7 @@ products:
     price: 4350
     capacity: "レギュラー 800枚"
     rating: 4.49
-    reviewCount: 45658
+    reviewCount: 45662
     features:
       - "1回使い捨ての薄型（レギュラー800枚は約33×44cm・200枚×4パック）"
       - "不織布・吸水紙・ポリマー・パルプ・吸水紙・バックシートの6層構造（販売ページの説明）"
@@ -239,10 +251,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpickupplazashop%2Fpsar0800.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
-        price: 3780
-        rating: 4.48
-        reviewCount: 648
+        updatedAt: "2026-12-10"
+        price: 3980
+        rating: 4.47
+        reviewCount: 650
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pickupplazashop_psar0800"
         available: true
     priceMax: 9280
@@ -253,7 +265,7 @@ products:
     price: 4480
     capacity: "レギュラー 800枚"
     rating: 4.46
-    reviewCount: 8651
+    reviewCount: 8653
     features:
       - "薄型のレギュラー（約33×44cm）800枚（200枚×4袋）"
       - "汚れを下に通さないバックシート付き（販売ページの説明）"

@@ -35,8 +35,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4903111176076.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-22"
-        price: 1240
+        updatedAt: "2026-12-10"
+        price: 1300
         rating: 4.75
         reviewCount: 4
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4903111176076"
@@ -68,13 +68,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/un83825/"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/un83814/"
         matchStatus: "pending"
-        updatedAt: "2026-12-04"
-        price: 6300
+        updatedAt: "2026-12-10"
+        price: 2150
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_un83825"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_un83814"
         available: true
   - rank: 3
     name: "グーン ナイトキッズパンツ 夜用"
@@ -105,7 +105,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal%2F20260619202540-00444.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-10"
         price: 1668
         rating: 0
         reviewCount: 0
@@ -139,7 +139,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2F80289-pampers-oyasumi-pants-xl-12-17kg-48px2.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-10"
         price: 6380
         rating: 0
         reviewCount: 0

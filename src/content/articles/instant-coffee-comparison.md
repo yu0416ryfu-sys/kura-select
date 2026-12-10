@@ -4,7 +4,7 @@ description: "インスタントコーヒーのおすすめ7選を、詰め替�
 category: "instant-coffee"
 articleType: "comparison"
 publishedAt: "2026-12-08"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-10"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 2600
     capacity: "360g"
     pricePerUnit: "約7.2円/g"
-    rating: 4.5
-    reviewCount: 10
+    rating: 4.36
+    reviewCount: 11
     features:
       - "1袋に大きく詰めた詰め替え袋で、商品名に約180杯分と表示"
       - "メーカーは冷たい牛乳や水にもサッと溶けると案内"
@@ -34,8 +34,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2Ftk0479.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 2510
         rating: 4.92
         reviewCount: 13
@@ -91,8 +91,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wjx9865/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 1945
         rating: 0
         reviewCount: 0
@@ -104,8 +104,8 @@ products:
     price: 5335
     capacity: "200g×3袋（600g）"
     pricePerUnit: "約8.9円/g"
-    rating: 4.67
-    reviewCount: 209
+    rating: 4.68
+    reviewCount: 210
     features:
       - "スプレードライ製法にひと手間加えたアグロマート製法の粉末"
       - "商品名に「水に溶けるコーヒー」とあり、冷たい水や牛乳にも溶けると案内"
@@ -125,8 +125,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsgline%2Fagf-blendy-200g-3.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        matchStatus: "matched"
+        updatedAt: "2026-12-10"
         price: 5543
         rating: 0
         reviewCount: 1
@@ -138,8 +138,8 @@ products:
     price: 4818
     capacity: "95g×5本（475g）"
     pricePerUnit: "約10円/g"
-    rating: 4.79
-    reviewCount: 77
+    rating: 4.78
+    reviewCount: 78
     features:
       - "ネスカフェの「つめかえ用製品」で、1本に約47杯分と表示"
       - "微粉砕した豆の粒を包み込む挽き豆包み製法で、カップの底に粒が見える"
@@ -160,7 +160,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawarikikaku%2Fcos-nescafe-x5a.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-10"
         price: 5880
         rating: 0
         reviewCount: 2
@@ -215,13 +215,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6650384.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/kr45631/"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
-        price: 1598
-        rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6650384"
+        updatedAt: "2026-12-10"
+        price: 1717
+        rating: 5
+        reviewCount: 3
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_kr45631"
         available: true
 tags:
   - "インスタントコーヒー おすすめ"

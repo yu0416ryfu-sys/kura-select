@@ -4,7 +4,7 @@ description: "食器用洗剤を1mLあたりの単価で徹底比較。ジョイ
 category: "dish-detergent"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 products:
   - rank: 1
     name: "ライオン チャーミーグリーン 業務用 詰め替え 4L コック付き"
@@ -27,7 +27,7 @@ products:
       - "詰め替え用の本体ボトルを別途用意する必要がある"
     recommendedFor: "コスパ最優先・天然成分系を求める方・詰め替え頻度を減らしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po93n.3rdw6ce8.g00po93n.3rdw7d35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fi-order%2F501277%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fi-order%2Fi%2F10000833%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/261208/501277.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/2024/501277.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -101,7 +101,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F9847345.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-10"
         price: 3180
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/petkan_9847345"
         available: true
@@ -115,7 +115,7 @@ products:
     capacity: "1550mL×5個（7750mL）"
     pricePerUnit: "約0.64円/mL"
     rating: 4.76
-    reviewCount: 936
+    reviewCount: 939
     features:
       - "除菌もできる濃縮タイプの食器用洗剤"
       - "詰め替え用の超ジャンボサイズ"
@@ -131,6 +131,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405030%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11164781%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/030/405030.jpg?_ex=128x128"
     genreId: "216012"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/un84175/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-10"
+        price: 4080
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_un84175"
+        available: true
   - rank: 5
     name: "ライオン CHARMY Magica 除菌＋ プロフェッショナル 無香料 ハーバ"
     brand: "ライオン（チャーミー）"
@@ -152,13 +163,13 @@ products:
       - "特に強い油汚れには追加使用が必要な場合も"
     recommendedFor: "コストを最小限にしたい方・除菌・消臭も重視する方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po93n.3rdw6ce8.g00po93n.3rdw7d35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fi-order%2F10053002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fi-order%2Fi%2F10053002%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/261208/10053002.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/i-order/cabinet/tn/2025/10053002.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsudareyosizu%2F10053002.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-04"
+        updatedAt: "2026-12-10"
         price: 7816
         rating: 0
         reviewCount: 1
@@ -239,8 +250,8 @@ products:
     price: 4550
     capacity: "2300mL×2本"
     pricePerUnit: "約0.99円/mL"
-    rating: 4.62
-    reviewCount: 53
+    rating: 4.63
+    reviewCount: 54
     features:
       - "台所用石けんの大容量詰め替えセット"
       - "液体タイプで日常の食器洗いに使いやすい"
@@ -256,6 +267,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pk2an.3rdw647a.g00pk2an.3rdw7456/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fuyeki%2F395%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fuyeki%2Fi%2F10000474%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/uyeki/cabinet/syohin1/item01/packs/pax200_set2.jpg?_ex=128x128"
     genreId: "216012"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fuyeki%2Fs0013.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-10"
+        price: 4550
+        rating: 4.55
+        reviewCount: 20
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/uyeki_s0013"
+        available: true
   - rank: 9
     name: "SOMALI 台所用石けん 詰替用 5000ml そまり 純石けん 無添加"
     brand: "木村石鹸（SOMALI）"
@@ -293,9 +315,8 @@ products:
   - rank: 10
     name: "IVORY ウルトラアイボリー 食器用洗剤 クラシック 709mL"
     brand: "IVORY"
-    price: 3473
+    price: 3130
     capacity: "709mL"
-    pricePerUnit: "約4.9円/mL"
     rating: 5
     reviewCount: 1
     features:
@@ -310,9 +331,9 @@ products:
       - "香りの好みが分かれやすい"
       - "国内定番品と比べて詰め替え運用しにくい"
     recommendedFor: "海外ブランドの食器用洗剤を使ってみたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00un0vn.3rdw6317.g00un0vn.3rdw7092/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecprime500%2F20261111165129_187_34e4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecprime500%2Fi%2F10198279%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ecprime500/cabinet/13798659/2026110401/2b3tdcykp57bsmzs.jpg?_ex=128x128"
-    genreId: "101876"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00upemn.3rdw68a3.g00upemn.3rdw7734/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopkikyou%2F2026030406%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopkikyou%2Fi%2F10000203%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/shopkikyou/cabinet/daily/iv01_1024.jpg?_ex=128x128"
+    genreId: "216012"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -324,6 +345,7 @@ products:
         reviewCount: 1
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/backyard_kf741"
         available: true
+    priceMax: 5810
 tags:
   - "食器用洗剤"
   - "コスパ"
