@@ -63,6 +63,19 @@ export interface SearchStatusIncident {
   /** 最初の告知文（対象範囲の判定根拠） */
   firstText: string;
   url: string;
+  /**
+   * 最初の告知が予告（「Preannounced …」「scheduled to be released …」）か。
+   * 予告の告知は begin が予告の時刻で、配信の開始ではない（2026-11-24 の December core update で判明）。
+   * この項目が無い古い保存分は従来どおり begin を開始とみなす。
+   */
+  preannounced?: boolean;
+  /**
+   * 配信の開始（UTC の ISO 文字列）。予告でなければ begin と同じ。予告なら予告の後のいちばん古い update の時刻
+   * （文面を問わず早めに倒す）。予告の後の update が無く、完了もしていなければ null＝まだ始まっていない。
+   */
+  rolloutUtc?: string | null;
+  /** 配信の開始日（太平洋時間）。null＝まだ始まっていない */
+  rolloutDate?: string | null;
 }
 
 export interface SearchStatusLog {
@@ -124,12 +137,34 @@ function daysBetweenInclusive(start: string, end: string): number {
   return Math.round((Date.parse(`${end}T00:00:00Z`) - Date.parse(`${start}T00:00:00Z`)) / 86400000) + 1;
 }
 
-/** 告知の最初の文（いちばん古い update）。対象範囲（言語・国）の判定に使う */
-function firstUpdateText(raw: RawIncident): string {
-  const updates = [...(raw.updates ?? [])].sort((a, b) =>
+function sortedUpdates(raw: RawIncident): RawIncidentUpdate[] {
+  return [...(raw.updates ?? [])].sort((a, b) =>
     String(a.when ?? "").localeCompare(String(b.when ?? "")),
   );
-  return (updates[0]?.text ?? "").trim();
+}
+
+/** 告知の最初の文（いちばん古い update）。対象範囲（言語・国）の判定に使う */
+function firstUpdateText(raw: RawIncident): string {
+  return (sortedUpdates(raw)[0]?.text ?? "").trim();
+}
+
+/** 告知文が予告（まだ配信していない）か */
+export function isPreannouncement(text: string): boolean {
+  return /\bpre-?announc/i.test(text) || /\bscheduled to (be released|roll ?out|launch)/i.test(text);
+}
+
+/**
+ * 配信の開始時刻。予告でなければ begin。予告なら予告の後のいちばん古い update の時刻。
+ * 予告の後の update が無いまま完了していれば begin（早めに倒す）、完了もしていなければ null。
+ */
+function rolloutBegin(raw: RawIncident, preannounced: boolean): string | null {
+  if (!preannounced) return raw.begin;
+  const later = sortedUpdates(raw)
+    .slice(1)
+    .map((u) => u.when)
+    .filter((when): when is string => typeof when === "string" && !Number.isNaN(Date.parse(when)));
+  if (later.length > 0) return later[0];
+  return raw.end ? raw.begin : null;
 }
 
 export function classifyIncident(raw: RawIncident): IncidentKind {
@@ -150,6 +185,8 @@ export function classifyIncident(raw: RawIncident): IncidentKind {
 
 export function normalizeIncident(raw: RawIncident): SearchStatusIncident {
   if (!raw?.id || !raw.begin) throw new Error("incident に id / begin がありません");
+  const preannounced = isPreannouncement(firstUpdateText(raw));
+  const rolloutUtc = rolloutBegin(raw, preannounced);
   return {
     id: raw.id,
     title: raw.external_desc ?? "(無題)",
@@ -163,7 +200,24 @@ export function normalizeIncident(raw: RawIncident): SearchStatusIncident {
     endDate: raw.end ? toJstDate(raw.end) : null,
     firstText: firstUpdateText(raw),
     url: raw.uri ? new URL(raw.uri, STATUS_DASHBOARD_URL).toString() : STATUS_DASHBOARD_URL,
+    preannounced,
+    rolloutUtc,
+    rolloutDate: rolloutUtc ? toPacificDate(rolloutUtc) : null,
   };
+}
+
+/** 影響期間の開始日。null＝予告だけでまだ始まっていない。項目が無い古い保存分は beginDate */
+export function rolloutStartDate(incident: SearchStatusIncident): string | null {
+  if (incident.rolloutDate === undefined) return incident.beginDate;
+  return incident.rolloutDate;
+}
+
+/** 一覧に出す期間の表記（予告だけの告知はそう書く） */
+export function formatIncidentPeriod(incident: SearchStatusIncident): string {
+  const start = rolloutStartDate(incident);
+  if (start === null) return `${incident.beginDate} 予告（配信開始の告知なし）`;
+  const announced = start !== incident.beginDate ? `（予告 ${incident.beginDate}）` : "";
+  return `${start}〜${incident.endDate ?? "（継続中）"}${announced}`;
 }
 
 export function normalizeIncidents(raw: unknown): SearchStatusIncident[] {
@@ -194,21 +248,24 @@ export function overlapLevel(kind: IncidentKind): OverlapLevel {
 /**
  * 影響期間。core は完了後の揺れ戻し期間を足す。
  * 継続中は「asOf まで」とし、core は Google が告知する最長ロールアウト（2週）より早くは終わらないとみなす。
+ * 開始は配信の開始日（予告の告知は予告の日ではない）。予告だけでまだ始まっていなければ null。
  */
 export function impactPeriod(
   incident: SearchStatusIncident,
   asOf: string,
-): { start: string; end: string; ongoing: boolean } {
+): { start: string; end: string; ongoing: boolean } | null {
   assertDate(asOf, "asOf");
+  const start = rolloutStartDate(incident);
+  if (start === null) return null;
   const ongoing = incident.endDate === null;
   let baseEnd = incident.endDate ?? asOf;
   if (ongoing && incident.kind === "core-update") {
-    const minRollout = addDays(incident.beginDate, CORE_UPDATE_AFTERMATH_DAYS);
+    const minRollout = addDays(start, CORE_UPDATE_AFTERMATH_DAYS);
     if (minRollout > baseEnd) baseEnd = minRollout;
   }
   const end =
     incident.kind === "core-update" ? addDays(baseEnd, CORE_UPDATE_AFTERMATH_DAYS) : baseEnd;
-  return { start: incident.beginDate, end, ongoing };
+  return { start, end, ongoing };
 }
 
 /**
@@ -225,6 +282,7 @@ export function findOverlaps(
   const result: IncidentOverlap[] = [];
   for (const incident of incidents) {
     const period = impactPeriod(incident, asOf);
+    if (period === null) continue; // 予告だけでまだ始まっていない
     const overlapStart = period.start > window.start ? period.start : window.start;
     const overlapEnd = period.end < window.end ? period.end : window.end;
     if (overlapStart > overlapEnd) continue;
@@ -331,14 +389,23 @@ export function formatSearchStatusSection(input: {
     lines.push("⚠️ ダッシュボードを取得できず、`data/google-search-status.json` の保存分で判定した（新しい告知を見落としている可能性あり）。");
     lines.push("");
   }
-  const ongoing = input.incidents.filter((i) => i.endDate === null);
+  const open = input.incidents.filter((i) => i.endDate === null);
+  const ongoing = open.filter((i) => rolloutStartDate(i) !== null);
+  const preannounced = open.filter((i) => rolloutStartDate(i) === null);
   lines.push(
     `- 継続中: ${
       ongoing.length === 0
         ? "なし"
-        : ongoing.map((i) => `${i.title}（${kindLabel(i.kind)}・${i.beginDate}〜）`).join(" / ")
+        : ongoing.map((i) => `${i.title}（${kindLabel(i.kind)}・${formatIncidentPeriod(i)}）`).join(" / ")
     }`,
   );
+  if (preannounced.length > 0) {
+    lines.push(
+      `- 予告だけ（配信開始の告知が出るまで窓の判定に数えない）: ${preannounced
+        .map((i) => `${i.title}（${kindLabel(i.kind)}・${i.beginDate} 予告）`)
+        .join(" / ")}`,
+    );
+  }
   lines.push("");
   lines.push("| 窓 | 期間 | 扱い | 重なった告知 |");
   lines.push("|---|---|---|---|");

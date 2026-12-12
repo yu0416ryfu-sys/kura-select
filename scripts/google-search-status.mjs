@@ -12,6 +12,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import {
   findOverlaps,
+  formatIncidentPeriod,
   formatOverlap,
   holdWindows,
   kindLabel,
@@ -57,7 +58,7 @@ async function main() {
 
   console.log('## 直近の告知（新しい順・上位10件）');
   for (const i of status.incidents.slice(0, 10)) {
-    console.log(`- ${i.beginDate}〜${i.endDate ?? '（継続中）'} ${i.title}（${kindLabel(i.kind)}・${i.service}）`);
+    console.log(`- ${formatIncidentPeriod(i)} ${i.title}（${kindLabel(i.kind)}・${i.service}）`);
   }
 
   if (options.windows.length > 0) {

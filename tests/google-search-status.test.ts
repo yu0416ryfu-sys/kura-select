@@ -2,9 +2,11 @@ import { describe, expect, it } from "vitest";
 import {
   classifyIncident,
   findOverlaps,
+  formatIncidentPeriod,
   formatSearchStatusSection,
   holdWindows,
   impactPeriod,
+  isPreannouncement,
   mergeIncidents,
   normalizeIncident,
   normalizeIncidents,
@@ -119,13 +121,13 @@ describe("impactPeriod", () => {
   });
 
   it("継続中の core は最長ロールアウト2週より早く終わらないとみなし、さらに14日足す", () => {
-    expect(impactPeriod(byId("nov-core"), "2026-11-13").end).toBe("2026-12-08");
+    expect(impactPeriod(byId("nov-core"), "2026-11-13")!.end).toBe("2026-12-08");
     // asOf がロールアウト2週を過ぎていれば asOf + 14日
-    expect(impactPeriod(byId("nov-core"), "2026-12-01").end).toBe("2026-12-15");
+    expect(impactPeriod(byId("nov-core"), "2026-12-01")!.end).toBe("2026-12-15");
   });
 
   it("spam は揺れ戻し期間を足さない", () => {
-    expect(impactPeriod(byId("sep-spam"), "2026-11-13").end).toBe("2026-10-08");
+    expect(impactPeriod(byId("sep-spam"), "2026-11-13")!.end).toBe("2026-10-08");
   });
 });
 
@@ -216,5 +218,72 @@ describe("formatSearchStatusSection", () => {
   it("保存分で判定したときはその旨を書く", () => {
     const md = formatSearchStatusSection({ available: true, source: "cache", asOf: "2026-11-13", incidents, windows: [] }).join("\n");
     expect(md).toContain("保存分で判定した");
+  });
+});
+
+// 予告の告知（2026-11-24 の December 2026 core update の実データの文面）。begin は予告の時刻で、配信の開始ではない
+describe("予告の告知", () => {
+  const PRE_TEXT =
+    "Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content. This update is scheduled to be released in December 2026.";
+  const preRaw: RawIncident = {
+    id: "dec-core",
+    begin: "2026-11-24T15:02:00+00:00",
+    external_desc: "December 2026 core update",
+    service_name: "Ranking",
+    status_impact: "SERVICE_INFORMATION",
+    updates: [{ when: "2026-11-24T15:03:00+00:00", text: PRE_TEXT }],
+  };
+  const released: RawIncident = {
+    ...preRaw,
+    updates: [
+      { when: "2026-12-15T17:10:00+00:00", text: "Released the December 2026 core update. The rollout may take up to 2 weeks to complete." },
+      ...preRaw.updates!,
+    ],
+  };
+
+  it("予告だけなら開始日なし・窓に重ならない", () => {
+    const pre = normalizeIncident(preRaw);
+    expect(pre.kind).toBe("core-update");
+    expect(pre.preannounced).toBe(true);
+    expect(pre.rolloutDate).toBeNull();
+    expect(impactPeriod(pre, "2026-12-12")).toBeNull();
+    expect(findOverlaps([pre], { start: "2026-11-24", end: "2026-12-12" }, "2026-12-12")).toEqual([]);
+    expect(formatIncidentPeriod(pre)).toBe("2026-11-24 予告（配信開始の告知なし）");
+  });
+
+  it("予告の後の update が出たら、その日を開始として数える", () => {
+    const rel = normalizeIncident(released);
+    expect(rel.beginDate).toBe("2026-11-24");
+    expect(rel.rolloutDate).toBe("2026-12-15");
+    expect(impactPeriod(rel, "2026-12-16")).toEqual({ start: "2026-12-15", end: "2027-01-12", ongoing: true });
+    expect(findOverlaps([rel], { start: "2026-12-01", end: "2026-12-14" }, "2026-12-16")).toEqual([]);
+    expect(windowVerdict(findOverlaps([rel], { start: "2026-12-10", end: "2026-12-20" }, "2026-12-16"))).toBe("暫定");
+    expect(formatIncidentPeriod(rel)).toBe("2026-12-15〜（継続中）（予告 2026-11-24）");
+  });
+
+  it("予告の後の update が無いまま完了していれば予告の日から数える（早めに倒す）", () => {
+    const done = normalizeIncident({ ...preRaw, end: "2026-12-20T10:00:00+00:00" });
+    expect(done.rolloutDate).toBe("2026-11-24");
+  });
+
+  it("予告でない告知は begin のまま。項目が無い古い保存分も begin", () => {
+    expect(byId("nov-core").preannounced).toBe(false);
+    expect(byId("nov-core").rolloutDate).toBe("2026-11-10");
+    const { preannounced, rolloutUtc, rolloutDate, ...legacy } = byId("nov-core");
+    expect(impactPeriod(legacy, "2026-11-13")!.start).toBe("2026-11-10");
+    expect(isPreannouncement("Released the May 2026 core update.")).toBe(false);
+  });
+
+  it("スナップショットの節では継続中と分けて予告だけと書く", () => {
+    const md = formatSearchStatusSection({
+      available: true,
+      source: "live",
+      asOf: "2026-12-12",
+      incidents: [normalizeIncident(preRaw)],
+      windows: [{ label: "今週窓", start: "2026-12-04", end: "2026-12-10" }],
+    }).join("\n");
+    expect(md).toContain("継続中: なし");
+    expect(md).toContain("予告だけ（配信開始の告知が出るまで窓の判定に数えない）: December 2026 core update");
+    expect(md).toMatch(/\| 今週窓 \| 2026-12-04〜2026-12-10 \| 影響なし \|/);
   });
 });
