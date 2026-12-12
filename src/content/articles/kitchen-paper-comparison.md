@@ -111,11 +111,11 @@ products:
         available: true
     genreId: "100632"
   - rank: 4
-    name: "エリエール 超吸収キッチンタオル 70カット×4ロール×4パック"
+    name: "エリエール 超吸収キッチンタオル 70カット×4ロール×12パック"
     brand: "大王製紙（エリエール）"
     price: 5698
-    capacity: "70カット×16ロール（1120枚）"
-    pricePerUnit: "約5.1円/枚"
+    capacity: "70カット×48ロール（3360枚）"
+    pricePerUnit: "約1.7円/枚"
     rating: 4.6
     reviewCount: 219
     features:
@@ -127,7 +127,7 @@ products:
       - "1枚で済むので結果的にコスパが良い"
       - "水拭きにも使える強度"
     cons:
-      - "1枚あたりの単価はやや高め"
+      - "12パック入りのまとめ買いなので置き場所が要る"
       - "薄手のキッチンペーパーに慣れていると厚く感じる"
     recommendedFor: "吸水力重視の方・水回りの掃除にも使いたい方・品質重視の方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F14506%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10645679%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
