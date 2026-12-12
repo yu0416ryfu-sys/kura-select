@@ -5,7 +5,7 @@ category: "tissue-paper"
 publishedAt: "2026-04-29"
 articleType: "comparison"
 ranking: false
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "スコッティ ティッシュペーパー フラワーボックス"
@@ -70,9 +70,9 @@ products:
     name: "ハロー ソフトパックティッシュ 150組×100個"
     typeLabel: "ソフトパック"
     brand: "ハロー"
-    price: 4980
+    price: 5150
     capacity: "150組×100個（15000組）"
-    pricePerUnit: "約0.33円/組"
+    pricePerUnit: "約0.34円/組"
     rating: 3.5
     reviewCount: 6
     features:

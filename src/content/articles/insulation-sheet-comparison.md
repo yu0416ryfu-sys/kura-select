@@ -4,7 +4,7 @@ description: "窓の断熱シートのおすすめ7選を、貼れるガラス�
 category: "insulation-sheet"
 articleType: "comparison"
 publishedAt: "2026-12-06"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -84,7 +84,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwise-life%2F4904140245900.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 1098
         rating: 0
         reviewCount: 1
@@ -119,7 +119,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F194-8092.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 1391
         rating: 0
         reviewCount: 0
@@ -154,7 +154,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xu51428/"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 2610
         rating: 0
         reviewCount: 0
@@ -182,7 +182,7 @@ products:
       - "丸めて届いたシートの巻きの内側がつぶれ、貼りつきが悪かったという声がある"
     recommendedFor: "柄で目隠しも兼ねたい、普通の透明ガラスの窓の人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qtb0n.3rdw653d.g00qtb0n.3rdw7d74/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fuserlife%2Feco-ketsuro-191%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fuserlife%2Fi%2F10000149%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/userlife/cabinet/eco/ketsuro/img63576650.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/userlife/cabinet/eco/ketsuro/14396953/imgrc0136361394.jpg?_ex=128x128"
     genreId: "551722"
   - rank: 7
     name: "夏冬兼用断熱シート キューブタイプ スモーク HH0016"
@@ -213,7 +213,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamakishi%2F4904140244354.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 2453
         rating: 0
         reviewCount: 0

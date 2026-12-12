@@ -4,7 +4,7 @@ description: "歯磨き粉をフッ素濃度・成分・コスパで徹底比較
 category: "toothpaste"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "クリニカ アドバンテージ ハミガキ クールミント 130g×3本"
@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F65916.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 1322
         rating: 0
         reviewCount: 0
@@ -68,7 +68,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/1898149/"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 740
         rating: 4.58
         reviewCount: 26
@@ -103,12 +103,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fru-collagen%2F007.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
-        price: 1298
+        updatedAt: "2026-12-12"
+        price: 1001
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ru-collagen_007"
         available: true
         rating: 4.3
-        reviewCount: 1089
+        reviewCount: 1090
     genreId: "204759"
   - rank: 4
     name: "キラルン 2点ミニセット パウダー5g＋ペースト15g"
@@ -135,41 +135,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ru-collagen/cabinet/kilalun_n/toothpsnew.jpg?_ex=128x128"
     genreId: "204759"
   - rank: 5
-    name: "キラルンパウダー"
-    brand: "RUKEN"
-    price: 1000
-    capacity: "55g"
-    pricePerUnit: "約18円/g"
-    rating: 4.31
-    reviewCount: 3288
-    features:
-      - "炭酸カルシウムとハイドロキシアパタイトを研磨剤に使う粉タイプ（化粧品）"
-      - "フッ素とラウリル硫酸ナトリウムを使わない処方"
-      - "低発泡で、辛すぎないミント味をうたう"
-    pros:
-      - "低発泡で、長めに磨けるとうたう"
-      - "粒子が細かいという声がある"
-      - "フッ素を避けたい人が選びやすい"
-    cons:
-      - "粉がこぼれやすい、容器が使いにくいという声がある"
-      - "1回の量は「適量」で、つけすぎると減りが早い"
-      - "フッ素が入らず、研磨剤入りで、歯に刺激を感じたら使用を中止する案内がある"
-    recommendedFor: "粉タイプの扱いに慣れていて、フッ素なしを探している方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qk8an.3rdw62a6.g00qk8an.3rdw7d28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fru-collagen%2Ftoothmini%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fru-collagen%2Fi%2F10000114%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ru-collagen/cabinet/kilalun_n/05964132/item00kirarunpwd.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fru-collagen%2F008.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-10"
-        price: 1254
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ru-collagen_008"
-        available: true
-        rating: 4.24
-        reviewCount: 255
-    genreId: "204759"
-  - rank: 6
     name: "だいじょうぶなもの ホワイトニングトゥースペースト シルクパウダー 100g"
     brand: "だいじょうぶなもの"
     price: 1760
@@ -191,7 +156,7 @@ products:
       - "チューブから出しにくいという声があり、開封後は6か月以内に使う表示がある"
     recommendedFor: "研磨剤不使用で泡立たない歯磨き粉を探している方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pqgun.3rdw61a0.g00pqgun.3rdw7026/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcandy%2F073-4628%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcandy%2Fi%2F10454203%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/candy/cabinet/event_thum/1/4628-thum1ann.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/candy/cabinet/default/thum/1/4628-thum1ann.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -204,7 +169,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/santelabo_m0090025"
         available: true
     genreId: "204759"
-  - rank: 7
+  - rank: 6
     name: "WHITH WHITE 薬用歯磨き 120g"
     brand: "WHITH WHITE"
     price: 2580
@@ -229,6 +194,41 @@ products:
     priceMax: 6840
     genreId: "204759"
     pricePerUnit: "約22円/g"
+  - rank: 7
+    name: "キラルンパウダー"
+    brand: "RUKEN"
+    price: 1254
+    capacity: "55g"
+    pricePerUnit: "約23円/g"
+    rating: 4.31
+    reviewCount: 3289
+    features:
+      - "炭酸カルシウムとハイドロキシアパタイトを研磨剤に使う粉タイプ（化粧品）"
+      - "フッ素とラウリル硫酸ナトリウムを使わない処方"
+      - "低発泡で、辛すぎないミント味をうたう"
+    pros:
+      - "低発泡で、長めに磨けるとうたう"
+      - "粒子が細かいという声がある"
+      - "フッ素を避けたい人が選びやすい"
+    cons:
+      - "粉がこぼれやすい、容器が使いにくいという声がある"
+      - "1回の量は「適量」で、つけすぎると減りが早い"
+      - "フッ素が入らず、研磨剤入りで、歯に刺激を感じたら使用を中止する案内がある"
+    recommendedFor: "粉タイプの扱いに慣れていて、フッ素なしを探している方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qk8an.3rdw62a6.g00qk8an.3rdw7d28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fru-collagen%2Ftoothmini%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fru-collagen%2Fi%2F10000114%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ru-collagen/cabinet/kilalun_n/05964132/item00kirarunpwd.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fru-collagen%2F008.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-12"
+        price: 1254
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ru-collagen_008"
+        available: true
+        rating: 4.24
+        reviewCount: 255
+    genreId: "204759"
   - rank: 8
     name: "アパガードリナメル"
     brand: "アパガード"
@@ -251,7 +251,7 @@ products:
       - "おまけが入っていなかったという声が店のレビューにある"
     recommendedFor: "フッ素ではなく薬用ハイドロキシアパタイトの歯磨き粉を選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F84449%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10005817%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1205_100b/kirikae2/df8853_sam2.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/13453622/df8853_sam2.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

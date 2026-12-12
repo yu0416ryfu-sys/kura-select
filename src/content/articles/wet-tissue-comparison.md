@@ -4,7 +4,7 @@ description: "ウェットティッシュのおすすめ8選を1枚あたり単�
 category: "tissue-paper"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "レック 水99.9％ 手口ふき"
@@ -137,8 +137,8 @@ products:
     price: 1097
     capacity: "70枚×3個（210枚）"
     pricePerUnit: "約5.2円/枚"
-    rating: 4.49
-    reviewCount: 75
+    rating: 4.5
+    reviewCount: 76
     features:
       - "高濃度アルコール配合で除菌効果が高い"
       - "厚手メッシュシートで汚れをしっかりキャッチ"
@@ -202,7 +202,7 @@ products:
   - rank: 7
     name: "アイリスオーヤマ 除菌ウェットティッシュ 60枚×48個"
     brand: "アイリスオーヤマ"
-    price: 3830
+    price: 7480
     capacity: "60枚×48個（2,880枚）"
     rating: 4.43
     reviewCount: 494
@@ -234,7 +234,7 @@ products:
         rating: 4.6
         reviewCount: 20
     genreId: "505519"
-    priceMax: 4301
+    priceMax: 8481
   - rank: 8
     name: "ノンアルコール 99%除菌ウェットティッシュ"
     brand: "VINDA"

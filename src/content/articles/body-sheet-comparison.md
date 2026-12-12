@@ -4,7 +4,7 @@ description: "汗拭きシート・ボディシートを1枚あたりのコス�
 category: "body-sheet"
 publishedAt: "2026-06-10"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -78,9 +78,9 @@ products:
   - rank: 3
     name: "エージーデオ24 プレミアムデオドラント シャワーシート 無香性 30枚入"
     brand: "資生堂（Ag DEO24）"
-    price: 633
+    price: 704
     capacity: "30枚"
-    pricePerUnit: "約21円/枚"
+    pricePerUnit: "約23円/枚"
     rating: 0
     reviewCount: 0
     features:
@@ -214,7 +214,7 @@ products:
   - rank: 7
     name: "ギャツビー アイスデオドラント ボディペーパー"
     brand: "マンダム（GATSBY）"
-    price: 2092
+    price: 2101
     capacity: "30枚"
     pricePerUnit: "約70円/枚"
     rating: 4.81

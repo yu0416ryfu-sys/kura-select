@@ -4,7 +4,7 @@ description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？
 category: "laundry-detergent"
 publishedAt: "2024-11-15"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "ファーファ 液体洗剤 ベビーフローラル 1100g×8個"
@@ -81,7 +81,7 @@ products:
     capacity: "2300g"
     pricePerUnit: "約0.97円/g"
     rating: 4.78
-    reviewCount: 41
+    reviewCount: 46
     features:
       - "濃縮タイプの液体洗剤（アタック抗菌EX比で使用量1/3）"
       - "抗菌・消臭と、洗たく槽の除菌・防カビをうたうシリーズ"
@@ -102,8 +102,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fak-leaf%2F20260424204139-00022.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
-        price: 3339
+        updatedAt: "2026-12-12"
+        price: 2770
         rating: 0
         reviewCount: 1
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ak-leaf_20260424204139-00022"
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901301452429x8.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-12"
         price: 3960
         rating: 4.78
         reviewCount: 9
@@ -238,7 +238,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsantelabo%2Fg0290005set.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 4367
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/santelabo_g0290005set"
         available: true
@@ -316,7 +316,7 @@ products:
   - rank: 10
     name: "ナノックス ワン スタンダード 詰め替え 1400g×6袋セット"
     brand: "ライオン（ナノックス ワン）"
-    price: 7000
+    price: 7980
     capacity: "1400g×6袋（8,400g）"
     rating: 4.61
     reviewCount: 38
@@ -335,7 +335,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qhoan.3rdw6e00.g00qhoan.3rdw73e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7174421%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10198614%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/11663202/12603758/7262632.jpg?_ex=128x128"
     genreId: "210182"
-    priceMax: 8180
+    priceMax: 9220
 tags:
   - "洗濯洗剤"
   - "コスパ"

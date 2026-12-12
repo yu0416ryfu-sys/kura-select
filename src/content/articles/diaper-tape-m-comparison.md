@@ -4,7 +4,7 @@ description: "Mサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "メリーズ エアスルー テープ Mサイズ 52枚"
@@ -32,49 +32,15 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4901301437716.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901301437716.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-08"
-        price: 1980
+        updatedAt: "2026-12-12"
+        price: 1780
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4901301437716"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4901301437716"
         available: true
   - rank: 2
-    name: "ムーニー 低刺激であんしん テープ Mサイズ"
-    brand: "ユニ・チャーム（ムーニー）"
-    price: 1655
-    capacity: "46枚"
-    pricePerUnit: "約36円/枚"
-    rating: 4.5
-    reviewCount: 4
-    features:
-      - "低刺激設計をうたうナチュラルムーニーのテープタイプ"
-      - "メーカー公式ショップの販売ページ"
-      - "Mサイズ（6〜11kg）対応のテープ型"
-    pros:
-      - "肌への刺激が気になる赤ちゃんに選びやすい"
-      - "公式ショップなので購入先に迷いにくい"
-      - "まとまった量を一度に確保できる"
-    cons:
-      - "1袋売りのため、まとめ買いには向かない"
-      - "サイズが合わなくなった場合に残りやすい"
-    recommendedFor: "低刺激設計を重視してMサイズを選びたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qvyfn.3rdw6a92.g00qvyfn.3rdw717f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4903111241439%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10179522%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sundrug/cabinet/202603_4/4903111241439.jpg?_ex=128x128"
-    genreId: "205198"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F2871709013.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-08"
-        price: 1823
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/yamada-denki_2871709013"
-        available: true
-  - rank: 3
     name: "メリーズファストプレミアム テープ Mサイズ"
     brand: "花王（メリーズ）"
     price: 7280
@@ -97,6 +63,40 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qe9yn.3rdw6bb4.g00qe9yn.3rdw7db4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmamababy%2F7195766%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmamababy%2Fi%2F10190454%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mamababy/cabinet/tenposupport06/12820999/imgrc0130809075.jpg?_ex=128x128"
     genreId: "205198"
+  - rank: 3
+    name: "ムーニー 低刺激であんしん テープ Mサイズ"
+    brand: "ユニ・チャーム（ムーニー）"
+    price: 1840
+    capacity: "46枚"
+    pricePerUnit: "約40円/枚"
+    rating: 4.5
+    reviewCount: 4
+    features:
+      - "低刺激設計をうたうナチュラルムーニーのテープタイプ"
+      - "メーカー公式ショップの販売ページ"
+      - "Mサイズ（6〜11kg）対応のテープ型"
+    pros:
+      - "肌への刺激が気になる赤ちゃんに選びやすい"
+      - "公式ショップなので購入先に迷いにくい"
+      - "まとまった量を一度に確保できる"
+    cons:
+      - "1袋売りのため、まとめ買いには向かない"
+      - "サイズが合わなくなった場合に残りやすい"
+    recommendedFor: "低刺激設計を重視してMサイズを選びたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qvyfn.3rdw6a92.g00qvyfn.3rdw717f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4903111241439%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10179522%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sundrug/cabinet/202603_4/4903111241439.jpg?_ex=128x128"
+    genreId: "205198"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyamada-denki%2F2871709013.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-12"
+        price: 1823
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/yamada-denki_2871709013"
+        available: true
   - rank: 4
     name: "パンパース さらさらケア テープ Mサイズ 50枚"
     brand: "P&G（パンパース）"
@@ -168,7 +168,7 @@ products:
   - rank: 6
     name: "グーンプラス 肌の贅沢 テープ Mサイズ"
     brand: "GOO.N（大王製紙）"
-    price: 1480
+    price: 1750
     capacity: "1パック（サイズ選択式）"
     rating: 5
     reviewCount: 1

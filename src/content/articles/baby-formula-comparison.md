@@ -4,7 +4,7 @@ description: "乳児用粉ミルクのおすすめ8選を、大缶と詰め替�
 category: "baby-formula"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "810g×2缶（1620g）"
     pricePerUnit: "約2.9円/g"
     rating: 4.61
-    reviewCount: 130
+    reviewCount: 131
     features:
       - "乳児用調製粉乳。α-ラクトアルブミンを強化し、β-ラクトグロブリンを減らしたと表示"
       - "DHA・アラキドン酸・ガラクトオリゴ糖を配合と表示"
@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j303146/"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-12"
         price: 4580
         rating: 4.65
         reviewCount: 223
@@ -103,7 +103,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4902720109123.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 4980
         rating: 4.69
         reviewCount: 127
@@ -116,7 +116,7 @@ products:
     capacity: "820g×2缶（1640g）"
     pricePerUnit: "約3.1円/g"
     rating: 4.69
-    reviewCount: 125
+    reviewCount: 126
     features:
       - "0か月から1歳のお誕生日頃まで。消費者庁許可の特別用途食品（乳児用調製粉乳）"
       - "DHA・ガラクトオリゴ糖・シアル酸・5種類のヌクレオチドを配合と表示"
@@ -149,8 +149,8 @@ products:
     price: 6350
     capacity: "800g×2缶（1600g）"
     pricePerUnit: "約4.0円/g"
-    rating: 4.74
-    reviewCount: 19
+    rating: 4.55
+    reviewCount: 20
     features:
       - "0か月から1歳頃まで。標準調乳濃度12.7%"
       - "体内でDHAに変わるα-リノレン酸を含むエゴマ油を配合（DHAそのものは原材料に無い）"
@@ -171,10 +171,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4987386071243.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 6480
         rating: 4.82
-        reviewCount: 136
+        reviewCount: 137
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4987386071243"
         available: true
   - rank: 6
@@ -236,13 +236,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902705129566-73-30000285.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fv-drug%2F0270030-4902705129566-1.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-06"
-        price: 6380
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/joshin_4902705129566-73-30000285"
+        updatedAt: "2026-12-12"
+        price: 6134
+        rating: 4.8
+        reviewCount: 5
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/v-drug_0270030-4902705129566-1"
         available: true
   - rank: 8
     name: "森永 E赤ちゃん 大缶 800g"
@@ -270,13 +270,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmorinaga-milk%2Fppeakan0ba00no04.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-06"
-        price: 15960
-        rating: 4.87
-        reviewCount: 45
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/morinaga-milk_ppeakan0ba00no04"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F4620763.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-12"
+        price: 3974
+        rating: 4.66
+        reviewCount: 206
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_4620763"
         available: true
 tags:
   - "粉ミルク おすすめ"

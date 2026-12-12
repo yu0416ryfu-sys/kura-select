@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4903111176076.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 1300
         rating: 4.75
         reviewCount: 4
@@ -70,7 +70,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/un83814/"
         matchStatus: "pending"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 2150
         rating: 0
         reviewCount: 0
@@ -105,7 +105,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal%2F20260619202540-00444.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 1668
         rating: 0
         reviewCount: 0
@@ -139,7 +139,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2F80289-pampers-oyasumi-pants-xl-12-17kg-48px2.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 6380
         rating: 0
         reviewCount: 0

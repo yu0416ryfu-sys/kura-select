@@ -4,7 +4,7 @@ description: "サントリー・アサヒ・エビアンなど人気の天然水
 category: "mineral-water"
 publishedAt: "2026-05-23"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -53,14 +53,25 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4514603380606%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10890405%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/606/4514603380606.jpg?_ex=128x128"
     genreId: "201351"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/p703623/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-12"
+        price: 1170
+        rating: 4.8
+        reviewCount: 5
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_p703623"
+        available: true
   - rank: 3
     name: "楽天オリジナル 天然水 500mL×24本"
     brand: "楽天オリジナル"
-    price: 1244
+    price: 1310
     capacity: "500mL×24本（12L）"
-    pricePerUnit: "約104円/L"
+    pricePerUnit: "約109円/L"
     rating: 4.69
-    reviewCount: 2632
+    reviewCount: 2642
     features:
       - "飲み切りやすい500mLサイズ・24本入り"
       - "楽天市場限定販売のオリジナル天然水"

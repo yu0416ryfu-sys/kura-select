@@ -4,7 +4,7 @@ description: "入浴剤を1回あたりのコストで徹底比較。バスク�
 category: "bath-additive"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "入浴剤 バラエティ詰め合わせ 100個セット"
@@ -13,7 +13,7 @@ products:
     capacity: "100個（20種類アソート）"
     pricePerUnit: "約37円/個"
     rating: 4.64
-    reviewCount: 2054
+    reviewCount: 2055
     features:
       - "20種類をアソートした個包装の詰め合わせ"
       - "薬用入浴剤やバスソルトなど複数タイプを収録"
@@ -36,7 +36,7 @@ products:
     capacity: "100個セット"
     pricePerUnit: "約40円/個"
     rating: 4.56
-    reviewCount: 9984
+    reviewCount: 9985
     features:
       - "日本製の入浴剤を100個詰め合わせた福袋"
       - "商品ページの区分は化粧品"
@@ -115,7 +115,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fearth2001%2Fwp-003.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 2139
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/earth2001_wp-003"
         available: true
@@ -129,7 +129,7 @@ products:
     capacity: "150g×6個（900g）"
     pricePerUnit: "約1.6円/g"
     rating: 4.43
-    reviewCount: 4360
+    reviewCount: 4362
     features:
       - "純度99%以上の硫酸マグネシウム配合"
       - "好みの香りを6種類から自由に選べる個包装"
@@ -143,18 +143,18 @@ products:
       - "香り付きのため追い焚き・残り湯使用に注意"
     recommendedFor: "香りを楽しみたい方・エプソムソルト初心者の方・お試しに最適"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tm6bn.3rdw6b3c.g00tm6bn.3rdw7960/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibertylife%2F201028-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flibertylife%2Fi%2F10000500%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/libertylife/cabinet/sale/super/b_epsom_otameshi.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/libertylife/cabinet/sale/tujou/b_epsom_otameshi.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fb-epsom-05.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 1480
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/libertylife_b-epsom-05"
         available: true
         rating: 4.47
-        reviewCount: 15
+        reviewCount: 17
     genreId: "401163"
   - rank: 6
     name: "ミネラル鉱泉浴"
@@ -162,7 +162,7 @@ products:
     price: 4400
     capacity: "1L"
     rating: 4.66
-    reviewCount: 1578
+    reviewCount: 1579
     features:
       - "60種類以上の鉱物ミネラルをうたう液体の入浴剤"
       - "無香料・無着色"
@@ -220,7 +220,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4548514062191-3set.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 2230
         rating: 0
         reviewCount: 1
@@ -229,10 +229,10 @@ products:
   - rank: 8
     name: "水素入浴剤 アッシュアンド"
     brand: "SUISOSUM"
-    price: 1900
+    price: 3800
     capacity: "750g（30回分）"
     rating: 4.68
-    reviewCount: 7208
+    reviewCount: 7211
     features:
       - "水素化ホウ素Na・炭酸水素Naなどを配合した水素入浴料"
       - "無香料の国産品で、商品区分は化粧品"
@@ -247,13 +247,13 @@ products:
       - "機種によっては使えない場合があり、給湯器の説明書の確認が必要"
     recommendedFor: "無香料の粉末タイプを試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00szo9n.3rdw677a.g00szo9n.3rdw7c42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuisosum-shop%2Fhakusui%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuisosum-shop%2Fi%2F10000001%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/suisosum-shop/cabinet/h_/pc_01/750g/hakusui_sa_70.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/suisosum-shop/cabinet/h_/pc_01/750g/imgrc0112648564.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuisosum%2Fh-and-750.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 3800
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/suisosum_h-and-750"
         available: true
@@ -287,7 +287,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyuyanotemiyage%2F123636322.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 1300
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yuyanotemiyage_123636322"
         available: true
@@ -298,10 +298,10 @@ products:
   - rank: 10
     name: "木酢液 紀州備長炭 原液"
     brand: "紀州びお和歌山"
-    price: 1350
+    price: 1400
     capacity: "500ml"
     rating: 4.22
-    reviewCount: 6126
+    reviewCount: 6127
     features:
       - "紀州備長炭の炭焼きで採れた原液の木酢液"
       - "主成分は酢酸で、添加物なしとショップが説明"
@@ -328,7 +328,7 @@ products:
         available: true
         rating: 4.43
         reviewCount: 7
-    priceMax: 2700
+    priceMax: 2800
     genreId: "214816"
 tags:
   - "入浴剤"

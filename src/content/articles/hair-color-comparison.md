@@ -4,7 +4,7 @@ description: "ヘアボーテ・レフィーネ・KUROなど市販の白髪染�
 category: "hair-color"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -57,9 +57,9 @@ products:
   - rank: 3
     name: "エムズハーブカラートリートメント彩 500g"
     brand: "エムズハーブ（ピュール）"
-    price: 5940
+    price: 6600
     capacity: "500g"
-    pricePerUnit: "約12円/g"
+    pricePerUnit: "約13円/g"
     rating: 4.54
     reviewCount: 717
     features:
@@ -130,7 +130,7 @@ products:
     capacity: "350g"
     pricePerUnit: "約16円/g"
     rating: 4.28
-    reviewCount: 3214
+    reviewCount: 3221
     features:
       - "シャンプー・トリートメント・白髪染めを1本にしたクリームシャンプー（350g）"
       - "塩基性染料・HC染料に炭を配合（成分表示）"
@@ -143,7 +143,7 @@ products:
       - "購入者レビューでは、1回目は薄く、回数を重ねて濃くなったという声がある（染まり方は髪質やダメージで個人差があるとページに注記）"
     recommendedFor: "白髪が少なめで、シャンプーの置き換えで目立ちにくくしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s6b6n.3rdw6797.g00s6b6n.3rdw7ada/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fibiki-kenkyujyo%2Faz-711%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fibiki-kenkyujyo%2Fi%2F10000575%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ibiki-kenkyujyo/cabinet/08691637/1_260911_49off.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ibiki-kenkyujyo/cabinet/08691637/0711_01.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -243,7 +243,7 @@ products:
       - "使った日に育毛剤を使うと、色落ちや定着の弱さにつながることがあると注意書きがある"
     recommendedFor: "ジアミンを避けたく、乾いた髪に塗って時間をとれる方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q7o0n.3rdw64e7.g00q7o0n.3rdw7976/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgardenia%2Fhsrfl_001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgardenia%2Fi%2F10000696%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/imgrc0129010853.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gardenia/cabinet/07477010/07488588/hs_f/yahoo_hsrf260915.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

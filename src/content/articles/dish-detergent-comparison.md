@@ -4,7 +4,7 @@ description: "食器用洗剤を1mLあたりの単価で徹底比較。ジョイ
 category: "dish-detergent"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "ライオン チャーミーグリーン 業務用 詰め替え 4L コック付き"
@@ -77,9 +77,9 @@ products:
   - rank: 3
     name: "緑の魔女 キッチン 食器用洗剤 業務用 詰め替え 5L 無添加 無香料"
     brand: "ミマスクリーンケア（緑の魔女）"
-    price: 3170
+    price: 3180
     capacity: "5000mL"
-    pricePerUnit: "約0.63円/mL"
+    pricePerUnit: "約0.64円/mL"
     rating: 4.57
     reviewCount: 143
     features:
@@ -101,7 +101,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F9847345.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 3180
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/petkan_9847345"
         available: true
@@ -115,7 +115,7 @@ products:
     capacity: "1550mL×5個（7750mL）"
     pricePerUnit: "約0.64円/mL"
     rating: 4.76
-    reviewCount: 939
+    reviewCount: 940
     features:
       - "除菌もできる濃縮タイプの食器用洗剤"
       - "詰め替え用の超ジャンボサイズ"
@@ -135,8 +135,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/un84175/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-10"
+        matchStatus: "matched"
+        updatedAt: "2026-12-12"
         price: 4080
         rating: 0
         reviewCount: 0
@@ -181,8 +181,8 @@ products:
     brand: "P&G（ジョイ）"
     price: 2810
     capacity: "4L"
-    rating: 4.41
-    reviewCount: 39
+    rating: 4.43
+    reviewCount: 40
     features:
       - "コンパクト処方で少量でもよく落ちる"
       - "食洗機非対応・手洗い専用設計"

@@ -4,7 +4,7 @@ description: "エアコンフィルターのおすすめ10選を交換タイプ�
 category: "air-conditioner-filter"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -78,9 +78,9 @@ products:
   - rank: 3
     name: "エアコンフィルター 5枚入"
     brand: "東和産業"
-    price: 2151
+    price: 2390
     capacity: "5枚"
-    pricePerUnit: "約430円/枚"
+    pricePerUnit: "約478円/枚"
     rating: 4.23
     reviewCount: 30
     features:
@@ -99,7 +99,7 @@ products:
       - "単価は中程度"
     recommendedFor: "まとめ買いしたい、こまめに交換したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qqjzn.3rdw60ba.g00qqjzn.3rdw79fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkainan-zakka%2F902625%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkainan-zakka%2Fi%2F10002942%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kainan-zakka/cabinet/tz/ekf/tz_ekf5p_top_sl2.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kainan-zakka/cabinet/tz/ekf/tz_ekf5p_top.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

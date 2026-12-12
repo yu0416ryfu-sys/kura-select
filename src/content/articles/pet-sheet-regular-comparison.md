@@ -4,7 +4,7 @@ description: "犬猫用ペットシーツのレギュラーサイズを1枚あ�
 category: "pet-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "レギュラー 1200枚"
     pricePerUnit: "約4.0円/枚"
     rating: 4.65
-    reviewCount: 654
+    reviewCount: 657
     features:
       - "超薄型のレギュラー（約33×45cm）"
       - "1枚使ったらすぐ替える使い方を想定した業務用シーツ（販売ページの説明）"
@@ -70,7 +70,7 @@ products:
       - "サイズは購入時に選ぶので、レギュラーを選んでいるか確かめたい"
     recommendedFor: "1回ごとに替えながら、尿の色もこまめに見たい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pq2rn.3rdw6833.g00pq2rn.3rdw7f8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurosu%2F10025751%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurosu%2Fi%2F10025751%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurosu/cabinet/rakulogo/rakulogo25/r2403_00469.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurosu/cabinet/img016/55103458ku_1.jpg?_ex=128x128"
     offers:
       - provider: "amazon"
         label: "Amazon"
@@ -84,7 +84,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F55102162ku.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 4280
         rating: 4.51
         reviewCount: 2604
@@ -129,9 +129,9 @@ products:
   - rank: 4
     name: "コスパがいい ペットシーツ 薄型 レギュラー 800枚"
     brand: "PET THREE"
-    price: 4950
+    price: 5500
     capacity: "レギュラー 800枚"
-    pricePerUnit: "約6.2円/枚"
+    pricePerUnit: "約6.9円/枚"
     rating: 4.62
     reviewCount: 5178
     features:
@@ -153,8 +153,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdogwithme%2Fta223-521.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-10"
+        matchStatus: "matched"
+        updatedAt: "2026-12-12"
         price: 5500
         rating: 4.57
         reviewCount: 633
@@ -166,7 +166,7 @@ products:
     price: 4180
     capacity: "レギュラー 400枚"
     rating: 4.31
-    reviewCount: 6657
+    reviewCount: 6659
     features:
       - "厚型のレギュラー（約33×44cm）400枚"
       - "同じ店の1回使い捨ての薄型より厚く、留守にすることが多い家庭向け（販売ページの説明）"
@@ -185,7 +185,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fp315349.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 4980
         rating: 4.37
         reviewCount: 950
@@ -218,7 +218,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpickupplazashop%2Fpsar0800.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 3980
         rating: 4.47
         reviewCount: 650
@@ -251,7 +251,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpickupplazashop%2Fpsar0800.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 3980
         rating: 4.47
         reviewCount: 650
@@ -291,7 +291,7 @@ products:
         reviewCount: 2603
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kurosu_55102162ku"
         available: true
-    priceMax: 8900
+    priceMax: 9280
     genreId: "409755"
   - rank: 9
     name: "小林薬品 RABLISS 薄型ペットシーツ レギュラー 800枚"

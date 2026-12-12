@@ -4,15 +4,15 @@ description: "ブリタのポット型浄水器に使えるマクストラ規格
 category: "mineral-water"
 publishedAt: "2026-10-25"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
     name: "浄水カートリッジ ブリタ互換 4層フィルター ヤシガラ活性炭 12個セット"
     brand: "YJ暮らし"
-    price: 4099
+    price: 4590
     capacity: "12個"
-    pricePerUnit: "約342円/個"
+    pricePerUnit: "約383円/個"
     rating: 4.64
     reviewCount: 14
     features:
@@ -28,7 +28,7 @@ products:
       - "性能の数値は販売店の公表値で、第三者の試験結果ではない"
     recommendedFor: "交換の頻度が高い家庭で、互換品を大容量で買いたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uhs4n.3rdw6e20.g00uhs4n.3rdw714a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyj-planning%2Fs276-12set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyj-planning%2Fi%2F10000055%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yj-planning/cabinet/campaign/13823957/s276-12set-12ss.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yj-planning/cabinet/s276/s276-new-12pcs.jpg?_ex=128x128"
     genreId: "212495"
   - rank: 2
     name: "浄水器 交換用カートリッジ マクストラプロ互換 8個セット"
@@ -128,7 +128,7 @@ products:
     capacity: "8個"
     pricePerUnit: "約1079円/個"
     rating: 4.78
-    reviewCount: 27468
+    reviewCount: 27485
     features:
       - "ブリタ公式ショップが販売する日本仕様の純正カートリッジ"
       - "マクストラプロ規格のポット型浄水器に差し込んで使う"
@@ -150,8 +150,8 @@ products:
     price: 4721
     capacity: "3個"
     pricePerUnit: "約1574円/個"
-    rating: 4.54
-    reviewCount: 24
+    rating: 4.52
+    reviewCount: 25
     features:
       - "日本正規品の純正カートリッジ"
       - "交換目安は使用量に応じてメーカーが案内している"

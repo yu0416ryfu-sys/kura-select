@@ -4,7 +4,7 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -69,7 +69,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficetrust%2F014000.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 3979
         rating: 4.67
         reviewCount: 1938
@@ -103,7 +103,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaumall%2F50122592.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 4510
         rating: 4.4
         reviewCount: 55
@@ -116,7 +116,7 @@ products:
     capacity: "500枚×10冊（5000枚）"
     pricePerUnit: "約0.92円/枚"
     rating: 4.59
-    reviewCount: 1580
+    reviewCount: 1581
     features:
       - "ISO白色度約93%・坪量約68g/m²・紙厚約94μm（商品ページ表記）"
       - "コピー用紙の中ではやや厚めの紙厚"
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F550592.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 4598
         rating: 4.68
         reviewCount: 3646
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2Fy40138.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 4730
         rating: 4.65
         reviewCount: 110
@@ -282,9 +282,9 @@ products:
   - rank: 9
     name: "王子製紙 リサイクルコピー用紙 Newやまゆり100 A4 500枚×5冊"
     brand: "王子製紙"
-    price: 2838
+    price: 3256
     capacity: "500枚×5冊（2500枚）"
-    pricePerUnit: "約1.1円/枚"
+    pricePerUnit: "約1.3円/枚"
     rating: 4.46
     reviewCount: 59
     features:

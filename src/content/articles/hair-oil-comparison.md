@@ -4,7 +4,7 @@ description: "洗い流さないヘアオイルを1mLあたりの単価で比較
 category: "hair-oil"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -104,7 +104,7 @@ products:
   - rank: 4
     name: "精製ホホバオイル クリア"
     brand: "自然化粧品研究所"
-    price: 1000
+    price: 1189
     capacity: "100mL"
     rating: 4.66
     reviewCount: 2011
@@ -122,8 +122,8 @@ products:
       - "つけすぎると重くベタつくという声があり、髪には数滴から加減が必要"
     recommendedFor: "ヘアオイルとスキンケアオイルを兼用したい人・シンプルな成分処方を好む人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ps7en.3rdw689b.g00ps7en.3rdw765e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturalcosmetic%2F456840%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturalcosmetic%2Fi%2F10000564%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/jojobaoil-mk3.jpg?_ex=128x128"
-    priceMax: 6930
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/jojobaoil-mk2.jpg?_ex=128x128"
+    priceMax: 20790
     genreId: "216461"
   - rank: 5
     name: "N. ポリッシュオイル"
@@ -131,7 +131,7 @@ products:
     price: 2949
     capacity: "150mL"
     rating: 4.56
-    reviewCount: 1160
+    reviewCount: 1162
     features:
       - "全成分はゴマ油・サフラワー油・ヒマワリ種子油・ホホバ種子油など植物オイルが中心で、シリコーンの記載はない"
       - "タオルドライ後のアウトバス、乾いた髪の仕上げ、手や体の保湿に使える"
@@ -163,7 +163,7 @@ products:
   - rank: 6
     name: "オーガニックホホバオイル ゴールデン"
     brand: "自然化粧品研究所"
-    price: 1100
+    price: 630
     capacity: "20mL"
     rating: 4.71
     reviewCount: 2020
@@ -181,8 +181,8 @@ products:
       - "商品ページの説明文に、オーガニック認証の機関名の記載が見当たらない"
     recommendedFor: "オーガニックをうたうホホバオイルを少量から試したい人・頭皮マッサージと髪の両方に使いたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ps7en.3rdw689b.g00ps7en.3rdw765e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturalcosmetic%2F10000888%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturalcosmetic%2Fi%2F10000888%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/jojoba-gld-mksale2.jpg?_ex=128x128"
-    priceMax: 8415
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/jojoba-gld-mk2.jpg?_ex=128x128"
+    priceMax: 25245
     genreId: "216461"
   - rank: 7
     name: "LOA THE OIL"
@@ -190,7 +190,7 @@ products:
     price: 3520
     capacity: "100mL"
     rating: 4.64
-    reviewCount: 4913
+    reviewCount: 4926
     features:
       - "ブランシュ・シトラスベール・ジャスミンドレなど、複数の香りから選べる"
       - "ヘアのほか、手・爪・体やバスオイルとしても使えるマルチユースオイル"
@@ -241,13 +241,13 @@ products:
       - "本体の容量によっては詰め替え1袋が入りきらないという声がある"
     recommendedFor: "髪が太くまとまりにくい人・しっとりした質感が好みの人・香り付きヘアオイルが苦手な人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pixzn.3rdw6fcd.g00pixzn.3rdw761f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fymsk%2F597910%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fymsk%2Fi%2F10000461%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ymsk/cabinet/itemimg/11846527/597910_1_2603.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ymsk/cabinet/itemimg/thumb_logo/597910_1_2603.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fosharecafe%2F6016812.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 2563
         rating: 4.44
         reviewCount: 16

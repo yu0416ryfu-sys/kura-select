@@ -4,7 +4,7 @@ description: "毎日使える大容量シートマスクのおすすめ8選を1�
 category: "sheet-mask"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "50枚"
     pricePerUnit: "約18円/枚"
     rating: 4.56
-    reviewCount: 993
+    reviewCount: 994
     features:
       - "チャック付きの大袋に入った化粧品区分のマスク"
       - "香料・着色料・アルコールなどを使わない処方と表示"
@@ -92,7 +92,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbijinsyokunin%2F5gf-40-mail.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-05"
+        updatedAt: "2026-12-12"
         price: 1160
         rating: 0
         reviewCount: 1
@@ -124,13 +124,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3432411/"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4971710387926.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-05"
-        price: 898
-        rating: 4.44
-        reviewCount: 438
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_3432411"
+        updatedAt: "2026-12-12"
+        price: 1028
+        rating: 4.65
+        reviewCount: 31
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4971710387926"
         available: true
   - rank: 5
     name: "エビス ウルオイート モイスチャーフェイスマスクN 108枚"
@@ -139,7 +139,7 @@ products:
     capacity: "36枚×3袋（108枚）"
     pricePerUnit: "約42円/枚"
     rating: 4.6
-    reviewCount: 8125
+    reviewCount: 8126
     features:
       - "36枚入りの大袋が3袋。袋ごとに開けられる"
       - "全成分にエタノール・パラベン・香料の表示がない"
@@ -162,7 +162,7 @@ products:
     capacity: "21枚×2袋（42枚）"
     pricePerUnit: "約50円/枚"
     rating: 4.54
-    reviewCount: 8528
+    reviewCount: 8530
     features:
       - "5種のヒト型セラミドなど12種の美容成分を配合と表示"
       - "香料・パラベン・アルコールなど7つを使わない処方と表示"
@@ -183,10 +183,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fluire%2Fpxed12.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
+        updatedAt: "2026-12-12"
         price: 4160
         rating: 4.62
-        reviewCount: 178
+        reviewCount: 180
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/luire_pxed12"
         available: true
   - rank: 7

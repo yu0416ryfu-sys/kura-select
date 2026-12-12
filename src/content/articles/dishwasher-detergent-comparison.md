@@ -4,7 +4,7 @@ description: "食洗機用洗剤を1回あたりのコストで徹底比較。�
 category: "dishwasher-detergent"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "緑の魔女 オートキッチン 食洗機用洗剤 800g"
@@ -308,7 +308,7 @@ products:
     capacity: "450個"
     pricePerUnit: "約13円/個"
     rating: 4.81
-    reviewCount: 244
+    reviewCount: 245
     features:
       - "タブレットタイプの食洗機用洗剤"
       - "大容量のビッグパック3袋セット"

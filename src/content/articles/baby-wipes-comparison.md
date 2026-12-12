@@ -4,7 +4,7 @@ description: "赤ちゃん用おしりふきを1枚当たり価格で比較。�
 category: "baby-wipes"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "80枚×40個（3200枚）"
     pricePerUnit: "約1.3円/枚"
     rating: 4.78
-    reviewCount: 8671
+    reviewCount: 8679
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"
@@ -34,10 +34,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpigeon-shop%2F2000363s.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 4070
         rating: 4.78
-        reviewCount: 1814
+        reviewCount: 1835
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pigeon-shop_2000363s"
         available: true
     genreId: "205194"
@@ -83,8 +83,8 @@ products:
     price: 3980
     capacity: "90枚×24個（2160枚）"
     pricePerUnit: "約1.8円/枚"
-    rating: 4.63
-    reviewCount: 52
+    rating: 4.64
+    reviewCount: 53
     features:
       - "超純水を主成分にした日本製のおしりふき"
       - "パラベンとPGを配合しない処方"
@@ -127,10 +127,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flecdirect%2Fe242.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 2390
         rating: 4.67
-        reviewCount: 1080
+        reviewCount: 1081
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/lecdirect_e242"
         available: true
     genreId: "505416"
@@ -162,10 +162,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpigeon-shop%2F1039900.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 3414
         rating: 4.64
-        reviewCount: 121
+        reviewCount: 122
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pigeon-shop_1039900"
         available: true
   - rank: 6
@@ -195,7 +195,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F2617891.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 438
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_2617891"
         available: true

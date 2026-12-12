@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -182,7 +182,7 @@ products:
       - "開封後はその日のうちに食べきるよう案内している"
     recommendedFor: "有機の素材だけのおかゆを、まず1袋から試したい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u7q7n.3rdw6f2c.g00u7q7n.3rdw7284/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiople%2F4513280245239%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiople%2Fi%2F10003645%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/biople/cabinet/point/p10/4513280245239.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/biople/cabinet/10406205/4513280245239.jpg?_ex=128x128"
     genreId: "213980"
     offers:
       - provider: "yahoo"
@@ -198,9 +198,9 @@ products:
   - rank: 7
     name: "カインデスト プレミアム7ヶ月 離乳食セット 3種×2個"
     brand: "カインデスト"
-    price: 4174
+    price: 4911
     capacity: "400g（3種×2個）"
-    pricePerUnit: "約10円/g"
+    pricePerUnit: "約12円/g"
     rating: 4.58
     reviewCount: 24
     features:
@@ -215,7 +215,7 @@ products:
       - "温め方は商品ページの文字では確かめられなかった（パッケージで確認）"
     recommendedFor: "主食・おかず・副菜を少しずつそろえた1食分を試したい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00udj0n.3rdw673b.g00udj0n.3rdw76d5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthekindest%2Fmall-bfmmp06-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthekindest%2Fi%2F10000016%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/thekindest/cabinet/2616ss/mall-bfmmp06-b_15off.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/thekindest/cabinet/09782643/09782644/mall-bfmmp06-b.jpg?_ex=128x128"
     genreId: "213980"
 tags:
   - "ベビーフード 7ヶ月 おすすめ"

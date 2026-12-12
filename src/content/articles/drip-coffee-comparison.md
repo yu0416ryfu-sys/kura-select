@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
     rating: 4.66
-    reviewCount: 529
+    reviewCount: 530
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -34,35 +34,13 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F4628501.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 3780
         rating: 4.69
-        reviewCount: 296
+        reviewCount: 299
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_4628501"
         available: true
   - rank: 2
-    name: "澤井珈琲 ドリップバッグ ビタークラシック ビターゴールド 2種"
-    brand: "澤井珈琲"
-    price: 3999
-    capacity: "100袋（1袋7g）"
-    pricePerUnit: "約40円/袋"
-    rating: 4.72
-    reviewCount: 426
-    features:
-      - "ビタークラシックとビターゴールドを50袋ずつ詰めた2種の箱"
-      - "全種1袋7gで、賞味期限は330日以上と表示"
-      - "ビターゴールドは中深煎りで、苦過ぎず香ばしい味わいと店が表示"
-    pros:
-      - "開けたときの香りと、ほどよい苦味がよいという声"
-      - "リピートして飲み続けているという声"
-    cons:
-      - "ビターゴールドが焦げたように苦い、煎りすぎという声がある"
-      - "以前より香りや味が変わったという声がある"
-    recommendedFor: "苦味のあるブレンドを2種類、交互に飲みたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00powbn.3rdw6530.g00powbn.3rdw79a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fdp-clbg200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005067%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261204/sale/dp-clbg100_t_00.jpg?_ex=128x128"
-    genreId: "506539"
-  - rank: 3
     name: "UCC 職人の珈琲 ワンドリップコーヒー 深いコクのスペシャルブレンド"
     brand: "UCC"
     price: 4174
@@ -83,6 +61,28 @@ products:
     recommendedFor: "ミルクを入れて飲むことが多く、深煎りのコクを好む人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901201119101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10656111%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/101/4901201119101.jpg?_ex=128x128"
+    genreId: "506539"
+  - rank: 3
+    name: "澤井珈琲 ドリップバッグ ビタークラシック ビターゴールド 2種"
+    brand: "澤井珈琲"
+    price: 4444
+    capacity: "100袋（1袋7g）"
+    pricePerUnit: "約44円/袋"
+    rating: 4.72
+    reviewCount: 426
+    features:
+      - "ビタークラシックとビターゴールドを50袋ずつ詰めた2種の箱"
+      - "全種1袋7gで、賞味期限は330日以上と表示"
+      - "ビターゴールドは中深煎りで、苦過ぎず香ばしい味わいと店が表示"
+    pros:
+      - "開けたときの香りと、ほどよい苦味がよいという声"
+      - "リピートして飲み続けているという声"
+    cons:
+      - "ビターゴールドが焦げたように苦い、煎りすぎという声がある"
+      - "以前より香りや味が変わったという声がある"
+    recommendedFor: "苦味のあるブレンドを2種類、交互に飲みたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00powbn.3rdw6530.g00powbn.3rdw79a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fdp-clbg200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005067%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/thum/thum3/dp-clbg100_t_00.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 4
     name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"
@@ -113,7 +113,7 @@ products:
     capacity: "120袋（1袋8g）"
     pricePerUnit: "約53円/袋"
     rating: 4.38
-    reviewCount: 214
+    reviewCount: 215
     features:
       - "1袋8gの極細挽きで、名称はレギュラーコーヒー（粉）"
       - "賞味期間は製造日から19ヵ月と表示"
@@ -155,7 +155,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyukariya-enya%2Fagf-drip-special100.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 4980
         rating: 4.73
         reviewCount: 11
@@ -188,7 +188,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6646891.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 2283
         rating: 0
         reviewCount: 2
@@ -221,7 +221,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6608381.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 3689
         rating: 4.61
         reviewCount: 64

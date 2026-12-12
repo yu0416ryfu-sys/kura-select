@@ -4,7 +4,7 @@ description: "トイレ用洗剤9商品を塩素系・酸性・中性の液性�
 category: "toilet-cleaner"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-12"
 products:
   - rank: 1
     name: "ドメスト 除菌クリーナー 500ml×3個セット"
@@ -168,7 +168,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F47433692.html"
         matchStatus: "matched"
-        updatedAt: "2026-10-27"
+        updatedAt: "2026-12-12"
         price: 880
         rating: 0
         reviewCount: 2
@@ -234,9 +234,9 @@ products:
   - rank: 8
     name: "スクラビングバブル 超強力トイレクリーナー 10本セット"
     brand: "ジョンソン（スクラビングバブル）"
-    price: 2277
+    price: 2550
     capacity: "400g×10本"
-    pricePerUnit: "約0.57円/g"
+    pricePerUnit: "約0.64円/g"
     rating: 4.6
     reviewCount: 35
     features:
@@ -257,8 +257,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F542515.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-02"
-        price: 2277
+        updatedAt: "2026-12-12"
+        price: 2550
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_542515"
@@ -269,8 +269,8 @@ products:
     brand: "キバミおちーる"
     price: 1980
     capacity: "1000ml"
-    rating: 4.66
-    reviewCount: 125
+    rating: 4.67
+    reviewCount: 126
     features:
       - "塩酸（9.5%）を含む酸性の尿石除去剤"
       - "粘度のある洗浄液と横向きノズル。用途は陶器製のトイレの便器"
@@ -289,7 +289,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fle-cure%2Fim-1008473.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-12"
         price: 1980
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/le-cure_im-1008473"
         available: true
