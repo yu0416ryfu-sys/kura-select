@@ -4,7 +4,7 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiy-tool%2Fk825-0016.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 9853
         rating: 0
         reviewCount: 0
@@ -212,7 +212,7 @@ products:
     price: 3880
     capacity: "スーパーワイド 204枚"
     rating: 4.56
-    reviewCount: 15204
+    reviewCount: 15209
     features:
       - "薄型スーパーワイド204枚（同じページで厚型スーパーワイド104枚も選べる）"
       - "商品名に薄型は「1回使い切り」、厚型は「3回吸収」と表示"

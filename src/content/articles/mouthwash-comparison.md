@@ -239,11 +239,11 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falphanet%2F020-prf-005.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-08"
+        matchStatus: "matched"
+        updatedAt: "2026-12-12"
         price: 8250
         rating: 4.72
-        reviewCount: 74
+        reviewCount: 75
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/alphanet_020-prf-005"
         available: true
   - rank: 8
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnichinan25%2Fdr-wash.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-12"
         price: 2970
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/nichinan25_dr-wash"
         available: true

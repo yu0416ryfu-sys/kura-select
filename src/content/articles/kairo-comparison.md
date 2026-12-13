@@ -4,7 +4,7 @@ description: "使い捨てカイロのおすすめ10選を1個あたり単価で
 category: "kairo"
 publishedAt: "2026-09-23"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-ex%2F1197-4987067830008x16.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 9431
         rating: 4.94
         reviewCount: 16
@@ -69,7 +69,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-ex%2F1197-4987067829705x8.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 5573
         rating: 4.38
         reviewCount: 8
@@ -103,7 +103,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-ex%2F1197-4987067829309x8.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 5573
         rating: 5
         reviewCount: 9
@@ -115,7 +115,7 @@ products:
     price: 2850
     capacity: "120個"
     pricePerUnit: "約24円/個"
-    rating: 4.76
+    rating: 4.75
     reviewCount: 129
     features:
       - "約9.6×7cmのミニサイズで衣類に貼るタイプ"
@@ -137,7 +137,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ej35309/"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 2889
         rating: 0
         reviewCount: 2
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ej35309/"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 2889
         rating: 0
         reviewCount: 2

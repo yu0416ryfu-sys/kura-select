@@ -4,7 +4,7 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -71,8 +71,8 @@ products:
         matchStatus: "matched"
         updatedAt: "2026-12-12"
         price: 3979
-        rating: 4.67
-        reviewCount: 1938
+        rating: 4.68
+        reviewCount: 1939
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/officetrust_014000"
         available: true
   - rank: 3
@@ -183,8 +183,8 @@ products:
     price: 2399
     capacity: "500枚×5冊（2500枚）"
     pricePerUnit: "約0.96円/枚"
-    rating: 4.64
-    reviewCount: 267
+    rating: 4.63
+    reviewCount: 268
     features:
       - "10冊入りと同じ銘柄の5冊入り"
       - "白色度92%で、PEFC認証材を使った用紙"
@@ -205,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fofficetrust%2F014001.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 2286
         rating: 4.58
         reviewCount: 273
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9i2113.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 498
         rating: 4.28
         reviewCount: 39
@@ -307,8 +307,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F558458.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
-        price: 2970
+        updatedAt: "2026-12-12"
+        price: 3872
         rating: 4.36
         reviewCount: 11
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/cocodecow_558458"

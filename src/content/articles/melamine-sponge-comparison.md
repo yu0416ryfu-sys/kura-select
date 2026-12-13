@@ -4,7 +4,7 @@ description: "メラミンスポンジを1個の大きさと1個あたりのコ�
 category: "melamine-sponge"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -113,9 +113,9 @@ products:
   - rank: 4
     name: "毎日とりかえメラミンスポンジ 30個"
     brand: "ワイズ（商品名の表記）"
-    price: 306
+    price: 340
     capacity: "30個"
-    pricePerUnit: "約10円/個"
+    pricePerUnit: "約11円/個"
     rating: 0
     reviewCount: 0
     features:

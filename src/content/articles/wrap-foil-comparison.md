@@ -4,7 +4,7 @@ description: "ラップ・アルミホイルを1mあたりの価格で徹底比�
 category: "wrap-foil"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-13"
 products:
   - rank: 1
     name: "NEWクレラップ ミニミニ 15cm"
@@ -13,7 +13,7 @@ products:
     capacity: "15cm×50m"
     pricePerUnit: "約6.6円/m"
     rating: 4.85
-    reviewCount: 39
+    reviewCount: 40
     features:
       - "クレハのポリ塩化ビニリデン製ラップ・幅15cmのコンパクトタイプ"
       - "小さめサイズでハーフサイズ食器やコップにぴったり"

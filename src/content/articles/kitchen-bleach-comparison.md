@@ -4,7 +4,7 @@ description: "キッチン用漂白剤を1mLあたりのコストで徹底比較
 category: "kitchen-bleach"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-13"
 products:
   - rank: 1
     name: "花王 キッチンハイター 業務用 5kg×3本"
@@ -12,8 +12,8 @@ products:
     price: 4367
     capacity: "5kg×3本"
     pricePerUnit: "約0.29円/g"
-    rating: 4.86
-    reviewCount: 103
+    rating: 4.87
+    reviewCount: 104
     features:
       - "花王プロフェッショナルの業務用キッチンハイター（5kg×3本のケース）"
       - "成分は次亜塩素酸ナトリウム（塩素系）・界面活性剤・アルカリ剤（花王の業務用ページ）"

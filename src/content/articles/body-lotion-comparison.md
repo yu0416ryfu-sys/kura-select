@@ -4,7 +4,7 @@ description: "毎日のボディケアに使うローション・ボディミル
 category: "body-lotion"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -44,9 +44,9 @@ products:
   - rank: 2
     name: "ビオレu お風呂で使ううるおいミルク 無香料 300mL"
     brand: "花王（ビオレu）"
-    price: 620
+    price: 655
     capacity: "300mL"
-    pricePerUnit: "約2.1円/mL"
+    pricePerUnit: "約2.2円/mL"
     rating: 3.75
     reviewCount: 4
     features:
@@ -159,8 +159,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbettysbeauty%2F10910012.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
-        price: 1540
+        updatedAt: "2026-12-12"
+        price: 1545
         rating: 4.5
         reviewCount: 152
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/bettysbeauty_10910012"

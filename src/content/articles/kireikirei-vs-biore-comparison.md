@@ -3,7 +3,7 @@ title: "キレイキレイとビオレuどっちがいい？【2026年版】殺�
 description: "キレイキレイ（ライオン）とビオレu（花王）のハンドソープはどっちがいい？定番2ブランドの違いを、薬用殺菌成分の位置づけ・泡と液体の選択肢・1mLあたりの単価・肌あたりの4軸で徹底比較。用途別の使い分けも解説します。価格は毎週自動更新。"
 category: "hand-soap"
 publishedAt: "2026-08-31"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-13"
 articleType: "comparison"
 draft: false
 products:
@@ -218,7 +218,7 @@ products:
     capacity: "4800ml"
     pricePerUnit: "約0.87円/mL"
     rating: 4.71
-    reviewCount: 442
+    reviewCount: 443
     features:
       - "殺菌成分を配合した医薬部外品の薬用泡タイプ"
       - "シトラスフルーティの香り"
@@ -241,7 +241,7 @@ products:
     capacity: "450ml"
     pricePerUnit: "約1.1円/mL"
     rating: 4.8
-    reviewCount: 93
+    reviewCount: 94
     features:
       - "医薬部外品の薬用泡ハンドソープ詰め替え"
       - "店頭でも見つけやすい定番の大型サイズ"

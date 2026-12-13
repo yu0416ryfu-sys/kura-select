@@ -4,7 +4,7 @@ description: "洗い流さないヘアオイルを1mLあたりの単価で比較
 category: "hair-oil"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -131,7 +131,7 @@ products:
     price: 2949
     capacity: "150mL"
     rating: 4.56
-    reviewCount: 1162
+    reviewCount: 1163
     features:
       - "全成分はゴマ油・サフラワー油・ヒマワリ種子油・ホホバ種子油など植物オイルが中心で、シリコーンの記載はない"
       - "タオルドライ後のアウトバス、乾いた髪の仕上げ、手や体の保湿に使える"
@@ -166,7 +166,7 @@ products:
     price: 630
     capacity: "20mL"
     rating: 4.71
-    reviewCount: 2020
+    reviewCount: 2021
     features:
       - "全成分はホホバ種子油のみ。脱色せず脱臭したゴールデンタイプで、着色料・香料無添加、防腐剤フリー"
       - "20mLの遮光プラボトルから1000mLまで、サイズと容器を選べる"
@@ -190,7 +190,7 @@ products:
     price: 3520
     capacity: "100mL"
     rating: 4.64
-    reviewCount: 4926
+    reviewCount: 4934
     features:
       - "ブランシュ・シトラスベール・ジャスミンドレなど、複数の香りから選べる"
       - "ヘアのほか、手・爪・体やバスオイルとしても使えるマルチユースオイル"
@@ -226,7 +226,7 @@ products:
     price: 1100
     capacity: "75mL"
     rating: 4.75
-    reviewCount: 2952
+    reviewCount: 2953
     features:
       - "水を加えないアウトバストリートメント。全成分の先頭はシクロペンタシロキサン・ジメチコンで、海藻エキスやオリーブ果実油を配合"
       - "無香料・無着色で、防腐剤無添加"
@@ -261,7 +261,7 @@ products:
     price: 3300
     capacity: "50mL"
     rating: 4.59
-    reviewCount: 2557
+    reviewCount: 2558
     features:
       - "タオルドライした髪に使い、乾かしたあとの髪にも重ねづけできるヘアオイル"
       - "1プッシュ0.2ccのポンプで、ボブ〜セミロングは1回3〜4プッシュ、毎日1回で50mLが約60日の目安"

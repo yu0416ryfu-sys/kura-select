@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -129,8 +129,8 @@ products:
     price: 1199
     capacity: "70g"
     pricePerUnit: "約17円/g"
-    rating: 4.87
-    reviewCount: 223
+    rating: 4.88
+    reviewCount: 224
     features:
       - "広島県産ハーブ鶏のササミを低温乾燥したと説明"
       - "栄養添加物・香料・着色料・保存料を使っていないと表示"
@@ -152,7 +152,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkyusyusangyou%2Fdotwan-008.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-12"
         price: 1199
         rating: 4.96
         reviewCount: 23

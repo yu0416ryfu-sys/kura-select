@@ -4,7 +4,7 @@ description: "ローション配合の保湿ティッシュを肌あたりとコ
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -70,8 +70,8 @@ products:
     price: 1087
     capacity: "400枚（200組）×3個"
     pricePerUnit: "約1.8円/組"
-    rating: 4.58
-    reviewCount: 77
+    rating: 4.59
+    reviewCount: 78
     features:
       - "ティッシュペーパー本体のまとめ買い候補"
       - "箱タイプまたはソフトパックで選べる"

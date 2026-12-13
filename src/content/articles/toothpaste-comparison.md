@@ -4,7 +4,7 @@ description: "歯磨き粉をフッ素濃度・成分・コスパで徹底比較
 category: "toothpaste"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 products:
   - rank: 1
     name: "クリニカ アドバンテージ ハミガキ クールミント 130g×3本"
@@ -13,7 +13,7 @@ products:
     capacity: "130g×3本"
     pricePerUnit: "約3.4円/g"
     rating: 4.71
-    reviewCount: 337
+    reviewCount: 338
     features:
       - "フッ素1450ppm配合の薬用ハミガキ（医薬部外品）"
       - "歯垢を分解・除去する酵素デキストラナーゼを配合"
@@ -236,7 +236,7 @@ products:
     capacity: "120g"
     pricePerUnit: "約24円/g"
     rating: 4.61
-    reviewCount: 838
+    reviewCount: 839
     features:
       - "薬用ハイドロキシアパタイトを配合した薬用ハミガキ（医薬部外品）"
       - "全成分にフッ素の記載はない"

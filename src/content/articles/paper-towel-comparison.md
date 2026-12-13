@@ -4,7 +4,7 @@ description: "手拭き用ペーパータオルのおすすめ10選を、1枚（
 category: "kitchen-paper"
 publishedAt: "2026-10-14"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -124,13 +124,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitoman%2F50200041.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitoman%2F50200006.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
-        price: 3641
-        rating: 4.46
-        reviewCount: 13
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/itoman_50200041"
+        updatedAt: "2026-12-12"
+        price: 4411
+        rating: 4.67
+        reviewCount: 321
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/itoman_50200006"
         available: true
   - rank: 5
     name: "業務用 ペーパータオル 中判 ピュアソフトREG 200枚×30袋"
@@ -160,7 +160,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-miyaco%2F2012621.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 4785
         rating: 4.11
         reviewCount: 9
@@ -173,7 +173,7 @@ products:
     capacity: "200組×36袋"
     pricePerUnit: "約0.81円/組"
     rating: 4.84
-    reviewCount: 43
+    reviewCount: 44
     features:
       - "小判（170×218mm・商品ページ表記）の2枚重ね"
       - "ソフトタイプで蛍光染料不使用"
@@ -217,7 +217,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F529287.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         price: 4598
         rating: 4.51
         reviewCount: 35

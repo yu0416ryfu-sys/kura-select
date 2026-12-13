@@ -4,7 +4,7 @@ description: "インスタントコーヒーのおすすめ7選を、詰め替�
 category: "instant-coffee"
 articleType: "comparison"
 publishedAt: "2026-12-08"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -138,8 +138,8 @@ products:
     price: 4818
     capacity: "95g×5本（475g）"
     pricePerUnit: "約10円/g"
-    rating: 4.78
-    reviewCount: 78
+    rating: 4.79
+    reviewCount: 80
     features:
       - "ネスカフェの「つめかえ用製品」で、1本に約47杯分と表示"
       - "微粉砕した豆の粒を包み込む挽き豆包み製法で、カップの底に粒が見える"

@@ -4,7 +4,7 @@ description: "ハンドソープはどれが殺菌力とコスパを両立する
 category: "hand-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-13"
 products:
   - rank: 1
     name: "ビオレu 薬用 泡ハンドソープ つめかえ用 2L"
@@ -47,7 +47,7 @@ products:
     capacity: "4800ml"
     pricePerUnit: "約0.87円/mL"
     rating: 4.71
-    reviewCount: 442
+    reviewCount: 443
     features:
       - "薬用タイプの泡ハンドソープ"
       - "シトラスフルーティの香り"
@@ -93,7 +93,7 @@ products:
     capacity: "450ml"
     pricePerUnit: "約1.1円/mL"
     rating: 4.8
-    reviewCount: 93
+    reviewCount: 94
     features:
       - "医薬部外品の殺菌成分配合で手指の細菌を洗い流す薬用タイプ"
       - "泡状で出てくる詰め替え用大型サイズ"
@@ -196,7 +196,7 @@ products:
     capacity: "300ml"
     pricePerUnit: "約1.8円/mL"
     rating: 4.74
-    reviewCount: 562
+    reviewCount: 563
     features:
       - "香料・防腐剤・着色料などの添加物を一切使用しない無添加処方"
       - "赤ちゃんから大人まで使える石けん由来の洗浄成分"
@@ -239,7 +239,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsantelabo%2Fj0030012.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 848
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/santelabo_j0030012"
         available: true

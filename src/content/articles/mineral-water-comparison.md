@@ -4,7 +4,7 @@ description: "サントリー・アサヒ・エビアンなど人気の天然水
 category: "mineral-water"
 publishedAt: "2026-05-23"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -36,8 +36,8 @@ products:
     price: 1693
     capacity: "2L×9本（18L）"
     pricePerUnit: "約94円/L"
-    rating: 4.43
-    reviewCount: 23
+    rating: 4.46
+    reviewCount: 24
     features:
       - "ラベルを貼り付けないラベルレスボトルでリサイクルが簡単"
       - "軟水・弱アルカリ性（pH8前後）"
@@ -71,7 +71,7 @@ products:
     capacity: "500mL×24本（12L）"
     pricePerUnit: "約109円/L"
     rating: 4.69
-    reviewCount: 2642
+    reviewCount: 2647
     features:
       - "飲み切りやすい500mLサイズ・24本入り"
       - "楽天市場限定販売のオリジナル天然水"
@@ -110,6 +110,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tko0n.3rdw6dd0.g00tko0n.3rdw7f7e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmita-house%2F10000028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmita-house%2Fi%2F10000028%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mita-house/cabinet/compass1694495531.jpg?_ex=128x128"
     genreId: "201351"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/hh05492/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-12"
+        price: 1184
+        rating: 4.88
+        reviewCount: 26
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_hh05492"
+        available: true
   - rank: 5
     name: "クリスタルガイザー 天然水"
     brand: "Crystal Geyser"
@@ -137,7 +148,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmeshiya%2F001-0010-001-spu1712.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-12"
         price: 3240
         rating: 4.4
         reviewCount: 578
@@ -192,13 +203,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F9416005.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2Fs01176.html"
         matchStatus: "pending"
-        updatedAt: "2026-08-04"
-        price: 5230
-        rating: 4
-        reviewCount: 21
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/irisplaza_9416005"
+        updatedAt: "2026-12-12"
+        price: 4980
+        rating: 4.46
+        reviewCount: 367
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kilat_s01176"
         available: true
     genreId: "201351"
   - rank: 8

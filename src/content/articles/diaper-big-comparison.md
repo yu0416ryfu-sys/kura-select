@@ -4,7 +4,7 @@ description: "BIGサイズ・スーパービッグサイズの紙おむつを1�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-13"
 products:
   - rank: 1
     name: "エリエール　グーン　スーパービッグ　テープ止めタイプ"
@@ -36,14 +36,14 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_60000000002751"
         available: true
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-12"
         rating: 4
         reviewCount: 3
     genreId: "205198"
   - rank: 2
     name: "グーンプラス テープ BIGサイズ 38枚"
     brand: "大王製紙（グーンプラス）"
-    price: 2610
+    price: 2599
     capacity: "38枚（BIGサイズ・12〜20kg）"
     rating: 0
     reviewCount: 0
@@ -73,7 +73,7 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "551689"
-    pricePerUnit: "約69円/枚"
+    pricePerUnit: "約68円/枚"
   - rank: 3
     name: "グーン スーパーBIG テープ"
     brand: "グーン（大王製紙）"

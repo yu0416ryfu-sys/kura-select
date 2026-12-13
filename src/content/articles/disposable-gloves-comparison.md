@@ -4,7 +4,7 @@ description: "使い捨て手袋を1枚あたりのコストで徹底比較。�
 category: "disposable-gloves"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 products:
   - rank: 1
     name: "PVC手袋 粉なし 2000枚（100枚×20箱）"
@@ -31,13 +31,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbetter-tech-life%2Fpvc-2000-plan.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbetter-tech-life%2Fpvc-2000.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
-        price: 6785
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/better-tech-life_pvc-2000-plan"
+        updatedAt: "2026-12-12"
+        price: 6775
+        rating: 4.72
+        reviewCount: 75
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/better-tech-life_pvc-2000"
         available: true
   - rank: 2
     name: "PVCグローブ 100枚×20箱"
@@ -142,8 +142,8 @@ products:
     brand: "ワークアップ"
     price: 407
     capacity: "100枚"
-    rating: 4.59
-    reviewCount: 147
+    rating: 4.57
+    reviewCount: 148
     features:
       - "塩化ビニール製・粉なし・ラテックスフリーの左右兼用"
       - "Mサイズ1枚4.5gと、一般的な薄手（3.0〜3.5g）より厚めをうたう"
@@ -264,7 +264,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.7
-    reviewCount: 1660
+    reviewCount: 1663
     features:
       - "ニトリルゴム製・粉なしの左右兼用（1箱100枚）"
       - "SS〜LL の5サイズ、白・青・黒"

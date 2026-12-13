@@ -58,7 +58,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/9824670/"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-12"
         price: 980
         rating: 4.39
         reviewCount: 551
@@ -124,13 +124,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4971710387926.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/3432411/"
         matchStatus: "pending"
         updatedAt: "2026-12-12"
-        price: 1028
-        rating: 4.65
-        reviewCount: 31
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4971710387926"
+        price: 898
+        rating: 4.44
+        reviewCount: 439
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_3432411"
         available: true
   - rank: 5
     name: "エビス ウルオイート モイスチャーフェイスマスクN 108枚"

@@ -4,7 +4,7 @@ description: "使い捨て不織布マスクを1枚あたりで比較。大容�
 category: "mask"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 products:
   - rank: 1
     name: "WEIMALL 不織布カラーマスク 立体3D 50枚"
@@ -55,13 +55,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnekogoro-2022%2Felleoirmask-surgical100.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseedeck%2Fdos006-2.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-10"
-        price: 3580
+        updatedAt: "2026-12-12"
+        price: 1900
         rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/nekogoro-2022_elleoirmask-surgical100"
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/seedeck_dos006-2"
         available: true
   - rank: 3
     name: "ユニ・チャーム 超快適マスク プリーツタイプ ふつう 50枚"
@@ -137,7 +137,7 @@ products:
     price: 264
     capacity: "50枚"
     rating: 4.2
-    reviewCount: 22285
+    reviewCount: 22291
     features:
       - "使い捨て不織布マスク"
       - "日常使いしやすい枚数"

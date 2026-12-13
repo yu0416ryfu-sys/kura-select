@@ -4,7 +4,7 @@ description: "浴室排水口ヘアキャッチャーを1個あたりのコス�
 category: "bath-drain-hair-catcher"
 publishedAt: "2026-06-04"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 draft: false
 products:
   - rank: 1
@@ -37,7 +37,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約1580円/個"
     rating: 4.23
-    reviewCount: 969
+    reviewCount: 970
     features:
       - "ステンレス製の排水口ゴミ受け"
       - "排水口ネット付きのセット"
@@ -70,7 +70,7 @@ products:
     price: 1980
     capacity: "1個"
     rating: 4.64
-    reviewCount: 711
+    reviewCount: 712
     features:
       - "浴室排水口向けのネットホルダー"
       - "排水口ネットを隠しやすい構造"
@@ -117,7 +117,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2420円/個"
     rating: 4.7
-    reviewCount: 2815
+    reviewCount: 2820
     features:
       - "TOTO対応サイズのヘアーキャッチャー"
       - "浴室排水口向けのステンレス製"
@@ -140,7 +140,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2530円/個"
     rating: 4.63
-    reviewCount: 5619
+    reviewCount: 5633
     features:
       - "浴室排水口向けのステンレス製"
       - "マグネット式のヘアーキャッチャー"
@@ -222,13 +222,13 @@ products:
       - "ステンレス製を探している方には向かない"
     recommendedFor: "ネット不要のヘアキャッチャーを試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qbprn.3rdw6618.g00qbprn.3rdw72bd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-tokutoku%2Fkurukurupoictype%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-tokutoku%2Fi%2F10048019%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-tokutoku/cabinet/09003099/raku2/tokutoku/45803568400492set.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-tokutoku/cabinet/09003099/raku2/toku5/4580356840049s.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffabric-cute%2F4580356840049.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-12"
         price: 1180
         rating: 4.59
         reviewCount: 27
