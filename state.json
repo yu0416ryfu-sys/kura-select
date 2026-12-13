@@ -150,7 +150,7 @@
 "rk:cat-land/9214406":{"productKey":"rk:cat-land/9214406","itemCode":"cat-land/9214406","status":"ok","price":6476,"priceMin":6476,"priceMax":12144,"pointRate":1,"pointRateStartTime":null,"pointRateEndTime":null},
 "rk:cat-land/9217328":{"productKey":"rk:cat-land/9217328","itemCode":"cat-land/9217328","status":"ok","price":5759,"priceMin":5759,"priceMax":21598,"pointRate":1,"pointRateStartTime":null,"pointRateEndTime":null},
 "rk:cerapure/kf-22":{"productKey":"rk:cerapure/kf-22","itemCode":"cerapure/kf-22","status":"untracked","price":null,"priceMin":null,"priceMax":null,"pointRate":null,"pointRateStartTime":null,"pointRateEndTime":null},
-"rk:chanet/196962":{"productKey":"rk:chanet/196962","itemCode":"chanet/196962","status":"ok","price":1672,"priceMin":1672,"priceMax":1672,"pointRate":1,"pointRateStartTime":null,"pointRateEndTime":null},
+"rk:chanet/196962":{"productKey":"rk:chanet/196962","itemCode":"chanet/196962","status":"unavailable","price":null,"priceMin":null,"priceMax":null,"pointRate":null,"pointRateStartTime":null,"pointRateEndTime":null},
 "rk:chanet/201962":{"productKey":"rk:chanet/201962","itemCode":"chanet/201962","status":"ok","price":11481,"priceMin":11481,"priceMax":11481,"pointRate":1,"pointRateStartTime":null,"pointRateEndTime":null},
 "rk:chanet/284018":{"productKey":"rk:chanet/284018","itemCode":"chanet/284018","status":"ok","price":5280,"priceMin":5280,"priceMax":5280,"pointRate":1,"pointRateStartTime":null,"pointRateEndTime":null},
 "rk:chanet/75294":{"productKey":"rk:chanet/75294","itemCode":"chanet/75294","status":"ok","price":4007,"priceMin":4007,"priceMax":4007,"pointRate":1,"pointRateStartTime":null,"pointRateEndTime":null},
