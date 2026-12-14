@@ -35,6 +35,7 @@ import SaleBanner from "../components/article/SaleBanner.astro";
 import FaqList from "../components/article/FaqList.astro";
 import AdSlot from "../components/article/AdSlot.astro";
 import { getActivePlacement } from "../../scripts/lib/ad-placements.mjs";
+import { errorReportHref } from "../lib/error-report";
 
 const linkProviders = getEnabledAffiliateProvidersFromEnv(import.meta.env);
 const priceProviders = getStaticAffiliateProvidersFromEnv(import.meta.env);
@@ -409,6 +410,23 @@ const productJsonLds = products
             </div>
           </section>
         )}
+
+        {/*
+          誤り報告の導線（全記事・1か所）。すべての CTA より下に置き、送客導線を邪魔しない。
+          リンク先は /contact/#report=<記事ID>。フラグメントなのでサーバー・Formspree に送られず、
+          お問い合わせページが関連ページURLと件名を事前入力する（src/lib/error-report.ts）。
+          価格の差は報告対象に含めない（週次で自動更新するため）。
+          data-nosnippet は div・span・section にだけ効くので <p> にしない。
+          計画書 IMPLEMENTATION_PLAN_ERROR_REPORT_LINK_2026-12-15.md
+        */}
+        <div data-nosnippet class="mt-10 text-sm leading-relaxed text-[var(--color-text-sub)]">
+          商品名・内容量・リンク先・説明などに誤りを見つけたら、<a
+            href={errorReportHref(article.id)}
+            data-ga-event="click_error_report"
+            data-ga-placement="article_end"
+            class="font-medium text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
+          >誤りを報告する</a>からお知らせください。内容を確認し、必要に応じて記事に反映します。
+        </div>
 
         <!-- アフィリエイト表記 -->
         <div class="mt-10 p-4 bg-amber-50 rounded-xl border border-amber-200 text-sm text-amber-800">
