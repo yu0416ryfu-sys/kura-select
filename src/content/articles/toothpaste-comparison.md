@@ -4,7 +4,7 @@ description: "歯磨き粉をフッ素濃度・成分・コスパで徹底比較
 category: "toothpaste"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "クリニカ アドバンテージ ハミガキ クールミント 130g×3本"
@@ -82,7 +82,7 @@ products:
     capacity: "100g"
     pricePerUnit: "約13円/g"
     rating: 4.3
-    reviewCount: 11124
+    reviewCount: 11123
     features:
       - "炭酸カルシウムとヒドロキシアパタイトを研磨剤に使うペースト（化粧品）"
       - "フッ素とラウリル硫酸ナトリウムを使わない処方"
@@ -115,7 +115,7 @@ products:
     brand: "RUKEN"
     price: 328
     capacity: "パウダー5g + ペースト15g（計20g）"
-    pricePerUnit: "約16.4円/g"
+    pricePerUnit: "約16円/g"
     rating: 4.19
     reviewCount: 4760
     features:
@@ -201,7 +201,7 @@ products:
     capacity: "55g"
     pricePerUnit: "約23円/g"
     rating: 4.31
-    reviewCount: 3289
+    reviewCount: 3291
     features:
       - "炭酸カルシウムとハイドロキシアパタイトを研磨剤に使う粉タイプ（化粧品）"
       - "フッ素とラウリル硫酸ナトリウムを使わない処方"
@@ -271,7 +271,7 @@ products:
     capacity: "20g"
     pricePerUnit: "約90円/g"
     rating: 4.35
-    reviewCount: 771
+    reviewCount: 772
     features:
       - "卵殻アパタイトを高配合した粉タイプ（化粧品）"
       - "フッ素と発泡剤を使わない処方をうたう"

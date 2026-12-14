@@ -4,7 +4,7 @@ description: "ジェルボール洗剤を1個あたりのコストで比較し�
 category: "laundry-detergent"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "アリエール ジェルボール4D 微香 詰め替え メガジャンボ"
@@ -33,7 +33,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987176194398.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 1986
         rating: 4.78
         reviewCount: 9
@@ -46,8 +46,8 @@ products:
     price: 2997
     capacity: "89個"
     pricePerUnit: "約34円/個"
-    rating: 4.83
-    reviewCount: 103
+    rating: 4.84
+    reviewCount: 104
     features:
       - "部屋干し時の生乾き臭に狙いを定めた処方"
       - "汗をかいた衣類・運動着の皮脂汚れに対応"
@@ -100,7 +100,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4987176284556.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 2580
         rating: 0
         reviewCount: 2
@@ -307,7 +307,7 @@ products:
     price: 3980
     capacity: "100個"
     rating: 4.75
-    reviewCount: 51
+    reviewCount: 52
     features:
       - "1袋の入り数が最大級のテラジャンボサイズ"
       - "部屋干しと運動着の両方を想定した処方"

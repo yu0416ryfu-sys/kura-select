@@ -4,7 +4,7 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 draft: false
 products:
   - rank: 1
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkilat%2F9i2113.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 498
         rating: 4.28
         reviewCount: 39
@@ -307,7 +307,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F558458.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 3872
         rating: 4.36
         reviewCount: 11

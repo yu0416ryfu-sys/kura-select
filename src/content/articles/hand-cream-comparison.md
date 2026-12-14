@@ -4,7 +4,7 @@ description: "ハンドクリームをコスパ・保湿力・成分で徹底比
 category: "hand-cream"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "ユースキン ハンドクリーム つけかえパウチ 180g"
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987353190618.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 1210
         rating: 0
         reviewCount: 1
@@ -105,7 +105,7 @@ products:
     capacity: "80g"
     pricePerUnit: "約31円/g"
     rating: 4.61
-    reviewCount: 1994
+    reviewCount: 1995
     features:
       - "80g入りのジャータイプ（商品区分は化粧品）"
       - "無香料で香りが苦手な方も使いやすい"
@@ -126,10 +126,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenman-hompo%2Fth003.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-19"
+        updatedAt: "2026-12-14"
         price: 2500
         rating: 4.61
-        reviewCount: 379
+        reviewCount: 381
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tenman-hompo_th003"
         available: true
     genreId: "304759"
@@ -182,12 +182,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fru-collagen%2F3303a.html"
         matchStatus: "matched"
-        updatedAt: "2026-11-29"
+        updatedAt: "2026-12-14"
         price: 330
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ru-collagen_3303a"
         available: true
-        rating: 4.27
-        reviewCount: 15
+        rating: 4.31
+        reviewCount: 16
     priceMax: 440
     genreId: "304759"
   - rank: 7
@@ -196,7 +196,7 @@ products:
     price: 2200
     capacity: "43g"
     rating: 4.7
-    reviewCount: 752
+    reviewCount: 753
     features:
       - "合成香料・合成着色料不使用をうたうハンドクリーム（商品区分は化粧品）"
       - "コラーゲン・ヒアルロン酸・セラミドを保湿成分として配合"
@@ -296,7 +296,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeautyhoney%2Fm-c-lt-040.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-14"
         price: 1480
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/beautyhoney_m-c-lt-040"
         available: true

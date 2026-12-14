@@ -4,7 +4,7 @@ description: "デンタルプロ・GUMなど人気ブランドの歯間ブラシ
 category: "toothpaste"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-14"
 draft: false
 products:
   - rank: 1
@@ -226,13 +226,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fimprove-your-qol%2F49016162179114.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fimprove-your-qol%2F49016162178984.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
-        price: 1900
-        rating: 5
-        reviewCount: 13
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/improve-your-qol_49016162179114"
+        updatedAt: "2026-12-14"
+        price: 1820
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/improve-your-qol_49016162178984"
         available: true
   - rank: 8
     name: "DENT.EX 歯間ブラシ 4本×4個"
@@ -241,7 +241,7 @@ products:
     capacity: "4本×4個"
     pricePerUnit: "約113円/本"
     rating: 4.86
-    reviewCount: 100
+    reviewCount: 101
     features:
       - "L字型（110°のアングル・85mm のホルダー）"
       - "「超合金SAワイヤー」を採用し、4S〜LL から選べる"

@@ -4,7 +4,7 @@ description: "大人用紙おむつ・尿とりパッドのおすすめ10選を1
 category: "adult-diaper"
 publishedAt: "2026-06-14"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "ひまわり にっこり緑茶パッド 2回吸収 300枚"
@@ -13,7 +13,7 @@ products:
     capacity: "300枚"
     pricePerUnit: "約21円/枚"
     rating: 4.7
-    reviewCount: 1142
+    reviewCount: 1143
     features:
       - "男女共用の尿とりパッド（24×53cm・約2回分）"
       - "緑茶シート配合（販売ページの説明は消臭・抗菌）"
@@ -102,7 +102,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawari-kaigo%2Fg00170.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 7722
         rating: 4.5
         reviewCount: 102
@@ -116,7 +116,7 @@ products:
     capacity: "96枚"
     pricePerUnit: "約66円/枚"
     rating: 4.71
-    reviewCount: 452
+    reviewCount: 453
     features:
       - "男女兼用のパンツタイプ（Mサイズ・適合ウエスト60〜90cm）"
       - "約2回分の薄型吸収体・全面通気構造"
@@ -136,7 +136,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawari-kaigo%2F5817.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 6336
         rating: 4.51
         reviewCount: 81
@@ -238,7 +238,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimawari-kaigo%2F5819.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 6336
         rating: 4.68
         reviewCount: 75
@@ -274,7 +274,7 @@ products:
     price: 3899
     capacity: "120枚"
     rating: 4.75
-    reviewCount: 846
+    reviewCount: 847
     features:
       - "男女共用のパンツタイプ（S〜XL・約2回分）"
       - "1枚ずつの個包装（XL の20枚入りを除く）"

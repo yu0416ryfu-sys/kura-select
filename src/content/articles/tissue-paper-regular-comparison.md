@@ -4,7 +4,7 @@ description: "普段使いのティッシュペーパーを1組あたりの価�
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "200組×60箱（12,000組）"
     pricePerUnit: "約0.44円/組"
     rating: 4.8
-    reviewCount: 1625
+    reviewCount: 1626
     features:
       - "1箱400枚（200組）・5箱パック×12の60箱入り"
       - "シートサイズ198×206mm（2023年10月に198×216mmから変更）"

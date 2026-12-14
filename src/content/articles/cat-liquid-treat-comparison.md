@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-14"
 draft: false
 products:
   - rank: 1

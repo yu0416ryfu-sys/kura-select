@@ -4,7 +4,7 @@ description: "シャンプーを1mLあたりの価格と仕上がりで比較。
 category: "shampoo"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "メリット シャンプー つめかえ用 1800mL×2セット"
@@ -66,10 +66,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4550516487117.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-14"
         price: 1000
-        rating: 4.86
-        reviewCount: 7
+        rating: 4.8
+        reviewCount: 5
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4550516487117"
         available: true
   - rank: 3
@@ -78,8 +78,8 @@ products:
     price: 840
     capacity: "800mL"
     pricePerUnit: "約1.1円/mL"
-    rating: 4.72
-    reviewCount: 276
+    rating: 4.73
+    reviewCount: 277
     features:
       - "化粧品。弱酸性、ノンシリコーン（シリコーンフリー）と表示"
       - "8種類のアミノ酸とアロエベラ葉エキスの配合をうたう"
@@ -99,7 +99,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fazzurro%2F10024344.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 840
         rating: 4.63
         reviewCount: 156
@@ -132,7 +132,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F651637.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 2299
         rating: 0
         reviewCount: 0
@@ -187,7 +187,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4987176100306.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 710
         rating: 0
         reviewCount: 0
@@ -220,10 +220,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4901301367938.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 590
-        rating: 4.68
-        reviewCount: 73
+        rating: 4.69
+        reviewCount: 74
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_4901301367938"
         available: true
   - rank: 8
@@ -253,10 +253,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fimprove-your-qol%2F49014177017013.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
-        price: 2080
-        rating: 4.81
-        reviewCount: 53
+        updatedAt: "2026-12-14"
+        price: 1940
+        rating: 4.8
+        reviewCount: 54
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/improve-your-qol_49014177017013"
         available: true
 tags:

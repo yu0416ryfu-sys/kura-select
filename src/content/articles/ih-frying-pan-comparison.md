@@ -4,7 +4,7 @@ description: "IH対応フライパンを26cm中心に7製品比較。軽量タ�
 category: "cooking-pot"
 publishedAt: "2026-06-06"
 articleType: "comparison"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 draft: false
 products:
   - rank: 1
@@ -55,13 +55,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco3/item/ua39641/"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco3/item/ua39643/"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
-        price: 2178
+        updatedAt: "2026-12-14"
+        price: 2508
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco3_ua39641"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco3_ua39643"
         available: true
     genreId: "215927"
   - rank: 3
@@ -195,7 +195,7 @@ products:
     price: 1998
     capacity: "1個"
     rating: 4.51
-    reviewCount: 348
+    reviewCount: 349
     features:
       - "楽天市場で取り扱いのある追加候補"
       - "日用品として使いやすい定番タイプ"
@@ -215,7 +215,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wkj6918/"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 6180
         rating: 0
         reviewCount: 0

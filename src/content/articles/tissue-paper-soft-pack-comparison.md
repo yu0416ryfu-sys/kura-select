@@ -4,7 +4,7 @@ description: "箱なしで省スペースなソフトパックティッシュを
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-14"
 draft: false
 products:
   - rank: 1
@@ -102,8 +102,8 @@ products:
     brand: "王子ネピア"
     price: 5980
     capacity: "200組×5パック×18個"
-    rating: 4.6
-    reviewCount: 10
+    rating: 4.64
+    reviewCount: 11
     features:
       - "1パック200組（400枚）の2枚重ね・5パック×18個の90パック"
       - "シートは よこ174×たて190mm"

@@ -4,7 +4,7 @@ description: "キッチンペーパーを1枚あたりのコストで徹底比�
 category: "kitchen-paper"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "ネピア 激吸収 キッチンタオル 4ロール×12パック（100カット）"
@@ -42,6 +42,29 @@ products:
         matchNotes: "capacity不一致: capacity不一致"
     genreId: "100632"
   - rank: 2
+    name: "エリエール 超吸収キッチンタオル 70カット×4ロール×12パック"
+    brand: "大王製紙（エリエール）"
+    price: 5698
+    capacity: "70カット×48ロール（3360枚）"
+    pricePerUnit: "約1.7円/枚"
+    rating: 4.6
+    reviewCount: 219
+    features:
+      - "独自のフェルト構造で圧倒的な吸水力"
+      - "1枚で雑巾1枚分の吸水量"
+      - "水に濡れても破れにくい高強度"
+    pros:
+      - "吸水力が通常品の約2倍"
+      - "1枚で済むので結果的にコスパが良い"
+      - "水拭きにも使える強度"
+    cons:
+      - "12パック入りのまとめ買いなので置き場所が要る"
+      - "薄手のキッチンペーパーに慣れていると厚く感じる"
+    recommendedFor: "吸水力重視の方・水回りの掃除にも使いたい方・品質重視の方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F14506%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10645679%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/506/14506.jpg?_ex=128x128"
+    genreId: "100632"
+  - rank: 3
     name: "スコッティ ファイン 3倍巻き キッチンタオル 150カット 4ロール×4パック"
     brand: "日本製紙クレシア（スコッティ）"
     price: 4611
@@ -76,7 +99,7 @@ products:
         reviewCount: 4
         matchNotes: "capacity不一致: capacity不一致"
     genreId: "100632"
-  - rank: 3
+  - rank: 4
     name: "リード クッキングペーパー プロ用 中サイズ 100枚×2ロール×8袋"
     brand: "リード"
     price: 7440
@@ -109,29 +132,6 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/fujinamisquare_100093601"
         available: true
-    genreId: "100632"
-  - rank: 4
-    name: "エリエール 超吸収キッチンタオル 70カット×4ロール×12パック"
-    brand: "大王製紙（エリエール）"
-    price: 5698
-    capacity: "70カット×48ロール（3360枚）"
-    pricePerUnit: "約1.7円/枚"
-    rating: 4.6
-    reviewCount: 219
-    features:
-      - "独自のフェルト構造で圧倒的な吸水力"
-      - "1枚で雑巾1枚分の吸水量"
-      - "水に濡れても破れにくい高強度"
-    pros:
-      - "吸水力が通常品の約2倍"
-      - "1枚で済むので結果的にコスパが良い"
-      - "水拭きにも使える強度"
-    cons:
-      - "12パック入りのまとめ買いなので置き場所が要る"
-      - "薄手のキッチンペーパーに慣れていると厚く感じる"
-    recommendedFor: "吸水力重視の方・水回りの掃除にも使いたい方・品質重視の方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F14506%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10645679%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/506/14506.jpg?_ex=128x128"
     genreId: "100632"
   - rank: 5
     name: "リード クッキングペーパー スマートタイプ 36枚×24パック"

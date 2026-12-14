@@ -4,7 +4,7 @@ description: "父の日に贈りやすい実用ギフトを比較。名入れボ
 category: "gift"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-14"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4955287917984.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-14"
         price: 3800
         rating: 0
         reviewCount: 0
@@ -62,7 +62,7 @@ products:
       - "ネクタイを使わない方にはシーンが限られる"
     recommendedFor: "ビジネスマンの父親に名入れの特別なネクタイを贈りたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tbstn.3rdw672e.g00tbstn.3rdw75f5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F104-tenfour%2Fnecktie-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F104-tenfour%2Fi%2F10001418%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/104-tenfour/cabinet/shohin01/shohin02/necktie_01.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/104-tenfour/cabinet/shohin01/shohin04/necktie-01.jpg?_ex=128x128"
     genreId: "502429"
   - rank: 3
     name: "LAMY safari ボールペン"
@@ -158,13 +158,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fundieshop%2Fpr53-827480pkz3.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaido-selection%2F014-209.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
-        price: 5830
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/undieshop_pr53-827480pkz3"
+        updatedAt: "2026-12-14"
+        price: 4380
+        rating: 4.67
+        reviewCount: 3
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/maido-selection_014-209"
         available: true
     genreId: "408907"
   - rank: 7

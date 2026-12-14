@@ -4,7 +4,7 @@ description: "粘着クリーナー（コロコロ）を1巻あたりのコス�
 category: "lint-roller"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "粘着クリーナー スペアテープ 粘着王 カーペット用 3巻入"
@@ -30,29 +30,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/vic202403/4991087869993.jpg?_ex=128x128"
     genreId: "567230"
   - rank: 2
-    name: "アイム ミラクルくるsoujikko 粘着クリーナー"
-    brand: "アイム"
-    price: 4146
-    capacity: "18巻"
-    pricePerUnit: "約230円/巻"
-    rating: 4.87
-    reviewCount: 30
-    features:
-      - "カーペットや衣類のホコリ取りに使える"
-      - "本体または替えテープとして選べる"
-      - "日常掃除に取り入れやすい"
-    pros:
-      - "手軽に掃除できる"
-      - "ペット毛や髪の毛対策に向く"
-      - "ストックしやすい"
-    cons:
-      - "対応サイズの確認が必要"
-      - "床材によって使い分けが必要"
-    recommendedFor: "粘着クリーナーを本体・替えテープで比較したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406020464-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000004%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/20261201-1.jpg?_ex=128x128"
-    genreId: "567230"
-  - rank: 3
     name: "3M スコッチ・ブライト ペタコロ用スペアテープ 2巻"
     brand: "3M（スコッチ・ブライト）"
     price: 498
@@ -80,12 +57,35 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnewfrontier%2Fob-2948702.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-14"
         price: 1144
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/newfrontier_ob-2948702"
         available: true
+  - rank: 3
+    name: "アイム ミラクルくるsoujikko 粘着クリーナー"
+    brand: "アイム"
+    price: 4607
+    capacity: "18巻"
+    pricePerUnit: "約256円/巻"
+    rating: 4.87
+    reviewCount: 30
+    features:
+      - "カーペットや衣類のホコリ取りに使える"
+      - "本体または替えテープとして選べる"
+      - "日常掃除に取り入れやすい"
+    pros:
+      - "手軽に掃除できる"
+      - "ペット毛や髪の毛対策に向く"
+      - "ストックしやすい"
+    cons:
+      - "対応サイズの確認が必要"
+      - "床材によって使い分けが必要"
+    recommendedFor: "粘着クリーナーを本体・替えテープで比較したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406020464-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000004%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/20261201-1.jpg?_ex=128x128"
+    genreId: "567230"
   - rank: 4
     name: "ニトムズ コロコロ スペアテープ フロアクリン 3巻入り"
     brand: "ニトムズ"
@@ -113,7 +113,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F2649654.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-08"
+        updatedAt: "2026-12-14"
         price: 3630
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_2649654"
         available: true

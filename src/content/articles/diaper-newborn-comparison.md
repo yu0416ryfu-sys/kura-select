@@ -4,7 +4,7 @@ description: "新生児用の紙おむつを1枚あたりの価格で比較。�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-14"
 products:
   - rank: 1
     name: "ムーニー マシュマロ肌ごこち テープ 新生児"
@@ -182,8 +182,8 @@ products:
     price: 2420
     capacity: "72枚（新生児サイズ・〜5kg）"
     pricePerUnit: "約34円/枚"
-    rating: 4.69
-    reviewCount: 55
+    rating: 4.67
+    reviewCount: 57
     features:
       - "新生児サイズのテープタイプ紙おむつ"
       - "肌へのやわらかさを重視した上位ライン"
