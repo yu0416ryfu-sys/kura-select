@@ -1,5 +1,6 @@
 ---
 import ComparisonTableSort from "./ComparisonTableSort.tsx";
+import { url } from "../../lib/site";
 import {
   getVisibleOffers,
   getOfferPriceSummary,
@@ -69,6 +70,11 @@ const productsForTable = products.map((product) => {
     priceSummary: getOfferPriceSummary(product, { enabledProviders: priceProviders }),
   };
 });
+
+// この記事の表の「容量・コスパ」欄に Yahoo の価格が1件でも入っているか（注記の文言を事実に合わせる）
+const comparesYahooPrice = productsForTable.some((p) =>
+  p.priceSummary.priceRows.some((row) => row.provider === "yahoo")
+);
 ---
 
 <div class="my-8">
@@ -88,8 +94,16 @@ const productsForTable = products.map((product) => {
   </p>
   {ranked ? (
     <>
+      {/* 順位の決め方（計画書 IMPLEMENTATION_PLAN_RANKING_BASIS_NOTE_2026-12-15.md）。
+          順位は reorderProductsByPricePerUnit()（楽天の price から計算した pricePerUnit の安い順）で決まり、
+          表のコスパ欄は楽天・Yahoo の安い方で表示時に計算するため、並びが前後する記事がある */}
       <p class="text-xs text-[var(--color-text-sub)] mt-1">
-        ※ コスパ（単価）は「最安価格 ÷ 内容量」で当サイトが自動計算しています。価格・単価・順位は週次で自動更新されるため、手動更新の比較サイトより新しい状態を保ちやすいのが特徴です。
+        ※ 順位は、楽天市場の価格で計算した単位あたり価格の安い順です（原則）。{comparesYahooPrice
+          ? "表の「容量・コスパ」欄は楽天市場・Yahoo!ショッピングのうち安い方の価格 ÷ 内容量で当サイトが自動計算するため、順位と並びが前後することがあります。"
+          : "コスパ（単価）は「価格 ÷ 内容量」で当サイトが自動計算しています。"}価格・単価・順位は週次で自動更新しています。<a
+          href={url("/about#ranking-policy")}
+          class="ml-1 underline underline-offset-2 hover:text-[var(--color-primary)]"
+        >順位の決め方</a>
       </p>
       <p class="text-xs text-[var(--color-text-sub)] mt-1">
         ※ <strong>単価・順位の計算に送料は含めていません。</strong>送料はお届け先の地域やショップごとの送料無料ラインによって変わるため、本体価格が安くても送料を足すと順位が入れ替わることがあります。まとめ買いや他商品との同時購入で送料無料になる場合も多いので、実際に支払う総額は各ショップの購入画面でご確認ください。
