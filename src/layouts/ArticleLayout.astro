@@ -219,18 +219,20 @@ const productJsonLds = products
         <!-- 記事ヘッダー -->
         <header class="mb-8">
           {/*
-            PR表記（service のみ）。A8 の全案件で「広告とわかる表示をファーストビュー等の
-            見える位置に」が必須要件で、欠けると提携解除・成果キャンセルの対象になる。
-            比較記事（楽天等）の表記は従来どおり記事下部のまま＝既存記事の出力は不変。
+            PR表記（全記事）。景品表示法のステマ規制（2023-10 施行）の「広告と明瞭に分かる表示」と、
+            A8 の全案件の必須要件（広告とわかる表示をファーストビュー等の見える位置に）を満たすため、
+            記事種別を問わず H1 の上に出す。記事下部の「広告・免責事項」ボックスは別に残す（CLAUDE.md §11）。
+            data-nosnippet: 全記事共通の定型文を検索結果のスニペットに使わせない。
+            flex にしない: 本文が PR バッジの横に収まらず段が増える。1ブロックの中にインラインで流し、
+            モバイル幅でも2行に収める（1 位 CTA を下げすぎない）。
+            計画書 IMPLEMENTATION_PLAN_ARTICLE_TOP_PR_LABEL_2026-12-15.md
           */}
-          {isService && (
-            <p class="mb-3 flex items-center gap-2 text-xs text-[var(--color-text-sub)]">
-              <span class="inline-block rounded bg-[var(--color-border)] px-1.5 py-0.5 font-bold text-[var(--color-text)]">
-                PR
-              </span>
-              <span>この記事は広告（アフィリエイトプログラム）を利用しています。</span>
-            </p>
-          )}
+          <div data-nosnippet class="mb-3 text-xs leading-relaxed text-[var(--color-text-sub)]">
+            <span class="mr-1.5 inline-block rounded bg-[var(--color-border)] px-1.5 py-0.5 font-bold text-[var(--color-text)]">PR</span>この記事はアフィリエイト広告を利用しています。報酬の有無で評価や掲載順位は変えていません。<a
+              href={url("/disclaimer")}
+              class="ml-1 underline underline-offset-2 hover:text-[var(--color-primary)]"
+            >広告ポリシー</a>
+          </div>
           <div class="flex items-center gap-2 mb-3">
             <a
               href={url(`/category/${categorySlug}`)}
