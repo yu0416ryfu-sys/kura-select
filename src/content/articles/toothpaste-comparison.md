@@ -170,7 +170,7 @@ products:
         available: true
     genreId: "204759"
   - rank: 6
-    name: "WHITH WHITE 薬用歯磨き 120g"
+    name: "WHITH WHITE フィス ホワイト 薬用歯磨き 120g"
     brand: "WHITH WHITE"
     price: 2580
     capacity: "120g"

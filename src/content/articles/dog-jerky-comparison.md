@@ -31,8 +31,8 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/itoukenoshokutaku/cabinet/petfood/item/itfc/kmomunej-sam-1.jpg?_ex=128x128"
     genreId: "409651"
   - rank: 2
-    name: "リーフ 国産 鶏ささみのジャーキー 50g×4袋"
-    brand: "リーフ"
+    name: "PackunxCOCOA 国産 鶏ささみのジャーキー 50g×4袋"
+    brand: "PackunxCOCOA"
     price: 1672
     capacity: "50g×4袋（200g）"
     pricePerUnit: "約8.4円/g"

@@ -52,7 +52,7 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hanico/cabinet/items/thumbnails/1/4188246set_001-2.jpg?_ex=128x128"
     genreId: "506385"
   - rank: 3
-    name: "Ci200シリーズ 歯科専売歯ブラシ 20本"
+    name: "Ci 200シリーズ 歯科専売歯ブラシ 20本"
     brand: "Ciメディカル"
     price: 1700
     capacity: "20本"
