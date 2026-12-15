@@ -4,7 +4,7 @@ description: "Panasonic・富士通など主要ブランドの乾電池を1本�
 category: "battery"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "40本"
     pricePerUnit: "約26円/本"
     rating: 4.68
-    reviewCount: 687
+    reviewCount: 688
     features:
       - "対象カテゴリの商品として比較しやすい基本仕様"
       - "まとめ買いやストックに使いやすい構成"
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Finsdenki-y%2F1913969.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 1250
         rating: 4.92
         reviewCount: 13
@@ -48,7 +48,7 @@ products:
     capacity: "20本"
     pricePerUnit: "約64円/本"
     rating: 4.66
-    reviewCount: 1260
+    reviewCount: 1262
     features:
       - "10年長期保存対応のパナソニック製アルカリ電池"
       - "1パック4本×5パック構成で使いやすい量を分割して管理できる"
@@ -68,7 +68,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftop1-price%2F20161219-16denchi.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 1280
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/top1-price_20161219-16denchi"
         available: true
@@ -170,7 +170,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoodmedia-wholesale%2F20180822-000006.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 1699
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/goodmedia-wholesale_20180822-000006"
         available: true
@@ -204,12 +204,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoroya%2Fset92116.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 3150
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/coroya_set92116"
         available: true
         rating: 4.46
-        reviewCount: 2191
+        reviewCount: 2192
     genreId: "566792"
   - rank: 7
     name: "充電池 単3 単4 16本 セット エネボルト 電池 2150mAh 950mAh "
@@ -238,12 +238,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoroya%2Fset92116.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 3150
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/coroya_set92116"
         available: true
         rating: 4.46
-        reviewCount: 2191
+        reviewCount: 2192
     genreId: "566792"
   - rank: 8
     name: "単3電池 8本セット 繰り返し使う 充電池約1000回繰り返し使える enelong"
@@ -284,8 +284,8 @@ products:
     brand: "BIGCAPA"
     price: 1000
     capacity: "40本"
-    rating: 4.63
-    reviewCount: 1239
+    rating: 4.64
+    reviewCount: 1247
     features:
       - "単3×40本・単4×40本・単3×20本+単4×20本から選べる構成"
       - "5年保存対応のアルカリ電池でコスパ重視の設計"
@@ -322,19 +322,19 @@ products:
       - "保存期間を確認して使い切る計画が必要"
     recommendedFor: "乾電池をまとめ買いしてストックしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qkvpn.3rdw6da8.g00qkvpn.3rdw7082/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F3rwebshop%2Fset-eva340%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F3rwebshop%2Fi%2F10008677%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/3rwebshop/cabinet/hansoku/06957443/set-eva38-2ab.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/3rwebshop/cabinet/dechi/3r-eva-item03.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcoroya%2F3r-eva420-2y.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 1000
         rating: 4.4
         reviewCount: 5
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/coroya_3r-eva420-2y"
         available: true
-    priceMax: 6680
+    priceMax: 3780
     genreId: "212634"
 tags:
   - "乾電池 おすすめ"

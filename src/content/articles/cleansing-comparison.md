@@ -4,7 +4,7 @@ description: "クレンジングを1mLあたりのコストで徹底比較。DHC
 category: "cleansing"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "レステモ クレンジングオイル プロサイズ 480mL"
@@ -58,7 +58,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkscojp%2F960120670.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-15"
         price: 2380
         rating: 4.45
         reviewCount: 73
@@ -253,7 +253,7 @@ products:
     price: 2300
     capacity: "200mL"
     rating: 4.69
-    reviewCount: 580
+    reviewCount: 582
     features:
       - "ドクダミエキスを配合したオイルタイプ（化粧品・韓国製）"
       - "本体・リフィル・セットから選べる（リフィルは使用期限が1年以上残ったものを発送）"

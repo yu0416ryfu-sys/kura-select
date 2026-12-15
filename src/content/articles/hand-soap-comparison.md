@@ -4,7 +4,7 @@ description: "ハンドソープはどれが殺菌力とコスパを両立する
 category: "hand-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "ビオレu 薬用 泡ハンドソープ つめかえ用 2L"
@@ -47,7 +47,7 @@ products:
     capacity: "4800ml"
     pricePerUnit: "約0.87円/mL"
     rating: 4.71
-    reviewCount: 443
+    reviewCount: 444
     features:
       - "薬用タイプの泡ハンドソープ"
       - "シトラスフルーティの香り"
@@ -213,13 +213,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/614/4904551100614.jpg?_ex=128x128"
     genreId: "304758"
   - rank: 8
-    name: "ジェームズマーティン 薬用泡ハンドソープ 詰め替え用"
+    name: "ジェームズマーティン 薬用泡ハンドソープ 詰め替え用 350mL"
     brand: "ジェームズマーティン"
     price: 848
-    capacity: "350ml"
+    capacity: "350mL"
     pricePerUnit: "約2.4円/mL"
-    rating: 4.78
-    reviewCount: 23
+    rating: 4.25
+    reviewCount: 4
     features:
       - "医薬部外品の薬用処方で殺菌・消毒成分を配合した詰め替えタイプ"
       - "濃密な泡が手指全体を包み込む設計で爪の間まで洗いやすい"
@@ -232,8 +232,8 @@ products:
       - "本体ボトルが別途必要なため初回購入時はセットで用意する必要がある"
       - "容量が少なめのため使用頻度が高い家庭では詰め替え頻度が上がる"
     recommendedFor: "ジェームズマーティン本体ボトルを使用中でランニングコストを抑えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q5inn.3rdw6732.g00q5inn.3rdw7aa0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faimere%2Fj0030012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faimere%2Fi%2F10017470%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/aimere/cabinet/02716961/05514327/imgrc0072234070.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s1zgn.3rdw68b6.g00s1zgn.3rdw755c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fredcabin%2Fjam-100-0012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fredcabin%2Fi%2F10001601%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/redcabin/cabinet/logo/jam-100-0012_1logo.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -245,7 +245,7 @@ products:
         available: true
         rating: 4.67
         reviewCount: 12
-    genreId: "304758"
+    genreId: "100962"
   - rank: 9
     name: "ジェームズマーティン 薬用泡ハンドソープ 400ml"
     brand: "ジェームズマーティン"

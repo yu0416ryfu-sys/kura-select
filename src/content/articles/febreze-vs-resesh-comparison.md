@@ -30,6 +30,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301465085%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11420488%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/085/4901301465085.jpg?_ex=128x128"
     genreId: "401619"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901301465085.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 1070
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4901301465085"
+        available: true
   - rank: 2
     name: "リセッシュ 香りが残らないタイプ 本体 370ml"
     brand: "花王（リセッシュ）"
@@ -53,6 +64,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301465108%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11420588%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/108/4901301465108.jpg?_ex=128x128"
     genreId: "401619"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wre2805/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 444
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wre2805"
+        available: true
   - rank: 3
     name: "ファブリーズ W除菌+消臭 無香料 アルコール成分 詰め替え 1280ml"
     brand: "P&G（ファブリーズ）"
@@ -76,6 +98,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987176286345%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11320701%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/345/4987176286345.jpg?_ex=128x128"
     genreId: "568537"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ah31193/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 1420
+        rating: 4.71
+        reviewCount: 229
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ah31193"
+        available: true
   - rank: 4
     name: "リセッシュ デオドラントパワー 香りが残らないタイプ 本体 350ml"
     brand: "花王（リセッシュ）"
@@ -99,6 +132,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301473103%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11420549%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/103/4901301473103.jpg?_ex=128x128"
     genreId: "401619"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wre2811/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 444
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wre2811"
+        available: true
   - rank: 5
     name: "リセッシュ 除菌EX 消臭ストロング フレッシュハーブの香り 本体 370ml"
     brand: "花王（リセッシュ）"
@@ -122,6 +166,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fe374197h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10252040%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/572/4901301293572.jpg?_ex=128x128"
     genreId: "401619"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalushop-eco%2F1795404197-45.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 610
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/valushop-eco_1795404197-45"
+        available: true
   - rank: 6
     name: "ファブリーズ W除菌+消臭スプレー 無香料 アルコール成分配合 本体 370ml"
     brand: "P&G（ファブリーズ）"
@@ -145,6 +200,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987176286284%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11320734%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/284/4987176286284.jpg?_ex=128x128"
     genreId: "568537"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/nn91957/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 498
+        rating: 4.25
+        reviewCount: 12
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_nn91957"
+        available: true
   - rank: 7
     name: "ファブリーズ PREMIUM 男の5大臭 クールアクアの香り 本体 370ml"
     brand: "P&G（ファブリーズ）"
@@ -168,6 +234,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987176386571%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11410236%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/571/4987176386571.jpg?_ex=128x128"
     genreId: "401619"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wew5373/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 648
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wew5373"
+        available: true
   - rank: 8
     name: "ファブリーズ PREMIUM 清潔なランドリーの香り 本体 370ml"
     brand: "P&G（ファブリーズ）"
@@ -191,6 +268,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987176386434%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11410188%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/434/4987176386434.jpg?_ex=128x128"
     genreId: "401619"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wew5372/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 648
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wew5372"
+        available: true
 tags:
   - "ファブリーズ リセッシュ 比較"
   - "ファブリーズ リセッシュ どっち"

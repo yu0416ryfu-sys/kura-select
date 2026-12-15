@@ -4,7 +4,7 @@ description: "レンジフードフィルター（換気扇フィルター）の
 category: "range-hood-filter"
 publishedAt: "2026-10-05"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -129,7 +129,7 @@ products:
     capacity: "29.7cm×34cm 6枚"
     pricePerUnit: "約543円/枚"
     rating: 4.73
-    reviewCount: 691
+    reviewCount: 692
     features:
       - "R型相当の中サイズ（約29.7cm×34cm）"
       - "不燃性ガラス繊維を使う中サイズ（メーカー表示）"
@@ -152,7 +152,7 @@ products:
     capacity: "29.7cm×34cm 10枚"
     pricePerUnit: "約879円/枚"
     rating: 4.75
-    reviewCount: 51
+    reviewCount: 53
     features:
       - "ダスキンのガラス繊維タイプ"
       - "RF297S サイズの10枚入り"

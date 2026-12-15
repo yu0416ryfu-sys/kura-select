@@ -4,9 +4,43 @@ description: "食器用洗剤を1mLあたりの単価で徹底比較。ジョイ
 category: "dish-detergent"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
+    name: "ヤシノミ洗剤 野菜・食器用 つめかえ用 1000mL"
+    brand: "サラヤ（ヤシノミ洗剤）"
+    price: 450
+    capacity: "1000mL"
+    pricePerUnit: "約0.45円/mL"
+    rating: 5
+    reviewCount: 1
+    features:
+      - "植物系天然成分99%使用の低刺激処方"
+      - "野菜・果物の洗浄にも使える食品対応"
+      - "環境負荷が低い生分解性処方"
+    pros:
+      - "手荒れが気になる方にやさしい処方"
+      - "野菜・果物も洗えて食材に安心"
+      - "環境への配慮でエコ志向の方に最適"
+    cons:
+      - "容量が少なく詰め替え頻度が高い"
+      - "強い油汚れには複数回使用が必要"
+    recommendedFor: "敏感肌・手荒れが心配な方・食材も洗いたい方・エコ志向の方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qydvn.3rdw6679.g00qydvn.3rdw7b3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenko-depart%2F463906%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkenko-depart%2Fi%2F10018161%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kenko-depart/cabinet/gazou3/463906.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkireshop%2Fa4973512320477.html"
+        matchStatus: "matched"
+        updatedAt: "2026-08-31"
+        price: 456
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kireshop_a4973512320477"
+        available: true
+    genreId: "216012"
+  - rank: 2
     name: "ライオン チャーミーグリーン 業務用 詰め替え 4L コック付き"
     brand: "ライオン（チャーミーグリーン）"
     price: 2108
@@ -39,40 +73,6 @@ products:
         available: true
         rating: 0
         reviewCount: 1
-    genreId: "216012"
-  - rank: 2
-    name: "ヤシノミ洗剤 野菜・食器用 つめかえ用 1000mL"
-    brand: "サラヤ（ヤシノミ洗剤）"
-    price: 559
-    capacity: "1000mL"
-    pricePerUnit: "約0.56円/mL"
-    rating: 4.83
-    reviewCount: 12
-    features:
-      - "植物系天然成分99%使用の低刺激処方"
-      - "野菜・果物の洗浄にも使える食品対応"
-      - "環境負荷が低い生分解性処方"
-    pros:
-      - "手荒れが気になる方にやさしい処方"
-      - "野菜・果物も洗えて食材に安心"
-      - "環境への配慮でエコ志向の方に最適"
-    cons:
-      - "容量が少なく詰め替え頻度が高い"
-      - "強い油汚れには複数回使用が必要"
-    recommendedFor: "敏感肌・手荒れが心配な方・食材も洗いたい方・エコ志向の方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4973512309304%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11394431%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/304/4973512309304.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkireshop%2Fa4973512320477.html"
-        matchStatus: "matched"
-        updatedAt: "2026-08-31"
-        price: 456
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kireshop_a4973512320477"
-        available: true
     genreId: "216012"
   - rank: 3
     name: "緑の魔女 キッチン 食器用洗剤 業務用 詰め替え 5L 無添加 無香料"
@@ -115,7 +115,7 @@ products:
     capacity: "1550mL×5個（7750mL）"
     pricePerUnit: "約0.64円/mL"
     rating: 4.76
-    reviewCount: 944
+    reviewCount: 947
     features:
       - "除菌もできる濃縮タイプの食器用洗剤"
       - "詰め替え用の超ジャンボサイズ"

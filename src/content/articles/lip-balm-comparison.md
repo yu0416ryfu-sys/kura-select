@@ -1,10 +1,10 @@
 ---
-title: "リップクリームおすすめ10選【2026年】薬用と化粧品の違い・本数で比較"
-description: "リップクリームのおすすめ10選を、薬用（医薬部外品）と化粧品の区分、有効成分、1本の容量と本数で比較。スーッとするメントール入りかどうか、UVカット、塗り方と繰り出す長さ、使用期限と保管、荒れたときにやめる目安まで、商品ページの表示をもとにまとめました。"
+title: "リップクリームおすすめ9選【2026年】薬用と化粧品の違い・本数で比較"
+description: "リップクリームのおすすめ9選を、薬用（医薬部外品）と化粧品の区分、有効成分、1本の容量と本数で比較。スーッとするメントール入りかどうか、UVカット、塗り方と繰り出す長さ、使用期限と保管、荒れたときにやめる目安まで、商品ページの表示をもとにまとめました。"
 category: "lip-balm"
 publishedAt: "2026-11-12"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -42,40 +42,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rakuwel_4987241105106"
         available: true
   - rank: 2
-    name: "無印良品 薬用リップクリーム 敏感肌用 5.3g"
-    brand: "無印良品"
-    price: 290
-    capacity: "5.3g"
-    pricePerUnit: "約55円/g"
-    rating: 4.57
-    reviewCount: 21
-    features:
-      - "医薬部外品。有効成分はトコフェロール酢酸エステル・グリチルレチン酸ステアリル"
-      - "無香料・無着色・パラベンフリー・アルコールフリー、アレルギーテスト済みと表示"
-      - "販売名は「近江兄弟社メンターム薬用スティックＳＣ」"
-    pros:
-      - "無臭でベタつかず、子どもも使っているという声がある"
-      - "UVカットの入っていないものを夜用に選んでいるという声がある"
-      - "1本あたりの容量が多めで、1本を長く使える"
-    cons:
-      - "保湿は普通、弱めという声がある"
-      - "商品名と仕様欄で容量の表記が少し違う"
-    recommendedFor: "無香料・無着色の薬用リップを、家族の誰でも使えるように置いておきたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tpdhn.3rdw659f.g00tpdhn.3rdw7ee0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmujirushi-ryohin%2F4547315822782%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmujirushi-ryohin%2Fi%2F10004874%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mujirushi-ryohin/cabinet/item18/4547315822782.jpg?_ex=128x128"
-    genreId: "405206"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/aa84821/"
-        matchStatus: "matched"
-        updatedAt: "2026-11-19"
-        price: 580
-        rating: 4.44
-        reviewCount: 36
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_aa84821"
-        available: true
-  - rank: 3
     name: "メンソレータム リップベビーナチュラル 無香料 4g×3本"
     brand: "メンソレータム"
     price: 1188
@@ -109,7 +75,7 @@ products:
         reviewCount: 7
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/online-3_t1259-03"
         available: true
-  - rank: 4
+  - rank: 3
     name: "キュレル リップケアクリーム 4.2g"
     brand: "キュレル"
     price: 768
@@ -143,7 +109,7 @@ products:
         reviewCount: 47
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_4901301251589"
         available: true
-  - rank: 5
+  - rank: 4
     name: "ユリアージュ モイストリップ 無香料 4g"
     brand: "ユリアージュ"
     price: 762
@@ -177,7 +143,7 @@ products:
         reviewCount: 19
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/drug-yanagawa_4987316092676-mail"
         available: true
-  - rank: 6
+  - rank: 5
     name: "アベンヌ 薬用リップケア モイスト 4g"
     brand: "アベンヌ"
     price: 1210
@@ -211,7 +177,7 @@ products:
         reviewCount: 7
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/wlb_av057"
         available: true
-  - rank: 7
+  - rank: 6
     name: "ちふれ 薬用リップクリーム 2.0g×3本セット"
     brand: "ちふれ"
     price: 1980
@@ -234,7 +200,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ufaun.3rdw6841.g00ufaun.3rdw78e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F561845%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10031913%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24-cosmetics/cabinet/845/561845.jpg?_ex=128x128"
     genreId: "405206"
-  - rank: 8
+  - rank: 7
     name: "DHC 薬用リップクリーム 1.5g"
     brand: "DHC"
     price: 770
@@ -268,7 +234,7 @@ products:
         reviewCount: 149
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_8366417"
         available: true
-  - rank: 9
+  - rank: 8
     name: "ファンケル リップクリーム 1.9g"
     brand: "ファンケル"
     price: 990
@@ -291,7 +257,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sms5n.3rdw61af.g00sms5n.3rdw7f87/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2F3090-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffancl-shop%2Fi%2F10000233%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/fancl-shop/cabinet/item-img/3000-3499/3090-41.jpg?_ex=128x128"
     genreId: "405206"
-  - rank: 10
+  - rank: 9
     name: "ニベア ディープモイスチャーリップ 3本セット"
     brand: "ニベア"
     price: 1534

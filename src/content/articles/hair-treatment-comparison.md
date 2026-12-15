@@ -4,9 +4,32 @@ description: "コスパいいヘアトリートメントを1g・1mLあたりで�
 category: "hair-treatment"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
+    name: "LUX スーパーリッチシャイン ダメージリペア ヘアマスク 詰め替え 150g"
+    brand: "ユニリーバ（LUX）"
+    price: 452
+    capacity: "150g"
+    pricePerUnit: "約3.0円/g"
+    rating: 5
+    reviewCount: 1
+    features:
+      - "シルクエッセンス配合でダメージ髪を補修"
+      - "詰め替え用（150g）で、容器を買い直さずに続けやすい"
+      - "LUXプレミアムラインのヘアマスク"
+    pros:
+      - "詰め替え用なので1gあたりの価格を抑えやすい"
+      - "LUXの香りが良くバスタイムを豊かにしてくれる"
+      - "毎日使いやすい軽めのテクスチャー"
+    cons:
+      - "フィーノと比べると集中補修力は控えめ"
+      - "ダメージがひどい場合は物足りないこともある"
+    recommendedFor: "毎日のケアとしてコスパよく続けたい方・香りを楽しみたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4902111781259%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10036474%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/259/4902111781259.jpg?_ex=128x128"
+    genreId: "210695"
+  - rank: 2
     name: "いち髪 ヘアマスク 200g"
     brand: "クラシエ（いち髪）"
     price: 1000
@@ -40,7 +63,7 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "210695"
-  - rank: 2
+  - rank: 3
     name: "ダイアン パワートリートメントマスク 本体"
     brand: "ネイチャーラボ（ダイアン）"
     price: 1320
@@ -74,7 +97,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/naturelab-store_4580632116943"
         available: true
     genreId: "210695"
-  - rank: 3
+  - rank: 4
     name: "BC クア カラースペシフィック ヘアマスク 500g"
     brand: "シュワルツコフ"
     price: 4048
@@ -97,37 +120,14 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qklvn.3rdw6cc2.g00qklvn.3rdw7141/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fymura7200%2Fschwarzkopf-kur-clsphm500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fymura7200%2Fi%2F10009582%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ymura7200/cabinet/schwrzkopf/schwarzkopf-spc8.jpg?_ex=128x128"
     genreId: "210695"
-  - rank: 4
-    name: "LUXスーパーリッチシャイン ダメージリペア 洗い流すトリートメント ヘアマスク"
-    brand: "ユニリーバ（LUX）"
-    price: 2377
-    capacity: "150g"
-    pricePerUnit: "約16円/g"
-    rating: 5
-    reviewCount: 1
-    features:
-      - "シルクエッセンス配合でダメージ髪を補修"
-      - "詰め替え用（150g）で、容器を買い直さずに続けやすい"
-      - "LUXプレミアムラインのヘアマスク"
-    pros:
-      - "詰め替え用なので1gあたりの価格を抑えやすい"
-      - "LUXの香りが良くバスタイムを豊かにしてくれる"
-      - "毎日使いやすい軽めのテクスチャー"
-    cons:
-      - "フィーノと比べると集中補修力は控えめ"
-      - "ダメージがひどい場合は物足りないこともある"
-    recommendedFor: "毎日のケアとしてコスパよく続けたい方・香りを楽しみたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00prvmn.3rdw683e.g00prvmn.3rdw7a5e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwich%2Fluxhairmaskset%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwich%2Fi%2F10023186%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/wich/cabinet/gazou62/luxhairmaskset-1.jpg?_ex=128x128"
-    genreId: "210695"
   - rank: 5
-    name: "トリートメント フォンダン オレオ リラックス 200mL"
+    name: "ケラスターゼ DP フォンダン オレオリラックス 200mL"
     brand: "ケラスターゼ"
     price: 4400
     capacity: "200mL"
     pricePerUnit: "約22円/mL"
-    rating: 4.74
-    reviewCount: 1343
+    rating: 4.7
+    reviewCount: 479
     features:
       - "くせ毛ケアのディシプリンラインのコンディショナータイプ"
       - "髪の広がりを抑えまとまりのある艶やかな仕上がりをもたらす処方"
@@ -140,8 +140,8 @@ products:
       - "集中補修マスクタイプに比べると一度の補修力は控えめ"
       - "サロン品質のため価格が高く、コスパを優先する方には不向き"
     recommendedFor: "日常的にくせ毛・広がりをケアしたい方・毎日コンディショナーを使う習慣がある方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tnoan.3rdw67ba.g00tnoan.3rdw7286/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkerastase-varie%2Fdp-fondor_200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkerastase-varie%2Fi%2F10000134%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kerastase-varie/cabinet/thumbna/dp-fondor_200/3.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tb7ln.3rdw6489.g00tb7ln.3rdw7c17/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falbumec%2F3474636864867%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falbumec%2Fi%2F10001519%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/albumec/cabinet/shohin01/kerastase/dp/imgrc0113218284.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -161,7 +161,7 @@ products:
     capacity: "200mL"
     pricePerUnit: "約35円/mL"
     rating: 4.76
-    reviewCount: 1678
+    reviewCount: 1680
     features:
       - "くせ毛ケア特化のディシプリンライン集中トリートメントマスク"
       - "湿気・広がり・アホ毛をまとめるポリマー・シーディ成分配合"
@@ -183,7 +183,7 @@ products:
     price: 2380
     capacity: "180g"
     rating: 4.66
-    reviewCount: 2347
+    reviewCount: 2353
     features:
       - "12種の植物成分を含む25種以上の植物由来成分配合"
       - "シルク・ココナッツオイル・アルガンオイルなどの保湿成分を配合"
@@ -197,7 +197,7 @@ products:
       - "180gとやや少なめの容量"
     recommendedFor: "成分・無添加にこだわりたい方・植物由来のナチュラルヘアケアを求める方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t45pn.3rdw68a0.g00t45pn.3rdw796e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2F905b07gkxh2ss%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10000959%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/ctr/905b07gkxh2ss.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/coupon/905b07gkxh2ss-20.jpg?_ex=128x128"
     priceMax: 4760
     genreId: "210695"
   - rank: 8
@@ -226,7 +226,7 @@ products:
   - rank: 9
     name: "フィーノ プレミアムタッチ 浸透美容液ヘアマスク 230g"
     brand: "ファイントゥデイ（フィーノ）"
-    price: 2340
+    price: 2321
     capacity: "-"
     pricePerUnit: "-"
     rating: 5

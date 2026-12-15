@@ -4,7 +4,7 @@ description: "毎日のボディケアに使うローション・ボディミル
 category: "body-lotion"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -44,9 +44,9 @@ products:
   - rank: 2
     name: "ビオレu お風呂で使ううるおいミルク 無香料 300mL"
     brand: "花王（ビオレu）"
-    price: 655
+    price: 620
     capacity: "300mL"
-    pricePerUnit: "約2.2円/mL"
+    pricePerUnit: "約2.1円/mL"
     rating: 3.75
     reviewCount: 4
     features:
@@ -110,6 +110,40 @@ products:
         available: true
     genreId: "216670"
   - rank: 4
+    name: "エリザベスアーデン グリーンティー ボディローション 500mL"
+    brand: "Elizabeth Arden（エリザベスアーデン）"
+    price: 1848
+    capacity: "500mL"
+    pricePerUnit: "約3.7円/mL"
+    rating: 4.59
+    reviewCount: 120
+    features:
+      - "グリーンティーの香りのボディローション"
+      - "大容量のミルクタイプ"
+      - "全身用の保湿ローション"
+    pros:
+      - "みずみずしい使用感で広い範囲に塗りやすい"
+      - "爽やかな香りで季節を問わず使いやすい"
+      - "大容量でたっぷり使える"
+    cons:
+      - "香りの好みが分かれる"
+      - "高保湿タイプを求める方には軽めの使用感"
+    recommendedFor: "香り付きの全身ローションを探している方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pv5mn.3rdw6f56.g00pv5mn.3rdw7561/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2F954266%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkousuimonogatari%2Fi%2F10012800%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kousuimonogatari/cabinet/66/954266_1.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbettysbeauty%2F10910012.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-15"
+        price: 1544
+        rating: 4.5
+        reviewCount: 152
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/bettysbeauty_10910012"
+        available: true
+    genreId: "111120"
+  - rank: 5
     name: "5種のヒアルロン酸配合スキンローション 600ml×3本"
     brand: "3種のヒアルロン酸配合スキンローショ"
     price: 7350
@@ -132,40 +166,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/maru-mall/cabinet/04815981/hial_renew_3.jpg?_ex=128x128"
     genreId: "216307"
     pricePerUnit: "約4.1円/mL"
-  - rank: 5
-    name: "エリザベスアーデン グリーンティー ボディローション 500mL"
-    brand: "Elizabeth Arden（エリザベスアーデン）"
-    price: 2180
-    capacity: "500mL"
-    pricePerUnit: "約4.4円/mL"
-    rating: 4.56
-    reviewCount: 202
-    features:
-      - "グリーンティーの香りのボディローション"
-      - "大容量のミルクタイプ"
-      - "全身用の保湿ローション"
-    pros:
-      - "みずみずしい使用感で広い範囲に塗りやすい"
-      - "爽やかな香りで季節を問わず使いやすい"
-      - "大容量でたっぷり使える"
-    cons:
-      - "香りの好みが分かれる"
-      - "高保湿タイプを求める方には軽めの使用感"
-    recommendedFor: "香り付きの全身ローションを探している方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q3lln.3rdw63e1.g00q3lln.3rdw78a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcosmetch%2F85805071370%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcosmetch%2Fi%2F10010044%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/cosmetch/cabinet/29/0000007350000.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbettysbeauty%2F10910012.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-14"
-        price: 1545
-        rating: 4.5
-        reviewCount: 152
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/bettysbeauty_10910012"
-        available: true
-    genreId: "216670"
   - rank: 6
     name: "セラミエイド 薬用スキンミルク"
     brand: "池田模範堂（セラミエイド）"
@@ -257,6 +257,17 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mishii-list/cabinet/item/thum_190219/r4_babyborn.jpg?_ex=128x128"
     priceMax: 4480
     genreId: "205205"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/xj55406/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 1138
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_xj55406"
+        available: true
   - rank: 9
     name: "ママフィ 潤いミルキーローション (本体350ml/つめかえ用310ml) 赤ちゃん"
     brand: "楽天市場"
@@ -286,7 +297,7 @@ products:
     price: 2198
     capacity: "3本"
     rating: 4.78
-    reviewCount: 516
+    reviewCount: 518
     features:
       - "全身の保湿に使いやすいローションタイプ"
       - "ポンプや大容量など日常使いしやすい設計"

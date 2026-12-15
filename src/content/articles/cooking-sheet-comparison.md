@@ -4,7 +4,7 @@ description: "クッキングシートを1mあたりの価格で比較。家庭�
 category: "cooking-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "フジ クッキングシート 業務用 33cm×30m"
@@ -205,7 +205,7 @@ products:
     price: 1980
     capacity: "100枚入り"
     rating: 4.71
-    reviewCount: 242
+    reviewCount: 243
     features:
       - "PFASフリー・ノンフッ素と表示された未晒（無漂白）のシート"
       - "1枚30×40cmのカット済みで、切らずに使える"

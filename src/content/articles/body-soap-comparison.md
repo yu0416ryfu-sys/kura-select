@@ -4,7 +4,7 @@ description: "ボディソープを1mLあたりのコストで比較。hadakara�
 category: "body-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "hadakara ボディソープ サラサラfeel 詰め替え 大型 750mL×2袋"
@@ -152,6 +152,29 @@ products:
         updatedAt: "2026-07-16T00:00:00.000Z"
     genreId: "100962"
   - rank: 5
+    name: "Dove ボディウォッシュ プレミアム モイスチャーケア 詰め替え 330g×4個"
+    brand: "ユニリーバ（ダヴ）"
+    price: 1713
+    capacity: "330g×4個（1,320g）"
+    rating: 5
+    reviewCount: 1
+    features:
+      - "ボディソープとして使える洗浄料"
+      - "継続利用しやすい定番構成"
+      - "楽天市場で購入できる商品"
+    pros:
+      - "毎日の入浴ケアに取り入れやすい"
+      - "買い足し候補として比較しやすい"
+      - "既存商品と単価で比べやすい"
+    cons:
+      - "香りや洗い上がりの好みを確認したい"
+      - "購入時は最新の販売条件を確認したい"
+    recommendedFor: "毎日の入浴ケアに取り入れやすい"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sargn.3rdw6a7b.g00sargn.3rdw7d8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyrepi-2%2F4902111775227-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmyrepi-2%2Fi%2F10125124%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/myrepi-2/cabinet/2023b/4902111775227.jpg?_ex=128x128"
+    genreId: "100962"
+    pricePerUnit: "約1.3円/g"
+  - rank: 6
     name: "みんなでみらいを 米ぬか酵素 ボディウォッシュ 詰替用 115g"
     brand: "みんなでみらいを"
     price: 1310
@@ -184,29 +207,6 @@ products:
         available: true
         rating: 4.63
         reviewCount: 41
-    genreId: "100962"
-  - rank: 6
-    name: "Dove ボディウォッシュ 詰め替え 330g×18袋"
-    brand: "ユニリーバ（ダヴ）"
-    price: 5280
-    capacity: "330g×18袋（5,940g）"
-    rating: 4.59
-    reviewCount: 153
-    features:
-      - "ボディソープとして使える洗浄料"
-      - "継続利用しやすい定番構成"
-      - "楽天市場で購入できる商品"
-    pros:
-      - "毎日の入浴ケアに取り入れやすい"
-      - "買い足し候補として比較しやすい"
-      - "既存商品と単価で比べやすい"
-    cons:
-      - "香りや洗い上がりの好みを確認したい"
-      - "購入時は最新の販売条件を確認したい"
-    recommendedFor: "毎日の入浴ケアに取り入れやすい"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F404792%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11110065%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/792/404792.jpg?_ex=128x128"
-    priceMax: 5940
     genreId: "100962"
   - rank: 7
     name: "カウブランド 無添加 泡のボディソープ 詰め替え 450mL"

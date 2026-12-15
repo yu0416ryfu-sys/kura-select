@@ -4,13 +4,13 @@ description: "歯磨き粉をフッ素濃度・成分・コスパで徹底比較
 category: "toothpaste"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "クリニカ アドバンテージ ハミガキ クールミント 130g×3本"
     brand: "ライオン（クリニカ）"
     price: 1322
-    capacity: "130g×3本"
+    capacity: "130g×3本（390g）"
     pricePerUnit: "約3.4円/g"
     rating: 4.71
     reviewCount: 338
@@ -115,7 +115,7 @@ products:
     brand: "RUKEN"
     price: 328
     capacity: "パウダー5g + ペースト15g（計20g）"
-    pricePerUnit: "約16円/g"
+    pricePerUnit: "約16.4円/g"
     rating: 4.19
     reviewCount: 4760
     features:
@@ -170,31 +170,6 @@ products:
         available: true
     genreId: "204759"
   - rank: 6
-    name: "WHITH WHITE フィス ホワイト 薬用歯磨き 120g"
-    brand: "WHITH WHITE"
-    price: 2580
-    capacity: "120g"
-    rating: 4.48
-    reviewCount: 2452
-    features:
-      - "モノフルオロリン酸ナトリウムなど3つの有効成分を配合した薬用歯磨き（医薬部外品）"
-      - "炭酸カルシウムと無水ケイ酸を清掃剤に使う、やや硬めのペースト"
-      - "ハーブミントの香味"
-    pros:
-      - "商品ページで有効成分と清掃剤を確かめられる"
-      - "刺激が少ない、えづきにくいという声がある"
-      - "個数を増やすと1本あたりが割安になる"
-    cons:
-      - "フッ素濃度（ppm）の表示が商品ページに見当たらない"
-      - "歯磨き粉とジェル、個数で選択が分かれるので、注文時に確かめる必要がある"
-      - "注文者の名前で発送されて驚いたという声がある"
-    recommendedFor: "フッ素入りの薬用ペーストで着色の手入れも考えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tknln.3rdw6c40.g00tknln.3rdw7e6d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhithwhite%2F906b07qzwqjrm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhithwhite%2Fi%2F10000130%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/whithwhite/cabinet/salesamune/20261204ss/imgrc0113613185.jpg?_ex=128x128"
-    priceMax: 6840
-    genreId: "204759"
-    pricePerUnit: "約22円/g"
-  - rank: 7
     name: "キラルンパウダー"
     brand: "RUKEN"
     price: 1254
@@ -229,7 +204,7 @@ products:
         rating: 4.24
         reviewCount: 255
     genreId: "204759"
-  - rank: 8
+  - rank: 7
     name: "アパガードリナメル"
     brand: "アパガード"
     price: 2870
@@ -251,7 +226,7 @@ products:
       - "おまけが入っていなかったという声が店のレビューにある"
     recommendedFor: "フッ素ではなく薬用ハイドロキシアパタイトの歯磨き粉を選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F84449%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10005817%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/13453622/df8853_sam2.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1215_100b/kirikae2/df8853_sam2.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -264,7 +239,7 @@ products:
         rating: 4.51
         reviewCount: 1088
     genreId: "204759"
-  - rank: 9
+  - rank: 8
     name: "しろえ ホワイトニングパウダー"
     brand: "しろえ"
     price: 1798
@@ -287,6 +262,30 @@ products:
     recommendedFor: "フッ素と発泡剤を避けた粉タイプを試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rx8qn.3rdw6a27.g00rx8qn.3rdw73bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizenshop%2Fwhitening-powder%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizenshop%2Fi%2F10000299%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/shizenshop/cabinet/whitening-powder/powder_0519.jpg?_ex=128x128"
+    genreId: "204759"
+  - rank: 9
+    name: "WHITH WHITE フィス ホワイト 薬用歯磨き 120g"
+    brand: "WHITH WHITE"
+    price: 2580
+    capacity: "120g"
+    rating: 4.48
+    reviewCount: 2464
+    features:
+      - "モノフルオロリン酸ナトリウムなど3つの有効成分を配合した薬用歯磨き（医薬部外品）"
+      - "炭酸カルシウムと無水ケイ酸を清掃剤に使う、やや硬めのペースト"
+      - "ハーブミントの香味"
+    pros:
+      - "商品ページで有効成分と清掃剤を確かめられる"
+      - "刺激が少ない、えづきにくいという声がある"
+      - "個数を増やすと1本あたりが割安になる"
+    cons:
+      - "フッ素濃度（ppm）の表示が商品ページに見当たらない"
+      - "歯磨き粉とジェル、個数で選択が分かれるので、注文時に確かめる必要がある"
+      - "注文者の名前で発送されて驚いたという声がある"
+    recommendedFor: "フッ素入りの薬用ペーストで着色の手入れも考えたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tknln.3rdw6c40.g00tknln.3rdw7e6d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhithwhite%2F906b07qzwqjrm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhithwhite%2Fi%2F10000130%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/whithwhite/cabinet/timesale/ts/906b07qzwqjrm-50.jpg?_ex=128x128"
+    priceMax: 8040
     genreId: "204759"
 tags:
   - "歯磨き粉"

@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
     rating: 4.66
-    reviewCount: 534
+    reviewCount: 535
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -41,13 +41,13 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_4628501"
         available: true
   - rank: 2
-    name: "UCC 職人の珈琲 ワンドリップコーヒー 深いコクのスペシャルブレンド"
+    name: "UCC 職人の珈琲 ワンドリップ スペシャルブレンド 100袋"
     brand: "UCC"
-    price: 4174
+    price: 3745
     capacity: "100袋（1袋7g）"
-    pricePerUnit: "約42円/袋"
-    rating: 4.55
-    reviewCount: 94
+    pricePerUnit: "約37円/袋"
+    rating: 4.57
+    reviewCount: 239
     features:
       - "ダブルローストの深煎りで、ナチュラル精製豆を50%以上使用"
       - "フック式で、使えるカップは直径85mm以内と表示"
@@ -59,8 +59,8 @@ products:
       - "香りが無い、コクが足りないという声がある"
       - "メーカーの箱ではなく、ショップの段ボールにばらばらで届くことがある"
     recommendedFor: "ミルクを入れて飲むことが多く、深煎りのコクを好む人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901201119101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10656111%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/101/4901201119101.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qhoan.3rdw6e00.g00qhoan.3rdw73e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7150627%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10181594%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/11848367/imgrc0105095578.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 3
     name: "澤井珈琲 ドリップバッグ ビタークラシック ビターゴールド 2種"
@@ -69,7 +69,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約44円/袋"
     rating: 4.72
-    reviewCount: 427
+    reviewCount: 429
     features:
       - "ビタークラシックとビターゴールドを50袋ずつ詰めた2種の箱"
       - "全種1袋7gで、賞味期限は330日以上と表示"
@@ -82,7 +82,7 @@ products:
       - "以前より香りや味が変わったという声がある"
     recommendedFor: "苦味のあるブレンドを2種類、交互に飲みたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00powbn.3rdw6530.g00powbn.3rdw79a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fdp-clbg200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005067%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261213/dp-clbg100_t_00.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261215/dp-clbg100_t_00.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 4
     name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"

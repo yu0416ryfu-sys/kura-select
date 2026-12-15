@@ -1,46 +1,12 @@
 ---
-title: "ウェットティッシュおすすめ8選【2026年】除菌・コスパを1枚単価で比較"
-description: "ウェットティッシュのおすすめ8選を1枚あたり単価で徹底比較。除菌・ノンアルコール・手口ふき・大容量まとめ買い向けまで、コスパ最強候補と選び方をわかりやすく解説します。"
+title: "ウェットティッシュおすすめ7選【2026年】除菌・コスパを1枚単価で比較"
+description: "ウェットティッシュのおすすめ7選を1枚あたり単価で徹底比較。除菌・ノンアルコール・手口ふき・大容量まとめ買い向けまで、コスパ最強候補と選び方をわかりやすく解説します。"
 category: "tissue-paper"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
-    name: "レック 水99.9％ 手口ふき"
-    brand: "レック"
-    price: 2390
-    capacity: "80枚×15個（1200枚）"
-    pricePerUnit: "約2.0円/枚"
-    rating: 4.7
-    reviewCount: 5072
-    features:
-      - "手口ふきやウェットティッシュとして使える"
-      - "大容量でストックしやすい"
-      - "家庭や外出先で使いやすい"
-    pros:
-      - "日常使いしやすい"
-      - "まとめ買いに向く"
-      - "子ども用にも選びやすい"
-    cons:
-      - "用途に合う成分確認が必要"
-      - "乾燥しない保管が必要"
-    recommendedFor: "ウェットティッシュを枚数と使いやすさで比較したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pv4jn.3rdw6071.g00pv4jn.3rdw781b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2Fe242_999tekuchi15p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10001752%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/e/e00975-1.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flecdirect%2Fe242.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-12"
-        price: 2390
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/lecdirect_e242"
-        available: true
-        rating: 4.67
-        reviewCount: 1081
-    genreId: "505416"
-  - rank: 2
     name: "シルコット ピュアウォーター ウェットティッシュ 詰替 58枚×8個"
     brand: "ユニ・チャーム（シルコット）"
     price: 1160
@@ -74,14 +40,14 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "505519"
-  - rank: 3
+  - rank: 2
     name: "シルコット ノンアルコール除菌ウェットティッシュ 詰替 43枚×8個×4個"
     brand: "ユニ・チャーム（シルコット）"
     price: 5269
     capacity: "43枚×8個×4個（1376枚）"
     pricePerUnit: "約3.8円/枚"
     rating: 4.75
-    reviewCount: 255
+    reviewCount: 256
     features:
       - "ノンアルコールタイプの除菌ウェットティッシュ詰替"
       - "ワンプッシュで開閉できる取り出し口設計"
@@ -108,7 +74,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/unicharm-yp_100996"
         available: true
     genreId: "505519"
-  - rank: 4
+  - rank: 3
     name: "エリエール 除菌できるアルコールタオル 大容量本体"
     brand: "大王製紙（エリエール）"
     price: 11000
@@ -131,7 +97,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qqojn.3rdw68f8.g00qqojn.3rdw7493/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feco-hiryo%2Fwet-tissue61%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feco-hiryo%2Fi%2F10000657%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/eco-hiryo/cabinet/item_r/wet-tissue61-a1.jpg?_ex=128x128"
     genreId: "505519"
-  - rank: 5
+  - rank: 4
     name: "エリエール 除菌できるアルコールタオル ウイルス除去用 詰め替え 70枚×3個"
     brand: "大王製紙（エリエール）"
     price: 1097
@@ -165,7 +131,7 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "505519"
-  - rank: 6
+  - rank: 5
     name: "キレイキレイ 除菌ウェットシート ノンアルコール 30枚 携帯用"
     brand: "ライオン（キレイキレイ）"
     price: 217
@@ -199,7 +165,7 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "505522"
-  - rank: 7
+  - rank: 6
     name: "アイリスオーヤマ 除菌ウェットティッシュ 60枚×48個"
     brand: "アイリスオーヤマ"
     price: 7480
@@ -235,7 +201,7 @@ products:
         reviewCount: 20
     genreId: "505519"
     priceMax: 8481
-  - rank: 8
+  - rank: 7
     name: "ノンアルコール 99%除菌ウェットティッシュ"
     brand: "VINDA"
     price: 1740

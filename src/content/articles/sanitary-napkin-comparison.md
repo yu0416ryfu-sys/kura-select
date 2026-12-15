@@ -4,7 +4,7 @@ description: "生理用ナプキンはどれがコスパ最強？ソフィ・ロ
 category: "sanitary-napkin"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "エリス 素肌のきもち ルナフィット 超スリム 多い昼〜ふつうの日用 羽なし 20.5cm"
@@ -148,8 +148,8 @@ products:
     price: 1900
     capacity: "10枚×3"
     pricePerUnit: "約63円/枚"
-    rating: 4.82
-    reviewCount: 74
+    rating: 4.83
+    reviewCount: 75
     features:
       - "40cm の最長クラスで羽つき"
       - "立体ギャザーとクッション構造を採用"

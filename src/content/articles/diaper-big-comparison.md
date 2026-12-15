@@ -4,16 +4,16 @@ description: "BIGサイズ・スーパービッグサイズの紙おむつを1�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
-    name: "エリエール　グーン　スーパービッグ　テープ止めタイプ"
+    name: "エリエール グーン スーパーBIG テープ止め 28枚×4個"
     brand: "大王製紙（グーン）"
-    price: 6984
-    capacity: "28枚×4個"
-    pricePerUnit: "約62円/枚"
+    price: 6280
+    capacity: "28枚×4個（112枚）"
+    pricePerUnit: "約56円/枚"
     rating: 5
-    reviewCount: 1
+    reviewCount: 47
     features:
       - "スーパービッグサイズで体型が大きな赤ちゃんに対応"
       - "28枚×4個のまとめ買いセット"
@@ -26,8 +26,8 @@ products:
       - "28枚×4個と単パックの枚数が少なめ"
       - "特殊サイズのため取扱店舗が限られる場合がある"
     recommendedFor: "体型が大きめの赤ちゃん・スーパービッグサイズをお探しの方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qob6n.3rdw6dbc.g00qob6n.3rdw7ca6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fladydrug%2F60000000002751%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fladydrug%2Fi%2F10357147%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ladydrug/cabinet/pic2738/60000000002751_1.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rbnvn.3rdw6e69.g00rbnvn.3rdw7dd2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10136193%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsuruha%2Fi%2F10076810%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsuruha/cabinet/shouhin60/4902011745009_4set.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

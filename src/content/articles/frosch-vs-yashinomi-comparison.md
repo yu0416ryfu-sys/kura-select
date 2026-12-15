@@ -3,17 +3,17 @@ title: "フロッシュとヤシノミ洗剤を徹底比較【2026年版】コ�
 description: "フロッシュとヤシノミ洗剤（サラヤ）の違いを1mLあたりの単価・手肌へのやさしさ・食材洗浄対応・環境配慮の4軸で徹底比較。どっちを選ぶべきか、用途別の使い分けまで解説します。価格は毎週自動更新。"
 category: "dish-detergent"
 publishedAt: "2026-07-08"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 articleType: "comparison"
 products:
   - rank: 1
     name: "ヤシノミ洗剤 詰替用 1000mL"
     brand: "サラヤ（ヤシノミ洗剤）"
-    price: 559
+    price: 450
     capacity: "1000mL"
-    pricePerUnit: "約0.56円/mL"
-    rating: 4.83
-    reviewCount: 12
+    pricePerUnit: "約0.45円/mL"
+    rating: 5
+    reviewCount: 1
     features:
       - "ヤシの実由来の植物系洗浄成分を使用"
       - "無香料・無着色で香りが残りにくい処方"
@@ -26,8 +26,8 @@ products:
       - "強い油汚れには洗浄力が控えめ"
       - "香りで洗い上がりを実感したい方には物足りない"
     recommendedFor: "食材も洗いたい方・無香料にこだわる方・毎日の手肌負担を抑えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4973512309304%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11394431%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/304/4973512309304.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qydvn.3rdw6679.g00qydvn.3rdw7b3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenko-depart%2F463906%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkenko-depart%2Fi%2F10018161%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kenko-depart/cabinet/gazou3/463906.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

@@ -4,7 +4,7 @@ description: "トイレ掃除シートを1枚あたりのコストで比較。�
 category: "toilet-cleaner"
 publishedAt: "2026-06-02"
 articleType: "comparison"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -178,40 +178,6 @@ products:
         available: true
     genreId: "508447"
   - rank: 6
-    name: "トイレクイックル つめかえ用 ジャンボパック 20枚×6個"
-    brand: "トイレクイックル（花王）"
-    price: 3168
-    capacity: "20枚×6個（120枚）"
-    pricePerUnit: "約26円/枚"
-    rating: 4.75
-    reviewCount: 4
-    features:
-      - "トイレに流せる厚手の掃除シート"
-      - "本体ケースに詰め替えて使うタイプ"
-      - "ジャンボパックのまとめ販売"
-    pros:
-      - "1枚で便座から床まで拭き切れる厚み"
-      - "詰め替えなのでケースを買い直さずに済む"
-      - "まとめ買いで買い足しの手間が減る"
-    cons:
-      - "まとめ販売のため保管スペースが必要"
-      - "乾燥を防ぐためフタの閉め忘れに注意がいる"
-    recommendedFor: "トイレ掃除シートを常備していてストックをまとめたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F651576%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11426986%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/576/651576.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901301308566.html"
-        matchStatus: "matched"
-        updatedAt: "2026-10-18"
-        price: 6253
-        rating: 3.33
-        reviewCount: 3
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4901301308566"
-        available: true
-    genreId: "200821"
-  - rank: 7
     name: "トイレクイックル 詰め替え ジャンボパック 20枚"
     brand: "花王（クイックル）"
     price: 548
@@ -245,7 +211,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_jww8043"
         available: true
     genreId: "101839"
-  - rank: 8
+  - rank: 7
     name: "エリエール ミチガエル トイレクリーナー 本体 10枚"
     brand: "大王製紙（エリエール）"
     price: 276
@@ -279,6 +245,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/home-life_101-30881"
         available: true
     genreId: "216022"
+  - rank: 8
+    name: "トイレクイックル つめかえ用 20枚×12パック"
+    brand: "トイレクイックル（花王）"
+    price: 7300
+    capacity: "20枚×12パック（240枚）"
+    pricePerUnit: "約30円/枚"
+    rating: 5
+    reviewCount: 7
+    features:
+      - "トイレに流せる厚手の掃除シート"
+      - "本体ケースに詰め替えて使うタイプ"
+      - "ジャンボパックのまとめ販売"
+    pros:
+      - "1枚で便座から床まで拭き切れる厚み"
+      - "詰め替えなのでケースを買い直さずに済む"
+      - "まとめ買いで買い足しの手間が減る"
+    cons:
+      - "まとめ販売のため保管スペースが必要"
+      - "乾燥を防ぐためフタの閉め忘れに注意がいる"
+    recommendedFor: "トイレ掃除シートを常備していてストックをまとめたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qqojn.3rdw68f8.g00qqojn.3rdw7493/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feco-hiryo%2Ftoilet-cleaner32%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feco-hiryo%2Fi%2F10001875%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/eco-hiryo/cabinet/item_r/toilet-cleaner32-a1.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901301308566.html"
+        matchStatus: "matched"
+        updatedAt: "2026-10-18"
+        price: 6253
+        rating: 3.33
+        reviewCount: 3
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4901301308566"
+        available: true
+    genreId: "101839"
   - rank: 9
     name: "トイレクイックル ストロング プレミアムローズ 詰替 16枚"
     brand: "花王（クイックル）"

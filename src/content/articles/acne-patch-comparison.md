@@ -4,7 +4,7 @@ description: "VT・G9SKIN・夜用タイプなど人気ニキビパッチを1枚
 category: "acne-patch"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -49,7 +49,7 @@ products:
     capacity: "144枚"
     pricePerUnit: "約14円/枚"
     rating: 4.68
-    reviewCount: 1087
+    reviewCount: 1089
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの3個セット（計144枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -71,8 +71,8 @@ products:
     price: 3250
     capacity: "240枚"
     pricePerUnit: "約14円/枚"
-    rating: 4.63
-    reviewCount: 92
+    rating: 4.61
+    reviewCount: 93
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの5個セット（計240枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -95,7 +95,7 @@ products:
     capacity: "96枚"
     pricePerUnit: "約15円/枚"
     rating: 4.65
-    reviewCount: 225
+    reviewCount: 226
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの2個セット（計96枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -231,7 +231,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4580173961811.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-13"
+        updatedAt: "2026-12-15"
         price: 1078
         rating: 0
         reviewCount: 0
@@ -265,7 +265,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcosmecom%2F1000241503.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-13"
+        updatedAt: "2026-12-15"
         price: 660
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/cosmecom_1000241503"
         available: true

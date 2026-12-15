@@ -35,7 +35,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/j303146/"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 4580
         rating: 4.65
         reviewCount: 223
@@ -103,7 +103,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4902720109123.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 4980
         rating: 4.69
         reviewCount: 127
@@ -171,7 +171,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4987386071243.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 6480
         rating: 4.82
         reviewCount: 137
@@ -205,7 +205,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4987493000785-73-30000285.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-06"
+        updatedAt: "2026-12-15"
         price: 6580
         rating: 5
         reviewCount: 3
@@ -236,13 +236,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fv-drug%2F0270030-4902705129566-1.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4902705129566.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
-        price: 6134
-        rating: 4.8
-        reviewCount: 5
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/v-drug_0270030-4902705129566-1"
+        updatedAt: "2026-12-15"
+        price: 6080
+        rating: 4.87
+        reviewCount: 39
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4902705129566"
         available: true
   - rank: 8
     name: "森永 E赤ちゃん 大缶 800g"
@@ -271,8 +271,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F4620763.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        matchStatus: "matched"
+        updatedAt: "2026-12-15"
         price: 3974
         rating: 4.66
         reviewCount: 206

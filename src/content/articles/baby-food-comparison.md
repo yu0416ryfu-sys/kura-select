@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -165,9 +165,9 @@ products:
   - rank: 6
     name: "地球畑 有機野菜のおかゆ 7ヶ月 80g"
     brand: "地球畑"
-    price: 450
+    price: 527
     capacity: "80g"
-    pricePerUnit: "約5.6円/g"
+    pricePerUnit: "約6.6円/g"
     rating: 5
     reviewCount: 1
     features:
@@ -181,9 +181,9 @@ products:
       - "1袋ずつの出品で、送料が別にかかる"
       - "開封後はその日のうちに食べきるよう案内している"
     recommendedFor: "有機の素材だけのおかゆを、まず1袋から試したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u7q7n.3rdw6f2c.g00u7q7n.3rdw7284/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiople%2F4513280245239%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiople%2Fi%2F10003645%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/biople/cabinet/10406205/4513280245239.jpg?_ex=128x128"
-    genreId: "213980"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pzghn.3rdw608a.g00pzghn.3rdw7074/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenyu-kan%2F21928%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkenyu-kan%2Fi%2F10018288%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kenyu-kan/cabinet/muso3/21928.jpg?_ex=128x128"
+    genreId: "110474"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

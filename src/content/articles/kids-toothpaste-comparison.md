@@ -4,14 +4,14 @@ description: "子ども用歯磨き粉をフッ素濃度・年齢別に徹底比
 category: "toothpaste"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
-    name: "ライオン クリニカキッズ ジェルハミガキ いちご 60g×10点セット"
+    name: "ライオン クリニカキッズ ジェルハミガキ いちご 60g×10個"
     brand: "ライオン（クリニカKid's）"
-    price: 3494
-    capacity: "60g×10点セット"
-    pricePerUnit: "約5.8円/g"
+    price: 3047
+    capacity: "60g×10個（600g）"
+    pricePerUnit: "約5.1円/g"
     rating: 5
     reviewCount: 3
     features:
@@ -26,8 +26,8 @@ products:
       - "濃度の数字が表示されず、4学会の勧める900〜1000ppmに当たるかは確かめられない"
       - "研磨剤無配合のため、着色が気になるときは清掃剤入りのハミガキを使うようメーカーが案内している"
     recommendedFor: "歯が生えはじめてから、保護者の仕上げ磨きが中心の時期に、口の中を見ながら磨きたい家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F0000049795240-010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F10184891%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/aa/49795240.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sjb2n.3rdw660d.g00sjb2n.3rdw7923/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbazar-progre%2F8125520%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbazar-progre%2Fi%2F10247013%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/bazar-progre/cabinet/bz05505045/20170913_153522.jpg?_ex=128x128"
     genreId: "208265"
   - rank: 2
     name: "チェックアップ コドモ 60g×3本"
@@ -36,7 +36,7 @@ products:
     capacity: "60g×3本（180g）"
     pricePerUnit: "約7.3円/g"
     rating: 4.7
-    reviewCount: 371
+    reviewCount: 372
     features:
       - "フッ素950ppm（メーカー公表。グレープ・ストロベリー・アップル。ぶどう味の kodomo 500 は500ppm）"
       - "低研磨・低発泡・低香味のソフトペースト"
@@ -50,7 +50,7 @@ products:
       - "味で濃度が変わる（ぶどうは500ppmの別商品）ので、パッケージの表示を確かめたい"
     recommendedFor: "3〜5歳で、濃度の数字を見て900〜1000ppmを選びたい家庭"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2Fyyyy92%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10008680%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/13453622/yyyy92.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1215_100b/kirikae3/yyyy92.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

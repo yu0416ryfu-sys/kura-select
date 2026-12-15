@@ -4,16 +4,50 @@ description: "柔軟剤を容量あたりの単価で徹底比較。消臭・香
 category: "fabric-softener"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
+    name: "メキシコダウニー アロマフローラル 2.8L"
+    brand: "Downy"
+    price: 1540
+    capacity: "2.8L"
+    pricePerUnit: "約0.55円/mL"
+    rating: 5
+    reviewCount: 3
+    features:
+      - "洗濯時に使う柔軟仕上げ剤"
+      - "継続利用しやすい定番構成"
+      - "楽天市場で購入できる商品"
+    pros:
+      - "香りや仕上がりの好みに合わせやすい"
+      - "買い足し候補として比較しやすい"
+      - "既存商品と単価で比べやすい"
+    cons:
+      - "香りの強さは好みが分かれやすい"
+      - "購入時は最新の販売条件を確認したい"
+    recommendedFor: "香りや仕上がりの好みに合わせやすい"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00prckn.3rdw63f4.g00prckn.3rdw7c9f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonestep%2Fsk6059%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonestep%2Fi%2F10347973%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/onestep/cabinet/life/life08/sk6059.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fririnana%2F13ca849f60f.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-15"
+        price: 1913
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ririnana_13ca849f60f"
+        available: true
+    genreId: "559647"
+  - rank: 2
     name: "ダウニー サンライズフレッシュ 4L×3本セット"
     brand: "Downy"
     price: 6980
     capacity: "4L×3本（12L）"
     pricePerUnit: "約0.58円/mL"
     rating: 4.72
-    reviewCount: 111
+    reviewCount: 112
     features:
       - "洗濯時に使う柔軟仕上げ剤"
       - "継続利用しやすい定番構成"
@@ -39,40 +73,6 @@ products:
         available: true
         rating: 4.73
         reviewCount: 248
-    genreId: "559647"
-  - rank: 2
-    name: "メキシコダウニー アロマフローラル 2.8L"
-    brand: "Downy"
-    price: 1700
-    capacity: "2.8L"
-    pricePerUnit: "約0.61円/mL"
-    rating: 4.33
-    reviewCount: 6
-    features:
-      - "洗濯時に使う柔軟仕上げ剤"
-      - "継続利用しやすい定番構成"
-      - "楽天市場で購入できる商品"
-    pros:
-      - "香りや仕上がりの好みに合わせやすい"
-      - "買い足し候補として比較しやすい"
-      - "既存商品と単価で比べやすい"
-    cons:
-      - "香りの強さは好みが分かれやすい"
-      - "購入時は最新の販売条件を確認したい"
-    recommendedFor: "香りや仕上がりの好みに合わせやすい"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uj0bn.3rdw6661.g00uj0bn.3rdw77ba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcucinafelice%2F7500435126144%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcucinafelice%2Fi%2F10000671%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/cucinafelice/cabinet/10344206/imgrc0104844476.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fririnana%2F13ca849f60f.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-10"
-        price: 1913
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ririnana_13ca849f60f"
-        available: true
     genreId: "559647"
   - rank: 3
     name: "ライオン ソフラン アロマリッチ 業務用 4L"
@@ -135,7 +135,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4903301375111.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-10"
+        updatedAt: "2026-12-15"
         price: 5180
         rating: 0
         reviewCount: 0

@@ -4,7 +4,7 @@ description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？
 category: "laundry-detergent"
 publishedAt: "2024-11-15"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "ファーファ 液体洗剤 ベビーフローラル 1100g×8個"
@@ -212,40 +212,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/irisplaza_7280528f"
         available: true
   - rank: 7
-    name: "海へ Fukii 詰替 380g"
-    brand: "がんこ本舗"
-    price: 2552
-    capacity: "380g"
-    pricePerUnit: "約6.7円/g"
-    rating: 4.69
-    reviewCount: 190
-    features:
-      - "中性の液体洗剤（おしゃれ着・ドライマークOKと表示）"
-      - "すすぎゼロでも使えるとうたう少量タイプ"
-      - "380gの詰め替え用1袋"
-    pros:
-      - "使用量の目安は水30L（衣類2kg）に5ml"
-      - "ウール・シルク・ダウンなどの衣類にも使えると表示されている"
-      - "合成香料は不使用で、ラベンダーなどの精油で香りづけしている"
-    cons:
-      - "自動投入機能には使えない"
-      - "価格が高いという購入者の声があり、古い投稿には皮脂汚れには弱いと感じたという声もある"
-    recommendedFor: "おしゃれ着も同じ洗剤で洗いたい方、すすぎを減らしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ptm1n.3rdw60b6.g00ptm1n.3rdw7f5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgreenpacks%2F100003250%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgreenpacks%2Fi%2F10003319%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/greenpacks/cabinet/eco02/4525048232214_02.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsantelabo%2Fg0290005set.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-14"
-        price: 4367
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/santelabo_g0290005set"
-        available: true
-        rating: 4.78
-        reviewCount: 9
-    genreId: "210182"
-  - rank: 8
     name: "海へ Fukii 詰替 380g×3個セット"
     brand: "がんこ本舗"
     price: 7656
@@ -278,6 +244,40 @@ products:
         reviewCount: 1
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/okinawangirls_umihe-fukii3"
         available: true
+    genreId: "210182"
+  - rank: 8
+    name: "海へ Fukii 詰替 380g"
+    brand: "がんこ本舗"
+    price: 2807
+    capacity: "380g"
+    pricePerUnit: "約7.4円/g"
+    rating: 4.69
+    reviewCount: 190
+    features:
+      - "中性の液体洗剤（おしゃれ着・ドライマークOKと表示）"
+      - "すすぎゼロでも使えるとうたう少量タイプ"
+      - "380gの詰め替え用1袋"
+    pros:
+      - "使用量の目安は水30L（衣類2kg）に5ml"
+      - "ウール・シルク・ダウンなどの衣類にも使えると表示されている"
+      - "合成香料は不使用で、ラベンダーなどの精油で香りづけしている"
+    cons:
+      - "自動投入機能には使えない"
+      - "価格が高いという購入者の声があり、古い投稿には皮脂汚れには弱いと感じたという声もある"
+    recommendedFor: "おしゃれ着も同じ洗剤で洗いたい方、すすぎを減らしたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ptm1n.3rdw60b6.g00ptm1n.3rdw7f5c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgreenpacks%2F100003250%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgreenpacks%2Fi%2F10003319%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/greenpacks/cabinet/eco02/4525048232214_02.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsantelabo%2Fg0290005set.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-14"
+        price: 4367
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/santelabo_g0290005set"
+        available: true
+        rating: 4.78
+        reviewCount: 9
     genreId: "210182"
   - rank: 9
     name: "アリエールジェル 除菌プラス 詰め替え 超ジャンボ 1000g"

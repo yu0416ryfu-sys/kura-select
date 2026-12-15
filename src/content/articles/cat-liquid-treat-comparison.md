@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901133719240.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 5425
         rating: 4.79
         reviewCount: 14
@@ -46,8 +46,8 @@ products:
     price: 2068
     capacity: "14g×40本（560g）"
     pricePerUnit: "約3.7円/g"
-    rating: 4.82
-    reviewCount: 146
+    rating: 4.81
+    reviewCount: 150
     features:
       - "まぐろ単品と、まぐろにほたて貝柱・タラバガニ・まぐろ節を合わせた味の4種が10本ずつ"
       - "原材料に増粘剤・調味料・緑茶エキス・紅麹色素などを使用"
@@ -75,29 +75,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/bestone1_yk5769-a2511"
         available: true
   - rank: 3
-    name: "ねこぴゅ～れ 無添加ピュア PureValue5 バラエティボックス 鮪鰹 13g×60本"
-    brand: "RIVERD REPUBLIC"
-    price: 2908
-    capacity: "13g×60本（780g）"
-    pricePerUnit: "約3.7円/g"
-    rating: 4.53
-    reviewCount: 19
-    features:
-      - "まぐろ・まぐろかつおミックス・かつおの3種で、原材料は魚と米粉だけ"
-      - "増粘剤・着色料・甘味料・調味料を使っていないと表示"
-      - "「猫用で間食用」と表示し、1本約8〜10kcal"
-    pros:
-      - "リピートしている、毎日味を変えて飽きずに食べるという声"
-      - "鶏肉を使っていないので、魚だけの原材料のものを選びたい家庭で使われている"
-      - "3種類の味が20本ずつ入っている"
-    cons:
-      - "まぐろ味は粒や身が残り、食べにくそうにするという声"
-      - "かつお・まぐろかつお味に比べ、まぐろ味はなめらかさが劣るという声"
-    recommendedFor: "原材料の短い液状おやつを、毎日1本ずつあげたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00slbfn.3rdw664c.g00slbfn.3rdw7e6f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthinkrich%2Fsk05973%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthinkrich%2Fi%2F10222902%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/thinkrich/cabinet/sale2_muryou_05/s05973.jpg?_ex=128x128"
-    genreId: "112125"
-  - rank: 4
     name: "ピュリナワン おやつ 健康免疫サポート 免疫ケア バラエティ 14g×60本"
     brand: "ネスレ ピュリナ"
     price: 3980
@@ -129,6 +106,40 @@ products:
         rating: 0
         reviewCount: 2
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/chanet_359535"
+        available: true
+  - rank: 4
+    name: "ねこぴゅーれ 無添加ピュア PureValue5 鮪鰹 13g×60本"
+    brand: "RIVERD REPUBLIC"
+    price: 3780
+    capacity: "13g×60本（780g）"
+    pricePerUnit: "約4.8円/g"
+    rating: 4.9
+    reviewCount: 313
+    features:
+      - "まぐろ・まぐろかつおミックス・かつおの3種で、原材料は魚と米粉だけ"
+      - "増粘剤・着色料・甘味料・調味料を使っていないと表示"
+      - "「猫用で間食用」と表示し、1本約8〜10kcal"
+    pros:
+      - "リピートしている、毎日味を変えて飽きずに食べるという声"
+      - "鶏肉を使っていないので、魚だけの原材料のものを選びたい家庭で使われている"
+      - "3種類の味が20本ずつ入っている"
+    cons:
+      - "まぐろ味は粒や身が残り、食べにくそうにするという声"
+      - "かつお・まぐろかつお味に比べ、まぐろ味はなめらかさが劣るという声"
+    recommendedFor: "原材料の短い液状おやつを、毎日1本ずつあげたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rckwn.3rdw6804.g00rckwn.3rdw7003/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdjrepublic%2F4571130129122a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdjrepublic%2Fi%2F10002135%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/djrepublic/cabinet/09454197/imgrc0082896022.jpg?_ex=128x128"
+    genreId: "112125"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj24%2F21257651.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-15"
+        price: 2857
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ecjoyecj24_21257651"
         available: true
   - rank: 5
     name: "キットキャット パーピューレ ツナ おかか 15g×4本"
@@ -192,7 +203,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeppynet%2Fra01654.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 2090
         rating: 4.85
         reviewCount: 13

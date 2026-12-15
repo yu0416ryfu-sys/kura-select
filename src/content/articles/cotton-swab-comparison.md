@@ -4,7 +4,7 @@ description: "綿棒をコットン100%・紙軸・スパイラル・抗菌タ�
 category: "cotton-swab"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -275,13 +275,13 @@ products:
         available: true
     genreId: "506400"
   - rank: 9
-    name: "スパイラル黒綿棒 紙軸"
+    name: "スパイラル黒綿棒 紙軸 200本"
     brand: "平和メディク"
-    price: 853
+    price: 632
     capacity: "200本"
-    pricePerUnit: "約4.3円/本"
-    rating: 0
-    reviewCount: 0
+    pricePerUnit: "約3.2円/本"
+    rating: 5
+    reviewCount: 1
     features:
       - "両側が波型の綿球の黒い綿棒"
       - "汚れがはっきり分かる黒色（販売ページの表示）"
@@ -293,8 +293,8 @@ products:
       - "抗菌加工と綿の素材の記載が無い"
       - "軸が紙であることは商品名に書かれているだけで、本文に素材の説明は無い"
     recommendedFor: "黒い波型の綿棒を1個から試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u5hdn.3rdw6552.g00u5hdn.3rdw7da2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsohshopplus%2F4976558006428%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsohshopplus%2Fi%2F10019120%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sohshopplus/cabinet/img13/4976558006428.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r4jxn.3rdw6d1e.g00r4jxn.3rdw7e65/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-squ%2Fn0000300939%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-squ%2Fi%2F11191349%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-squ/cabinet/encoder/kaneishi/n_00005984_75/ni0002907152.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

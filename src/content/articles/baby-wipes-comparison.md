@@ -1,10 +1,10 @@
 ---
-title: "おしりふき コスパ最強ランキング【2026年版】9選"
-description: "赤ちゃん用おしりふきを1枚当たり価格で比較。ピジョン、ムーニー、パンパース、グーン、レックなど人気メーカーのおすすめ9選を、肌へのやさしさ・容量・単価で徹底比較します。"
+title: "おしりふき コスパ最強ランキング【2026年版】8選"
+description: "赤ちゃん用おしりふきを1枚当たり価格で比較。ピジョン、ムーニー、パンパース、グーン、レックなど人気メーカーのおすすめ8選を、肌へのやさしさ・容量・単価で徹底比較します。"
 category: "baby-wipes"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "80枚×40個（3200枚）"
     pricePerUnit: "約1.3円/枚"
     rating: 4.78
-    reviewCount: 8698
+    reviewCount: 8708
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"
@@ -34,10 +34,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpigeon-shop%2F2000363s.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 4070
         rating: 4.78
-        reviewCount: 1835
+        reviewCount: 1841
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pigeon-shop_2000363s"
         available: true
     genreId: "205194"
@@ -47,8 +47,8 @@ products:
     price: 3740
     capacity: "76枚×32個（2432枚）"
     pricePerUnit: "約1.5円/枚"
-    rating: 4.75
-    reviewCount: 20
+    rating: 4.76
+    reviewCount: 21
     features:
       - "カシミヤタッチ素材で柔らかく肌にやさしい"
       - "純水99%配合で不純物が少ない"
@@ -101,47 +101,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/akachanhonpo-official/cabinet/11076180/13836421/0000012073_01.jpg?_ex=128x128"
     genreId: "205194"
   - rank: 4
-    name: "レック 水99.9％ 手口ふき おしりふき 80枚×15個"
-    brand: "レック"
-    price: 2390
-    capacity: "80枚×15個（1200枚）"
-    pricePerUnit: "約2.0円/枚"
-    rating: 4.7
-    reviewCount: 5071
-    features:
-      - "おしりふきとして使えるウェットシート"
-      - "詰め替え用やまとめ買いで選びやすい構成"
-      - "赤ちゃんまわりの日常ケアに使いやすいタイプ"
-    pros:
-      - "使用頻度が高い家庭でストックしやすい"
-      - "手口まわりや外出用の候補にもなる"
-      - "厚みや水分量の好みで比較できる"
-    cons:
-      - "シートの厚みや香りの有無は好みが分かれる"
-      - "ケースやフタの有無は商品ごとに確認が必要"
-    recommendedFor: "おしりふきをまとめて備えておきたい家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pv4jn.3rdw6071.g00pv4jn.3rdw781b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2Fe242_999tekuchi15p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10001752%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/e/e00975-1.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flecdirect%2Fe242.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-12"
-        price: 2390
-        rating: 4.67
-        reviewCount: 1081
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/lecdirect_e242"
-        available: true
-    genreId: "505416"
-  - rank: 5
     name: "トイレに流せるおしりナップ ふんわり厚手 72枚×20個"
     brand: "ピジョン"
     price: 3414
     capacity: "72枚×20個（1440枚）"
     pricePerUnit: "約2.4円/枚"
     rating: 4.62
-    reviewCount: 423
+    reviewCount: 424
     features:
       - "水流でほぐれやすくトイレに流せるシート"
       - "ふんわり厚手のやわらかい素材"
@@ -162,13 +128,13 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpigeon-shop%2F1039900.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 3414
         rating: 4.64
         reviewCount: 122
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pigeon-shop_1039900"
         available: true
-  - rank: 6
+  - rank: 5
     name: "レック 水99.9% 水分たっぷりおしりふき 厚手 54枚×3個"
     brand: "レック"
     price: 438
@@ -195,14 +161,14 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F2617891.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-15"
         price: 438
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_2617891"
         available: true
         rating: 0
         reviewCount: 1
     genreId: "112779"
-  - rank: 7
+  - rank: 6
     name: "グーン 肌にやさしいおしりふき 70枚×12個"
     brand: "グーン"
     price: 2520
@@ -238,7 +204,7 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "205194"
-  - rank: 8
+  - rank: 7
     name: "レック 純水99.9% トイレに流せるおしりふき 保湿成分配合 60枚×15個"
     brand: "Lec.Be"
     price: 3731
@@ -272,7 +238,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/lecdirect_e241"
         available: true
     genreId: "205194"
-  - rank: 9
+  - rank: 8
     name: "パンパース 肌へのいちばん おしりふき 56枚×12個"
     brand: "P&G（パンパース）"
     price: 3180

@@ -4,7 +4,7 @@ description: "伊藤園・はくばくなど人気麦茶ティーバッグを1�
 category: "tea-bag"
 publishedAt: "2026-05-24"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -128,7 +128,7 @@ products:
     capacity: "3g×10個×3袋（30個）"
     pricePerUnit: "約83円/個"
     rating: 4.82
-    reviewCount: 234
+    reviewCount: 235
     features:
       - "2026年度産新茶使用の深蒸し緑茶"
       - "静岡産・カテキン・EGCg含有"

@@ -4,7 +4,7 @@ description: "キッチン用漂白剤を1mLあたりのコストで徹底比較
 category: "kitchen-bleach"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 products:
   - rank: 1
     name: "花王 キッチンハイター 業務用 5kg×3本"
@@ -181,9 +181,9 @@ products:
   - rank: 6
     name: "丹羽久 niwaQ キッチン漂白剤 ボトル 300g"
     brand: "丹羽久"
-    price: 445
+    price: 754
     capacity: "300g"
-    pricePerUnit: "約1.5円/g"
+    pricePerUnit: "約2.5円/g"
     rating: 5
     reviewCount: 1
     features:
@@ -198,8 +198,8 @@ products:
       - "熱湯では使えず、浸け置きに密封容器を使えない"
       - "販売ページに使えない素材の一覧がなく、使う物の表示で確かめる必要がある"
     recommendedFor: "においの少ない酸素系を、少ない量から試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sccjn.3rdw63ca.g00sccjn.3rdw709f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffines-f%2F4528931002130%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffines-f%2Fi%2F10026578%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/fines-f/cabinet/06547305/07785924/imgrc0074882627.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00un4en.3rdw6b7c.g00un4en.3rdw7fea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanatomori%2F20251011141753_161%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanatomori%2Fi%2F10116013%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hanatomori/cabinet/r_2024101334/20251011141753_161_1.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -209,7 +209,7 @@ products:
         price: 927
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rokusyoudo_2022yr12mt18daywq069ic073s83h3f"
         available: true
-    genreId: "216016"
+    genreId: "564510"
   - rank: 7
     name: "キッチンハイター 特大 2本セット"
     brand: "花王（ハイター）"

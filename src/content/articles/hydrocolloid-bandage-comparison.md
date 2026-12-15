@@ -4,7 +4,7 @@ description: "ハイドロコロイド絆創膏のおすすめ7選を1枚あた�
 category: "bandage"
 publishedAt: "2026-09-23"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 draft: false
 products:
   - rank: 1
@@ -47,8 +47,8 @@ products:
     price: 600
     capacity: "12枚"
     pricePerUnit: "約50円/枚"
-    rating: 4.37
-    reviewCount: 19
+    rating: 4.4
+    reviewCount: 20
     features:
       - "全面ハイドロコロイド膏体型の家庭用創傷パッド"
       - "薄型設計の小さめジャストサイズ"
