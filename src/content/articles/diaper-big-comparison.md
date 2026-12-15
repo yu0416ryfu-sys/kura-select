@@ -41,39 +41,28 @@ products:
         reviewCount: 3
     genreId: "205198"
   - rank: 2
-    name: "グーンプラス テープ BIGサイズ 38枚"
-    brand: "大王製紙（グーンプラス）"
-    price: 2588
+    name: "グーン おしっこモレ0へ テープ BIGサイズ 38枚"
+    brand: "大王製紙（グーン）"
+    price: 1529
     capacity: "38枚（BIGサイズ・12〜20kg）"
-    rating: 0
-    reviewCount: 0
+    rating: 5
+    reviewCount: 1
     features:
-      - "敏感肌向けのやわらかタッチ素材を採用"
-      - "BIGサイズ12〜20kg対応で長く使える"
-      - "エリエール公式ストアで品質保証"
+      - "吸収ブーストシートでたっぷりのおしっこを吸収するとメーカーがうたう"
+      - "背中と足まわりのギャザーで、すきまからのモレを防ぐ設計"
+      - "全面通気性シートで、おむつの中の湿気を外に逃がす"
     pros:
-      - "敏感肌の赤ちゃんに配慮したやさしい肌触り"
-      - "BIGサイズまで使えるシリーズで成長に合わせて選択可能"
-      - "グーンプラス上位ラインで品質が高い"
+      - "BIGサイズ（12〜20kg）のテープ型で、寝たまま替えやすい"
+      - "肌に触れる表面シートに保湿成分を配合し、肌あたりにも配慮"
+      - "おしっこお知らせラインで替えどきがわかりやすい"
     cons:
-      - "38枚と少なめのため頻繁に購入が必要"
-      - "通常のグーンと比べて価格が高め"
-    recommendedFor: "肌荒れやかぶれが気になる敏感肌の赤ちゃん・BIGサイズをお探しの方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uw8wn.3rdw60d0.g00uw8wn.3rdw767c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturestock%2Faj4801824e4479a8%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturestock%2Fi%2F10016629%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturestock/cabinet/onesell030/aj4801824e4479a8_0.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        price: 2745
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcompmoto-y%2F4902011102871.html"
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/compmoto-y_4902011102871"
-        available: true
-        matchStatus: "matched"
-        updatedAt: "2026-10-17"
-        rating: 0
-        reviewCount: 0
+      - "2026年3月発売の新しいシリーズで、口コミはまだ少ない"
+      - "38枚入りなので、毎日使うと買い足しの回数が多い"
+    recommendedFor: "BIGサイズのテープ型で、背中モレや股モレを減らしたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqszn.3rdw6b20.g00rqszn.3rdw7361/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4902011124330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsukiyo%2Fi%2F10581416%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/matsukiyo/cabinet/d0109/4902011124330_1.jpg?_ex=128x128"
     genreId: "551689"
-    pricePerUnit: "約68円/枚"
+    pricePerUnit: "約40円/枚"
   - rank: 3
     name: "グーン スーパーBIG テープ"
     brand: "グーン（大王製紙）"
@@ -226,10 +215,10 @@ BIG・スーパービッグのテープ型は、「寝たまま替えられる�
 
 どちらから試すかは、BIGで丈が足りているかどうかで分かれます。
 
-- <strong>BIGで丈は足りていて、肌あたりのやさしさを重視したい</strong> → グーンプラス テープ BIGサイズ
+- <strong>BIGで丈は足りていて、背中モレや股モレを減らしたい</strong> → グーン おしっこモレ0へ テープ BIGサイズ
 - <strong>BIGではおへそが出る・左右のテープが重なるほど窮屈になってきた</strong> → グーン スーパービッグ テープ止めタイプ
 
-<!-- kura:pick-buttons items="グーンプラス テープ BIG;グーン　スーパービッグ" -->
+<!-- kura:pick-buttons items="グーン おしっこモレ0へ;グーン スーパーBIG テープ" -->
 
 上部の比較表では、BIG・スーパービッグのテープ型を1枚あたりの価格で並べています。価格は毎週自動で更新しているので、まとめ買いを検討するときの目安にしてください。
 

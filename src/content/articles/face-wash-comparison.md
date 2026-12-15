@@ -219,40 +219,28 @@ products:
         available: true
     genreId: "100627"
   - rank: 8
-    name: "ビオレ おうちdeエステ マッサージ洗顔ジェル 150g"
+    name: "ビオレ おうちdeエステ ディープクレイ洗顔 180g"
     brand: "花王（ビオレ）"
-    price: 1070
-    capacity: "150g"
-    rating: 4
-    reviewCount: 3
+    price: 1219
+    capacity: "180g"
+    rating: 4.8
+    reviewCount: 15
     features:
-      - "泡立てずに使う、泡立たないタイプのマッサージ洗顔ジェル"
-      - "直径3cmほどを顔になじませて洗い流す"
-      - "角栓クリア処方をうたう。リラックスアロマの香り"
+      - "泡立てずに使う、泡立たないタイプの洗顔料"
+      - "直径3cmほどを顔になじませ、30秒ほどくるくるしてから洗い流す"
+      - "毛穴の角栓・黒ずみ汚れに向けた洗浄をうたう。リフレッシュアロマの香り"
     pros:
       - "泡立て不要で、ぬらした顔にそのまま使える"
-      - "洗顔とマッサージを同時にできる"
-      - "小鼻など気になる所に濃いめになじませて使える"
+      - "なじませたあと1分ほどおくパック洗顔にも使える"
+      - "保湿成分（ソルビトール）を配合"
     cons:
-      - "メーカーの生産は2026年3月末で終了し、在庫限りの販売"
-      - "後継は180gの別商品に切り替わっている"
+      - "泡で洗う洗顔料に慣れていると、使用感に違和感がある場合がある"
       - "香料が苦手な方には向かない場合がある"
-    recommendedFor: "泡立てずに、入浴中にマッサージしながら洗いたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00upwzn.3rdw6b3d.g00upwzn.3rdw7ca6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fessence-of-life%2F4901301342904%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fessence-of-life%2Fi%2F10000613%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/essence-of-life/cabinet/13169583/106.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-ypp%2F3799-004426.html"
-        matchStatus: "matched"
-        updatedAt: "2026-10-31"
-        price: 1280
-        rating: 4.17
-        reviewCount: 6
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/shop-ypp_3799-004426"
-        available: true
-    priceMax: 2290
+    recommendedFor: "泡立てずに、小鼻などの毛穴汚れをていねいに落としたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ufaun.3rdw6841.g00ufaun.3rdw78e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301464057%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10053365%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24-cosmetics/cabinet/057/4901301464057.jpg?_ex=128x128"
     genreId: "405165"
+    pricePerUnit: "約6.8円/g"
   - rank: 9
     name: "オルナ オーガニック 泥洗顔 130g"
     brand: "ALLNA ORGANIC"
