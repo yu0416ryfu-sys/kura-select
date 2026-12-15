@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   GROUPS,
+  IMPROVE_RESULTS,
   preWindow,
   datesBetween,
   buildRevenueGroupStatus,
@@ -26,6 +27,15 @@ describe("data/revenue-groups.json", () => {
       expect(isDate(m.assignedAt), m.slug).toBe(true);
       if (m.notBefore != null) expect(isDate(m.notBefore)).toBe(true);
       if (m.returnedAt != null) expect(isDate(m.returnedAt)).toBe(true);
+      if (m.judgments != null) {
+        expect(m.group, `judgments は改善群だけ: ${m.slug}`).toBe("improve");
+        for (const j of m.judgments) {
+          expect(isDate(j.date), m.slug).toBe(true);
+          expect(IMPROVE_RESULTS).toContain(j.result);
+        }
+        // 延長は1回だけ（§3）
+        expect(m.judgments.filter((j: { result: string }) => j.result === "extended").length, m.slug).toBeLessThanOrEqual(1);
+      }
       expect(seen.has(m.slug), `重複: ${m.slug}`).toBe(false);
       seen.add(m.slug);
     }
@@ -105,6 +115,25 @@ describe("buildRevenueGroupStatus", () => {
     expect(b.judgeDate).toBe("2026-12-02");
     expect(b.state).toBe("due");
     expect(b.post.to).toBe("2026-12-01");
+  });
+
+  it("改善群: 延長したら後窓を8週に延ばし、判定を記録したら判定済み", () => {
+    const g = (judgments: { date: string; result: string }[]) => ({ ...groups, members: [{ slug: "b", group: "improve", assignedAt: "2026-11-03", judgments }] });
+    const ext = buildRevenueGroupStatus({ groups: g([{ date: "2026-12-03", result: "extended" }]), placements: [], improveLog: log, ga4, paths, ga4End: "2026-12-10", today: "2026-12-11" }).improve[0];
+    expect(ext.state).toBe("extended");
+    expect(ext.extended).toBe(true);
+    expect(ext.windowDays).toBe(56);
+    expect(ext.extendDate).toBe("2026-12-30");
+    expect(ext.post.to).toBe("2026-12-10"); // GA4 の最終日まで（延長の窓は 12-29 まで）
+    const extDue = buildRevenueGroupStatus({ groups: g([{ date: "2026-12-03", result: "extended" }]), placements: [], improveLog: log, ga4, paths, ga4End: "2026-12-31", today: "2026-12-31" }).improve[0];
+    expect(extDue.state).toBe("due");
+    expect(extDue.post.to).toBe("2026-12-29");
+    const done = buildRevenueGroupStatus({ groups: g([{ date: "2026-12-03", result: "extended" }, { date: "2026-12-31", result: "undetermined" }]), placements: [], improveLog: log, ga4, paths, ga4End: "2026-12-31", today: "2027-01-02" }).improve[0];
+    expect(done.state).toBe("judged");
+    expect(done.verdict.result).toBe("undetermined");
+    const up = buildRevenueGroupStatus({ groups: g([{ date: "2026-12-02", result: "up" }]), placements: [], improveLog: log, ga4, paths, ga4End: "2026-12-10", today: "2026-12-11" }).improve[0];
+    expect(up.state).toBe("judged");
+    expect(up.windowDays).toBe(28);
   });
 
   it("改善ログが無ければ未着手・GA4 が無くても落ちない", () => {

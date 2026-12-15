@@ -4,6 +4,7 @@
     "group は ad（インプレッション広告・掲載の実績は data/ad-placements.json）か improve（送客改善・実施は docs/CONTENT_IMPROVEMENT_LOG.md に起点日つきで書く）。",
     "改善の起点日は CONTENT_IMPROVEMENT_LOG.md の assignedAt 以降で最初の行の日付を使う（ここには書かない）。notBefore は着手してよい最初の日。",
     "候補の追加は月1回（毎月第1月曜）。すでに群に入っている記事は動かさない。改善群で判定が済んで候補に戻した記事は returnedAt を入れる（行は消さない）。",
+    "改善群の judgments は判定の履歴（判定した日に足す・消さない）。result は up（上がった）/ not-up（上がらなかった）/ undetermined（判定不能で確定）/ extended（判定不能で4週延長）。中身と根拠は計画書 §8 が正。",
     "excludedDates は計測の混入日（掲載前・施策前の期間から除く）。eps は送客1件あたりの報酬（円）で、広告群の掲載開始時に固定する（未算出なら null）。",
     "pnpm article-dashboard の「収益化施策」欄がこの台帳を読む。tests/revenue-groups.test.ts が検査する。"
   ],
@@ -42,6 +43,9 @@
       "selection": { "organicSessions": 56, "sends": 1 },
       "notBefore": null,
       "returnedAt": null,
+      "judgments": [
+        { "date": "2026-12-01", "result": "up", "note": "計画書 §8-1（正規化で約3.9倍・2択ボタン経由は20件中3件）" }
+      ],
       "note": "判定不能で終わる見込みが高い（計画書 §3）。その場合は候補に戻す"
     },
     {
@@ -51,6 +55,9 @@
       "selection": { "organicSessions": 76, "sends": 0 },
       "notBefore": "2026-11-07",
       "returnedAt": null,
+      "judgments": [
+        { "date": "2026-12-06", "result": "extended", "note": "計画書 §8-2（送客1件で一桁・延長後の判定は 2027-01-02）" }
+      ],
       "note": "施策の前に localhost で比較表・CTA のリンクに data-ga-* 属性が出ているかを確かめる（送客 0 は計測切れの疑い）"
     },
     {

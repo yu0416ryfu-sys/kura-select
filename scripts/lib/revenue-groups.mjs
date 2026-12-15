@@ -3,6 +3,8 @@
 // GA4 の値は T-1 を含む窓（PV・送客＝イベント数だけ使う。CLAUDE.md §5.0.2 ルール2）。
 
 export const GROUPS = ['ad', 'improve'];
+// 改善群の判定結果（台帳 judgments[].result）: 上がった / 上がらなかった / 判定不能で確定 / 判定不能で4週延長（§3）
+export const IMPROVE_RESULTS = ['up', 'not-up', 'undetermined', 'extended'];
 export const PRE_DAYS = 28; // 掲載前・施策前の期間の最短日数（§4-3・§3）
 export const IMPROVE_DAYS = 28; // 改善群の判定窓（§3）
 export const SAFETY_BLOCK_DAYS = 28; // 安全装置の固定ブロック（§4-4）
@@ -228,14 +230,22 @@ export function buildRevenueGroupStatus(input) {
         hold: activeHold.get(m.slug) ?? null,
         selection: m.selection ?? null,
       };
+      // 判定の履歴（台帳の judgments・日付順）。extended は4週延長、それ以外は判定の確定
+      const judgments = [...(m.judgments ?? [])].sort((a, b) => (a.date < b.date ? -1 : 1));
+      const extended = judgments.some((j) => j.result === 'extended');
+      const final = judgments.filter((j) => j.result !== 'extended').at(-1) ?? null;
+      base.judgments = judgments;
       if (m.returnedAt) return { ...base, state: 'returned', startedAt: action?.date ?? null, actionType: action?.type ?? null };
       if (!action) return { ...base, state: 'not-started' };
 
       const start = action.date;
       const judgeDate = addDays(start, IMPROVE_DAYS); // 4週の窓が閉じた翌日
       const extendDate = addDays(start, IMPROVE_DAYS * 2);
+      // 延長したら後窓を8週に延ばす（前窓はそのまま・計画書 §3）
+      const windowDays = extended ? IMPROVE_DAYS * 2 : IMPROVE_DAYS;
+      const dueDate = extended ? extendDate : judgeDate;
       const pre = preWindow(start, excluded);
-      const postEnd = hasGa4 ? (ga4End < addDays(judgeDate, -1) ? ga4End : addDays(judgeDate, -1)) : null;
+      const postEnd = hasGa4 ? (ga4End < addDays(dueDate, -1) ? ga4End : addDays(dueDate, -1)) : null;
       const postDates = postEnd && postEnd >= start ? datesBetween(start, postEnd, excluded) : [];
       const preStat = article(m.slug, pre.dates);
       const postStat = postDates.length ? article(m.slug, postDates) : null;
@@ -243,10 +253,13 @@ export function buildRevenueGroupStatus(input) {
       const sitePost = site(postDates);
       return {
         ...base,
-        state: today >= judgeDate ? 'due' : 'measuring',
+        state: final ? 'judged' : today >= dueDate ? 'due' : extended ? 'extended' : 'measuring',
+        verdict: final ? { date: final.date, result: final.result, note: final.note ?? null } : null,
+        extended,
         startedAt: start,
         actionType: action.type,
-        elapsedDays: Math.min(daysBetween(start, today), IMPROVE_DAYS),
+        elapsedDays: Math.min(daysBetween(start, today), windowDays),
+        windowDays,
         judgeDate,
         extendDate,
         pre: { from: pre.from, to: pre.to, ...preStat },

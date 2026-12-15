@@ -872,7 +872,8 @@ details.plan > summary .meta { font-weight: 400; margin-left: 8px; }
     const p = revenuePlan;
     const c = p.combined;
     const adState = { live: '<span class="tag ok">掲載中</span>', stopped: '<span class="tag noidx">停止</span>', scheduled: '<span class="tag hold">掲載予定</span>', 'not-started': '<span class="tag hold">未掲載</span>' };
-    const impState = { measuring: '<span class="tag ok">測定中</span>', due: '<span class="tag hold">判定日到達</span>', 'not-started': '<span class="tag hold">未着手</span>', returned: '<span class="tag noidx">候補に戻した</span>' };
+    const impState = { measuring: '<span class="tag ok">測定中</span>', extended: '<span class="tag ok">延長中</span>', due: '<span class="tag hold">判定日到達</span>', judged: '<span class="tag ok">判定済み</span>', 'not-started': '<span class="tag hold">未着手</span>', returned: '<span class="tag noidx">候補に戻した</span>' };
+    const impResult = { up: '✅ 上がった', 'not-up': '❌ 上がらなかった', undetermined: '判定不能で確定', extended: '判定不能→延長' };
     let h = '<summary>収益化施策（広告群・改善群）<span class="meta">計画書 ' + esc(p.plan ?? '') + '・選定 ' + esc(p.selection?.date ?? '') + '（' + esc(p.selection?.window ?? '') + '・閾値 送客率 ' + pct(p.selection?.threshold, 1) + '）</span></summary><div class="plan-body">';
 
     h += '<h3>広告群（インプレッション広告・i-mobile）</h3>';
@@ -912,13 +913,14 @@ details.plan > summary .meta { font-weight: 400; margin-left: 8px; }
     h += '<h3>改善群（送客改善・1記事1施策）</h3>';
     h += '<div class="pwrap"><table><thead><tr><th class="l">記事</th><th class="l">状態</th><th>選定時 送客/セッション</th><th class="l">施策（改善ログ）</th><th>経過</th><th>判定日<span class="sub">一桁なら延長</span></th><th>施策前 送客/PV<span class="sub">送客率・期間</span></th><th>施策後 送客/PV<span class="sub">送客率・期間</span></th><th>サイト送客率<span class="sub">群を除く 前→後</span></th><th>正規化比<span class="sub">参考</span></th><th class="l">メモ</th></tr></thead><tbody>';
     for (const m of p.improve) {
-      const stateTxt = impState[m.state] + (m.hold ? ' <span class="tag hold">凍結〜' + fmtDay(m.hold) + '</span>' : '') + (m.state === 'not-started' && m.notBefore ? '<div class="small">' + esc(m.notBefore) + ' 以降</div>' : '');
+      const hist = (m.judgments ?? []).map((j) => '<div class="small">' + esc(j.date.slice(5)) + ' ' + esc(impResult[j.result] ?? j.result) + '</div>').join('');
+      const stateTxt = impState[m.state] + (m.hold ? ' <span class="tag hold">凍結〜' + fmtDay(m.hold) + '</span>' : '') + (m.state === 'not-started' && m.notBefore ? '<div class="small">' + esc(m.notBefore) + ' 以降</div>' : '') + hist;
       const sel = m.selection ? num(m.selection.sends) + ' / ' + num(m.selection.organicSessions) : '—';
       const started = m.startedAt != null && m.state !== 'returned';
       h += '<tr><td class="l">' + art(m.slug) + '</td><td class="l">' + stateTxt + '</td><td>' + sel + '</td>'
         + '<td class="l">' + (m.startedAt ? esc(m.startedAt) + ' <span class="small">' + esc(m.actionType ?? '') + '</span>' : '<span class="na">—</span>') + '</td>'
-        + '<td>' + (started ? m.elapsedDays + ' / 28日' : '<span class="na">—</span>') + '</td>'
-        + '<td>' + (started ? esc(m.judgeDate) + '<div class="small">延長 ' + esc(m.extendDate) + '</div>' : '<span class="na">—</span>') + '</td>'
+        + '<td>' + (started ? m.elapsedDays + ' / ' + (m.windowDays ?? 28) + '日' : '<span class="na">—</span>') + '</td>'
+        + '<td>' + (!started ? '<span class="na">—</span>' : m.extended ? '<s>' + esc(m.judgeDate) + '</s><div>延長 ' + esc(m.extendDate) + '</div>' : esc(m.judgeDate) + '<div class="small">延長 ' + esc(m.extendDate) + '</div>') + '</td>'
         + '<td>' + (started ? sendCell(m.pre) : '<span class="na">—</span>') + '</td><td>' + (started ? sendCell(m.post) : '<span class="na">—</span>') + '</td>'
         + '<td>' + (started ? pct(m.sitePre?.rate) + ' → ' + pct(m.sitePost?.rate) : '<span class="na">—</span>') + '</td>'
         + '<td>' + (started ? ratioCell(m.normRatio, m.post?.days ?? 0) : '<span class="na">—</span>') + '</td>'
