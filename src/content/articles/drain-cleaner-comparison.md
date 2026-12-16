@@ -4,7 +4,7 @@ description: "排水口クリーナーを容量あたりのコストで比較。
 category: "drain-cleaner"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -147,11 +147,11 @@ products:
   - rank: 6
     name: "ピーピースルーF 600g×12本セット"
     brand: "和協産業"
-    price: 21200
+    price: 23980
     capacity: "600g×12本（7200g）"
-    pricePerUnit: "約2.9円/g"
-    rating: 4.67
-    reviewCount: 6
+    pricePerUnit: "約3.3円/g"
+    rating: 4.82
+    reviewCount: 11
     features:
       - "粉末（白色細粒状）の業務用排水管洗浄剤で、塩素系ではない"
       - "主成分はオルトケイ酸ナトリウム・過炭酸塩・水酸化ナトリウム"
@@ -164,17 +164,17 @@ products:
       - "個人宅では使い切るまでに時間がかかる"
       - "温水の用意と保護具（眼鏡・マスク・手袋）が要り、アルミ製品には使えない"
     recommendedFor: "店舗などで複数の排水管をまとめて手入れする方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00quion.3rdw6e7d.g00quion.3rdw731c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F6019094%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosharecafe%2Fi%2F10031246%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/osharecafe/cabinet/ranking_top3/rank_6019094.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rr56n.3rdw63cd.g00rr56n.3rdw7045/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanit%2F10000026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanit%2Fi%2F10000026%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sanit/cabinet/03312866/ppf/imgrc0081036206.jpg?_ex=128x128"
     genreId: "565623"
   - rank: 7
     name: "ピーピースルーF 600g×2本セット"
     brand: "和協産業"
-    price: 3970
+    price: 4180
     capacity: "600g×2本（1200g）"
-    pricePerUnit: "約3.3円/g"
-    rating: 4.58
-    reviewCount: 363
+    pricePerUnit: "約3.5円/g"
+    rating: 4.47
+    reviewCount: 75
     features:
       - "粉末（白色細粒状）の業務用排水管洗浄剤で、塩素系ではない"
       - "主成分はオルトケイ酸ナトリウム・過炭酸塩・水酸化ナトリウム"
@@ -187,8 +187,8 @@ products:
       - "ひどいつまりや異物によるつまりは解消を期待できない（販売ページの表示）"
       - "温水の用意と保護具が要り、アルミ製品には使えない"
     recommendedFor: "油汚れの多い排水管を定期的に手入れしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00quion.3rdw6e7d.g00quion.3rdw731c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F6038803%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosharecafe%2Fi%2F10067832%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/osharecafe/cabinet/ranking_top3/rank_6038803.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rr56n.3rdw63cd.g00rr56n.3rdw7045/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanit%2F10000028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanit%2Fi%2F10000028%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sanit/cabinet/03312866/ppf/ppf02.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -204,11 +204,11 @@ products:
   - rank: 8
     name: "ピーピースルーF 600g"
     brand: "和協産業"
-    price: 2379
+    price: 2240
     capacity: "600g"
-    pricePerUnit: "約4.0円/g"
-    rating: 4.52
-    reviewCount: 1024
+    pricePerUnit: "約3.7円/g"
+    rating: 4.47
+    reviewCount: 1371
     features:
       - "粉末（白色細粒状）の業務用排水管洗浄剤（600g）"
       - "1回100〜150gを撒き、温水で流し入れて置くタイプ"
@@ -221,8 +221,8 @@ products:
       - "大便器・洋式トイレには適さない"
       - "アルミ製品には使えず、保護具を着けて扱う必要がある"
     recommendedFor: "粉末タイプを1本から試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00quion.3rdw6e7d.g00quion.3rdw731c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F6017917%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosharecafe%2Fi%2F10029941%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/osharecafe/cabinet/ranking_top2/rank_6017917.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r74en.3rdw6e21.g00r74en.3rdw7279/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-nontarou%2Fts-00013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-nontarou%2Fi%2F10000110%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-nontarou/cabinet/sale/root_hz/ts-00013.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

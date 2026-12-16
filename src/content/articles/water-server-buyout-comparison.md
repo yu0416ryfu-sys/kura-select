@@ -4,7 +4,7 @@ description: "卓上浄水ウォーターサーバーのおすすめ3選を、�
 category: "mineral-water"
 publishedAt: "2026-09-30"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1

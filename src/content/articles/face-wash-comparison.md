@@ -4,7 +4,7 @@ description: "洗顔料を1gあたりのコストで徹底比較。ビオレ・�
 category: "face-wash"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
     name: "ダヴ ビューティモイスチャー 洗顔料 130g"
@@ -66,13 +66,47 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rosette-shop/cabinet/thumbna/pasta_ks240_1ps/imgrc0108556464.jpg?_ex=128x128"
     genreId: "405130"
   - rank: 3
+    name: "ビオレ おうちdeエステ ディープクレイ洗顔 180g"
+    brand: "花王（ビオレ）"
+    price: 1219
+    capacity: "180g"
+    rating: 4.8
+    reviewCount: 15
+    features:
+      - "泡立てずに使う、泡立たないタイプの洗顔料"
+      - "直径3cmほどを顔になじませ、30秒ほどくるくるしてから洗い流す"
+      - "毛穴の角栓・黒ずみ汚れに向けた洗浄をうたう。リフレッシュアロマの香り"
+    pros:
+      - "泡立て不要で、ぬらした顔にそのまま使える"
+      - "なじませたあと1分ほどおくパック洗顔にも使える"
+      - "保湿成分（ソルビトール）を配合"
+    cons:
+      - "泡で洗う洗顔料に慣れていると、使用感に違和感がある場合がある"
+      - "香料が苦手な方には向かない場合がある"
+    recommendedFor: "泡立てずに、小鼻などの毛穴汚れをていねいに落としたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ufaun.3rdw6841.g00ufaun.3rdw78e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301464057%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10053365%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24-cosmetics/cabinet/057/4901301464057.jpg?_ex=128x128"
+    genreId: "405130"
+    pricePerUnit: "約6.8円/g"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wph8988/"
+        matchStatus: "pending"
+        updatedAt: "2026-12-16"
+        price: 1220
+        rating: 4.75
+        reviewCount: 4
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wph8988"
+        available: true
+  - rank: 4
     name: "DoMeCare マイクロクレイウォッシュ 110g"
     brand: "DoMeCare"
     price: 1980
     capacity: "110g"
     pricePerUnit: "約18円/g"
     rating: 4.6
-    reviewCount: 2126
+    reviewCount: 2130
     features:
       - "ベントナイトやカオリンなどのクレイを配合した洗顔料"
       - "泡立てネットで泡立てて使う"
@@ -87,20 +121,20 @@ products:
       - "不使用の欄と全成分の記載が食い違って見えるので、エタノールを避けたい方は全成分を確認したい"
     recommendedFor: "ネットで泡立てて、クレイ入りのさっぱりした洗い上がりを試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tfrwn.3rdw669e.g00tfrwn.3rdw74a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdomecare%2Fdmc_micro-cray-wash%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdomecare%2Fi%2F10000008%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/domecare/cabinet/campain1/50per/mcwsamnew_50per.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/domecare/cabinet/microcraywash/mcwsam2-8.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyua-shop%2Fl01-045.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-16"
         price: 2500
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yua-shop_l01-045"
         available: true
         rating: 0
         reviewCount: 0
     genreId: "405130"
-  - rank: 4
+  - rank: 5
     name: "レステモ フェイシャル ソープ 150g"
     brand: "レステモ"
     price: 2680
@@ -128,14 +162,14 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flesthemo%2Fsoap150g.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-16"
         price: 2680
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/lesthemo_soap150g"
         available: true
         rating: 4.68
         reviewCount: 214
     genreId: "405130"
-  - rank: 5
+  - rank: 6
     name: "ルアド 洗顔パウダー 67g×3袋"
     brand: "ルアド"
     price: 4125
@@ -159,7 +193,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pytjn.3rdw6c43.g00pytjn.3rdw73fd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fadpentel%2F590765%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fadpentel%2Fi%2F10000082%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/adpentel/cabinet/pro/imgrc0079724986.jpg?_ex=128x128"
     genreId: "405183"
-  - rank: 6
+  - rank: 7
     name: "カーボニック クリーニング パック 150g×2点セット"
     brand: "PLuS"
     price: 6280
@@ -183,7 +217,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po0zn.3rdw627e.g00po0zn.3rdw7621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fluire%2Fpscp11000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fluire%2Fi%2F10005954%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/clpack-2_01.jpg?_ex=128x128"
     genreId: "405130"
-  - rank: 7
+  - rank: 8
     name: "ファンケル ピュアモイスト泡洗顔料 150ml"
     brand: "ファンケル"
     price: 1320
@@ -218,36 +252,13 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/cosmecom_1000154951"
         available: true
     genreId: "100627"
-  - rank: 8
-    name: "ビオレ おうちdeエステ ディープクレイ洗顔 180g"
-    brand: "花王（ビオレ）"
-    price: 1219
-    capacity: "180g"
-    rating: 4.8
-    reviewCount: 15
-    features:
-      - "泡立てずに使う、泡立たないタイプの洗顔料"
-      - "直径3cmほどを顔になじませ、30秒ほどくるくるしてから洗い流す"
-      - "毛穴の角栓・黒ずみ汚れに向けた洗浄をうたう。リフレッシュアロマの香り"
-    pros:
-      - "泡立て不要で、ぬらした顔にそのまま使える"
-      - "なじませたあと1分ほどおくパック洗顔にも使える"
-      - "保湿成分（ソルビトール）を配合"
-    cons:
-      - "泡で洗う洗顔料に慣れていると、使用感に違和感がある場合がある"
-      - "香料が苦手な方には向かない場合がある"
-    recommendedFor: "泡立てずに、小鼻などの毛穴汚れをていねいに落としたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ufaun.3rdw6841.g00ufaun.3rdw78e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24-cosmetics%2F4901301464057%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24-cosmetics%2Fi%2F10053365%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24-cosmetics/cabinet/057/4901301464057.jpg?_ex=128x128"
-    genreId: "405165"
-    pricePerUnit: "約6.8円/g"
   - rank: 9
     name: "オルナ オーガニック 泥洗顔 130g"
     brand: "ALLNA ORGANIC"
     price: 2200
     capacity: "130g"
     rating: 4.61
-    reviewCount: 1279
+    reviewCount: 1280
     features:
       - "ベントナイト入りの泥洗顔で、洗浄の主体は石けん系"
       - "泡立てネットが付いている"

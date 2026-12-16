@@ -4,7 +4,7 @@ description: "浴室排水口ヘアキャッチャーを1個あたりのコス�
 category: "bath-drain-hair-catcher"
 publishedAt: "2026-06-04"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -69,8 +69,8 @@ products:
     brand: "Magico"
     price: 1980
     capacity: "1個"
-    rating: 4.64
-    reviewCount: 713
+    rating: 4.63
+    reviewCount: 714
     features:
       - "浴室排水口向けのネットホルダー"
       - "排水口ネットを隠しやすい構造"
@@ -117,7 +117,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2420円/個"
     rating: 4.7
-    reviewCount: 2834
+    reviewCount: 2836
     features:
       - "TOTO対応サイズのヘアーキャッチャー"
       - "浴室排水口向けのステンレス製"
@@ -140,7 +140,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2530円/個"
     rating: 4.63
-    reviewCount: 5657
+    reviewCount: 5659
     features:
       - "浴室排水口向けのステンレス製"
       - "マグネット式のヘアーキャッチャー"

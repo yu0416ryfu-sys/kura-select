@@ -4,7 +4,7 @@ description: "Mサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
     name: "メリーズ エアスルー テープ Mサイズ 52枚"
@@ -132,12 +132,12 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/mvtokai-yho_baby039"
         available: true
   - rank: 5
-    name: "パンパース はじめての肌へのいちばん テープ M 56枚×2個"
+    name: "パンパース はじめての肌へのいちばん テープ M 56枚"
     brand: "P&G（パンパース）"
-    price: 5355
-    capacity: "56枚×2個（112枚）"
-    rating: 0
-    reviewCount: 0
+    price: 2514
+    capacity: "56枚"
+    rating: 5
+    reviewCount: 3
     features:
       - "ネット状の肌触りで蒸れにくく快適"
       - "パラベン・アルコール無添加の低刺激処方"
@@ -150,8 +150,8 @@ products:
       - "さらさらケアと比べて価格が高め"
       - "さらさらケアほど大容量セットがない"
     recommendedFor: "Mサイズでも品質重視で選びたい方・Sサイズ時代からパンパース派の方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uz7yn.3rdw6c7a.g00uz7yn.3rdw79c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fminnanookusuri%2F1758977245-2-a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fminnanookusuri%2Fi%2F10024614%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/minnanookusuri/cabinet/14257185/1758977245-2-a.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pzd4n.3rdw63a4.g00pzd4n.3rdw70e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F4987176341518%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2Fi%2F10051186%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/518/4987176341518.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -164,7 +164,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_anu1891"
         available: true
     genreId: "205198"
-    pricePerUnit: "約48円/枚"
+    pricePerUnit: "約45円/枚"
   - rank: 6
     name: "グーンプラス 肌の贅沢 テープ Mサイズ"
     brand: "GOO.N（大王製紙）"

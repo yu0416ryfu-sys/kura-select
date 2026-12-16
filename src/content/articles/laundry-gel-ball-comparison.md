@@ -4,7 +4,7 @@ description: "ジェルボール洗剤を1個あたりのコストで比較し�
 category: "laundry-detergent"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
     name: "アリエール ジェルボール4D 微香 詰め替え メガジャンボ"
@@ -41,40 +41,6 @@ products:
         available: true
     genreId: "210182"
   - rank: 2
-    name: "アリエール ジェルボールプロ 部屋干し＆スポーツ 詰め替え"
-    brand: "P&G（アリエール）"
-    price: 2997
-    capacity: "89個"
-    pricePerUnit: "約34円/個"
-    rating: 4.84
-    reviewCount: 104
-    features:
-      - "部屋干し時の生乾き臭に狙いを定めた処方"
-      - "汗をかいた衣類・運動着の皮脂汚れに対応"
-      - "1袋あたりの入り数が多い大容量詰め替え"
-    pros:
-      - "部屋干し中心の家庭で使いやすい設計"
-      - "入り数が多く買い足しの頻度を減らせる"
-      - "ドラム式・縦型どちらの洗濯機でも使える"
-    cons:
-      - "部屋干し向けの香りが好みを分けやすい"
-      - "洗濯物が少ない日でも1個を使い切る"
-    recommendedFor: "部屋干しが多い家庭・運動着の洗濯が多い家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987176284914%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11319035%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/914/4987176284914.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176284914.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-12"
-        price: 2997
-        rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4987176284914"
-        available: true
-    genreId: "210182"
-  - rank: 3
     name: "アリエール ジェルボールプロ 部屋干し用 つめかえ用 超メガジャンボ 73個"
     brand: "P&G（アリエール）"
     price: 2580
@@ -108,6 +74,40 @@ products:
         available: true
     pricePerUnit: "約35円/個"
     genreId: "210182"
+  - rank: 3
+    name: "アリエール ジェルボールプロ 部屋干し＆スポーツ 詰め替え 89個"
+    brand: "P&G（アリエール）"
+    price: 3280
+    capacity: "89個"
+    pricePerUnit: "約37円/個"
+    rating: 4.56
+    reviewCount: 9
+    features:
+      - "部屋干し時の生乾き臭に狙いを定めた処方"
+      - "汗をかいた衣類・運動着の皮脂汚れに対応"
+      - "1袋あたりの入り数が多い大容量詰め替え"
+    pros:
+      - "部屋干し中心の家庭で使いやすい設計"
+      - "入り数が多く買い足しの頻度を減らせる"
+      - "ドラム式・縦型どちらの洗濯機でも使える"
+    cons:
+      - "部屋干し向けの香りが好みを分けやすい"
+      - "洗濯物が少ない日でも1個を使い切る"
+    recommendedFor: "部屋干しが多い家庭・運動着の洗濯が多い家庭"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qpdqn.3rdw67a5.g00qpdqn.3rdw7b85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-tano%2F262-0600%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2Fi%2F10653589%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/p-tano/cabinet/shohin200_05/262-0600.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F2620600.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-16"
+        price: 3190
+        rating: 4.79
+        reviewCount: 14
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_2620600"
+        available: true
+    genreId: "210182"
   - rank: 4
     name: "ボールド ジェルボール4D 華やかおひさまとプレミアムブロッサム 詰め替え 110個"
     brand: "P&G（ボールド）"
@@ -133,13 +133,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F2000000160665.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckawa%2Fboldgelball4dprolaundrydetergent70.html"
         matchStatus: "pending"
-        updatedAt: "2026-10-11"
-        price: 2086
-        rating: 4.71
-        reviewCount: 7
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/try3_2000000160665"
+        updatedAt: "2026-12-16"
+        price: 3899
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/eckawa_boldgelball4dprolaundrydetergent70"
         available: true
     genreId: "216031"
   - rank: 5
@@ -226,7 +226,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176284648.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         price: 640
         rating: 0
         reviewCount: 0
@@ -260,7 +260,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176292735.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         price: 3380
         rating: 0
         reviewCount: 0
@@ -293,7 +293,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldglobal%2F20250727090631-01056.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         price: 4984
         rating: 0
         reviewCount: 0

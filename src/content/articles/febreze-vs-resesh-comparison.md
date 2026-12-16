@@ -4,7 +4,7 @@ description: "ファブリーズとリセッシュのおすすめ8選を、無�
 category: "sanitizing-spray"
 publishedAt: "2026-12-15"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -203,13 +203,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/nn91957/"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4987176286284.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-15"
-        price: 498
-        rating: 4.25
-        reviewCount: 12
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_nn91957"
+        updatedAt: "2026-12-16"
+        price: 584
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/at-tree_101-r001-4987176286284"
         available: true
   - rank: 7
     name: "ファブリーズ PREMIUM 男の5大臭 クールアクアの香り 本体 370ml"
@@ -238,8 +238,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wew5373/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-15"
+        matchStatus: "matched"
+        updatedAt: "2026-12-16"
         price: 648
         rating: 0
         reviewCount: 0
@@ -272,8 +272,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wew5372/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-15"
+        matchStatus: "matched"
+        updatedAt: "2026-12-16"
         price: 648
         rating: 0
         reviewCount: 0

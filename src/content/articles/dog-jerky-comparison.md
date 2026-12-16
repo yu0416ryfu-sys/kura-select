@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -54,6 +54,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pyjhn.3rdw651d.g00pyjhn.3rdw7375/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanet%2F196962%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanet%2Fi%2F10389952%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/chanet/cabinet/1971/196962-1.jpg?_ex=128x128"
     genreId: "409651"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F229303.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-16"
+        price: 1342
+        rating: 4.76
+        reviewCount: 356
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/chanet_229303"
+        available: true
   - rank: 3
     name: "犬用 鹿肉ジャーキー 150g×2個"
     brand: "miyudora pet"

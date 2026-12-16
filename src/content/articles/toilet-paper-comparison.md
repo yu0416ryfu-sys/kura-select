@@ -4,7 +4,7 @@ description: "シングルのトイレットペーパーを1mあたりの単価�
 category: "toilet-paper"
 publishedAt: "2024-11-01"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
     name: "コアユース 無包装 シングル 芯なし"
@@ -35,7 +35,7 @@ products:
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fikurun0810%2F101436.html"
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ikurun0810_101436"
         available: true
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         matchStatus: "matched"
         rating: 0
         reviewCount: 1
@@ -98,13 +98,47 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rebirth-inc/cabinet/single/yoikami150/s_yoikami_150_th.jpg?_ex=128x128"
     genreId: "501098"
   - rank: 4
+    name: "コアレックス 業務用 ワンタッチコアレス シングル 150m×48ロール"
+    brand: "コアレックス（CORELEX）"
+    price: 5218
+    capacity: "150m×48ロール"
+    pricePerUnit: "約0.72円/m"
+    rating: 4.8
+    reviewCount: 5
+    features:
+      - "芯なし設計でゴミが出にくい環境配慮型"
+      - "150mの長尺ロールで交換頻度を減らせる"
+      - "国産・再生紙使用で日常使いしやすい"
+    pros:
+      - "150mの長尺で交換頻度が少ない"
+      - "芯なしでゴミが減り環境に優しい"
+      - "48ロール大容量でコスパが高い"
+    cons:
+      - "芯なしのためロール終盤が使いにくい場合がある"
+      - "大容量のため保管スペースが必要"
+    recommendedFor: "交換の手間を最小化したい方・環境意識が高い方・大容量まとめ買い派"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qpdqn.3rdw67a5.g00qpdqn.3rdw7b85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-tano%2F968-8232%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2Fi%2F10620979%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/p-tano/cabinet/shohin900_11/968-8232.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9688232.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-16"
+        price: 5218
+        rating: 4.91
+        reviewCount: 11
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_9688232"
+        available: true
+    genreId: "501098"
+  - rank: 5
     name: "イットコ スリム シングル 芯なし"
     brand: "イトマン"
     price: 5236
     capacity: "150m×48ロール"
     pricePerUnit: "約0.73円/m"
     rating: 4.67
-    reviewCount: 2911
+    reviewCount: 2912
     features:
       - "芯なしの長巻きタイプで交換頻度を抑えやすい"
       - "個包装仕様で保管時に汚れを防ぎやすい"
@@ -129,40 +163,6 @@ products:
         updatedAt: "2026-05-18"
         matchStatus: "review"
         matchNotes: "capacity不一致: capacity不一致"
-    genreId: "501098"
-  - rank: 5
-    name: "コアレックス 業務用 ワンタッチコアレス シングル 150m×48ロール"
-    brand: "コアレックス（CORELEX）"
-    price: 5480
-    capacity: "150m×48ロール"
-    pricePerUnit: "約0.76円/m"
-    rating: 4.54
-    reviewCount: 1011
-    features:
-      - "芯なし設計でゴミが出にくい環境配慮型"
-      - "150mの長尺ロールで交換頻度を減らせる"
-      - "国産・再生紙使用で日常使いしやすい"
-    pros:
-      - "150mの長尺で交換頻度が少ない"
-      - "芯なしでゴミが減り環境に優しい"
-      - "48ロール大容量でコスパが高い"
-    cons:
-      - "芯なしのためロール終盤が使いにくい場合がある"
-      - "大容量のため保管スペースが必要"
-    recommendedFor: "交換の手間を最小化したい方・環境意識が高い方・大容量まとめ買い派"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rfh6n.3rdw638c.g00rfh6n.3rdw7c3f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fec-try%2F4902727005237%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fec-try%2Fi%2F10001076%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ec-try/cabinet/n4902727005237.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F9688232.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-12"
-        price: 5218
-        rating: 4.91
-        reviewCount: 11
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_9688232"
-        available: true
     genreId: "501098"
   - rank: 6
     name: "トーヨ クリーンテックス シングル 個包装"
@@ -259,7 +259,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaki-seishi%2Fmori100ms60.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         price: 5810
         rating: 4.7
         reviewCount: 30

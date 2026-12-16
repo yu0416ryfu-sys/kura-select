@@ -4,7 +4,7 @@ description: "犬猫用ペットシーツのレギュラーサイズを1枚あ�
 category: "pet-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -84,7 +84,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F55102162ku.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         price: 4280
         rating: 4.51
         reviewCount: 2604
@@ -154,7 +154,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdogwithme%2Fta223-521.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         price: 5500
         rating: 4.57
         reviewCount: 633
@@ -185,8 +185,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2Fp315349.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
-        price: 4980
+        updatedAt: "2026-12-16"
+        price: 4580
         rating: 4.37
         reviewCount: 950
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/irisplaza_p315349"
@@ -232,7 +232,7 @@ products:
     price: 4350
     capacity: "レギュラー 800枚"
     rating: 4.49
-    reviewCount: 45679
+    reviewCount: 45680
     features:
       - "1回使い捨ての薄型（レギュラー800枚は約33×44cm・200枚×4パック）"
       - "不織布・吸水紙・ポリマー・パルプ・吸水紙・バックシートの6層構造（販売ページの説明）"

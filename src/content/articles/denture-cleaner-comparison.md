@@ -4,9 +4,43 @@ description: "入れ歯洗浄剤のおすすめ9選を1錠あたりの単価で�
 category: "denture-cleaner"
 publishedAt: "2026-06-14"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
+    name: "タフデント クリア除菌 入れ歯洗浄剤 108錠"
+    brand: "タフデント"
+    price: 560
+    capacity: "108錠"
+    pricePerUnit: "約5.2円/錠"
+    rating: 5
+    reviewCount: 6
+    features:
+      - "総入れ歯向けのつけ置き洗浄剤"
+      - "除菌に着目した洗浄設計"
+      - "ミントの香りタイプ"
+    pros:
+      - "においが気になる方の手入れに向く"
+      - "コストを抑えて毎日使いやすい"
+      - "錠剤を入れるだけの手軽さ"
+    cons:
+      - "部分入れ歯には専用品が向く"
+      - "香りの強さは好みが分かれる"
+    recommendedFor: "総入れ歯をコスパよく手入れしたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rbnvn.3rdw6e69.g00rbnvn.3rdw7dd2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10033917%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsuruha%2Fi%2F10004858%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsuruha/cabinet/shouhin80/10033917.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuzuberu%2F20260917030817-00989.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-16"
+        price: 828
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/suzuberu_20260917030817-00989"
+        available: true
+    genreId: "208216"
+  - rank: 2
     name: "スッキリデント 部分入れ歯総入れ歯兼用 120錠"
     brand: "スッキリデント"
     price: 694
@@ -29,48 +63,14 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q46yn.3rdw6757.g00q46yn.3rdw76e0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdrugpure%2Fyu_4900480223219%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdrugpure%2Fi%2F10206319%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/drugpure/cabinet/kihon45/4900480223219y.jpg?_ex=128x128"
     genreId: "208216"
-  - rank: 2
-    name: "タフデント クリア除菌 入れ歯洗浄剤 108錠"
-    brand: "タフデント"
-    price: 641
-    capacity: "108錠"
-    pricePerUnit: "約5.9円/錠"
-    rating: 4.67
-    reviewCount: 6
-    features:
-      - "総入れ歯向けのつけ置き洗浄剤"
-      - "除菌に着目した洗浄設計"
-      - "ミントの香りタイプ"
-    pros:
-      - "においが気になる方の手入れに向く"
-      - "コストを抑えて毎日使いやすい"
-      - "錠剤を入れるだけの手軽さ"
-    cons:
-      - "部分入れ歯には専用品が向く"
-      - "香りの強さは好みが分かれる"
-    recommendedFor: "総入れ歯をコスパよく手入れしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fe543465h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10644383%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/595/4987072068595.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuzuberu%2F20260917030817-00989.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-15"
-        price: 828
-        rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/suzuberu_20260917030817-00989"
-        available: true
-    genreId: "208216"
   - rank: 3
     name: "パーシャルデント 部分入れ歯用 108錠"
     brand: "パーシャルデント"
-    price: 641
+    price: 658
     capacity: "108錠"
-    pricePerUnit: "約5.9円/錠"
-    rating: 4.74
-    reviewCount: 19
+    pricePerUnit: "約6.1円/錠"
+    rating: 5
+    reviewCount: 7
     features:
       - "部分入れ歯向けのつけ置き洗浄剤"
       - "金具部分の汚れに着目した設計"
@@ -83,8 +83,8 @@ products:
       - "総入れ歯には別タイプが選びやすい"
       - "すすぎを丁寧に行う必要がある"
     recommendedFor: "部分入れ歯を使っている方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fe543468h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10644386%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/572/4987072029572.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qolkn.3rdw6901.g00qolkn.3rdw7a4c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmuragen%2F10000226%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmuragen%2Fi%2F10000226%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/muragen/cabinet/03784700/05974691/imgrc0102365534.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -192,7 +192,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faisare-gal%2Fkirari03.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-16"
         price: 3189
         rating: 0
         reviewCount: 1
@@ -254,7 +254,7 @@ products:
       - "保管スペースをやや確保したい"
     recommendedFor: "毎日ケアと週次ケアを分けて丁寧に手入れしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F7171%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10004542%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1215_100b/kirikae2/25930_7171_sam.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/shouhin10/25930_7171_sam.jpg?_ex=128x128"
     genreId: "208216"
   - rank: 9
     name: "スマイルクリーナータブレット 90錠"
@@ -283,7 +283,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmymouthpeace%2F98.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-16"
         price: 3780
         rating: 4.36
         reviewCount: 11

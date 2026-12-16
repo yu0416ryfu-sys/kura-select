@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 3697
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
-    rating: 4.66
-    reviewCount: 535
+    rating: 4.65
+    reviewCount: 538
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -34,10 +34,10 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F4628501.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-16"
         price: 3780
         rating: 4.7
-        reviewCount: 303
+        reviewCount: 305
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_4628501"
         available: true
   - rank: 2
@@ -113,7 +113,7 @@ products:
     capacity: "120袋（1袋8g）"
     pricePerUnit: "約53円/袋"
     rating: 4.38
-    reviewCount: 215
+    reviewCount: 216
     features:
       - "1袋8gの極細挽きで、名称はレギュラーコーヒー（粉）"
       - "賞味期間は製造日から19ヵ月と表示"
@@ -155,7 +155,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyukariya-enya%2Fagf-drip-special100.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-16"
         price: 4980
         rating: 4.73
         reviewCount: 11
@@ -188,7 +188,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6646891.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-16"
         price: 2283
         rating: 0
         reviewCount: 2
@@ -221,7 +221,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6608381.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-16"
         price: 3689
         rating: 4.61
         reviewCount: 64

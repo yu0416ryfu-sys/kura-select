@@ -4,7 +4,7 @@ description: "電動歯ブラシの替えブラシをメーカー別にコスパ
 category: "toothpaste"
 publishedAt: "2026-05-23"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -252,7 +252,7 @@ products:
     price: 1537
     capacity: "16本"
     rating: 4.23
-    reviewCount: 1459
+    reviewCount: 1460
     features:
       - "電動歯ブラシ用の交換ブラシ"
       - "対応機種を確認して選ぶ替えブラシタイプ"

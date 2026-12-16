@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -67,13 +67,47 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987244600691x12.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-14"
+        updatedAt: "2026-12-15"
         price: 1440
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4987244600691x12"
         available: true
   - rank: 3
+    name: "和光堂 栄養マルシェ 鶏とおさかなのベビーランチ 80g×2個×2セット"
+    brand: "和光堂"
+    price: 605
+    capacity: "80g×4個（320g）"
+    pricePerUnit: "約1.9円/g"
+    rating: 5
+    reviewCount: 1
+    features:
+      - "鶏のおかゆと、白身魚と野菜の洋風煮込みが1箱に1個ずつのカップ"
+      - "ふたシールをはがせば、カップのままレンジで温められる"
+      - "スプーン付きで、温めずにそのまま食べられる"
+    pros:
+      - "主食とおかずがそろうので、1食分をそのまま用意できる"
+      - "開けてすぐ食べられ、外出向き"
+    cons:
+      - "食べ残しや作りおきは与えないよう表示"
+      - "スプーンは子どもに持たせないよう注意書きがある"
+      - "送料が別にかかる出品"
+    recommendedFor: "外出先で、主食とおかずをまとめて1回分用意したい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rbnvn.3rdw6e69.g00rbnvn.3rdw7dd2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10167976%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsuruha%2Fi%2F10102582%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsuruha/cabinet/shouhin79/10167976.jpg?_ex=128x128"
+    genreId: "213980"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10167976.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-14"
+        price: 605
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10167976"
+        available: true
+  - rank: 4
     name: "和光堂 具たっぷりグーグーキッチン しらすとわかめの煮込みうどん 80g×12個"
     brand: "和光堂"
     price: 1998
@@ -105,40 +139,6 @@ products:
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_60000000005983"
-        available: true
-  - rank: 4
-    name: "和光堂 栄養マルシェ 鶏とおさかなのベビーランチ 80g×2個入×2箱"
-    brand: "和光堂"
-    price: 707
-    capacity: "80g×4個（320g）"
-    pricePerUnit: "約2.2円/g"
-    rating: 5
-    reviewCount: 1
-    features:
-      - "鶏のおかゆと、白身魚と野菜の洋風煮込みが1箱に1個ずつのカップ"
-      - "ふたシールをはがせば、カップのままレンジで温められる"
-      - "スプーン付きで、温めずにそのまま食べられる"
-    pros:
-      - "主食とおかずがそろうので、1食分をそのまま用意できる"
-      - "開けてすぐ食べられ、外出向き"
-    cons:
-      - "食べ残しや作りおきは与えないよう表示"
-      - "スプーンは子どもに持たせないよう注意書きがある"
-      - "送料が別にかかる出品"
-    recommendedFor: "外出先で、主食とおかずをまとめて1回分用意したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pzd4n.3rdw63a4.g00pzd4n.3rdw70e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F85074%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2Fi%2F10034034%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/074/85074.jpg?_ex=128x128"
-    genreId: "213980"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuruha%2F10167976.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-14"
-        price: 605
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10167976"
         available: true
   - rank: 5
     name: "有機まるごとベビーフード 7ヶ月頃から 4種類12食"

@@ -4,7 +4,7 @@ description: "猫砂を鉱物系・木炭系・おから系・紙系・木質ペ
 category: "cat-litter"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -68,7 +68,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F66101385ku.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-16"
         price: 5160
         rating: 4.28
         reviewCount: 104
@@ -76,13 +76,13 @@ products:
         available: true
     genreId: "204174"
   - rank: 3
-    name: "ウッディフレッシュ 鉱物系猫砂 小粒 16L×2袋"
+    name: "ウッディフレッシュ 鉱物系猫砂 小粒 WF-70 7L×4袋"
     brand: "ウッディフレッシュ"
-    price: 3280
-    capacity: "16L×2袋（32L）"
-    pricePerUnit: "約103円/L"
-    rating: 4.5
-    reviewCount: 2
+    price: 2840
+    capacity: "7L×4袋（28L）"
+    pricePerUnit: "約101円/L"
+    rating: 4.53
+    reviewCount: 103
     features:
       - "ベントナイト鉱物系・小粒タイプの固まる猫砂"
       - "抗菌粒配合で衛生面を考慮した設計"
@@ -95,8 +95,8 @@ products:
       - "鉱物系のため重量があり購入・保管に場所が必要"
       - "燃えるゴミには出せない地域が多いため確認が必要"
     recommendedFor: "複数頭飼いや大容量でまとめ買いコスパを重視する方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qzr6n.3rdw64d5.g00qzr6n.3rdw7160/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdogland%2F1314970%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdogland%2Fi%2F10095023%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/dogland/cabinet/jishahin29/1314970.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r3t0n.3rdw66cf.g00r3t0n.3rdw79c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetworldone%2F1314971%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpetworldone%2Fi%2F10071633%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/petworldone/cabinet/jishahin18/1314971.jpg?_ex=128x128"
     genreId: "204174"
   - rank: 4
     name: "おからでつくったねこ砂"
@@ -125,7 +125,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkurosu%2F66101386ku.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-16"
         price: 5160
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kurosu_66101386ku"
         available: true
@@ -261,7 +261,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4903351011250x4.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-16"
         price: 3180
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/sundrugec_4903351011250x4"
         available: true
@@ -274,7 +274,7 @@ products:
     price: 4997
     capacity: "6L×3箱（18L）"
     rating: 4.66
-    reviewCount: 186
+    reviewCount: 187
     features:
       - "ベントナイト鉱物系・細粒タイプの固まる猫砂"
       - "正規輸入品で無香・芳香のバリエーションあり"

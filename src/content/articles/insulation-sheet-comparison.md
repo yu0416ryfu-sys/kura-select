@@ -4,7 +4,7 @@ description: "窓の断熱シートのおすすめ7選を、貼れるガラス�
 category: "insulation-sheet"
 articleType: "comparison"
 publishedAt: "2026-12-06"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -143,7 +143,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fprocure-a%2F194-8092.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-16"
         price: 1391
         rating: 0
         reviewCount: 0

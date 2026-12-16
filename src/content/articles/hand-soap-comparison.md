@@ -4,7 +4,7 @@ description: "ハンドソープはどれが殺菌力とコスパを両立する
 category: "hand-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
     name: "ビオレu 薬用 泡ハンドソープ つめかえ用 2L"
@@ -113,7 +113,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/9836705/"
         matchStatus: "pending"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-16"
         price: 479
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_9836705"
         available: true
@@ -147,7 +147,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkenko-depart%2F409774.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-09"
+        updatedAt: "2026-12-16"
         price: 440
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kenko-depart_409774"
         available: true
@@ -190,13 +190,13 @@ products:
         available: true
     genreId: "304758"
   - rank: 7
-    name: "ミヨシ無添加せっけん 泡のハンドソープ リフィル"
+    name: "ミヨシ 無添加せっけん 泡のハンドソープ リフィル 300ml"
     brand: "ミヨシ石鹸"
-    price: 528
+    price: 428
     capacity: "300ml"
-    pricePerUnit: "約1.8円/mL"
-    rating: 4.74
-    reviewCount: 563
+    pricePerUnit: "約1.4円/mL"
+    rating: 4.63
+    reviewCount: 8
     features:
       - "香料・防腐剤・着色料などの添加物を一切使用しない無添加処方"
       - "赤ちゃんから大人まで使える石けん由来の洗浄成分"
@@ -209,9 +209,20 @@ products:
       - "殺菌成分は配合されていないため薬用タイプを求める方には向かない"
       - "香りがないため香りを楽しみたい方には物足りない場合がある"
     recommendedFor: "無添加・低刺激にこだわる方・赤ちゃんや敏感肌の家族がいる家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fa001200200474%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10114171%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/614/4904551100614.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r2wen.3rdw6cec.g00r2wen.3rdw7a93/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokunou%2F4904551100614%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokunou%2Fi%2F10002613%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sokunou/cabinet/img2t/4904551100614.jpg?_ex=128x128"
     genreId: "304758"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmidoriya-yshop%2Fmiyoshiawahandsoap-kae100614.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-16"
+        price: 328
+        rating: 4.5
+        reviewCount: 4
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/midoriya-yshop_miyoshiawahandsoap-kae100614"
+        available: true
   - rank: 8
     name: "ジェームズマーティン 薬用泡ハンドソープ 詰め替え用 350mL"
     brand: "ジェームズマーティン"

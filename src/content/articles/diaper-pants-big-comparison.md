@@ -4,7 +4,7 @@ description: "パンツ型おむつのBIGサイズを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-08-14"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-16"
 draft: false
 products:
   - rank: 1
@@ -31,13 +31,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/matsukiyo/cabinet/d0086/4901301426017_1.jpg?_ex=128x128"
     genreId: "205198"
   - rank: 2
-    name: "ムーニーマン 汗スッキリ 男女共用 ビッグ"
+    name: "ムーニーマン 汗スッキリ 男女共用 ビッグ 36枚×4袋"
     brand: "ユニ・チャーム"
-    price: 6921
-    capacity: "36枚×4袋"
-    pricePerUnit: "約48円/枚"
-    rating: 4.76
-    reviewCount: 99
+    price: 7084
+    capacity: "36枚×4袋（144枚）"
+    pricePerUnit: "約49円/枚"
+    rating: 3.67
+    reviewCount: 3
     features:
       - "汗による蒸れを逃がす設計"
       - "12〜22kgのビッグサイズ帯に対応"
@@ -50,8 +50,8 @@ products:
       - "男女別設計より吸収の集中度は下がる"
       - "厚みがあるぶんかさばる"
     recommendedFor: "きょうだいで兼用したいビッグサイズ帯のお子さん"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pzd4n.3rdw63a4.g00pzd4n.3rdw70e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F4903111128440%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2Fi%2F10044894%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/440/4903111128440.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q215n.3rdw6559.g00q215n.3rdw769c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Funicharm%2F101047%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Funicharm%2Fi%2F10002331%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/unicharm/cabinet/baby/moonyman/sukkiri/101047.jpg?_ex=128x128"
     genreId: "205198"
   - rank: 3
     name: "メリーズ パンツ ファーストプレミアム ビッグ"

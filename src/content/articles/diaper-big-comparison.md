@@ -4,9 +4,32 @@ description: "BIGサイズ・スーパービッグサイズの紙おむつを1�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
+    name: "グーン おしっこモレ0へ テープ BIGサイズ 38枚"
+    brand: "大王製紙（グーン）"
+    price: 1529
+    capacity: "38枚（BIGサイズ・12〜20kg）"
+    rating: 5
+    reviewCount: 1
+    features:
+      - "吸収ブーストシートでたっぷりのおしっこを吸収するとメーカーがうたう"
+      - "背中と足まわりのギャザーで、すきまからのモレを防ぐ設計"
+      - "全面通気性シートで、おむつの中の湿気を外に逃がす"
+    pros:
+      - "BIGサイズ（12〜20kg）のテープ型で、寝たまま替えやすい"
+      - "肌に触れる表面シートに保湿成分を配合し、肌あたりにも配慮"
+      - "おしっこお知らせラインで替えどきがわかりやすい"
+    cons:
+      - "2026年3月発売の新しいシリーズで、口コミはまだ少ない"
+      - "38枚入りなので、毎日使うと買い足しの回数が多い"
+    recommendedFor: "BIGサイズのテープ型で、背中モレや股モレを減らしたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqszn.3rdw6b20.g00rqszn.3rdw7361/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4902011124330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsukiyo%2Fi%2F10581416%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/matsukiyo/cabinet/d0109/4902011124330_1.jpg?_ex=128x128"
+    genreId: "205198"
+    pricePerUnit: "約40円/枚"
+  - rank: 2
     name: "エリエール グーン スーパーBIG テープ止め 28枚×4個"
     brand: "大王製紙（グーン）"
     price: 6280
@@ -40,29 +63,6 @@ products:
         rating: 4
         reviewCount: 3
     genreId: "205198"
-  - rank: 2
-    name: "グーン おしっこモレ0へ テープ BIGサイズ 38枚"
-    brand: "大王製紙（グーン）"
-    price: 1529
-    capacity: "38枚（BIGサイズ・12〜20kg）"
-    rating: 5
-    reviewCount: 1
-    features:
-      - "吸収ブーストシートでたっぷりのおしっこを吸収するとメーカーがうたう"
-      - "背中と足まわりのギャザーで、すきまからのモレを防ぐ設計"
-      - "全面通気性シートで、おむつの中の湿気を外に逃がす"
-    pros:
-      - "BIGサイズ（12〜20kg）のテープ型で、寝たまま替えやすい"
-      - "肌に触れる表面シートに保湿成分を配合し、肌あたりにも配慮"
-      - "おしっこお知らせラインで替えどきがわかりやすい"
-    cons:
-      - "2026年3月発売の新しいシリーズで、口コミはまだ少ない"
-      - "38枚入りなので、毎日使うと買い足しの回数が多い"
-    recommendedFor: "BIGサイズのテープ型で、背中モレや股モレを減らしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqszn.3rdw6b20.g00rqszn.3rdw7361/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsukiyo%2F4902011124330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsukiyo%2Fi%2F10581416%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/matsukiyo/cabinet/d0109/4902011124330_1.jpg?_ex=128x128"
-    genreId: "551689"
-    pricePerUnit: "約40円/枚"
   - rank: 3
     name: "グーン スーパーBIG テープ"
     brand: "グーン（大王製紙）"

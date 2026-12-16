@@ -4,7 +4,7 @@ description: "シャンプーを1mLあたりの価格と仕上がりで比較。
 category: "shampoo"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-16"
 products:
   - rank: 1
     name: "メリット シャンプー つめかえ用 1800mL×2セット"
@@ -12,8 +12,8 @@ products:
     price: 3300
     capacity: "1800mL×2セット"
     pricePerUnit: "約0.92円/mL"
-    rating: 5
-    reviewCount: 5
+    rating: 4.83
+    reviewCount: 6
     features:
       - "医薬部外品（有効成分グリチルリチン酸ジカリウム）。フケ・かゆみを防ぐと表示"
       - "髪と地肌と同じ弱酸性、ノンシリコーン処方と表示"
