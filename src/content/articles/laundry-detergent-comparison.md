@@ -4,7 +4,7 @@ description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？
 category: "laundry-detergent"
 publishedAt: "2024-11-15"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "ファーファ 液体洗剤 ベビーフローラル 1100g×8個"
@@ -80,8 +80,8 @@ products:
     price: 2238
     capacity: "2300g"
     pricePerUnit: "約0.97円/g"
-    rating: 4.79
-    reviewCount: 48
+    rating: 4.78
+    reviewCount: 50
     features:
       - "濃縮タイプの液体洗剤（アタック抗菌EX比で使用量1/3）"
       - "抗菌・消臭と、洗たく槽の除菌・防カビをうたうシリーズ"
@@ -252,7 +252,7 @@ products:
     capacity: "380g"
     pricePerUnit: "約7.4円/g"
     rating: 4.69
-    reviewCount: 190
+    reviewCount: 191
     features:
       - "中性の液体洗剤（おしゃれ着・ドライマークOKと表示）"
       - "すすぎゼロでも使えるとうたう少量タイプ"

@@ -4,7 +4,7 @@ description: "VT・G9SKIN・夜用タイプなど人気ニキビパッチを1枚
 category: "acne-patch"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 draft: false
 products:
   - rank: 1
@@ -49,7 +49,7 @@ products:
     capacity: "144枚"
     pricePerUnit: "約14円/枚"
     rating: 4.68
-    reviewCount: 1090
+    reviewCount: 1091
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの3個セット（計144枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -196,7 +196,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnaturelab-store%2F4580173961293.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-12"
+        updatedAt: "2026-12-17"
         price: 550
         rating: 0
         reviewCount: 2
@@ -231,7 +231,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4580173961811.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-17"
         price: 1078
         rating: 0
         reviewCount: 0
@@ -264,13 +264,14 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcosmecom%2F1000241503.html"
-        matchStatus: "matched"
+        matchStatus: "review"
         updatedAt: "2026-12-15"
         price: 660
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/cosmecom_1000241503"
-        available: true
+        available: false
         rating: 0
         reviewCount: 0
+        matchNotes: "capacity不一致: capacity不一致"
     genreId: "562084"
   - rank: 10
     name: "VT PRO CICA クリアスポットパッチ 48枚"
@@ -278,7 +279,7 @@ products:
     price: 880
     capacity: "48枚"
     rating: 4.51
-    reviewCount: 1597
+    reviewCount: 1598
     features:
       - "1個48枚（10mm×18枚・12mm×30枚）の2サイズ入り。素材はハイドロコロイド"
       - "ツボクサ由来の成分配合とうたう化粧品（韓国製）。全成分にアシアチコシド・マデカシン酸・アシアチン酸"

@@ -4,7 +4,7 @@ description: "シャンプーを1mLあたりの価格と仕上がりで比較。
 category: "shampoo"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "メリット シャンプー つめかえ用 1800mL×2セット"
@@ -112,7 +112,7 @@ products:
     capacity: "1080mL×2セット"
     pricePerUnit: "約1.1円/mL"
     rating: 5
-    reviewCount: 1
+    reviewCount: 2
     features:
       - "化粧品。パサつき、広がる髪に、と表示"
       - "はちみつ・加水分解コラーゲン・乳酸の配合をうたう。全成分にジメチコン"

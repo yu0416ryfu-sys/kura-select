@@ -4,7 +4,7 @@ description: "パンツ型おむつのBIGサイズを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-08-14"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 draft: false
 products:
   - rank: 1
@@ -163,7 +163,7 @@ products:
     capacity: "14枚×6袋（18〜35kg）"
     pricePerUnit: "約94円/枚"
     rating: 4.83
-    reviewCount: 46
+    reviewCount: 47
     features:
       - "ビッグサイズを超える体重帯に対応したパンツ型"
       - "女の子の体型に合わせた吸収体配置"

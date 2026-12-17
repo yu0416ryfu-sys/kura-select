@@ -4,7 +4,7 @@ description: "ウェットティッシュのおすすめ7選を1枚あたり単�
 category: "tissue-paper"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "シルコット ピュアウォーター ウェットティッシュ 詰替 58枚×8個"
@@ -47,7 +47,7 @@ products:
     capacity: "43枚×8個×4個（1376枚）"
     pricePerUnit: "約3.8円/枚"
     rating: 4.75
-    reviewCount: 256
+    reviewCount: 257
     features:
       - "ノンアルコールタイプの除菌ウェットティッシュ詰替"
       - "ワンプッシュで開閉できる取り出し口設計"

@@ -4,7 +4,7 @@ description: "IH対応の一人用鍋を16cm・18cm中心に9製品比較。卓�
 category: "cooking-pot"
 publishedAt: "2026-05-10"
 articleType: "comparison"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-17"
 draft: false
 products:
   - rank: 1
@@ -79,9 +79,9 @@ products:
   - rank: 4
     name: "野田琺瑯 ココナベ 個々鍋 大 KO-21 IH対応"
     brand: "野田琺瑯"
-    price: 3443
+    price: 3465
     capacity: "21.5cm / 約0.98L"
-    pricePerUnit: "約3513円/L"
+    pricePerUnit: "約3536円/L"
     rating: 4.25
     reviewCount: 4
     features:

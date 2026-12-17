@@ -4,7 +4,7 @@ description: "トイレ掃除シートを1枚あたりのコストで比較。�
 category: "toilet-cleaner"
 publishedAt: "2026-06-02"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 draft: false
 products:
   - rank: 1
@@ -214,9 +214,9 @@ products:
   - rank: 7
     name: "エリエール ミチガエル トイレクリーナー 本体 10枚"
     brand: "大王製紙（エリエール）"
-    price: 276
+    price: 294
     capacity: "10枚"
-    pricePerUnit: "約28円/枚"
+    pricePerUnit: "約29円/枚"
     rating: 5
     reviewCount: 1
     features:

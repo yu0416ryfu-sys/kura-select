@@ -4,7 +4,7 @@ description: "クレンジングを1mLあたりのコストで徹底比較。DHC
 category: "cleansing"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "レステモ クレンジングオイル プロサイズ 480mL"
@@ -13,7 +13,7 @@ products:
     capacity: "480mL"
     pricePerUnit: "約8.3円/mL"
     rating: 4.51
-    reviewCount: 1822
+    reviewCount: 1823
     features:
       - "オリーブ果実油・ホホバ種子油などを配合したオイルタイプ（日本製・化粧品）"
       - "ポンプ式で、1回量は2プッシュ程度の表示"

@@ -4,7 +4,7 @@ description: "ラップ・アルミホイルを1mあたりの価格で徹底比�
 category: "wrap-foil"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "NEWクレラップ ミニミニ 15cm"
@@ -315,8 +315,8 @@ products:
     brand: "旭化成（サランラップ）"
     price: 13860
     capacity: "30cm×50m×30本（1500m）"
-    rating: 4.83
-    reviewCount: 87
+    rating: 4.82
+    reviewCount: 88
     features:
       - "旭化成の定番ポリ塩化ビニリデン製ラップ"
       - "電子レンジ・冷凍庫対応（高温は除く）"

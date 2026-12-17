@@ -4,7 +4,7 @@ description: "衣料用漂白剤を1回あたりのコストで徹底比較。�
 category: "laundry-detergent"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "ワイドハイター つめかえ用 720ml"
@@ -138,7 +138,7 @@ products:
     capacity: "450ml×6袋（2700ml）"
     pricePerUnit: "約1.1円/ml"
     rating: 4.8
-    reviewCount: 259
+    reviewCount: 261
     features:
       - "抗菌成分を配合した液体タイプの酸素系漂白剤"
       - "部屋干し時の菌のケアを想定した処方"
@@ -293,7 +293,7 @@ products:
   - rank: 10
     name: "パックス 酸素系漂白剤 詰替用 500g"
     brand: "太陽油脂（パックス）"
-    price: 608
+    price: 703
     capacity: "500g"
     rating: 4.74
     reviewCount: 90
@@ -322,7 +322,7 @@ products:
         reviewCount: 1
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/cosmebox_j4904735053064f"
         available: true
-    priceMax: 12150
+    priceMax: 13600
     genreId: "564510"
 tags:
   - "漂白剤"

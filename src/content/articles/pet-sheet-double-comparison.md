@@ -4,7 +4,7 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 draft: false
 products:
   - rank: 1
@@ -212,7 +212,7 @@ products:
     price: 3880
     capacity: "スーパーワイド 204枚"
     rating: 4.56
-    reviewCount: 15220
+    reviewCount: 15226
     features:
       - "薄型スーパーワイド204枚（同じページで厚型スーパーワイド104枚も選べる）"
       - "商品名に薄型は「1回使い切り」、厚型は「3回吸収」と表示"
@@ -232,8 +232,8 @@ products:
     brand: "ナイス物屋"
     price: 3680
     capacity: "60×60cm 300枚"
-    rating: 4.42
-    reviewCount: 1578
+    rating: 4.41
+    reviewCount: 1582
     features:
       - "約60×60cmのスクエア形、1枚約30g、体重目安は約25kgまで"
       - "厚さ約0.5cmの薄型、6層構造"

@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 draft: false
 products:
   - rank: 1
@@ -96,7 +96,7 @@ products:
     capacity: "110g"
     pricePerUnit: "約16円/g"
     rating: 4.59
-    reviewCount: 58
+    reviewCount: 59
     features:
       - "原材料はカナダ産馬肉、製造国は日本"
       - "調味料・防腐剤を使っていないと表示"
@@ -141,7 +141,7 @@ products:
     capacity: "70g"
     pricePerUnit: "約17円/g"
     rating: 4.88
-    reviewCount: 224
+    reviewCount: 225
     features:
       - "広島県産ハーブ鶏のササミを低温乾燥したと説明"
       - "栄養添加物・香料・着色料・保存料を使っていないと表示"

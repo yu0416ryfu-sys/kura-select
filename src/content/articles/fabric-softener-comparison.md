@@ -4,7 +4,7 @@ description: "柔軟剤を容量あたりの単価で徹底比較。消臭・香
 category: "fabric-softener"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "メキシコダウニー アロマフローラル 2.8L"
@@ -148,8 +148,8 @@ products:
     price: 1280
     capacity: "1350mL"
     pricePerUnit: "約0.95円/mL"
-    rating: 4.56
-    reviewCount: 18
+    rating: 4.58
+    reviewCount: 19
     features:
       - "植物由来成分を使い、着色料を配合しない処方"
       - "ピュアソープの香りで香り立ちを控えめにまとめている"

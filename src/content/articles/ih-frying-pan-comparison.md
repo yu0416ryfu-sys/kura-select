@@ -4,7 +4,7 @@ description: "IH対応フライパンを26cm中心に7製品比較。軽量タ�
 category: "cooking-pot"
 publishedAt: "2026-06-06"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-17"
 draft: false
 products:
   - rank: 1
@@ -221,7 +221,7 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wkj6918"
         available: true
-    priceMax: 4180
+    priceMax: 3198
     genreId: "215927"
 tags:
   - "IH対応フライパン"

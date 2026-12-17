@@ -4,43 +4,9 @@ description: "トイレ用洗剤9商品を塩素系・酸性・中性の液性�
 category: "toilet-cleaner"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
-    name: "ドメスト 除菌クリーナー 500ml×3個セット"
-    brand: "ユニリーバ（ドメスト）"
-    price: 1188
-    capacity: "500ml×3個（1500ml）"
-    pricePerUnit: "約0.79円/ml"
-    rating: 4.69
-    reviewCount: 85
-    features:
-      - "次亜塩素酸ナトリウムを配合した塩素系の除菌クリーナー"
-      - "便器のふち裏のカーブに合わせた、かけやすいボトル"
-      - "トイレのほか、バス・キッチンなどの水回りにも使えると案内"
-    pros:
-      - "こすらずにかけて置き、流すだけで済むという購入者の声が多い"
-      - "トイレ以外の水回りにも1本で使える"
-      - "500mlが3本で、ストックしやすい"
-    cons:
-      - "液性・使用量・使えない素材は販売ページに記載がなく、容器の表示で確かめる必要がある"
-      - "塩素系なので酸性タイプの洗剤と混ぜない。スリッパに付いて色が落ちたという声もある"
-    recommendedFor: "便器の汚れを、こすらずにかけて流す掃除で済ませたい人・トイレ以外の水回りにも使いたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F35475%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10844048%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/475/35475.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F1758927216-3-e.html"
-        matchStatus: "matched"
-        updatedAt: "2026-07-05"
-        price: 709
-        rating: 5
-        reviewCount: 3
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/minoku-value_1758927216-3-e"
-        available: true
-    genreId: "216022"
-  - rank: 2
     name: "除菌洗浄トイレハイター"
     brand: "ハイター"
     price: 508
@@ -74,7 +40,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4901301018755"
         available: true
     genreId: "216022"
-  - rank: 3
+  - rank: 2
     name: "ルック まめピカ トイレクリーナー つめかえ用 190ml"
     brand: "ライオン（ルック）"
     price: 217
@@ -107,6 +73,40 @@ products:
         available: true
         rating: 0
         reviewCount: 0
+    genreId: "216022"
+  - rank: 3
+    name: "ドメスト 除菌クリーナー 500ml×3個セット"
+    brand: "ユニリーバ（ドメスト）"
+    price: 1650
+    capacity: "500ml×3個（1500ml）"
+    pricePerUnit: "約1.1円/ml"
+    rating: 4.69
+    reviewCount: 85
+    features:
+      - "次亜塩素酸ナトリウムを配合した塩素系の除菌クリーナー"
+      - "便器のふち裏のカーブに合わせた、かけやすいボトル"
+      - "トイレのほか、バス・キッチンなどの水回りにも使えると案内"
+    pros:
+      - "こすらずにかけて置き、流すだけで済むという購入者の声が多い"
+      - "トイレ以外の水回りにも1本で使える"
+      - "500mlが3本で、ストックしやすい"
+    cons:
+      - "液性・使用量・使えない素材は販売ページに記載がなく、容器の表示で確かめる必要がある"
+      - "塩素系なので酸性タイプの洗剤と混ぜない。スリッパに付いて色が落ちたという声もある"
+    recommendedFor: "便器の汚れを、こすらずにかけて流す掃除で済ませたい人・トイレ以外の水回りにも使いたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F35475%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10844048%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/475/35475.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fminoku-value%2F1758927216-3-e.html"
+        matchStatus: "matched"
+        updatedAt: "2026-07-05"
+        price: 709
+        rating: 5
+        reviewCount: 3
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/minoku-value_1758927216-3-e"
+        available: true
     genreId: "216022"
   - rank: 4
     name: "ソネット ナチュラルトイレットクリーナー"

@@ -4,7 +4,7 @@ description: "使い捨て不織布マスクを1枚あたりで比較。大容�
 category: "mask"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 products:
   - rank: 1
     name: "WEIMALL 不織布カラーマスク 立体3D 50枚"
@@ -137,7 +137,7 @@ products:
     price: 264
     capacity: "50枚"
     rating: 4.2
-    reviewCount: 22297
+    reviewCount: 22296
     features:
       - "使い捨て不織布マスク"
       - "日常使いしやすい枚数"
@@ -160,7 +160,7 @@ products:
     price: 298
     capacity: "50枚"
     rating: 4.18
-    reviewCount: 3771
+    reviewCount: 3772
     features:
       - "使い捨て不織布マスク"
       - "日常使いしやすい枚数"
@@ -193,7 +193,7 @@ products:
     price: 298
     capacity: "51枚"
     rating: 4.22
-    reviewCount: 5804
+    reviewCount: 5805
     features:
       - "使い捨て不織布マスク"
       - "日常使いしやすい枚数"
