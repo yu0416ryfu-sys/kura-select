@@ -4,7 +4,7 @@ description: "食器用洗剤を1mLあたりの単価で徹底比較。ジョイ
 category: "dish-detergent"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 products:
   - rank: 1
     name: "ヤシノミ洗剤 野菜・食器用 つめかえ用 1000mL"
@@ -245,10 +245,10 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/recommendo_te-4901301510778"
         available: true
   - rank: 8
-    name: "パックス 200番 台所用石けん 詰替用 2300mL×2本 2本セット"
+    name: "パックス 200番 台所用石けん 詰替用 2300mL×2本"
     brand: "太陽油脂"
     price: 4550
-    capacity: "2300mL×2本"
+    capacity: "2300mL×2本（4600mL）"
     pricePerUnit: "約0.99円/mL"
     rating: 4.64
     reviewCount: 55
@@ -339,7 +339,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbackyard%2Fkf741.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 1885
         rating: 0
         reviewCount: 1

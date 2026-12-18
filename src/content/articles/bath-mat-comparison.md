@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftaorunomori%2F10001288.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
+        updatedAt: "2026-12-18"
         price: 990
         rating: 4.43
         reviewCount: 206
@@ -104,8 +104,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbroome%2F0215-0212-0101.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
-        price: 2290
+        updatedAt: "2026-12-18"
+        price: 1980
         rating: 4.55
         reviewCount: 295
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/broome_0215-0212-0101"
@@ -139,8 +139,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fm-rug%2F712421510.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
-        price: 6050
+        updatedAt: "2026-12-18"
+        price: 5445
         rating: 4.62
         reviewCount: 303
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/m-rug_712421510"
@@ -174,7 +174,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-fit%2F49149.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
+        updatedAt: "2026-12-18"
         price: 11000
         rating: 4.68
         reviewCount: 53
@@ -209,7 +209,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhimjp%2F10000010a.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
+        updatedAt: "2026-12-18"
         price: 1880
         rating: 4.61
         reviewCount: 1083

@@ -4,7 +4,7 @@ description: "使い捨て手袋を1枚あたりのコストで徹底比較。�
 category: "disposable-gloves"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 products:
   - rank: 1
     name: "PVC手袋 粉なし 2000枚（100枚×20箱）"
@@ -31,13 +31,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbetter-tech-life%2Fpvc-2000-plan.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbetter-tech-life%2Fpvc-2000.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-15"
-        price: 6785
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/better-tech-life_pvc-2000-plan"
+        updatedAt: "2026-12-18"
+        price: 6775
+        rating: 4.72
+        reviewCount: 75
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/better-tech-life_pvc-2000"
         available: true
   - rank: 2
     name: "PVCグローブ 100枚×20箱"
@@ -65,7 +65,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-gunte%2Fyh734020.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-18"
         price: 6776
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/e-gunte_yh734020"
         available: true
@@ -162,7 +162,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-gunte%2Fyh8451-1.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-18"
         price: 418
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/e-gunte_yh8451-1"
         available: true
@@ -241,8 +241,8 @@ products:
     brand: "OHTE"
     price: 890
     capacity: "100枚"
-    rating: 4.7
-    reviewCount: 1674
+    rating: 4.71
+    reviewCount: 1675
     features:
       - "ニトリルゴム製・粉なしの左右兼用（1箱100枚）"
       - "SS〜LL の5サイズ、白・青・黒"

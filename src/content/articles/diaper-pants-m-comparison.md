@@ -103,8 +103,8 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4901301443502-2.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-16"
-        price: 11980
+        updatedAt: "2026-12-18"
+        price: 12819
         rating: 0
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/try3_4901301443502-2"
@@ -138,7 +138,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftravel-depart%2Fc144-oki.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 8480
         rating: 0
         reviewCount: 0

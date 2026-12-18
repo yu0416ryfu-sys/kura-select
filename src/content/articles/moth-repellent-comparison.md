@@ -4,7 +4,7 @@ description: "クローゼット用・引き出し用の衣類防虫剤を1個�
 category: "moth-repellent"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 products:
   - rank: 1
     name: "ムシューダ 1年間有効 防虫剤 引き出し・衣装ケース用 32個入×2箱セット"
@@ -33,7 +33,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-kurashi%2Ft2x16s.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 2799
         rating: 0
         reviewCount: 0
@@ -135,7 +135,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901070303045.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 945
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4901070303045"
         available: true
@@ -251,7 +251,7 @@ products:
     capacity: "3個×3箱"
     pricePerUnit: "約268円/個"
     rating: 4.78
-    reviewCount: 129
+    reviewCount: 130
     features:
       - "防虫・防カビの2役を1年間有効でカバー"
       - "無香タイプで衣類への香り移りを防ぐ"

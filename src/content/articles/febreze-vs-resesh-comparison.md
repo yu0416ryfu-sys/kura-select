@@ -33,13 +33,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4901301465085.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wre2801/"
         matchStatus: "pending"
-        updatedAt: "2026-12-15"
-        price: 1070
+        updatedAt: "2026-12-18"
+        price: 1197
         rating: 0
         reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/y-kojima_4901301465085"
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wre2801"
         available: true
   - rank: 2
     name: "リセッシュ 香りが残らないタイプ 本体 370ml"
@@ -68,8 +68,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wre2805/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-15"
+        matchStatus: "matched"
+        updatedAt: "2026-12-18"
         price: 444
         rating: 0
         reviewCount: 0
@@ -102,8 +102,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/ah31193/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-15"
+        matchStatus: "matched"
+        updatedAt: "2026-12-18"
         price: 1420
         rating: 4.71
         reviewCount: 229
@@ -136,8 +136,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wre2811/"
-        matchStatus: "pending"
-        updatedAt: "2026-12-15"
+        matchStatus: "matched"
+        updatedAt: "2026-12-18"
         price: 444
         rating: 0
         reviewCount: 0
@@ -170,8 +170,8 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalushop-eco%2F1795404197-45.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-15"
+        matchStatus: "matched"
+        updatedAt: "2026-12-18"
         price: 610
         rating: 0
         reviewCount: 0
@@ -203,13 +203,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fat-tree%2F101-r001-4987176286284.html"
+        url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/nn91957/"
         matchStatus: "pending"
-        updatedAt: "2026-12-16"
-        price: 584
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/at-tree_101-r001-4987176286284"
+        updatedAt: "2026-12-18"
+        price: 498
+        rating: 4.25
+        reviewCount: 12
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_nn91957"
         available: true
   - rank: 7
     name: "ファブリーズ PREMIUM 男の5大臭 クールアクアの香り 本体 370ml"
@@ -239,7 +239,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wew5373/"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 648
         rating: 0
         reviewCount: 0
@@ -273,7 +273,7 @@ products:
         label: "Yahoo!"
         url: "https://lohaco.yahoo.co.jp/store/h-lohaco/item/wew5372/"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 648
         rating: 0
         reviewCount: 0

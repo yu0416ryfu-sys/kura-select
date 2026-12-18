@@ -4,7 +4,7 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 draft: false
 products:
   - rank: 1
@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiy-tool%2Fk825-0016.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 9853
         rating: 0
         reviewCount: 0
@@ -114,7 +114,7 @@ products:
     capacity: "スーパーワイド 100枚（25枚×4パック）"
     pricePerUnit: "約44円/枚"
     rating: 4.35
-    reviewCount: 1884
+    reviewCount: 1887
     features:
       - "約60×90cmの厚型、1枚約80g"
       - "全体吸収量の目安は約1200cc、目安体重は約25kgまで"
@@ -153,14 +153,14 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpet-studio%2F0003.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F4522831328406.html"
         matchStatus: "pending"
-        updatedAt: "2026-09-26"
-        price: 4690
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/pet-studio_0003"
+        updatedAt: "2026-12-18"
+        price: 4590
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/kohnan-eshop_4522831328406"
         available: true
-        rating: 4.3
-        reviewCount: 820
+        rating: 4.5
+        reviewCount: 10
     genreId: "409755"
   - rank: 6
     name: "超薄型ペットシーツ 超大判"
@@ -232,8 +232,8 @@ products:
     brand: "ナイス物屋"
     price: 3680
     capacity: "60×60cm 300枚"
-    rating: 4.41
-    reviewCount: 1582
+    rating: 4.42
+    reviewCount: 1583
     features:
       - "約60×60cmのスクエア形、1枚約30g、体重目安は約25kgまで"
       - "厚さ約0.5cmの薄型、6層構造"
@@ -279,13 +279,13 @@ products:
       - "伸縮性のある素材のため、表示寸法と実寸が若干違う場合がある"
     recommendedFor: "留守番が長く、厚型で交換の回数を減らしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pxxxn.3rdw6036.g00pxxxn.3rdw72f2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftomcat%2Far601010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftomcat%2Fi%2F10019272%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tomcat/cabinet/doggoods/toiletries/petsheets/7054_0.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tomcat/cabinet/img-up_3_1789/1187002_dec_mmodnb.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frocky%2Far603011.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 17090
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rocky_ar603011"
         available: true

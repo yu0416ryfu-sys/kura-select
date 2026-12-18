@@ -4,7 +4,7 @@ description: "Sサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-18"
 products:
   - rank: 1
     name: "ムーニー マシュマロ肌ごこち テープ S 70枚×4袋"
@@ -33,7 +33,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Funicharm-yp%2F100642.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-15"
+        updatedAt: "2026-12-18"
         price: 7084
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/unicharm-yp_100642"
         available: true
@@ -116,7 +116,7 @@ products:
     capacity: "54枚×4個セット"
     pricePerUnit: "約33円/枚"
     rating: 4.75
-    reviewCount: 544
+    reviewCount: 545
     features:
       - "香料・ラテックス・合成着色料の3つが無添加・弱酸性のシート"
       - "アレルギーテスト実施済みの表示（すべての子にアレルギーが起こらないわけではない）"

@@ -4,7 +4,7 @@ description: "洗顔料を1gあたりのコストで徹底比較。ビオレ・�
 category: "face-wash"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 products:
   - rank: 1
     name: "ダヴ ビューティモイスチャー 洗顔料 130g"
@@ -100,13 +100,37 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wph8988"
         available: true
   - rank: 4
+    name: "カーボニック クリーニング パック 150g×2点セット"
+    brand: "PLuS"
+    price: 3140
+    capacity: "150g×2点（300g）"
+    pricePerUnit: "約10円/g"
+    rating: 4.46
+    reviewCount: 3853
+    features:
+      - "スプレー缶から炭酸泡が出る洗顔・パック兼用品"
+      - "泡を顔全体に広げて約1分置き、洗い流す"
+      - "アボカドオイル・コラーゲン・ローヤルゼリーなどを配合"
+    pros:
+      - "ワンプッシュで泡が出るので泡立て不要"
+      - "もっちりした泡をパック感覚で使える"
+      - "2点セットでストックしながら使える"
+    cons:
+      - "通常の洗顔料より容量あたりの価格は高め"
+      - "泡切れが悪く、すすぎに時間がかかるという声が多い"
+      - "残りが減ると泡が出にくくなるという声がある"
+    recommendedFor: "時間のある日に、洗顔とパックを一度に済ませたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po0zn.3rdw627e.g00po0zn.3rdw7621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fluire%2Fpscp11000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fluire%2Fi%2F10005954%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/clpack-2_off50_2.jpg?_ex=128x128"
+    genreId: "405130"
+  - rank: 5
     name: "DoMeCare マイクロクレイウォッシュ 110g"
     brand: "DoMeCare"
     price: 1980
     capacity: "110g"
     pricePerUnit: "約18円/g"
-    rating: 4.61
-    reviewCount: 2135
+    rating: 4.6
+    reviewCount: 2136
     features:
       - "ベントナイトやカオリンなどのクレイを配合した洗顔料"
       - "泡立てネットで泡立てて使う"
@@ -134,7 +158,7 @@ products:
         rating: 0
         reviewCount: 0
     genreId: "405130"
-  - rank: 5
+  - rank: 6
     name: "レステモ フェイシャル ソープ 150g"
     brand: "レステモ"
     price: 2680
@@ -169,7 +193,7 @@ products:
         rating: 4.68
         reviewCount: 214
     genreId: "405130"
-  - rank: 6
+  - rank: 7
     name: "ルアド 洗顔パウダー 67g×3袋"
     brand: "ルアド"
     price: 4125
@@ -193,30 +217,6 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pytjn.3rdw6c43.g00pytjn.3rdw73fd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fadpentel%2F590765%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fadpentel%2Fi%2F10000082%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/adpentel/cabinet/pro/imgrc0079724986.jpg?_ex=128x128"
     genreId: "405183"
-  - rank: 7
-    name: "カーボニック クリーニング パック 150g×2点セット"
-    brand: "PLuS"
-    price: 6280
-    capacity: "150g×2点（300g）"
-    pricePerUnit: "約21円/g"
-    rating: 4.46
-    reviewCount: 3853
-    features:
-      - "スプレー缶から炭酸泡が出る洗顔・パック兼用品"
-      - "泡を顔全体に広げて約1分置き、洗い流す"
-      - "アボカドオイル・コラーゲン・ローヤルゼリーなどを配合"
-    pros:
-      - "ワンプッシュで泡が出るので泡立て不要"
-      - "もっちりした泡をパック感覚で使える"
-      - "2点セットでストックしながら使える"
-    cons:
-      - "通常の洗顔料より容量あたりの価格は高め"
-      - "泡切れが悪く、すすぎに時間がかかるという声が多い"
-      - "残りが減ると泡が出にくくなるという声がある"
-    recommendedFor: "時間のある日に、洗顔とパックを一度に済ませたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po0zn.3rdw627e.g00po0zn.3rdw7621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fluire%2Fpscp11000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fluire%2Fi%2F10005954%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/clpack-2_01.jpg?_ex=128x128"
-    genreId: "405130"
   - rank: 8
     name: "ファンケル ピュアモイスト泡洗顔料 150ml"
     brand: "ファンケル"

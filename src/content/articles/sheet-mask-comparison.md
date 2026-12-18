@@ -4,7 +4,7 @@ description: "毎日使える大容量シートマスクのおすすめ8選を1�
 category: "sheet-mask"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 draft: false
 products:
   - rank: 1
@@ -162,7 +162,7 @@ products:
     capacity: "100枚"
     pricePerUnit: "約54円/枚"
     rating: 4.71
-    reviewCount: 14864
+    reviewCount: 14865
     features:
       - "1枚ずつの個包装。30種類の中から10種類を選んで組み合わせる"
       - "韓国製の化粧品。厚みのある不織布で、切り込みでサイズを調整できる"
@@ -222,7 +222,7 @@ products:
       - "全成分にピーナッツ油を含むので、気になる人は成分を確かめたい"
     recommendedFor: "液の多い厚手のマスクで、乾燥しやすい時期をしのぎたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po0zn.3rdw627e.g00po0zn.3rdw7621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fluire%2Fpdm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fluire%2Fi%2F10005100%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/3gfmask02-2_01.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/3gfmask02-2_off50_2.jpg?_ex=128x128"
     genreId: "503020"
     offers:
       - provider: "yahoo"

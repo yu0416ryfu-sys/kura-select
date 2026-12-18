@@ -34,7 +34,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4901133719240.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
+        updatedAt: "2026-12-18"
         price: 5425
         rating: 4.79
         reviewCount: 14
@@ -135,7 +135,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj24%2F21257651.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
+        updatedAt: "2026-12-18"
         price: 2857
         rating: 0
         reviewCount: 0
@@ -203,7 +203,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpeppynet%2Fra01654.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-17"
+        updatedAt: "2026-12-18"
         price: 2090
         rating: 4.85
         reviewCount: 13

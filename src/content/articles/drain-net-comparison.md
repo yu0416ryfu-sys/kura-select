@@ -4,14 +4,14 @@ description: "キッチンシンクの排水口ネット（水切りネット）
 category: "drain-net"
 publishedAt: "2026-05-29"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-18"
 draft: false
 products:
   - rank: 1
-    name: "システムポリマー ストッキング水切り袋 浅型"
+    name: "システムポリマー ストッキング水切り袋 浅型 200枚×72袋"
     brand: "システムポリマー"
     price: 47518
-    capacity: "200枚×72袋"
+    capacity: "200枚×72袋（14400枚）"
     pricePerUnit: "約3.3円/枚"
     rating: 0
     reviewCount: 0

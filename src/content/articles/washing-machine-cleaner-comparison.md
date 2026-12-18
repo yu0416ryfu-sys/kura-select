@@ -4,7 +4,7 @@ description: "洗濯槽クリーナーを容量あたりの単価と1回に使�
 category: "washing-machine-cleaner"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 products:
   - rank: 1
     name: "過炭酸ナトリウム 酸素系漂白剤 950g"
@@ -13,7 +13,7 @@ products:
     capacity: "950g"
     pricePerUnit: "約0.63円/g"
     rating: 4.76
-    reviewCount: 2244
+    reviewCount: 2247
     features:
       - "過炭酸ナトリウム100%の酸素系漂白剤（粉末）"
       - "pH10.5の弱アルカリ性"
@@ -33,12 +33,12 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnichiga%2Fkatannsann1.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 598
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/nichiga_katannsann1"
         available: true
         rating: 4.56
-        reviewCount: 2112
+        reviewCount: 2115
     genreId: "564510"
   - rank: 2
     name: "オキシクリーン マルチパーパスクリーナー 5.26kg（コストコ版）"
@@ -68,7 +68,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbutterflyeffectllc%2F46.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 3469
         rating: 4.8
         reviewCount: 172
@@ -97,6 +97,17 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uppgn.3rdw6472.g00uppgn.3rdw7292/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsootune%2Fhinofce19ab2db%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsootune%2Fi%2F10009173%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sootune/cabinet/onesell128/hinofce19ab2db_0.jpg?_ex=128x128"
     genreId: "101172"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8-y%2F4901609000599-3set.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-18"
+        price: 1536
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/daiyu8-y_4901609000599-3set"
+        available: true
   - rank: 4
     name: "シャボン玉石けん 洗たく槽クリーナー 500g"
     brand: "シャボン玉石けん"
@@ -159,7 +170,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fas-store%2Fshabondama-sentakuso-cleaner-2.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 1299
         rating: 4.8
         reviewCount: 5

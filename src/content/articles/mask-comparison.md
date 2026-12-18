@@ -55,13 +55,13 @@ products:
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnekogoro-2022%2Felleoirmask-surgical100.html"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fseedeck%2Fdos006-2.html"
         matchStatus: "pending"
-        updatedAt: "2026-12-16"
-        price: 3580
+        updatedAt: "2026-12-18"
+        price: 1900
         rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/nekogoro-2022_elleoirmask-surgical100"
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/seedeck_dos006-2"
         available: true
   - rank: 3
     name: "ユニ・チャーム 超快適マスク プリーツタイプ ふつう 50枚"
@@ -90,7 +90,7 @@ products:
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fonline-3%2Ft0090-01-a.html"
         matchStatus: "matched"
-        updatedAt: "2026-12-16"
+        updatedAt: "2026-12-18"
         price: 2039
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/online-3_t0090-01-a"
         available: true

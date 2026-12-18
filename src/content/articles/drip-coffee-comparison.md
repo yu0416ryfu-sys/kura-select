@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 draft: false
 products:
   - rank: 1
@@ -46,8 +46,8 @@ products:
     price: 3750
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約38円/袋"
-    rating: 4.57
-    reviewCount: 242
+    rating: 4.58
+    reviewCount: 243
     features:
       - "ダブルローストの深煎りで、ナチュラル精製豆を50%以上使用"
       - "フック式で、使えるカップは直径85mm以内と表示"

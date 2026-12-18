@@ -4,7 +4,7 @@ description: "お米を1kgあたりの価格で比較。無洗米・コシヒカ
 category: "rice"
 publishedAt: "2026-05-09"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-18"
 products:
   - rank: 1
     name: "国内産 ブレンド米 白米 10kg（訳あり）"
@@ -166,9 +166,9 @@ products:
     pricePerUnit: "約728円/kg"
     genreId: "201184"
   - rank: 6
-    name: "令和7年 佐渡産コシヒカリ 2kg"
+    name: "令和7年 佐渡産コシヒカリ 特別栽培米 2kg"
     brand: "食の宝島佐渡"
-    price: 4280
+    price: 3890
     capacity: "2kg"
     features:
       - "佐渡産コシヒカリの2kg商品"
@@ -182,10 +182,10 @@ products:
       - "通常の白米セットより価格が高くなる場合がある"
       - "注文時に精米方法の選択を確認したい"
     recommendedFor: "産地や栽培方法にこだわってお米を選びたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qll1n.3rdw6927.g00qll1n.3rdw75a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-syokunosado%2F10000218%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-syokunosado%2Fi%2F10000219%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    rating: 4.59
-    reviewCount: 56
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-syokunosado/cabinet/1/r-toki-hm7-sku.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qll1n.3rdw6927.g00qll1n.3rdw75a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-syokunosado%2F10000665%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-syokunosado%2Fi%2F10000591%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    rating: 4.91
+    reviewCount: 11
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-syokunosado/cabinet/1/r-kh-hm7-sku.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -197,7 +197,7 @@ products:
         available: true
         rating: 0
         reviewCount: 0
-    priceMax: 8680
+    priceMax: 18750
     genreId: "201184"
   - rank: 7
     name: "秋田県産 あきたこまち 18kg〜20kg"
