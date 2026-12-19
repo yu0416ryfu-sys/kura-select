@@ -10,6 +10,7 @@ import {
   mergeIncidents,
   normalizeIncident,
   normalizeIncidents,
+  statedRolloutDate,
   windowVerdict,
   type RawIncident,
 } from "../scripts/lib/google-search-status.ts";
@@ -272,6 +273,61 @@ describe("予告の告知", () => {
     const { preannounced, rolloutUtc, rolloutDate, ...legacy } = byId("nov-core");
     expect(impactPeriod(legacy, "2026-11-13")!.start).toBe("2026-11-10");
     expect(isPreannouncement("Released the May 2026 core update.")).toBe(false);
+  });
+
+  // 2026-12 の December core update と同じ形: 11-24 予告 → 12-16 に「12-02 に配信した」と遅れて告知 → 12-18 完了
+  const lateAnnounced: RawIncident = {
+    ...preRaw,
+    end: "2026-12-18T10:10:00+00:00",
+    updates: [
+      ...preRaw.updates!,
+      {
+        when: "2026-12-16T16:35:00+00:00",
+        text: "Released the December 2026 core update on December 2, 2026. The rollout may take up to 3 weeks to complete.",
+      },
+      { when: "2026-12-18T10:09:00+00:00", text: "The rollout was complete as of December 18, 2026." },
+    ],
+  };
+
+  it("遅れて告知され本文に配信日があれば、告知の日ではなく本文の日付を開始とする", () => {
+    const late = normalizeIncident(lateAnnounced);
+    expect(late.preannounced).toBe(true);
+    expect(late.rolloutDate).toBe("2026-12-02");
+    expect(late.endDate).toBe("2026-12-18");
+    expect(impactPeriod(late, "2026-12-19")).toEqual({ start: "2026-12-02", end: "2027-01-01", ongoing: false });
+    // 12-02〜12-08 の窓（drip-coffee の7日判定と同じ）は暫定になる
+    expect(windowVerdict(findOverlaps([late], { start: "2026-12-02", end: "2026-12-08" }, "2026-12-19"))).toBe("暫定");
+    expect(windowVerdict(findOverlaps([late], { start: "2026-11-20", end: "2026-12-01" }, "2026-12-19"))).toBe("影響なし");
+    expect(formatIncidentPeriod(late)).toBe("2026-12-02〜2026-12-18（予告 2026-11-24）");
+  });
+
+  it("本文に配信日が無ければ従来どおり予告の後の update の時刻を開始とする", () => {
+    const noDate: RawIncident = {
+      ...lateAnnounced,
+      updates: lateAnnounced.updates!.map((u) =>
+        u.text?.startsWith("Released") ? { ...u, text: "Released the December 2026 core update. The rollout may take up to 3 weeks to complete." } : u,
+      ),
+    };
+    expect(normalizeIncident(noDate).rolloutDate).toBe("2026-12-16");
+  });
+
+  it("本文の日付の読み取り: 完了の文は拾わず、投稿より後の日付は捨てる", () => {
+    expect(statedRolloutDate({ when: "2026-12-16T16:35:00+00:00", text: "Released the December 2026 core update on December 2, 2026." })).toBe("2026-12-02");
+    expect(statedRolloutDate({ when: "2026-12-18T10:09:00+00:00", text: "The rollout was complete as of December 18, 2026." })).toBeNull();
+    expect(statedRolloutDate({ when: "2026-12-18T10:09:00+00:00", text: "The update finished rolling out on December 18, 2026." })).toBeNull();
+    expect(statedRolloutDate({ when: "2026-12-16T16:35:00+00:00", text: "Released the update on December 30, 2026." })).toBeNull();
+    expect(statedRolloutDate({ text: "Released the update on February 30, 2026." })).toBeNull();
+  });
+
+  it("予告でない告知に本文の日付があれば、begin と早いほうを開始とする", () => {
+    const base = { id: "x", external_desc: "March 2027 core update", service_name: "Ranking", status_impact: "SERVICE_INFORMATION" };
+    const lateNoPre = normalizeIncident({
+      ...base,
+      begin: "2027-03-15T17:00:00+00:00",
+      updates: [{ when: "2027-03-15T17:01:00+00:00", text: "Released the March 2027 core update on March 10, 2027." }],
+    });
+    expect(lateNoPre.rolloutDate).toBe("2027-03-10");
+    expect(byId("nov-core").rolloutDate).toBe("2026-11-10");
   });
 
   it("スナップショットの節では継続中と分けて予告だけと書く", () => {

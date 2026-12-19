@@ -153,11 +153,56 @@ export function isPreannouncement(text: string): boolean {
   return /\bpre-?announc/i.test(text) || /\bscheduled to (be released|roll ?out|launch)/i.test(text);
 }
 
+const MONTHS = [
+  "january", "february", "march", "april", "may", "june",
+  "july", "august", "september", "october", "november", "december",
+];
+
+// 「Released the December 2026 core update on December 2, 2026」のように、本文に配信開始の日付が書かれた文。
+// 完了の文（「finished rolling out on …」「complete as of …」）は拾わない
+const STATED_ROLLOUT_RE = new RegExp(
+  String.raw`\b(?:released|began|started)\b[^.]*?\bon\s+(${MONTHS.join("|")})\s+(\d{1,2}),?\s+(\d{4})`,
+  "i",
+);
+
 /**
- * 配信の開始時刻。予告でなければ begin。予告なら予告の後のいちばん古い update の時刻。
- * 予告の後の update が無いまま完了していれば begin（早めに倒す）、完了もしていなければ null。
+ * 告知の本文に書かれた配信開始日（YYYY-MM-DD・太平洋時間の暦日）。書かれていなければ null。
+ * その投稿の時刻（太平洋時間の日付）より後の日付は誤読とみなして捨てる。
+ */
+export function statedRolloutDate(update: RawIncidentUpdate): string | null {
+  const m = STATED_ROLLOUT_RE.exec(update.text ?? "");
+  if (!m) return null;
+  const month = MONTHS.indexOf(m[1].toLowerCase()) + 1;
+  const day = Number(m[2]);
+  const date = `${m[3]}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+  const check = new Date(`${date}T00:00:00Z`);
+  if (Number.isNaN(check.getTime()) || check.toISOString().slice(0, 10) !== date) return null;
+  if (update.when && !Number.isNaN(Date.parse(update.when)) && date > toPacificDate(update.when)) return null;
+  return date;
+}
+
+/** 太平洋時間の暦日 → その日の 00:00（-8 時間で数えた）の UTC 文字列。toPacificDate で同じ日付に戻る */
+function pacificMidnightUtc(date: string): string {
+  return new Date(Date.parse(`${date}T00:00:00Z`) + 8 * 3600 * 1000).toISOString();
+}
+
+/**
+ * 配信の開始時刻。
+ * 1. いずれかの投稿の本文に配信開始日（「Released … on December 2, 2026」）が書かれていれば、いちばん早いその日
+ *    （2026-12 の December core update は 12-02 に配信し、12-16 に遅れて告知した）
+ * 2. 書かれていなければ、予告でない告知は begin。予告なら予告の後のいちばん古い update の時刻。
+ *    予告の後の update が無いまま完了していれば begin（早めに倒す）、完了もしていなければ null。
  */
 function rolloutBegin(raw: RawIncident, preannounced: boolean): string | null {
+  const stated = sortedUpdates(raw)
+    .map(statedRolloutDate)
+    .filter((d): d is string => d !== null)
+    .sort();
+  if (stated.length > 0) {
+    // 予告でない告知で begin の日付のほうが早ければ begin（保守側に早めに倒す）
+    if (!preannounced && toPacificDate(raw.begin) < stated[0]) return raw.begin;
+    return pacificMidnightUtc(stated[0]);
+  }
   if (!preannounced) return raw.begin;
   const later = sortedUpdates(raw)
     .slice(1)
