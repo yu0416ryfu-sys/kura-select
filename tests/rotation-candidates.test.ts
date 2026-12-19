@@ -5,6 +5,7 @@ import {
   assessBingFetchHealth,
   classifyRotationCandidates,
   parseImprovementLog,
+  parseIndexRequestDate,
   parseRecoverPending,
   parseTrialFailures,
   resolveLogSlug,
@@ -236,6 +237,26 @@ describe("parseImprovementLog", () => {
     // 7列の §6 の行も拾う（旧 loadImprovementLog と同じ挙動）
     expect(ids).toContain("hand-cream-comparison");
     expect(rows[0]).toEqual({ date: "2026-11-20", id: "hair-color-comparison", type: "T1", text: "加筆", request: "済" });
+  });
+  it("登録リクエスト列は §1 の行だけ埋め、§6 の +14日 の確認欄は request にしない", () => {
+    const rows = parseImprovementLog(LOG_TEXT, LOG_IDS);
+    expect(rows.find((r) => r.id === "hand-cream-comparison")?.request).toBe("");
+  });
+});
+
+describe("parseIndexRequestDate", () => {
+  it("年なし・年つきの日付を返す", () => {
+    expect(parseIndexRequestDate("11-01 済み", "2026-11-01")).toBe("2026-11-01");
+    expect(parseIndexRequestDate("2026-11-21", "2026-11-20")).toBe("2026-11-21");
+    expect(parseIndexRequestDate("済（12-06・GSC。IndexNow は未送信）", "2026-12-05")).toBe("2026-12-06");
+  });
+  it("「未」「—」で始まる値は括弧内に日付があっても null", () => {
+    expect(parseIndexRequestDate("未（登録済みのため不要。IndexNow は 11-30 に送信（HTTP 200））", "2026-11-30")).toBeNull();
+    expect(parseIndexRequestDate("—", "2026-11-30")).toBeNull();
+    expect(parseIndexRequestDate("", "2026-11-30")).toBeNull();
+  });
+  it("IndexNow の日付は数えない", () => {
+    expect(parseIndexRequestDate("12-18 IndexNow 送信（HTTP 200）", "2026-12-16")).toBeNull();
   });
 });
 

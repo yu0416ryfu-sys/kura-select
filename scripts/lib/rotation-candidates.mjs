@@ -41,19 +41,48 @@ export function resolveLogSlug(slug, ids) {
  * docs/CONTENT_IMPROVEMENT_LOG.md の本文から実施ログの行を返す。
  * 旧 article-dashboard.mjs の loadImprovementLog と同じ挙動: 区切りで8セル以上かつ2セル目が日付の行を
  * ファイル全体から拾う（7列の §6 の行も拾う。§6 の日付はデプロイ日で、§1 の実施日と同じ）。
+ * request（登録リクエスト列）は「## 1.」の実施ログの行だけ埋める。§6 の6列目は +14日 の確認欄で、
+ * 登録リクエストの日ではない（日付を拾うとダッシュボードの登録リクエスト欄が確認日になる）。
  * @returns {{ date: string, id: string, type: string, text: string, request: string }[]}
  */
 export function parseImprovementLog(text, ids) {
   const rows = [];
+  let section = null;
   for (const line of String(text ?? '').split(/\r?\n/)) {
+    const heading = /^##\s+(\d+)\./.exec(line);
+    if (heading) section = Number(heading[1]);
     const cells = line.split('|').map((s) => s.trim());
     // | 日付 | 記事 | 型 | 内容 | コミット | 登録リクエスト |
     if (cells.length < 8 || !DATE_RE.test(cells[1])) continue;
     const id = resolveLogSlug(cells[2], ids);
     if (!id) continue;
-    rows.push({ date: cells[1], id, type: cells[3], text: cells[4], request: cells[6] });
+    // 節見出しの無い本文（テストの断片など）は従来どおり全行を実施ログとして扱う
+    const request = section == null || section === 1 ? cells[6] : '';
+    rows.push({ date: cells[1], id, type: cells[3], text: cells[4], request });
   }
   return rows;
+}
+
+/**
+ * 改善ログの「登録リクエスト」列から、GSC に登録リクエストを送った日（YYYY-MM-DD）を返す。無ければ null。
+ * - 「未」「—」「-」「見送り」で始まる値は送っていない（括弧の中の日付は別の作業の日）
+ * - 「12-18 IndexNow 送信」のように IndexNow の直前・直後にある日付は IndexNow の日なので数えない
+ * - 「2026-11-02」と「11-02」の両方の書き方がある。年つきを先に見ないと「26-11」を月日と誤読する
+ * @param {string} cell 登録リクエスト列の値
+ * @param {string} rowDate 行の日付（年の補完に使う）
+ */
+export function parseIndexRequestDate(cell, rowDate) {
+  const s = String(cell ?? '').trim();
+  if (!s || /^(未|—|-|見送り)/.test(s)) return null;
+  const re = /(?:(\d{4})-)?(?<!\d)(\d{1,2})-(\d{1,2})(?!\d)/g;
+  for (const m of s.matchAll(re)) {
+    const before = s.slice(Math.max(0, m.index - 12), m.index);
+    const after = s.slice(m.index + m[0].length).trimStart();
+    if (/IndexNow/i.test(before) || /^(に|で)?\s*IndexNow/i.test(after)) continue;
+    const year = m[1] ?? String(rowDate ?? '').slice(0, 4);
+    return `${year}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
+  }
+  return null;
 }
 
 /**

@@ -35,7 +35,7 @@ import {
   SITE_URL,
 } from './lib/gsc-client.mjs';
 import { buildRevenueGroupStatus, earliestNeededDate } from './lib/revenue-groups.mjs';
-import { parseImprovementLog } from './lib/rotation-candidates.mjs';
+import { parseImprovementLog, parseIndexRequestDate } from './lib/rotation-candidates.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -258,10 +258,9 @@ function buildLocalEvents(articles, today) {
   const requests = new Map();
   for (const r of loadImprovementLog(ids)) {
     push(r.id, { date: r.date, kind: 'improve', text: `加筆 ${r.type}: ${r.text}` });
-    // 「2026-11-02」と「11-02」の両方の書き方がある。年つきを先に見ないと「26-11」を月日と誤読する
-    const m = /(?:(\d{4})-)?(?<!\d)(\d{1,2})-(\d{1,2})(?!\d)/.exec(r.request ?? '');
-    if (m) {
-      const d = `${m[1] ?? r.date.slice(0, 4)}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
+    // 「未」や IndexNow の日付は数えない（scripts/lib/rotation-candidates.mjs の parseIndexRequestDate）
+    const d = parseIndexRequestDate(r.request, r.date);
+    if (d) {
       push(r.id, { date: d, kind: 'index', text: 'GSC 登録リクエスト' });
       if (!requests.has(r.id) || requests.get(r.id) < d) requests.set(r.id, d);
     }
