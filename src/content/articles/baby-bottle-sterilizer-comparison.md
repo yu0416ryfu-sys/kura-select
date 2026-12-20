@@ -4,7 +4,7 @@ description: "哺乳瓶の消毒液・錠剤のおすすめ7選を、錠剤・�
 category: "baby-bottle-sterilizer"
 publishedAt: "2026-11-21"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -149,8 +149,8 @@ products:
     price: 1628
     capacity: "40包"
     pricePerUnit: "約41円/包"
-    rating: 3.63
-    reviewCount: 8
+    rating: 3.56
+    reviewCount: 9
     features:
       - "洗浄成分（界面活性剤）入りの顆粒の除菌料。医薬品ではない"
       - "水1.8〜2.5Lに1包。軽く水ですすいでからつけ、調乳の直前によくすすぐ"

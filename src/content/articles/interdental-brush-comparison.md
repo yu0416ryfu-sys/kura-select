@@ -4,7 +4,7 @@ description: "デンタルプロ・GUMなど人気ブランドの歯間ブラシ
 category: "toothpaste"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -241,7 +241,7 @@ products:
     capacity: "4本×4個"
     pricePerUnit: "約113円/本"
     rating: 4.86
-    reviewCount: 101
+    reviewCount: 103
     features:
       - "L字型（110°のアングル・85mm のホルダー）"
       - "「超合金SAワイヤー」を採用し、4S〜LL から選べる"

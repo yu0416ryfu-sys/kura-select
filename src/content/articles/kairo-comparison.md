@@ -4,7 +4,7 @@ description: "使い捨てカイロのおすすめ10選を1個あたり単価で
 category: "kairo"
 publishedAt: "2026-09-23"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -82,7 +82,7 @@ products:
     capacity: "120個"
     pricePerUnit: "約23円/個"
     rating: 4.75
-    reviewCount: 177
+    reviewCount: 179
     features:
       - "ぽかぽか家族シリーズの衣類に貼るレギュラーサイズ"
       - "12時間持続タイプ（メーカー表示）"
@@ -110,6 +110,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_ej35309"
         available: true
   - rank: 4
+    name: "アイリスオーヤマ ぽかぽか家族 貼らないカイロ レギュラー 120枚"
+    brand: "アイリスオーヤマ"
+    price: 2780
+    capacity: "120個"
+    rating: 4.79
+    reviewCount: 19
+    features:
+      - "ぽかぽか家族シリーズの貼らないレギュラーサイズ"
+      - "16時間持続タイプ（メーカー表示）"
+      - "1箱にまとまった大袋入り"
+    pros:
+      - "通勤の往復と日中の外回りを1個でまかないやすい"
+      - "ポケットに入れて手を温める使い方に向く"
+      - "貼るタイプと同シリーズで買いそろえやすい"
+    cons:
+      - "服の中で位置が動くため腰を温める用途には向かない"
+      - "箱の中身を小分けして持ち歩く手間がある"
+    recommendedFor: "外回りや通勤でポケットに入れて使いたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00prken.3rdw6b48.g00prken.3rdw72d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7195412%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10187598%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport02/7195412_enet.jpg?_ex=128x128"
+    genreId: "506416"
+    pricePerUnit: "約23円/個"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladybird6353%2F1919335.html"
+        matchStatus: "matched"
+        updatedAt: "2026-10-25"
+        price: 2980
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladybird6353_1919335"
+        available: true
+  - rank: 5
     name: "ホッカイロ ぬくぬく日和 貼るレギュラー 30個入×8個"
     brand: "興和"
     price: 5573
@@ -143,7 +177,7 @@ products:
         reviewCount: 8
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kenko-ex_1197-4987067829705x8"
         available: true
-  - rank: 5
+  - rank: 6
     name: "ホッカイロ ぬくぬく日和 貼らないレギュラー 30個入×8個"
     brand: "興和"
     price: 5573
@@ -176,40 +210,6 @@ products:
         rating: 5
         reviewCount: 9
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kenko-ex_1197-4987067829309x8"
-        available: true
-  - rank: 6
-    name: "アイリスオーヤマ ぽかぽか家族 貼らないカイロ レギュラー 120枚"
-    brand: "アイリスオーヤマ"
-    price: 2981
-    capacity: "120個"
-    rating: 4.79
-    reviewCount: 19
-    features:
-      - "ぽかぽか家族シリーズの貼らないレギュラーサイズ"
-      - "16時間持続タイプ（メーカー表示）"
-      - "1箱にまとまった大袋入り"
-    pros:
-      - "通勤の往復と日中の外回りを1個でまかないやすい"
-      - "ポケットに入れて手を温める使い方に向く"
-      - "貼るタイプと同シリーズで買いそろえやすい"
-    cons:
-      - "服の中で位置が動くため腰を温める用途には向かない"
-      - "箱の中身を小分けして持ち歩く手間がある"
-    recommendedFor: "外回りや通勤でポケットに入れて使いたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00prken.3rdw6b48.g00prken.3rdw72d3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F7195412%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10187598%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/tenposupport02/7195412_enet.jpg?_ex=128x128"
-    genreId: "506416"
-    pricePerUnit: "約25円/個"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladybird6353%2F1919335.html"
-        matchStatus: "matched"
-        updatedAt: "2026-10-25"
-        price: 2980
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladybird6353_1919335"
         available: true
   - rank: 7
     name: "オカモト 快温くん 貼るカイロ レギュラー 30個×8箱"

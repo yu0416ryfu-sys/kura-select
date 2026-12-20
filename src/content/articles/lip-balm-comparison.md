@@ -4,7 +4,7 @@ description: "リップクリームのおすすめ9選を、薬用（医薬部�
 category: "lip-balm"
 publishedAt: "2026-11-12"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -241,7 +241,7 @@ products:
     capacity: "1.9g"
     pricePerUnit: "約521円/g"
     rating: 4.7
-    reviewCount: 389
+    reviewCount: 390
     features:
       - "化粧品。無色・無香料のスティック"
       - "防腐剤・合成香料・合成色素・石油系界面活性剤・紫外線吸収剤を使っていないと表示"

@@ -4,7 +4,7 @@ description: "IH対応の一人用鍋を16cm・18cm中心に9製品比較。卓�
 category: "cooking-pot"
 publishedAt: "2026-05-10"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -210,7 +210,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約3300円/個"
     rating: 4.63
-    reviewCount: 602
+    reviewCount: 603
     features:
       - "IH（200V/100V）・ガス火などに対応するホーローのミルクパン"
       - "取っ手とつまみは天然木、注ぎ口は両側"

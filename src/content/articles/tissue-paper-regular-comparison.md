@@ -4,15 +4,15 @@ description: "普段使いのティッシュペーパーを1組あたりの価�
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
     name: "スコッティ ティッシュ 200組 60箱セット"
     brand: "日本製紙クレシア（スコッティ）"
-    price: 5460
+    price: 5200
     capacity: "200組×60箱"
-    pricePerUnit: "約0.46円/組"
+    pricePerUnit: "約0.43円/組"
     rating: 4.69
     reviewCount: 329
     features:
@@ -33,11 +33,11 @@ products:
   - rank: 2
     name: "スコッティ ティッシュ ホワイトパッケージ 60箱"
     brand: "日本製紙クレシア（スコッティ）"
-    price: 5460
+    price: 5200
     capacity: "400枚（200組）×60箱"
-    pricePerUnit: "約0.46円/組"
+    pricePerUnit: "約0.43円/組"
     rating: 4.76
-    reviewCount: 575
+    reviewCount: 576
     features:
       - "1箱400枚（200組）の2枚重ね"
       - "5箱パック×12の60箱入り"

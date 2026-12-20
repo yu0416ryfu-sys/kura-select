@@ -4,7 +4,7 @@ description: "手拭き用ペーパータオルのおすすめ10選を、1枚（
 category: "kitchen-paper"
 publishedAt: "2026-10-14"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -133,6 +133,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/itoman_50200006"
         available: true
   - rank: 5
+    name: "ペーパータオル レナージュ レギュラー 中判 200枚×30パック"
+    brand: "太洋紙業"
+    price: 4411
+    capacity: "200枚×30パック"
+    pricePerUnit: "約0.74円/枚"
+    rating: 4.67
+    reviewCount: 404
+    features:
+      - "中判（レギュラー）の1枚もの"
+      - "日本製の業務用ペーパータオル"
+      - "同じシリーズに小判のエコノミーもある"
+    pros:
+      - "レビューが多く、使っている人の評価を参考にしやすい"
+      - "洗面所・トイレ・キッチンの手拭きに幅広く使える"
+      - "中判ホルダーの定番サイズで補充に迷わない"
+    cons:
+      - "小判ホルダーでは使えない"
+      - "顔を拭くような柔らかさを求める用途には向かない"
+    recommendedFor: "中判ホルダーで、評価の定まった定番品を選びたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qq8tn.3rdw6841.g00qq8tn.3rdw7945/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2F773072%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcocodecow%2Fi%2F10021998%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/cocodecow/cabinet/095/773072.jpg?_ex=128x128"
+    genreId: "568271"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F529287.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-14"
+        price: 4598
+        rating: 4.51
+        reviewCount: 35
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/cocodecow_529287"
+        available: true
+  - rank: 6
     name: "業務用 ペーパータオル 中判 ピュアソフトREG 200枚×30袋"
     brand: "ピュアソフト"
     price: 4785
@@ -166,7 +200,7 @@ products:
         reviewCount: 9
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/e-miyaco_2012621"
         available: true
-  - rank: 6
+  - rank: 7
     name: "クレシア EFハンドタオル スリムEX ソフトタイプ200 小判 200組×36袋"
     brand: "日本製紙クレシア"
     price: 5820
@@ -189,40 +223,6 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s4gan.3rdw631b.g00s4gan.3rdw7c3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcheeky%2Fu521881%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcheeky%2Fi%2F10410587%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/cheeky/cabinet/21751-22000/u521881.jpg?_ex=128x128"
     genreId: "568271"
-  - rank: 7
-    name: "ペーパータオル レナージュ レギュラー 中判 200枚×30パック"
-    brand: "太洋紙業"
-    price: 4910
-    capacity: "200枚×30パック"
-    pricePerUnit: "約0.82円/枚"
-    rating: 4.67
-    reviewCount: 404
-    features:
-      - "中判（レギュラー）の1枚もの"
-      - "日本製の業務用ペーパータオル"
-      - "同じシリーズに小判のエコノミーもある"
-    pros:
-      - "レビューが多く、使っている人の評価を参考にしやすい"
-      - "洗面所・トイレ・キッチンの手拭きに幅広く使える"
-      - "中判ホルダーの定番サイズで補充に迷わない"
-    cons:
-      - "小判ホルダーでは使えない"
-      - "顔を拭くような柔らかさを求める用途には向かない"
-    recommendedFor: "中判ホルダーで、評価の定まった定番品を選びたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qq8tn.3rdw6841.g00qq8tn.3rdw7945/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2F773072%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcocodecow%2Fi%2F10021998%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/cocodecow/cabinet/095/773072.jpg?_ex=128x128"
-    genreId: "568271"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcocodecow%2F529287.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-14"
-        price: 4598
-        rating: 4.51
-        reviewCount: 35
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/cocodecow_529287"
-        available: true
   - rank: 8
     name: "モナリスタオル L200WS ダブルソフト 中判 200組×30パック"
     brand: "イトマン"

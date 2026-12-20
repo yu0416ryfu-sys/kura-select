@@ -4,7 +4,7 @@ description: "インスタントコーヒーのおすすめ7選を、詰め替�
 category: "instant-coffee"
 articleType: "comparison"
 publishedAt: "2026-12-08"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -105,7 +105,7 @@ products:
     capacity: "200g×3袋（600g）"
     pricePerUnit: "約8.9円/g"
     rating: 4.68
-    reviewCount: 210
+    reviewCount: 212
     features:
       - "スプレードライ製法にひと手間加えたアグロマート製法の粉末"
       - "商品名に「水に溶けるコーヒー」とあり、冷たい水や牛乳にも溶けると案内"

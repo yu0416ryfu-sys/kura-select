@@ -4,7 +4,7 @@ description: "化粧用コットンはどれが安くてコスパがいい？シ
 category: "cotton"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-20"
 products:
   - rank: 1
     name: "業務用フェイシャルコットン エステ化粧用"
@@ -103,8 +103,8 @@ products:
     price: 384
     capacity: "80枚"
     pricePerUnit: "約4.8円/枚"
-    rating: 4.89
-    reviewCount: 9
+    rating: 4.9
+    reviewCount: 10
     features:
       - "ウルトラ吸水加工で化粧水を繊維内にたっぷり保持"
       - "独自の波形加工で摩擦が少なく肌へのダメージを軽減"

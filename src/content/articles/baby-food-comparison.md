@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-20"
 draft: false
 products:
   - rank: 1
@@ -215,7 +215,7 @@ products:
       - "温め方は商品ページの文字では確かめられなかった（パッケージで確認）"
     recommendedFor: "主食・おかず・副菜を少しずつそろえた1食分を試したい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00udj0n.3rdw673b.g00udj0n.3rdw76d5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthekindest%2Fmall-bfmmp06-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthekindest%2Fi%2F10000016%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/thekindest/cabinet/09782643/09782644/mall-bfmmp06-b.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/thekindest/cabinet/13393074/imgrc0166226682.jpg?_ex=128x128"
     genreId: "213980"
 tags:
   - "ベビーフード 7ヶ月 おすすめ"
