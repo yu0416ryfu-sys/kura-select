@@ -20,7 +20,7 @@ Codex などのエージェントがこのリポジトリで作業するとき�
 | コンテンツ | Content Collections。スキーマは `src/content.config.ts` が唯一の正 |
 | テスト | Vitest（`tests/`） |
 | パッケージマネージャ | **pnpm 固定**（npm / yarn は使わない） |
-| 自動化 | `deploy.yml`（main への push でデプロイ）／`update-products.yml`（毎週月曜 12:00 JST に楽天 API で商品データを更新） |
+| 自動化 | `deploy.yml`（main への push でデプロイ）／`update-products.yml`（GitHub 上で無効化中）。商品データの同期と月曜の定例作業は、所有者の PC の定期実行で行う |
 
 ---
 
