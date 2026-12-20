@@ -4,7 +4,7 @@ description: "マウスウォッシュを1mLあたりのコストで徹底比較
 category: "mouthwash"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 products:
   - rank: 1
     name: "薬用リステリン トータルケアプラス 1000mL×4本"
@@ -150,7 +150,7 @@ products:
     capacity: "1000mL"
     pricePerUnit: "約1.2円/mL"
     rating: 4.44
-    reviewCount: 78
+    reviewCount: 79
     features:
       - "4種のエッセンシャルオイルを有効成分とする薬用洗口液"
       - "口臭・歯肉炎の予防など複数の目的に使える多機能タイプ"
@@ -320,7 +320,7 @@ products:
     price: 2580
     capacity: "300mL"
     rating: 4.6
-    reviewCount: 3007
+    reviewCount: 3008
     features:
       - "ホワイトニング成分配合でセルフケアに対応"
       - "ノンアルコール処方で低刺激"

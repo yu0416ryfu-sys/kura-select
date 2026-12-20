@@ -4,7 +4,7 @@ description: "吸水性と速乾性で選ぶバスマット比較。マイクロ
 category: "bath-mat"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -83,7 +83,7 @@ products:
     capacity: "42×67cm 1枚"
     pricePerUnit: "約1980円/枚"
     rating: 4.61
-    reviewCount: 2172
+    reviewCount: 2174
     features:
       - "今治タオルブランド認定の綿100%バスマット（約42×67cm・約305g）"
       - "日本製（愛媛県今治市）"
@@ -118,7 +118,7 @@ products:
     capacity: "50×80cm 1枚"
     pricePerUnit: "約6050円/枚"
     rating: 4.65
-    reviewCount: 1263
+    reviewCount: 1264
     features:
       - "アクリル100%の吸水繊維「乾度良好」（抗菌防臭加工）"
       - "約50×80cmの大判で、高さ約29mmの厚手"
@@ -221,7 +221,7 @@ products:
     price: 1999
     capacity: "40×60cm / 50×80cm 1枚"
     rating: 4.64
-    reviewCount: 3353
+    reviewCount: 3354
     features:
       - "マイクロファイバー素材で、従来の約2倍のボリュームの起毛"
       - "「1秒吸水」「標準バスマットの10倍」の表示（試験の条件は記載なし）"

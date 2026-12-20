@@ -4,7 +4,7 @@ description: "ロイヤルカナン・グレインフリーなど人気キャッ
 category: "cat-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -201,7 +201,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2614円/個"
     rating: 4.65
-    reviewCount: 930
+    reviewCount: 931
     features:
       - "16種類から1つを選ぶ出品（インドア・グレインフリー・7歳以上・子ねこ用など）"
       - "内容量は種類によって1.6kg・2kg・2.2kg"
@@ -299,7 +299,7 @@ products:
     price: 3980
     capacity: "2kg"
     rating: 4.72
-    reviewCount: 1159
+    reviewCount: 1160
     features:
       - "12種類から1つを選ぶ出品で、どれも2kg"
       - "室内猫アダルト・子猫用・エイジングケア・穀物フリー・毛玉ケア・減量用などがある"

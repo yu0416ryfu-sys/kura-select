@@ -4,7 +4,7 @@ description: "部屋干し用の洗濯洗剤とドライマーク用洗剤を容
 category: "laundry-detergent"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 products:
   - rank: 1
     name: "アタック 抗菌EX 部屋干し用 つめかえ用 2030g"
@@ -210,8 +210,8 @@ products:
     price: 3980
     capacity: "500g"
     pricePerUnit: "約8.0円/g"
-    rating: 4.68
-    reviewCount: 577
+    rating: 4.69
+    reviewCount: 578
     features:
       - "ドライマーク衣類を洗える中性の液体洗剤（毛・絹・綿・麻・合成繊維用）"
       - "販売ページで1000gの高級洗剤より洗浄力・柔らかさを低く表示したスタンダードタイプ"

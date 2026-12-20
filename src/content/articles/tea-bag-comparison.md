@@ -4,7 +4,7 @@ description: "伊藤園・はくばくなど人気麦茶ティーバッグを1�
 category: "tea-bag"
 publishedAt: "2026-05-24"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -254,7 +254,7 @@ products:
     price: 1390
     capacity: "3.5g×50個"
     rating: 4.63
-    reviewCount: 391
+    reviewCount: 392
     features:
       - "国産ハトムギ100%使用"
       - "ノンカフェイン・カフェインレス"

@@ -4,7 +4,7 @@ description: "おむつ・生ゴミ用の防臭袋おすすめ9選をコスパ�
 category: "deodorizing-bag"
 publishedAt: "2026-07-28"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -105,7 +105,7 @@ products:
     capacity: "200枚"
     pricePerUnit: "約8.1円/枚"
     rating: 4.85
-    reviewCount: 5656
+    reviewCount: 5657
     features:
       - "医療向け開発素材を使ったクリロン化成の防臭袋シリーズ"
       - "新生児のおむつやペットのうんちを想定した小さめサイズ"
@@ -240,8 +240,8 @@ products:
     price: 2227
     capacity: "180枚"
     pricePerUnit: "約12円/枚"
-    rating: 4.58
-    reviewCount: 200
+    rating: 4.57
+    reviewCount: 201
     features:
       - "多層ポリエチレンフィルムを用いた防臭袋"
       - "おむつ1回分を想定した中間サイズ"

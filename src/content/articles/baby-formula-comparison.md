@@ -4,7 +4,7 @@ description: "乳児用粉ミルクのおすすめ8選を、大缶と詰め替�
 category: "baby-formula"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "810g×2缶（1620g）"
     pricePerUnit: "約2.9円/g"
     rating: 4.61
-    reviewCount: 131
+    reviewCount: 132
     features:
       - "乳児用調製粉乳。α-ラクトアルブミンを強化し、β-ラクトグロブリンを減らしたと表示"
       - "DHA・アラキドン酸・ガラクトオリゴ糖を配合と表示"

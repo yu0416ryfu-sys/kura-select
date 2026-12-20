@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -47,7 +47,7 @@ products:
     capacity: "14g×40本（560g）"
     pricePerUnit: "約3.7円/g"
     rating: 4.81
-    reviewCount: 153
+    reviewCount: 154
     features:
       - "まぐろ単品と、まぐろにほたて貝柱・タラバガニ・まぐろ節を合わせた味の4種が10本ずつ"
       - "原材料に増粘剤・調味料・緑茶エキス・紅麹色素などを使用"
@@ -114,7 +114,7 @@ products:
     capacity: "13g×60本（780g）"
     pricePerUnit: "約4.8円/g"
     rating: 4.9
-    reviewCount: 313
+    reviewCount: 315
     features:
       - "まぐろ・まぐろかつおミックス・かつおの3種で、原材料は魚と米粉だけ"
       - "増粘剤・着色料・甘味料・調味料を使っていないと表示"
@@ -196,7 +196,7 @@ products:
       - "20本が同じ味（ささみ・かつお・まぐろなどから選ぶ）"
     recommendedFor: "1本のカロリーが低いものを、少しずつあげたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rxfqn.3rdw6fcb.g00rxfqn.3rdw79d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpeppyshop%2Fra01654%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpeppyshop%2Fi%2F10002925%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/peppyshop/cabinet/thum/2612-03/ra01654.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/peppyshop/cabinet/cat/05494741/ra01654.jpg?_ex=128x128"
     genreId: "565724"
     offers:
       - provider: "yahoo"

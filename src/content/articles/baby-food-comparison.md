@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -201,8 +201,8 @@ products:
     price: 4911
     capacity: "400g（3種×2個）"
     pricePerUnit: "約12円/g"
-    rating: 4.58
-    reviewCount: 24
+    rating: 4.6
+    reviewCount: 25
     features:
       - "あおさがゆ（100g）とポテトサラダ・あんかけ（各50g）の3種が2個ずつ"
       - "鉄・カルシウム・ビタミンDを加えている"

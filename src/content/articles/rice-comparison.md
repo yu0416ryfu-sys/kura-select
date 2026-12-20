@@ -4,7 +4,7 @@ description: "お米を1kgあたりの価格で比較。無洗米・コシヒカ
 category: "rice"
 publishedAt: "2026-05-09"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 products:
   - rank: 1
     name: "国内産 ブレンド米 白米 10kg（訳あり）"
@@ -161,7 +161,7 @@ products:
     recommendedFor: "富山県産コシヒカリを日常用に選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r5uxn.3rdw630e.g00r5uxn.3rdw7dc5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamatorice%2F10000070%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamatorice%2Fi%2F10000070%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     rating: 4.67
-    reviewCount: 152
+    reviewCount: 153
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yamatorice/cabinet/tym/koshi/bg/000324-2.jpg?_ex=128x128"
     pricePerUnit: "約728円/kg"
     genreId: "201184"
@@ -183,8 +183,8 @@ products:
       - "注文時に精米方法の選択を確認したい"
     recommendedFor: "産地や栽培方法にこだわってお米を選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qll1n.3rdw6927.g00qll1n.3rdw75a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-syokunosado%2F10000665%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-syokunosado%2Fi%2F10000591%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    rating: 4.91
-    reviewCount: 11
+    rating: 4.83
+    reviewCount: 12
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-syokunosado/cabinet/1/r-kh-hm7-sku.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"

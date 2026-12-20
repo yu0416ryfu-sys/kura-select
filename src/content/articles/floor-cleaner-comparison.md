@@ -4,7 +4,7 @@ description: "フローリング掃除シートを1枚あたりのコストで�
 category: "floor-cleaner"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2026-12-21"
 products:
   - rank: 1
     name: "激落ちくん ウェットシート 水の激落ちシート Ba フローリング＆リビング用シー"
@@ -46,8 +46,8 @@ products:
     price: 728
     capacity: "40枚"
     pricePerUnit: "約18円/枚"
-    rating: 4.61
-    reviewCount: 18
+    rating: 4.63
+    reviewCount: 19
     features:
       - "立体吸着繊維がフローリングの細かいホコリや髪の毛をすばやくキャッチ"
       - "ペットの毛や細かいゴミにも対応できる吸着力"
