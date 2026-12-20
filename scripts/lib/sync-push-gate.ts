@@ -119,15 +119,19 @@ export function bannedDayNotes(todoText: string, today: string): string[] {
   return notes;
 }
 
-function escapeRegExp(value: string): string {
-  return value.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
+// 英数字・_・- 以外の1文字を文字クラス [x] で囲んで、バックスラッシュを使わずにエスケープする。
+// pnpm のスクリプト経由（Windows）で引数を渡すとバックスラッシュが二重になり、\.md が効かなくなるため（2026-12-20 の受入確認で判明）。
+// 文字クラスの中でも意味を持つ ] \ ^ を含む slug は想定しないので例外にする。
+function escapeRegExpNoBackslash(value: string): string {
+  if (/[\]\\^]/.test(value)) throw new Error(`slug に使えない文字がある: ${value}`);
+  return value.replace(/[^A-Za-z0-9_-]/g, ch => `[${ch}]`);
 }
 
-/** 凍結中 ∪ 未追跡の slug を外す --file=/…/ の文字列。0本なら null */
+/** 凍結中 ∪ 未追跡の slug を外す --file=/…/ の文字列。0本なら null。出力にバックスラッシュを含めない */
 export function buildExcludeFilter(excludedSlugs: Iterable<string>): string | null {
   const slugs = [...new Set([...excludedSlugs].filter(Boolean))].sort();
   if (slugs.length === 0) return null;
-  return `/^(?!(?:${slugs.map(escapeRegExp).join('|')})(?:\\.md)?$)/`;
+  return `/^(?!(?:${slugs.map(escapeRegExpNoBackslash).join('|')})(?:[.]md)?$)/`;
 }
 
 export function evaluateSyncPush(input: GateInput): GateResult {

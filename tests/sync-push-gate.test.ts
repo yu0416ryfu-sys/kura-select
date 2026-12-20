@@ -257,6 +257,13 @@ describe("buildExcludeFilter", () => {
     expect(re.test("d-comparison.md")).toBe(true);
   });
 
+  it("出力にバックスラッシュを含めない（pnpm 経由で二重になるため）", () => {
+    const filter = buildExcludeFilter(["b.c-comparison", "a-comparison"])!;
+    expect(filter).not.toContain("\\");
+    // バックスラッシュが二重になる経路を通っても同じ結果になる
+    expect(filter.replace(/\\/g, "\\\\")).toBe(filter);
+  });
+
   it("並びは辞書順にそろう", () => {
     expect(buildExcludeFilter(["b", "a"])).toBe(buildExcludeFilter(["a", "b"]));
   });
