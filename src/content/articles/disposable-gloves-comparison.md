@@ -4,12 +4,12 @@ description: "使い捨て手袋を1枚あたりのコストで徹底比較。�
 category: "disposable-gloves"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 products:
   - rank: 1
     name: "PVC手袋 粉なし 2000枚（100枚×20箱）"
     brand: "OHTE"
-    price: 6760
+    price: 6680
     capacity: "100枚×20箱（2000枚）"
     rating: 0
     reviewCount: 0
@@ -27,7 +27,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tz97n.3rdw61ff.g00tz97n.3rdw7e95/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrinity-cosme%2Fpvc-glove-2box%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftrinity-cosme%2Fi%2F10000768%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/trinity-cosme/cabinet/09165139/13281630/imgrc0118353753.jpg?_ex=128x128"
     genreId: "401632"
-    pricePerUnit: "約3.4円/枚"
+    pricePerUnit: "約3.3円/枚"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -109,9 +109,9 @@ products:
   - rank: 4
     name: "ウイルカット プラスチックグローブ 100枚"
     brand: "ウイルカット"
-    price: 2550
+    price: 1310
     capacity: "100枚"
-    pricePerUnit: "約26円/枚"
+    pricePerUnit: "約13円/枚"
     rating: 4.75
     reviewCount: 266
     features:
@@ -242,7 +242,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.71
-    reviewCount: 1677
+    reviewCount: 1679
     features:
       - "ニトリルゴム製・粉なしの左右兼用（1箱100枚）"
       - "SS〜LL の5サイズ、白・青・黒"

@@ -4,7 +4,7 @@ description: "吸水性と速乾性で選ぶバスマット比較。マイクロ
 category: "bath-mat"
 publishedAt: "2026-05-17"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 990
     capacity: "40×60cm 1枚"
     pricePerUnit: "約990円/枚"
-    rating: 4.43
-    reviewCount: 2624
+    rating: 4.44
+    reviewCount: 2625
     features:
       - "綿100%のタオル地（約40×60cm・約222g）"
       - "色落ちに強いスレン染め加工"
@@ -48,7 +48,7 @@ products:
     capacity: "45×65cm 1枚"
     pricePerUnit: "約1000円/枚"
     rating: 4.4
-    reviewCount: 1388
+    reviewCount: 1389
     features:
       - "綿100%の双糸を使ったタオル地（約45×65cm）"
       - "立体感のあるドット柄をジャガードで織ったデザイン"
@@ -186,7 +186,7 @@ products:
     price: 1170
     capacity: "40×60cm 1枚"
     rating: 4.33
-    reviewCount: 1149
+    reviewCount: 1150
     features:
       - "マイクロファイバーのマット（素材表示はポリエステル、裏面はTRP樹脂）"
       - "40×60cm・50×80cmと、それぞれ毛足短めのタイプがある"

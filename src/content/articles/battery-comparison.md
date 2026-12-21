@@ -4,7 +4,7 @@ description: "Panasonic・富士通など主要ブランドの乾電池を1本�
 category: "battery"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 draft: false
 products:
   - rank: 1
@@ -285,7 +285,7 @@ products:
     price: 1000
     capacity: "40本"
     rating: 4.64
-    reviewCount: 1257
+    reviewCount: 1260
     features:
       - "単3×40本・単4×40本・単3×20本+単4×20本から選べる構成"
       - "5年保存対応のアルカリ電池でコスパ重視の設計"

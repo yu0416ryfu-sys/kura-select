@@ -4,7 +4,7 @@ description: "使い捨てカイロのおすすめ10選を1個あたり単価で
 category: "kairo"
 publishedAt: "2026-09-23"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "120個"
     pricePerUnit: "約19円/個"
     rating: 4.75
-    reviewCount: 129
+    reviewCount: 130
     features:
       - "約9.6×7cmのミニサイズで衣類に貼るタイプ"
       - "10時間持続タイプ（メーカー表示）"

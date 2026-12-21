@@ -4,7 +4,7 @@ description: "衣料用漂白剤を1回あたりのコストで徹底比較。�
 category: "laundry-detergent"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-22"
 products:
   - rank: 1
     name: "ワイドハイター つめかえ用 720ml"
@@ -202,7 +202,7 @@ products:
   - rank: 7
     name: "オキシクリーン 計量スプーン付き 5.26kg"
     brand: "グラフィコ（オキシクリーン）"
-    price: 3448
+    price: 3478
     capacity: "5.26kg"
     pricePerUnit: "約0.66円/g"
     rating: 4.64

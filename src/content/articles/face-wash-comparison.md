@@ -4,7 +4,7 @@ description: "洗顔料を1gあたりのコストで徹底比較。ビオレ・�
 category: "face-wash"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 products:
   - rank: 1
     name: "ダヴ ビューティモイスチャー 洗顔料 130g"
@@ -106,7 +106,7 @@ products:
     capacity: "150g×2点（300g）"
     pricePerUnit: "約10円/g"
     rating: 4.46
-    reviewCount: 3854
+    reviewCount: 3855
     features:
       - "スプレー缶から炭酸泡が出る洗顔・パック兼用品"
       - "泡を顔全体に広げて約1分置き、洗い流す"
@@ -258,7 +258,7 @@ products:
     price: 2200
     capacity: "130g"
     rating: 4.61
-    reviewCount: 1281
+    reviewCount: 1282
     features:
       - "ベントナイト入りの泥洗顔で、洗浄の主体は石けん系"
       - "泡立てネットが付いている"

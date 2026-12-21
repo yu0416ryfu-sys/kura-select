@@ -4,7 +4,7 @@ description: "キッチン用漂白剤を1mLあたりのコストで徹底比較
 category: "kitchen-bleach"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-22"
 products:
   - rank: 1
     name: "花王 キッチンハイター 業務用 5kg×3本"
@@ -77,7 +77,7 @@ products:
   - rank: 3
     name: "オキシクリーン マルチパーパスクリーナー 5.26kg"
     brand: "OxiClean"
-    price: 3448
+    price: 3478
     capacity: "5.26kg"
     pricePerUnit: "約0.66円/g"
     rating: 4.64
@@ -116,7 +116,7 @@ products:
     capacity: "750g"
     pricePerUnit: "約0.76円/g"
     rating: 4.84
-    reviewCount: 234
+    reviewCount: 235
     features:
       - "過炭酸ナトリウム100％の酸素系漂白剤（弱アルカリ性・溶けやすい粒状）"
       - "品名は衣料用・台所用・住宅用漂白剤で、ふきん・食器・まな板・茶しぶ・ステンレスボトルの内側に使える"

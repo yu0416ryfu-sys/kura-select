@@ -4,7 +4,7 @@ description: "洗い流さないヘアオイルを1mLあたりの単価で比較
 category: "hair-oil"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 draft: false
 products:
   - rank: 1
@@ -124,7 +124,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ps7en.3rdw689b.g00ps7en.3rdw765e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturalcosmetic%2F456840%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturalcosmetic%2Fi%2F10000564%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/jojobaoil-mk2.jpg?_ex=128x128"
     priceMax: 20790
-    genreId: "510097"
+    genreId: "551798"
   - rank: 5
     name: "N. ポリッシュオイル"
     brand: "ナプラ"
@@ -183,14 +183,14 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ps7en.3rdw689b.g00ps7en.3rdw765e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturalcosmetic%2F10000888%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturalcosmetic%2Fi%2F10000888%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naturalcosmetic/cabinet/jojoba-gld-mk2.jpg?_ex=128x128"
     priceMax: 25245
-    genreId: "216461"
+    genreId: "551798"
   - rank: 7
     name: "LOA THE OIL"
     brand: "life of aroma"
     price: 3520
     capacity: "100mL"
     rating: 4.64
-    reviewCount: 5009
+    reviewCount: 5018
     features:
       - "ブランシュ・シトラスベール・ジャスミンドレなど、複数の香りから選べる"
       - "ヘアのほか、手・爪・体やバスオイルとしても使えるマルチユースオイル"
@@ -226,7 +226,7 @@ products:
     price: 1100
     capacity: "75mL"
     rating: 4.75
-    reviewCount: 2960
+    reviewCount: 2962
     features:
       - "水を加えないアウトバストリートメント。全成分の先頭はシクロペンタシロキサン・ジメチコンで、海藻エキスやオリーブ果実油を配合"
       - "無香料・無着色で、防腐剤無添加"

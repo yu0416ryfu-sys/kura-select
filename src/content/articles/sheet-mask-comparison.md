@@ -4,7 +4,7 @@ description: "毎日使える大容量シートマスクのおすすめ8選を1�
 category: "sheet-mask"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-22"
 draft: false
 products:
   - rank: 1
@@ -184,8 +184,8 @@ products:
     price: 4400
     capacity: "32枚×2個（64枚）"
     pricePerUnit: "約69円/枚"
-    rating: 4.86
-    reviewCount: 7
+    rating: 4.88
+    reviewCount: 8
     features:
       - "化粧水タイプの大容量ボックス（フタ付き）が2個。区分は化粧品"
       - "セラミドNP・NG・APを配合。全成分にエタノールと香料の表示がない"
@@ -208,7 +208,7 @@ products:
     capacity: "21枚×2袋（42枚）"
     pricePerUnit: "約99円/枚"
     rating: 4.54
-    reviewCount: 8535
+    reviewCount: 8536
     features:
       - "5種のヒト型セラミドなど12種の美容成分を配合と表示"
       - "香料・パラベン・アルコールなど7つを使わない処方と表示"

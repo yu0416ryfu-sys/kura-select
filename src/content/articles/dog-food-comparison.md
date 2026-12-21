@@ -4,7 +4,7 @@ description: "アイムス・ニュートロ・国産無添加など人気ドラ
 category: "dog-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 draft: false
 products:
   - rank: 1
@@ -254,7 +254,7 @@ products:
     price: 3080
     capacity: "1.1kg"
     rating: 4.77
-    reviewCount: 2527
+    reviewCount: 2528
     features:
       - "1歳以上の成犬からシニア犬用の総合栄養食（原産国アメリカ）"
       - "原材料の先頭はラム・ラムミール"

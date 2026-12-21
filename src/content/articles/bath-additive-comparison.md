@@ -4,7 +4,7 @@ description: "入浴剤を1回あたりのコストで徹底比較。バスク�
 category: "bath-additive"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 products:
   - rank: 1
     name: "入浴剤 バラエティ詰め合わせ 100個セット"
@@ -129,7 +129,7 @@ products:
     capacity: "150g×6個（900g）"
     pricePerUnit: "約1.6円/g"
     rating: 4.43
-    reviewCount: 4367
+    reviewCount: 4368
     features:
       - "純度99%以上の硫酸マグネシウム配合"
       - "好みの香りを6種類から自由に選べる個包装"
@@ -162,7 +162,7 @@ products:
     price: 4400
     capacity: "1L"
     rating: 4.66
-    reviewCount: 1579
+    reviewCount: 1580
     features:
       - "60種類以上の鉱物ミネラルをうたう液体の入浴剤"
       - "無香料・無着色"
@@ -177,7 +177,7 @@ products:
       - "酸性の液体で、垂れると衣類や素材を傷めることがある"
     recommendedFor: "追い焚き機能のない浴槽で、無香料の液体タイプを使いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pmifn.3rdw68a6.g00pmifn.3rdw7d34/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmc%2F10000368%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmc%2Fi%2F10000368%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/smc/cabinet/1/kosen/c5-240401-6.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/smc/cabinet/1/kosen/kosen_home_ofuro.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -232,7 +232,7 @@ products:
     price: 3800
     capacity: "750g（30回分）"
     rating: 4.68
-    reviewCount: 7262
+    reviewCount: 7271
     features:
       - "水素化ホウ素Na・炭酸水素Naなどを配合した水素入浴料"
       - "無香料の国産品で、商品区分は化粧品"
@@ -301,7 +301,7 @@ products:
     price: 1400
     capacity: "500ml"
     rating: 4.22
-    reviewCount: 6127
+    reviewCount: 6126
     features:
       - "紀州備長炭の炭焼きで採れた原液の木酢液"
       - "主成分は酢酸で、添加物なしとショップが説明"

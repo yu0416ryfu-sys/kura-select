@@ -4,7 +4,7 @@ description: "大人用紙おむつ・尿とりパッドのおすすめ10選を1
 category: "adult-diaper"
 publishedAt: "2026-06-14"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-22"
 products:
   - rank: 1
     name: "ひまわり にっこり緑茶パッド 2回吸収 30枚×8袋"
@@ -273,8 +273,8 @@ products:
     brand: "リラパンツ"
     price: 3899
     capacity: "120枚"
-    rating: 4.74
-    reviewCount: 854
+    rating: 4.75
+    reviewCount: 855
     features:
       - "男女共用のパンツタイプ（S〜XL・約2回分）"
       - "1枚ずつの個包装（XL の20枚入りを除く）"
