@@ -6,6 +6,7 @@ description: |
   または月次の定期実行から呼ばれた場合に使う。pnpm article-dashboard を実行して
   reports/dashboard/articles-<GSC確定日>.html を出力し、前月分と比べた要点を短く報告する。
   閲覧用の一覧なので施策の判定には使わない（判定は kura-weekly-access-review と baseline-*.json）。
+  定期実行（スケジュール済みタスク）の実行状況・要約・提案の一覧は kura-routines-dashboard を使う。
 ---
 
 # KuraSelect 記事別ダッシュボード（月次）

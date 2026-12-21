@@ -44,6 +44,7 @@
     "sales-calendar": "node --experimental-strip-types scripts/ecommerce-sales.mjs",
     "sync:push-gate": "node --experimental-strip-types scripts/check-sync-push.mjs",
     "todo:due": "node --experimental-strip-types scripts/todo-due.mjs",
+    "routines:dashboard": "node --experimental-strip-types scripts/routines-dashboard.mjs",
     "cohort:crawl-check": "node --experimental-strip-types scripts/cohort-crawl-check.mjs",
     "generate-popular": "node --experimental-strip-types scripts/generate-popular-articles.mjs",
     "generate-popular:dry": "node --experimental-strip-types scripts/generate-popular-articles.mjs --dry-run",

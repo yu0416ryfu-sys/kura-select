@@ -116,6 +116,7 @@ pnpm check-additions        # 商品追加候補レポート
 pnpm check-replacements     # 商品入れ替え候補レポート
 pnpm rotation:candidates    # 記事の入れ替えで外す記事の候補（M0〜M4）を reports/rotation/ に出す（読むだけ）
 pnpm todo:due               # TODO §3 の今日が期日の行を、自動で測れる型と人間の行に分けて出す（読むだけ。--mark は reports/auto/ に書く）
+pnpm routines:dashboard     # 定期実行の要約・期日の行・未 push を reports/auto/dashboard.html にまとめる（読むだけ。実行状況は reports/auto/task-runs.json があれば使う）
 pnpm check-internal-links   # 内部リンク点検（凍結台帳を参照）
 pnpm inject-faqs            # frontmatter の faqs を反映
 pnpm export-ai-rag          # data/rag/ を再生成
