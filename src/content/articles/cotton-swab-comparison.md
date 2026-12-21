@@ -4,7 +4,7 @@ description: "綿棒をコットン100%・紙軸・スパイラル・抗菌タ�
 category: "cotton-swab"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -209,7 +209,7 @@ products:
         reviewCount: 0
     genreId: "506400"
   - rank: 7
-    name: "アメジスト 抗菌綿棒"
+    name: "アメジスト 抗菌綿棒 200本"
     brand: "大衛"
     price: 352
     capacity: "200本"

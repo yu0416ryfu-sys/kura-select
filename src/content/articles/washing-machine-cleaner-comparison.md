@@ -13,7 +13,7 @@ products:
     capacity: "950g"
     pricePerUnit: "約0.63円/g"
     rating: 4.76
-    reviewCount: 2255
+    reviewCount: 2256
     features:
       - "過炭酸ナトリウム100%の酸素系漂白剤（粉末）"
       - "pH10.5の弱アルカリ性"
@@ -43,7 +43,7 @@ products:
   - rank: 2
     name: "オキシクリーン マルチパーパスクリーナー 5.26kg（コストコ版）"
     brand: "オキシクリーン（Church & Dwight）"
-    price: 3448
+    price: 3478
     capacity: "5.26kg"
     pricePerUnit: "約0.66円/g"
     rating: 4.64
@@ -200,13 +200,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/iimonotokusen/cabinet/06423142/06423152/06667656/imgrc0077767095.jpg?_ex=128x128"
     genreId: "216834"
   - rank: 7
-    name: "WASHMANIA 洗濯槽クリーナー 3個セット"
+    name: "WASHMANIA 洗濯槽クリーナー 200g×3個"
     brand: "四国化成（WASHMANIA）"
     price: 2525
     capacity: "200g×3個（3回分）"
     pricePerUnit: "約4.2円/g"
-    rating: 4.65
-    reviewCount: 851
+    rating: 4.64
+    reviewCount: 853
     features:
       - "塩素化イソシアヌル酸塩が主成分の塩素系（アルカリ性）"
       - "縦型・ドラム式の両方に使える"

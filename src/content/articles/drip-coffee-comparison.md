@@ -43,11 +43,11 @@ products:
   - rank: 2
     name: "UCC 職人の珈琲 ワンドリップ スペシャルブレンド 100袋"
     brand: "UCC"
-    price: 3750
+    price: 3996
     capacity: "100袋（1袋7g）"
-    pricePerUnit: "約38円/袋"
-    rating: 4.58
-    reviewCount: 243
+    pricePerUnit: "約40円/袋"
+    rating: 4.33
+    reviewCount: 3
     features:
       - "ダブルローストの深煎りで、ナチュラル精製豆を50%以上使用"
       - "フック式で、使えるカップは直径85mm以内と表示"
@@ -59,8 +59,8 @@ products:
       - "香りが無い、コクが足りないという声がある"
       - "メーカーの箱ではなく、ショップの段ボールにばらばらで届くことがある"
     recommendedFor: "ミルクを入れて飲むことが多く、深煎りのコクを好む人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qhoan.3rdw6e00.g00qhoan.3rdw73e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7150627%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10181594%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/11848367/imgrc0105095578.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901201119101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10018404%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/101/4901201119101.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 3
     name: "澤井珈琲 ドリップバッグ ビタークラシック ビターゴールド 2種"

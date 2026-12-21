@@ -13,7 +13,7 @@ products:
     capacity: "83個"
     pricePerUnit: "約24円/個"
     rating: 4.95
-    reviewCount: 19
+    reviewCount: 20
     features:
       - "洗浄・消臭・防菌・柔軟の4層構造ジェルボール"
       - "香りを抑えた微香タイプで衣類に匂いを残しにくい"
@@ -234,40 +234,6 @@ products:
         available: true
     genreId: "210182"
   - rank: 8
-    name: "ボールド ジェルボール4in1 爽やかおひさまとフレッシュサボン 詰め替え"
-    brand: "P&G（ボールド）"
-    price: 3380
-    capacity: "57個"
-    pricePerUnit: "約59円/個"
-    rating: 4.88
-    reviewCount: 8
-    features:
-      - "石けん系のフレッシュサボンの香り"
-      - "柔軟剤入り4in1で洗濯を1工程にまとめられる"
-      - "中容量でストックしやすいサイズ"
-    pros:
-      - "石けん系の香りで家族から不評が出にくい"
-      - "中容量で保管スペースを圧迫しない"
-      - "柔軟剤の買い足しが不要になる"
-    cons:
-      - "大容量タイプと比べると1個あたりの単価は不利"
-      - "入り数が少なく買い足しの頻度が上がる"
-    recommendedFor: "石けん系の香りが好みの方・保管スペースが限られる方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4987176292735%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11328328%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/735/4987176292735.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176292735.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-18"
-        price: 3380
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4987176292735"
-        available: true
-    genreId: "210182"
-  - rank: 9
     name: "ボールド ジェルボール4in1 ホワイトムスク＆フローラル 詰め替え 65個"
     brand: "P&G（ボールド）"
     price: 5567
@@ -301,6 +267,40 @@ products:
         available: true
     genreId: "210182"
     pricePerUnit: "約86円/個"
+  - rank: 9
+    name: "ボールド ジェルボール4in1 爽やかおひさまとフレッシュサボン 詰め替え 100個"
+    brand: "P&G（ボールド）"
+    price: 3980
+    capacity: "100個"
+    rating: 4.92
+    reviewCount: 12
+    features:
+      - "石けん系のフレッシュサボンの香り"
+      - "柔軟剤入り4in1で洗濯を1工程にまとめられる"
+      - "中容量でストックしやすいサイズ"
+    pros:
+      - "石けん系の香りで家族から不評が出にくい"
+      - "中容量で保管スペースを圧迫しない"
+      - "柔軟剤の買い足しが不要になる"
+    cons:
+      - "大容量タイプと比べると1個あたりの単価は不利"
+      - "入り数が少なく買い足しの頻度が上がる"
+    recommendedFor: "石けん系の香りが好みの方・保管スペースが限られる方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00umlcn.3rdw6f00.g00umlcn.3rdw76fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplatanusstore%2F4987176292865%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fplatanusstore%2Fi%2F10000155%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/platanusstore/cabinet/no141_top_sub.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987176292735.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-18"
+        price: 3380
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4987176292735"
+        available: true
+    genreId: "210182"
+    priceMax: 14580
   - rank: 10
     name: "アリエール ジェルボール 部屋干し＆スポーツ 詰め替え テラジャンボ"
     brand: "P&G（アリエール）"

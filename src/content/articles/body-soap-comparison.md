@@ -4,7 +4,7 @@ description: "ボディソープを1mLあたりのコストで比較。hadakara�
 category: "body-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-21"
 products:
   - rank: 1
     name: "hadakara ボディソープ サラサラfeel 詰め替え 大型 750mL×2袋"
@@ -43,11 +43,11 @@ products:
   - rank: 2
     name: "キュレル ボディウォッシュ ポンプ 420mL"
     brand: "花王（キュレル）"
-    price: 898
+    price: 1100
     capacity: "420mL"
-    pricePerUnit: "約2.1円/mL"
-    rating: 4.75
-    reviewCount: 8
+    pricePerUnit: "約2.6円/mL"
+    rating: 4.3
+    reviewCount: 10
     features:
       - "セラミド機能成分配合で肌のバリア機能を守る処方"
       - "無香料・無着色・アルコールフリーの低刺激設計"
@@ -60,8 +60,8 @@ products:
       - "1mLあたりのコストは大容量詰め替えと比べて高め"
       - "洗浄力は控えめで脂性肌の方には物足りない場合がある"
     recommendedFor: "乾燥肌・敏感肌の方・家族全員で低刺激のボディソープを使いたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r2wen.3rdw6cec.g00r2wen.3rdw7a93/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokunou%2F4901301289353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokunou%2Fi%2F10010817%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sokunou/cabinet/img07/4901301289353.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t3lin.3rdw65d5.g00t3lin.3rdw70b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2Fkao289353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyayoi-cosme%2Fi%2F10013806%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yayoi-cosme/cabinet/11261184/4901301289353_1.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -31,13 +31,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/itoukenoshokutaku/cabinet/petfood/item/itfc/kmomunej-sam-1.jpg?_ex=128x128"
     genreId: "409651"
   - rank: 2
-    name: "PackunxCOCOA 国産 鶏ささみのジャーキー 50g×4袋"
+    name: "PackunxCOCOA 国産 鶏ささみのジャーキー 200g お徳用"
     brand: "PackunxCOCOA"
-    price: 1672
-    capacity: "50g×4袋（200g）"
-    pricePerUnit: "約8.4円/g"
-    rating: 4.57
-    reviewCount: 110
+    price: 1362
+    capacity: "200g"
+    pricePerUnit: "約6.8円/g"
+    rating: 4.75
+    reviewCount: 16
     features:
       - "原材料は国産の鶏ささみだけ、製造国は日本"
       - "無塩・無着色・保存料不使用で、小袋ごとに真空パック"
@@ -51,8 +51,8 @@ products:
       - "小袋に空気が入っていたという声がある"
       - "開封後は冷蔵庫で保存するよう案内している"
     recommendedFor: "硬めのささみを、小袋を1つずつ開けて長く噛ませたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pyjhn.3rdw651d.g00pyjhn.3rdw7375/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanet%2F196962%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanet%2Fi%2F10389952%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/chanet/cabinet/1971/196962-1.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pyjhn.3rdw651d.g00pyjhn.3rdw7375/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanet%2F229303%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanet%2Fi%2F10831657%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/chanet/cabinet/2295/229303-1.jpg?_ex=128x128"
     genreId: "409651"
     offers:
       - provider: "yahoo"

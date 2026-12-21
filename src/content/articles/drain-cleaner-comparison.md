@@ -1,10 +1,10 @@
 ---
-title: "排水口クリーナー コスパ比較【2026年版】パイプ洗浄剤10選"
+title: "排水口クリーナー コスパ比較【2026年版】パイプ洗浄剤9選"
 description: "排水口クリーナーを容量あたりのコストで比較。ジェルタイプや大容量セットなど、浴室・洗面所・キッチンで使いやすい商品を選びます。"
 category: "drain-cleaner"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -168,47 +168,13 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sanit/cabinet/03312866/ppf/imgrc0081036206.jpg?_ex=128x128"
     genreId: "565623"
   - rank: 7
-    name: "ピーピースルーF 600g×2本セット"
-    brand: "和協産業"
-    price: 4180
-    capacity: "600g×2本（1200g）"
-    pricePerUnit: "約3.5円/g"
-    rating: 4.47
-    reviewCount: 75
-    features:
-      - "粉末（白色細粒状）の業務用排水管洗浄剤で、塩素系ではない"
-      - "主成分はオルトケイ酸ナトリウム・過炭酸塩・水酸化ナトリウム"
-      - "油脂・ぬめり・有機物の汚れの除去向け"
-    pros:
-      - "2本セットで家庭でも使い切りやすい量"
-      - "30分〜1時間、時間があれば一晩置ける"
-      - "温水を注ぐと発泡と発熱で汚れを剥がす"
-    cons:
-      - "ひどいつまりや異物によるつまりは解消を期待できない（販売ページの表示）"
-      - "温水の用意と保護具が要り、アルミ製品には使えない"
-    recommendedFor: "油汚れの多い排水管を定期的に手入れしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rr56n.3rdw63cd.g00rr56n.3rdw7045/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanit%2F10000028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanit%2Fi%2F10000028%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sanit/cabinet/03312866/ppf/ppf02.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fosharecafe%2F6038803.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-09"
-        price: 3740
-        rating: 4.66
-        reviewCount: 328
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/osharecafe_6038803"
-        available: true
-    genreId: "565623"
-  - rank: 8
     name: "ピーピースルーF 600g"
     brand: "和協産業"
-    price: 2240
+    price: 2080
     capacity: "600g"
-    pricePerUnit: "約3.7円/g"
-    rating: 4.47
-    reviewCount: 1371
+    pricePerUnit: "約3.5円/g"
+    rating: 4.35
+    reviewCount: 17
     features:
       - "粉末（白色細粒状）の業務用排水管洗浄剤（600g）"
       - "1回100〜150gを撒き、温水で流し入れて置くタイプ"
@@ -221,8 +187,8 @@ products:
       - "大便器・洋式トイレには適さない"
       - "アルミ製品には使えず、保護具を着けて扱う必要がある"
     recommendedFor: "粉末タイプを1本から試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r74en.3rdw6e21.g00r74en.3rdw7279/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-nontarou%2Fts-00013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-nontarou%2Fi%2F10000110%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-nontarou/cabinet/sale/root_hz/ts-00013.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pkshn.3rdw6a4e.g00pkshn.3rdw798f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Febest%2F4560275310151%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Febest%2Fi%2F12348695%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ebest/cabinet/217/4560275310151.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -235,7 +201,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/daiyu8-y_4560275310151"
         available: true
     genreId: "565623"
-  - rank: 9
+  - rank: 8
     name: "ピーピースルーF 業務用 排水管洗浄剤"
     brand: "和協産業"
     price: 2418
@@ -269,7 +235,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/osharecafe_6017917"
         available: true
     genreId: "101839"
-  - rank: 10
+  - rank: 9
     name: "ミツエイ ハーバルスリー パイプクリーナー 1000mL"
     brand: "ミツエイ"
     price: 305

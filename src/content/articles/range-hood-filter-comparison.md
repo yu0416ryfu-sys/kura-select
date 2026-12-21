@@ -1,10 +1,10 @@
 ---
-title: "レンジフードフィルターおすすめ7選【2026年】換気扇フィルターを1枚単価で比較"
-description: "レンジフードフィルター（換気扇フィルター）のおすすめ7選を1枚あたり単価で比較。シロッコファン用R型の交換フィルターに絞り、型の確かめ方、取付枠の要否、ガラス繊維と不織布の違い、交換の間隔から何枚入りを買うかまで解説します。"
+title: "レンジフードフィルターおすすめ6選【2026年】換気扇フィルターを1枚単価で比較"
+description: "レンジフードフィルター（換気扇フィルター）のおすすめ6選を1枚あたり単価で比較。シロッコファン用R型の交換フィルターに絞り、型の確かめ方、取付枠の要否、ガラス繊維と不織布の違い、交換の間隔から何枚入りを買うかまで解説します。"
 category: "range-hood-filter"
 publishedAt: "2026-10-05"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -145,30 +145,6 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s1l0n.3rdw6a90.g00s1l0n.3rdw70d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstarfilter%2Fsf02-06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstarfilter%2Fi%2F10000026%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/starfilter/cabinet/item/main/imgrc0142015730.jpg?_ex=128x128"
     genreId: "565537"
-  - rank: 7
-    name: "ダスキン レンジフードフィルター ガラス繊維タイプ RF297S 10枚"
-    brand: "ダスキン"
-    price: 8690
-    capacity: "29.7cm×34cm 10枚"
-    pricePerUnit: "約869円/枚"
-    rating: 4.75
-    reviewCount: 53
-    features:
-      - "ダスキンのガラス繊維タイプ"
-      - "RF297S サイズの10枚入り"
-      - "まとめて買い置きできる入数"
-    pros:
-      - "10枚あれば交換のたびに買い足さずに済む"
-      - "枠が2枚のレンジフードなら5回分の交換に使える"
-      - "RF297S の型番で探せるので同じ品を買い直しやすい"
-    cons:
-      - "不織布タイプより1枚あたりが高い"
-      - "10枚入りなので、自宅の枠に合うかを先に確かめてから買いたい"
-      - "同じシリーズの RF297M・RF297L と型番が似ている"
-    recommendedFor: "ダスキンのガラス繊維タイプを使い続けると決めていて、まとめて買い置きしたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u5q5n.3rdw6858.g00u5q5n.3rdw765a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamatoya-d%2Frf297s10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamatoya-d%2Fi%2F10000211%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yamatoya-d/cabinet/rf297s.jpg?_ex=128x128"
-    genreId: "566118"
 tags:
   - "レンジフードフィルター おすすめ"
   - "換気扇フィルター おすすめ"

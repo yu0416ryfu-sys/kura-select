@@ -82,7 +82,7 @@ products:
     capacity: "300枚"
     pricePerUnit: "約6.6円/枚"
     rating: 4.53
-    reviewCount: 330
+    reviewCount: 329
     features:
       - "袋の口が広く作られた汎用タイプの防臭袋"
       - "おむつと生ゴミの両方を想定した仕様"
@@ -99,13 +99,47 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/lifehouse/cabinet/bag/imgrc0132481490.jpg?_ex=128x128"
     genreId: "212441"
   - rank: 4
+    name: "うんちが臭わない袋 BOS ネコ用 箱型 SSサイズ 200枚×2個"
+    brand: "クリロン化成"
+    price: 2750
+    capacity: "200枚×2個（400枚）"
+    pricePerUnit: "約6.9円/枚"
+    rating: 4.87
+    reviewCount: 78
+    features:
+      - "猫のトイレ処理を想定したペット向けパッケージ"
+      - "固まる猫砂ごと包んで捨てる使い方に合わせた寸法"
+      - "2個セットのまとめ買い構成"
+    pros:
+      - "多頭飼いや毎日の砂かき出しでも在庫が切れにくい"
+      - "1回分ずつ包んでからゴミ箱に入れる運用がしやすい"
+      - "セット販売のため買い足しの手間を減らせる"
+    cons:
+      - "1回の支払額はまとまるため初回購入のハードルは上がる"
+      - "犬の散歩用には袋が小さい場合がある"
+    recommendedFor: "猫を飼っていてトイレのにおいを抑えたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qn68n.3rdw6313.g00qn68n.3rdw75ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F2980000526091%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11216511%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/812/2980000526091.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F5681229.html"
+        matchStatus: "review"
+        updatedAt: "2026-08-09"
+        price: 13000
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/furusatochoice_5681229"
+        available: true
+    genreId: "201671"
+  - rank: 5
     name: "BOS 防臭袋 ストライプパッケージ SSサイズ"
     brand: "クリロン化成"
     price: 1617
     capacity: "200枚"
     pricePerUnit: "約8.1円/枚"
     rating: 4.85
-    reviewCount: 5657
+    reviewCount: 5658
     features:
       - "医療向け開発素材を使ったクリロン化成の防臭袋シリーズ"
       - "新生児のおむつやペットのうんちを想定した小さめサイズ"
@@ -132,40 +166,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/bos-shop_bos-b020a"
         available: true
     genreId: "216044"
-  - rank: 5
-    name: "うんちが臭わない袋 BOS ネコ用 SSサイズ"
-    brand: "クリロン化成"
-    price: 3339
-    capacity: "200枚×2個（400枚）"
-    pricePerUnit: "約8.3円/枚"
-    rating: 4.88
-    reviewCount: 502
-    features:
-      - "猫のトイレ処理を想定したペット向けパッケージ"
-      - "固まる猫砂ごと包んで捨てる使い方に合わせた寸法"
-      - "2個セットのまとめ買い構成"
-    pros:
-      - "多頭飼いや毎日の砂かき出しでも在庫が切れにくい"
-      - "1回分ずつ包んでからゴミ箱に入れる運用がしやすい"
-      - "セット販売のため買い足しの手間を減らせる"
-    cons:
-      - "1回の支払額はまとまるため初回購入のハードルは上がる"
-      - "犬の散歩用には袋が小さい場合がある"
-    recommendedFor: "猫を飼っていてトイレのにおいを抑えたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sok0n.3rdw63e8.g00sok0n.3rdw7ce8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbos-shop%2Fbos-0998%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbos-shop%2Fi%2F10000100%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/bos-shop/cabinet/07611451/cat_ss200_2set.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F5681229.html"
-        matchStatus: "review"
-        updatedAt: "2026-08-09"
-        price: 13000
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/furusatochoice_5681229"
-        available: true
-    genreId: "201671"
   - rank: 6
     name: "BOS 防臭袋 ストライプパッケージ SSminiサイズ"
     brand: "クリロン化成"

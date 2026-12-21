@@ -4,14 +4,14 @@ description: "パンツ型おむつのLサイズおすすめ6選を1枚あたり
 category: "diaper"
 publishedAt: "2026-08-14"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
-    name: "メリーズ パンツ Lサイズ 大容量セット"
+    name: "メリーズ パンツ Lサイズ 162枚×2個（324枚）"
     brand: "メリーズ（花王）"
     price: 11800
-    capacity: "162枚×2個（9〜14kg）"
+    capacity: "162枚×2個（324枚・9〜14kg）"
     pricePerUnit: "約36円/枚"
     rating: 4.63
     reviewCount: 8

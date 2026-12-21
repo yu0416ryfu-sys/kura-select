@@ -7,11 +7,11 @@ articleType: "comparison"
 updatedAt: "2026-12-21"
 products:
   - rank: 1
-    name: "ライオン クリニカキッズ ジェルハミガキ いちご 60g×10個"
+    name: "ライオン クリニカキッズ ジェルハミガキ いちご 60g"
     brand: "ライオン（クリニカKid's）"
-    price: 3047
-    capacity: "60g×10個（600g）"
-    pricePerUnit: "約5.1円/g"
+    price: 293
+    capacity: "60g"
+    pricePerUnit: "約4.9円/g"
     rating: 5
     reviewCount: 3
     features:
@@ -26,9 +26,9 @@ products:
       - "濃度の数字が表示されず、4学会の勧める900〜1000ppmに当たるかは確かめられない"
       - "研磨剤無配合のため、着色が気になるときは清掃剤入りのハミガキを使うようメーカーが案内している"
     recommendedFor: "歯が生えはじめてから、保護者の仕上げ磨きが中心の時期に、口の中を見ながら磨きたい家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sjb2n.3rdw660d.g00sjb2n.3rdw7923/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbazar-progre%2F8125520%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbazar-progre%2Fi%2F10247013%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/bazar-progre/cabinet/bz05505045/20170913_153522.jpg?_ex=128x128"
-    genreId: "208265"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00scpcn.3rdw6fd2.g00scpcn.3rdw7abf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjetprice%2Fx96903%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjetprice%2Fi%2F10111154%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jetprice/cabinet/463/366856.jpg?_ex=128x128"
+    genreId: "204759"
   - rank: 2
     name: "チェックアップ コドモ 60g×3本"
     brand: "ライオン（チェックアップ）"

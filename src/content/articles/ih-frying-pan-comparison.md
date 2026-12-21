@@ -4,7 +4,7 @@ description: "IH対応フライパンを26cm中心に7製品比較。軽量タ�
 category: "cooking-pot"
 publishedAt: "2026-06-06"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2026-12-21"
 draft: false
 products:
   - rank: 1
@@ -99,40 +99,6 @@ products:
         available: true
     genreId: "215927"
   - rank: 4
-    name: "ティファール IHハードチタニウム・アンリミテッド フライパン 26cm"
-    brand: "ティファール"
-    price: 6156
-    capacity: "1個"
-    pricePerUnit: "約6156円/個"
-    rating: 4.47
-    reviewCount: 144
-    features:
-      - "楽天市場で取り扱いのある追加候補"
-      - "日用品として使いやすい定番タイプ"
-      - "既存比較にない選択肢を補える構成"
-    pros:
-      - "まとめ買い候補として比較しやすい"
-      - "用途や好みに合わせて選びやすい"
-      - "既存商品と価格帯を比べやすい"
-    cons:
-      - "サイズや仕様は購入前に確認が必要"
-      - "ショップにより在庫や配送条件が変わる"
-    recommendedFor: "既存候補以外も比較して選びたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uumsn.3rdw6722.g00uumsn.3rdw709c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsuryouhinkan%2Fb08vn92wgd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseikatsuryouhinkan%2Fi%2F10117116%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/seikatsuryouhinkan/cabinet/ys011/b08vn92wgd_1.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F3168430306424.html"
-        matchStatus: "matched"
-        updatedAt: "2026-09-23"
-        price: 7810
-        rating: 0
-        reviewCount: 2
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_3168430306424"
-        available: true
-    genreId: "112928"
-  - rank: 5
     name: "ティファール インジニオ・ネオ IHルージュ・アンリミテッド フライパン 26cm"
     brand: "ティファール"
     price: 6980
@@ -166,6 +132,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_3168430321212"
         available: true
     genreId: "215927"
+  - rank: 5
+    name: "ティファール IHハードチタニウム・アンリミテッド フライパン 26cm G26505"
+    brand: "ティファール"
+    price: 7204
+    capacity: "1個"
+    pricePerUnit: "約7204円/個"
+    rating: 4.47
+    reviewCount: 144
+    features:
+      - "楽天市場で取り扱いのある追加候補"
+      - "日用品として使いやすい定番タイプ"
+      - "既存比較にない選択肢を補える構成"
+    pros:
+      - "まとめ買い候補として比較しやすい"
+      - "用途や好みに合わせて選びやすい"
+      - "既存商品と価格帯を比べやすい"
+    cons:
+      - "サイズや仕様は購入前に確認が必要"
+      - "ショップにより在庫や配送条件が変わる"
+    recommendedFor: "既存候補以外も比較して選びたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00us7kn.3rdw64c1.g00us7kn.3rdw7b0e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelta23%2Fdl78bb4242c5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdelta23%2Fi%2F10044853%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/delta23/cabinet/onesell034/dl78bb4242c5_0.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F3168430306424.html"
+        matchStatus: "matched"
+        updatedAt: "2026-09-23"
+        price: 7810
+        rating: 0
+        reviewCount: 2
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_3168430306424"
+        available: true
+    genreId: "559054"
   - rank: 6
     name: "CAST VARIUS 取っ手が外れるフライパン IH対応 26cm"
     brand: "CAST VARIUS"

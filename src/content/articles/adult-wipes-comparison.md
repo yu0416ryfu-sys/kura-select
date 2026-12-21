@@ -122,40 +122,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_apa6265"
         available: true
   - rank: 5
-    name: "DAFI 流せる おしりふき 厚手 大人用 80枚×6個"
-    brand: "DAFI"
-    price: 2497
-    capacity: "80枚×6個（480枚）"
-    pricePerUnit: "約5.2円/枚"
-    rating: 4.6
-    reviewCount: 10
-    features:
-      - "無添加処方でトイレに流せる厚手シート"
-      - "蓋つきパッケージで乾燥を防ぎやすい"
-      - "大人用として使いやすいサイズ設計"
-    pros:
-      - "6個セットで在庫を切らしにくい"
-      - "無添加で肌への刺激を抑えたい人に向く"
-      - "厚手で拭き取りやすい"
-    cons:
-      - "香りや使用感の好みは分かれる"
-      - "取扱店舗が限られる"
-    recommendedFor: "無添加・厚手をコスパよく使いたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ui2an.3rdw6ef6.g00ui2an.3rdw77ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexcellentcare%2Fjppc030-6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fexcellentcare%2Fi%2F10000027%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/excellentcare/cabinet/flushablewetwipes/imgrc0113741293.jpg?_ex=128x128"
-    genreId: "101062"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftoku00301%2F6hcps7rxxmg6q5mp7fwlotys2u.html"
-        matchStatus: "pending"
-        updatedAt: "2026-10-25"
-        price: 3199
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/toku00301_6hcps7rxxmg6q5mp7fwlotys2u"
-        available: true
-  - rank: 6
     name: "アテント 流せるおしりふき 無香料・せっけんの香り 2種セット 72枚×2袋"
     brand: "大王製紙"
     price: 770
@@ -178,7 +144,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t017n.3rdw684a.g00t017n.3rdw785b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmkks0%2F875327%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmkks0%2Fi%2F10000367%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mkks0/cabinet/compass1545274660.jpg?_ex=128x128"
     genreId: "101062"
-  - rank: 7
+  - rank: 6
     name: "らくらくおしりふき 超大判 60枚×3袋"
     brand: "ライフリー"
     price: 1056
@@ -212,14 +178,48 @@ products:
         reviewCount: 21
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_x355511"
         available: true
+  - rank: 7
+    name: "DAFI 流せる おしりふき 厚手 大人用 80枚×6個"
+    brand: "DAFI"
+    price: 3249
+    capacity: "80枚×6個（480枚）"
+    pricePerUnit: "約6.8円/枚"
+    rating: 4.6
+    reviewCount: 10
+    features:
+      - "無添加処方でトイレに流せる厚手シート"
+      - "蓋つきパッケージで乾燥を防ぎやすい"
+      - "大人用として使いやすいサイズ設計"
+    pros:
+      - "6個セットで在庫を切らしにくい"
+      - "無添加で肌への刺激を抑えたい人に向く"
+      - "厚手で拭き取りやすい"
+    cons:
+      - "香りや使用感の好みは分かれる"
+      - "取扱店舗が限られる"
+    recommendedFor: "無添加・厚手をコスパよく使いたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uj4gn.3rdw6bbe.g00uj4gn.3rdw7b13/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflowing-ando%2Fijrpmvz6624zulerlyvgwmevsi%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fflowing-ando%2Fi%2F10324243%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/flowing-ando/cabinet/11222636/7260683_1.jpg?_ex=128x128"
+    genreId: "101828"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftoku00301%2F6hcps7rxxmg6q5mp7fwlotys2u.html"
+        matchStatus: "pending"
+        updatedAt: "2026-10-25"
+        price: 3199
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/toku00301_6hcps7rxxmg6q5mp7fwlotys2u"
+        available: true
   - rank: 8
-    name: "ハビナース トイレに流せるおしりふき 大判厚手 40枚×24袋"
+    name: "ハビナース トイレに流せるおしりふき 大判厚手 40枚×24個"
     brand: "ピジョン"
-    price: 10700
-    capacity: "40枚×24袋（960枚）"
+    price: 10930
+    capacity: "40枚×24個（960枚）"
     pricePerUnit: "約11円/枚"
-    rating: 0
-    reviewCount: 0
+    rating: 5
+    reviewCount: 8
     features:
       - "大判サイズで一度に広い範囲を拭ける"
       - "破れにくくトイレに流せる厚手シート"
@@ -232,8 +232,8 @@ products:
       - "香り付きのため無香料が良い人には不向き"
       - "大判のぶん1枚あたりの価格は高めになりやすい"
     recommendedFor: "大判で手早くおむつ交換をしたい介助者"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00py4bn.3rdw6f92.g00py4bn.3rdw7bd0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpandora%2F1803283%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpandora%2Fi%2F10050657%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/pandora/cabinet/0001/1803283.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uggvn.3rdw6204.g00uggvn.3rdw76a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fotsm-mkt%2Fwf-836102-case%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fotsm-mkt%2Fi%2F10000870%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/otsm-mkt/cabinet/item/10730280/836102-00.jpg?_ex=128x128"
     genreId: "101062"
     offers:
       - provider: "yahoo"

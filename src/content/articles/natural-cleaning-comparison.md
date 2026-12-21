@@ -116,7 +116,7 @@ products:
     capacity: "5kg"
     pricePerUnit: "約438円/kg"
     rating: 4.8
-    reviewCount: 1026
+    reviewCount: 1027
     features:
       - "セスキ炭酸ソーダ（炭酸水素ナトリウム）を主成分とするアルカリ性洗浄剤"
       - "宅配便で届く業務用サイズのパッケージ"
@@ -303,13 +303,13 @@ products:
         available: true
     genreId: "216027"
   - rank: 10
-    name: "アルカリウォッシュ セスキ炭酸ソーダ 500g 2個セット"
+    name: "アルカリウォッシュ セスキ炭酸ソーダ 1kg"
     brand: "地の塩社"
-    price: 1380
+    price: 792
     capacity: "1kg"
-    pricePerUnit: "約1380円/kg"
-    rating: 5
-    reviewCount: 1
+    pricePerUnit: "約792円/kg"
+    rating: 4.65
+    reviewCount: 138
     features:
       - "セスキ炭酸ソーダ主体の強アルカリ性洗剤（pH約10.5）"
       - "水溶性が高く溶け残りが少ない粉末タイプ"
@@ -322,8 +322,8 @@ products:
       - "水垢・尿石には効果がなくクエン酸との使い分けが必要"
       - "食用不可のため掃除・洗濯専用として管理が必要"
     recommendedFor: "衣類の黄ばみや換気扇・コンロ周りの油汚れをケアしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ufp2n.3rdw6d18.g00ufp2n.3rdw7cdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftomoni%2F4982757811183-057-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftomoni%2Fi%2F10000199%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tomoni/cabinet/10840103/10.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qefin.3rdw6426.g00qefin.3rdw77ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjewlinge%2Fjaw-1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjewlinge%2Fi%2F10002152%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jewlinge/cabinet/01067786/alcal/imgrc0114196594.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

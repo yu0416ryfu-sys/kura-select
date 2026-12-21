@@ -10,11 +10,11 @@ products:
   - rank: 1
     name: "ロイヤルカナン インドア 室内で生活する成猫用 10kg"
     brand: "ロイヤルカナン"
-    price: 13300
+    price: 12905
     capacity: "10kg"
     pricePerUnit: "約1.3円/g"
-    rating: 4.64
-    reviewCount: 399
+    rating: 5
+    reviewCount: 3
     features:
       - "生後12か月から7歳までの、室内で暮らす成猫用の総合栄養食"
       - "10kgの1袋。小分けされていなかったという購入者の声がある"
@@ -26,8 +26,8 @@ products:
       - "体重4kgの猫1匹だと使い切るまで約半年かかり、開封後1〜1.5か月の目安を大きく超える"
       - "7歳を過ぎたらインドア 7+ をメーカーがすすめている"
     recommendedFor: "室内で暮らす成猫が4匹前後いて、インドアを食べ慣れている家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00re8pn.3rdw67ff.g00re8pn.3rdw7a5e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffamilypet%2F52905079%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffamilypet%2Fi%2F10001224%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/familypet/cabinet/asd/item/royalcanin/3182550706940.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ptqcn.3rdw6ddc.g00ptqcn.3rdw7122/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdogandcat%2F3182550706940%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdogandcat%2Fi%2F10062844%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/dogandcat/cabinet/brand/ra/royalcanin/3182550706940.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -201,7 +201,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2614円/個"
     rating: 4.65
-    reviewCount: 931
+    reviewCount: 932
     features:
       - "16種類から1つを選ぶ出品（インドア・グレインフリー・7歳以上・子ねこ用など）"
       - "内容量は種類によって1.6kg・2kg・2.2kg"
@@ -299,7 +299,7 @@ products:
     price: 3980
     capacity: "2kg"
     rating: 4.72
-    reviewCount: 1160
+    reviewCount: 1163
     features:
       - "12種類から1つを選ぶ出品で、どれも2kg"
       - "室内猫アダルト・子猫用・エイジングケア・穀物フリー・毛玉ケア・減量用などがある"
