@@ -19,13 +19,13 @@ products:
       - "素肌感覚の薄さで存在感を感じにくい"
       - "複数袋のまとめ買い構成で1枚あたりを抑えやすい"
     pros:
-      - "薄くてスリムなのに吸収力がしっかりある"
+      - "体の動きにフィットするつくりの吸収体で、ズレを抑えやすい"
       - "まとめ買い構成でストックを確保しやすい"
       - "エリスブランドの信頼ある品質"
     cons:
-      - "超薄型のため多い日には向かない"
-      - "スリムすぎて夜間使用には不安がある"
-    recommendedFor: "薄さと存在感のなさを重視する方・軽い日に使いたい方"
+      - "「多い昼〜ふつうの日用」のため、特に多い日や夜は別の商品が必要"
+      - "羽なしのため、ズレが気になる方は羽つきも検討したい"
+    recommendedFor: "多い昼〜ふつうの日に、薄い羽なしタイプを使いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F600587%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11325644%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/587/600587.jpg?_ex=128x128"
     offers:
