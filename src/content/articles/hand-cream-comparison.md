@@ -4,7 +4,7 @@ description: "ハンドクリームをコスパ・保湿力・成分で徹底比
 category: "hand-cream"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "ユースキン ハンドクリーム つけかえパウチ 180g"
@@ -196,7 +196,7 @@ products:
     price: 2200
     capacity: "43g"
     rating: 4.7
-    reviewCount: 759
+    reviewCount: 760
     features:
       - "合成香料・合成着色料不使用をうたうハンドクリーム（商品区分は化粧品）"
       - "コラーゲン・ヒアルロン酸・セラミドを保湿成分として配合"

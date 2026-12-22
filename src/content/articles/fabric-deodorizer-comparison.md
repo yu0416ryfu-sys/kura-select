@@ -4,7 +4,7 @@ description: "衣類・布用消臭スプレーを1プッシュあたりのコ�
 category: "sanitizing-spray"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "ファブリーズ W除菌+消臭 詰め替え 1280ml×2セット"
@@ -12,8 +12,8 @@ products:
     price: 3297
     capacity: "1280ml×2セット（2,560ml）"
     pricePerUnit: "約1.3円/ml"
-    rating: 4.67
-    reviewCount: 12
+    rating: 4.69
+    reviewCount: 13
     features:
       - "独自のW除菌成分で菌を99.9%除去"
       - "トウモロコシ由来の消臭成分で臭いを分解"

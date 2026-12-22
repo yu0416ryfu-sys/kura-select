@@ -4,7 +4,7 @@ description: "敏感肌・赤ちゃん向け柔軟剤を成分・安全性で徹
 category: "fabric-softener"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "さらさ 柔軟剤 詰替 超ジャンボ 1350ml×6袋"
@@ -46,8 +46,8 @@ products:
     price: 5920
     capacity: "480mL×7本・430mL×2本"
     pricePerUnit: "約0.88円/mL"
-    rating: 4.73
-    reviewCount: 109
+    rating: 4.74
+    reviewCount: 110
     features:
       - "9種類の香りをアソートで楽しめる詰め替えセット"
       - "植物エキス配合の低刺激・オーガニック処方"

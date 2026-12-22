@@ -4,7 +4,7 @@ description: "子ども用歯磨き粉をフッ素濃度・年齢別に徹底比
 category: "toothpaste"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "ライオン クリニカキッズ ジェルハミガキ いちご 60g"
@@ -118,7 +118,7 @@ products:
       - "メーカーは、自分で口をすすげるようになってから（一般的に3歳前後）の使用を案内している"
     recommendedFor: "うがいができる3歳前後からで、泡を嫌がる子にぶどう味を試したい家庭"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r2u0n.3rdw6e74.g00r2u0n.3rdw74e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecorea2010%2F3770%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecorea2010%2Fi%2F10000576%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ecorea2010/cabinet/item/03587598/3770.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ecorea2010/cabinet/item/14442315/3770i.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -216,7 +216,7 @@ products:
     price: 550
     capacity: "48ml"
     rating: 4.28
-    reviewCount: 268
+    reviewCount: 269
     features:
       - "フッ素無添加の泡歯磨き粉（医薬部外品。有効成分は CPC とグリチルリチン酸ジカリウム）。ぶどう味・48mL"
       - "メーカーの目安は3歳から。付属のU字型歯ブラシ「ゆらしー」は2〜7歳向け"

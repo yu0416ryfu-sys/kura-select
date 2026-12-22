@@ -4,7 +4,7 @@ description: "ジェルボール洗剤を1個あたりのコストで比較し�
 category: "laundry-detergent"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "アリエール ジェルボール4D 微香 詰め替え メガジャンボ"
@@ -75,6 +75,40 @@ products:
     pricePerUnit: "約35円/個"
     genreId: "210182"
   - rank: 3
+    name: "ボールド ジェルボール4D 華やかおひさまとプレミアムブロッサム 詰め替え 110個"
+    brand: "P&G（ボールド）"
+    price: 3980
+    capacity: "110個"
+    pricePerUnit: "約36円/個"
+    rating: 4.9
+    reviewCount: 10
+    features:
+      - "洗剤と柔軟剤が一体になった4in1タイプ"
+      - "すすぎ1回に対応した濃縮処方"
+      - "花系の華やかな香りを長時間持続させる設計"
+    pros:
+      - "柔軟剤を別で買わずに済むぶん総額を抑えやすい"
+      - "すすぎ1回対応で洗濯1回あたりの時間と水を減らせる"
+      - "洗い上がりの香りが分かりやすく満足度が高い"
+    cons:
+      - "柔軟剤一体型なので香りの強さを自分で調整できない"
+      - "柔軟剤を別に使いたい人には向かない"
+    recommendedFor: "洗剤と柔軟剤を1つにまとめたい方・香り重視の方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q1c3n.3rdw68b9.g00q1c3n.3rdw7d0c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabubaby%2Fkco368%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbabubaby%2Fi%2F10005177%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/babubaby/cabinet/kircos/kicos2/kir368r1.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckawa%2Fboldgelball4dprolaundrydetergent70.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-16"
+        price: 3899
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/eckawa_boldgelball4dprolaundrydetergent70"
+        available: true
+    genreId: "210182"
+  - rank: 4
     name: "アリエール ジェルボールプロ 部屋干し＆スポーツ 詰め替え 89個"
     brand: "P&G（アリエール）"
     price: 3280
@@ -106,40 +140,6 @@ products:
         rating: 4.79
         reviewCount: 14
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_2620600"
-        available: true
-    genreId: "210182"
-  - rank: 4
-    name: "ボールド ジェルボール4D 華やかおひさまとプレミアムブロッサム 詰め替え 110個"
-    brand: "P&G（ボールド）"
-    price: 4080
-    capacity: "110個"
-    pricePerUnit: "約37円/個"
-    rating: 4.9
-    reviewCount: 10
-    features:
-      - "洗剤と柔軟剤が一体になった4in1タイプ"
-      - "すすぎ1回に対応した濃縮処方"
-      - "花系の華やかな香りを長時間持続させる設計"
-    pros:
-      - "柔軟剤を別で買わずに済むぶん総額を抑えやすい"
-      - "すすぎ1回対応で洗濯1回あたりの時間と水を減らせる"
-      - "洗い上がりの香りが分かりやすく満足度が高い"
-    cons:
-      - "柔軟剤一体型なので香りの強さを自分で調整できない"
-      - "柔軟剤を別に使いたい人には向かない"
-    recommendedFor: "洗剤と柔軟剤を1つにまとめたい方・香り重視の方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q1c3n.3rdw68b9.g00q1c3n.3rdw7d0c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabubaby%2Fkco368%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbabubaby%2Fi%2F10005177%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/babubaby/cabinet/kircos/kicos2/kir368r1.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feckawa%2Fboldgelball4dprolaundrydetergent70.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-16"
-        price: 3899
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/eckawa_boldgelball4dprolaundrydetergent70"
         available: true
     genreId: "210182"
   - rank: 5

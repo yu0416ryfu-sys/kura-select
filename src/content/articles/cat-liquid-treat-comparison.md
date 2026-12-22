@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 draft: false
 products:
   - rank: 1
@@ -114,7 +114,7 @@ products:
     capacity: "13g×60本（780g）"
     pricePerUnit: "約4.8円/g"
     rating: 4.9
-    reviewCount: 315
+    reviewCount: 316
     features:
       - "まぐろ・まぐろかつおミックス・かつおの3種で、原材料は魚と米粉だけ"
       - "増粘剤・着色料・甘味料・調味料を使っていないと表示"

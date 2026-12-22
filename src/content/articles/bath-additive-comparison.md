@@ -4,7 +4,7 @@ description: "入浴剤を1回あたりのコストで徹底比較。バスク�
 category: "bath-additive"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "入浴剤 バラエティ詰め合わせ 100個セット"
@@ -36,7 +36,7 @@ products:
     capacity: "100個セット"
     pricePerUnit: "約40円/個"
     rating: 4.56
-    reviewCount: 9989
+    reviewCount: 9990
     features:
       - "日本製の入浴剤を100個詰め合わせた福袋"
       - "商品ページの区分は化粧品"
@@ -190,7 +190,7 @@ products:
         rating: 5
         reviewCount: 3
         matchNotes: "リンク切れ(404)"
-    genreId: "101838"
+    genreId: "205761"
     priceMax: 8800
   - rank: 7
     name: "きき湯 炭酸湯 360g×3（1種類を選べる）"
@@ -232,7 +232,7 @@ products:
     price: 3800
     capacity: "750g（30回分）"
     rating: 4.68
-    reviewCount: 7271
+    reviewCount: 7274
     features:
       - "水素化ホウ素Na・炭酸水素Naなどを配合した水素入浴料"
       - "無香料の国産品で、商品区分は化粧品"

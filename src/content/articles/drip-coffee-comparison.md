@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 draft: false
 products:
   - rank: 1
@@ -69,7 +69,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約44円/袋"
     rating: 4.72
-    reviewCount: 430
+    reviewCount: 431
     features:
       - "ビタークラシックとビターゴールドを50袋ずつ詰めた2種の箱"
       - "全種1袋7gで、賞味期限は330日以上と表示"

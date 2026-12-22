@@ -4,7 +4,7 @@ description: "インスタントコーヒーのおすすめ7選を、詰め替�
 category: "instant-coffee"
 articleType: "comparison"
 publishedAt: "2026-12-08"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-23"
 draft: false
 products:
   - rank: 1
@@ -135,7 +135,7 @@ products:
   - rank: 5
     name: "ネスカフェ ゴールドブレンド エコシステムパック 95g×5本"
     brand: "ネスカフェ"
-    price: 4818
+    price: 4814
     capacity: "95g×5本（475g）"
     pricePerUnit: "約10円/g"
     rating: 4.79

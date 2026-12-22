@@ -4,7 +4,7 @@ description: "コンタクトレンズ洗浄液を1mLあたりのコストで徹
 category: "contact-lens"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "ロートCキューブ ソフトワン モイストa"
@@ -306,8 +306,8 @@ products:
     brand: "ジョンソン・エンド・ジョンソン"
     price: 3180
     capacity: "300mL×6本"
-    rating: 4.7
-    reviewCount: 626
+    rating: 4.71
+    reviewCount: 628
     features:
       - "コンセプトワンステップのトリプルパック構成"
       - "ソフトコンタクトレンズ向けの洗浄・保存・消毒ケア"

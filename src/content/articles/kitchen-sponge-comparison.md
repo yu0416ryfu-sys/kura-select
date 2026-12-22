@@ -4,7 +4,7 @@ description: "食器用スポンジ・キッチンスポンジを1個あたり�
 category: "kitchen-sponge"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "ダスキン 台所用スポンジ 抗菌タイプ 6個セット"
@@ -116,7 +116,7 @@ products:
     capacity: "10個"
     pricePerUnit: "約248円/個"
     rating: 4.82
-    reviewCount: 329
+    reviewCount: 330
     features:
       - "まとめ買い向けのキッチンスポンジ"
       - "シンプルな設計のスポンジ"

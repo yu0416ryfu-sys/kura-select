@@ -4,7 +4,7 @@ description: "紙おむつを新生児用、Sサイズ、Mサイズ、BIG以上�
 category: "diaper"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-23"
 products:
   - rank: 1
     name: "ムーニー テープ S マシュマロ肌ごこち"
@@ -12,8 +12,8 @@ products:
     price: 7250
     capacity: "70枚×4袋"
     pricePerUnit: "約26円/枚"
-    rating: 4.85
-    reviewCount: 254
+    rating: 4.84
+    reviewCount: 258
     features:
       - "テープタイプの乳幼児向け紙おむつ"
       - "月齢や体重に合わせてサイズを選べる"
