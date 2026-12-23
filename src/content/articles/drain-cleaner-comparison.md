@@ -4,7 +4,7 @@ description: "排水口クリーナーを容量あたりのコストで比較。
 category: "drain-cleaner"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-23"
 draft: false
 products:
   - rank: 1
@@ -147,11 +147,11 @@ products:
   - rank: 6
     name: "ピーピースルーF 600g×12本セット"
     brand: "和協産業"
-    price: 23980
+    price: 21750
     capacity: "600g×12本（7200g）"
-    pricePerUnit: "約3.3円/g"
-    rating: 4.82
-    reviewCount: 11
+    pricePerUnit: "約3.0円/g"
+    rating: 0
+    reviewCount: 0
     features:
       - "粉末（白色細粒状）の業務用排水管洗浄剤で、塩素系ではない"
       - "主成分はオルトケイ酸ナトリウム・過炭酸塩・水酸化ナトリウム"
@@ -164,8 +164,8 @@ products:
       - "個人宅では使い切るまでに時間がかかる"
       - "温水の用意と保護具（眼鏡・マスク・手袋）が要り、アルミ製品には使えない"
     recommendedFor: "店舗などで複数の排水管をまとめて手入れする方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rr56n.3rdw63cd.g00rr56n.3rdw7045/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanit%2F10000026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanit%2Fi%2F10000026%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sanit/cabinet/03312866/ppf/imgrc0081036206.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00umqvn.3rdw6545.g00umqvn.3rdw71e1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpine-needle%2Frs_tk0029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpine-needle%2Fi%2F10000346%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/pine-needle/cabinet/goods/imgrc0222658195.jpg?_ex=128x128"
     genreId: "565623"
   - rank: 7
     name: "ピーピースルーF 600g"

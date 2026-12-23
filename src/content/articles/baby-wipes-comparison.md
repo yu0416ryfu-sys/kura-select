@@ -14,7 +14,7 @@ products:
     capacity: "80枚×40個（3200枚）"
     pricePerUnit: "約1.3円/枚"
     rating: 4.78
-    reviewCount: 8755
+    reviewCount: 8759
     features:
       - "おしりふきとして使えるウェットシート"
       - "詰め替え用やまとめ買いで選びやすい構成"
@@ -83,8 +83,8 @@ products:
     price: 3980
     capacity: "90枚×24個（2160枚）"
     pricePerUnit: "約1.8円/枚"
-    rating: 4.61
-    reviewCount: 54
+    rating: 4.62
+    reviewCount: 55
     features:
       - "超純水を主成分にした日本製のおしりふき"
       - "パラベンとPGを配合しない処方"
@@ -107,7 +107,7 @@ products:
     capacity: "72枚×20個（1440枚）"
     pricePerUnit: "約2.4円/枚"
     rating: 4.63
-    reviewCount: 433
+    reviewCount: 434
     features:
       - "水流でほぐれやすくトイレに流せるシート"
       - "ふんわり厚手のやわらかい素材"
@@ -135,6 +135,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/pigeon-shop_1039900"
         available: true
   - rank: 5
+    name: "レック 純水99.9% トイレに流せるおしりふき 保湿成分配合 60枚×15個"
+    brand: "Lec.Be"
+    price: 2330
+    capacity: "60枚×15個（900枚）"
+    pricePerUnit: "約2.6円/枚"
+    rating: 4.56
+    reviewCount: 399
+    features:
+      - "純水99.9%で肌に優しい処方"
+      - "流せるシートで処理が簡単"
+      - "W保湿成分配合でデリケート肌対応"
+    pros:
+      - "流せるタイプで処理が楽"
+      - "保湿成分配合で肌への優しさを両立"
+      - "リング加工でトイレ詰まりを防止"
+    cons:
+      - "流せる製品のため単価がやや高い"
+      - "詰まりのリスクがゼロではない"
+    recommendedFor: "処理の手軽さと肌への優しさの両立を求める方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s5d7n.3rdw6b76.g00s5d7n.3rdw7a8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect-2%2F4560319042413%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect-2%2Fi%2F10003040%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect-2/cabinet/img/e/e00975-2.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flecdirect%2Fe241.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-04"
+        price: 2330
+        rating: 4.61
+        reviewCount: 1051
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/lecdirect_e241"
+        available: true
+    genreId: "205194"
+  - rank: 6
     name: "レック 水99.9% 水分たっぷりおしりふき 厚手 54枚×3個"
     brand: "レック"
     price: 438
@@ -168,7 +202,7 @@ products:
         rating: 0
         reviewCount: 1
     genreId: "112779"
-  - rank: 6
+  - rank: 7
     name: "グーン 肌にやさしいおしりふき 70枚×12個"
     brand: "グーン"
     price: 2520
@@ -203,40 +237,6 @@ products:
         updatedAt: "2026-07-13"
         rating: 0
         reviewCount: 0
-    genreId: "205194"
-  - rank: 7
-    name: "レック 純水99.9% トイレに流せるおしりふき 保湿成分配合 60枚×15個"
-    brand: "Lec.Be"
-    price: 3731
-    capacity: "60枚×15個（900枚）"
-    pricePerUnit: "約4.1円/枚"
-    rating: 0
-    reviewCount: 0
-    features:
-      - "純水99.9%で肌に優しい処方"
-      - "流せるシートで処理が簡単"
-      - "W保湿成分配合でデリケート肌対応"
-    pros:
-      - "流せるタイプで処理が楽"
-      - "保湿成分配合で肌への優しさを両立"
-      - "リング加工でトイレ詰まりを防止"
-    cons:
-      - "流せる製品のため単価がやや高い"
-      - "詰まりのリスクがゼロではない"
-    recommendedFor: "処理の手軽さと肌への優しさの両立を求める方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tsaan.3rdw6edf.g00tsaan.3rdw7dc8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflaack%2Fb09mt85kdw%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fflaack%2Fi%2F10002480%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/flaack/cabinet/a001/b09mt85kdw.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flecdirect%2Fe241.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-04"
-        price: 2330
-        rating: 4.61
-        reviewCount: 1051
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/lecdirect_e241"
-        available: true
     genreId: "205194"
   - rank: 8
     name: "パンパース 肌へのいちばん おしりふき 56枚×12個"
