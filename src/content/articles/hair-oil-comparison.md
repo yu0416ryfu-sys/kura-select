@@ -4,7 +4,7 @@ description: "洗い流さないヘアオイルを1mLあたりの単価で比較
 category: "hair-oil"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -166,7 +166,7 @@ products:
     price: 630
     capacity: "20mL"
     rating: 4.71
-    reviewCount: 2022
+    reviewCount: 2023
     features:
       - "全成分はホホバ種子油のみ。脱色せず脱臭したゴールデンタイプで、着色料・香料無添加、防腐剤フリー"
       - "20mLの遮光プラボトルから1000mLまで、サイズと容器を選べる"
@@ -190,7 +190,7 @@ products:
     price: 3520
     capacity: "100mL"
     rating: 4.64
-    reviewCount: 5033
+    reviewCount: 5038
     features:
       - "ブランシュ・シトラスベール・ジャスミンドレなど、複数の香りから選べる"
       - "ヘアのほか、手・爪・体やバスオイルとしても使えるマルチユースオイル"

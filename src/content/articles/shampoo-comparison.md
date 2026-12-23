@@ -4,7 +4,7 @@ description: "シャンプーを1mLあたりの価格と仕上がりで比較。
 category: "shampoo"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2026-12-24"
 products:
   - rank: 1
     name: "メリット シャンプー つめかえ用 1800mL×2セット"
@@ -45,8 +45,8 @@ products:
     price: 838
     capacity: "900mL"
     pricePerUnit: "約0.93円/mL"
-    rating: 4.75
-    reviewCount: 4
+    rating: 4.8
+    reviewCount: 5
     features:
       - "化粧品。乾燥や紫外線などのダメージでパサつきがちな髪にうるおいを補給すると説明"
       - "しっとりまとまる髪をうたう。全成分にツバキ種子油とスクワラン"

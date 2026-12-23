@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -200,7 +200,7 @@ products:
     capacity: "70g"
     pricePerUnit: "約18円/g"
     rating: 4.86
-    reviewCount: 276
+    reviewCount: 283
     features:
       - "兵庫県豊岡市の本州鹿のスネ肉だけを使用、製造国は日本"
       - "香料・着色料・保存料・酸化防止剤を使っていないと表示"

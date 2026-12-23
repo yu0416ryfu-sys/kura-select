@@ -4,7 +4,7 @@ description: "リップクリームのおすすめ9選を、薬用（医薬部�
 category: "lip-balm"
 publishedAt: "2026-11-12"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -47,8 +47,8 @@ products:
     price: 1188
     capacity: "4g×3本（12g）"
     pricePerUnit: "約99円/g"
-    rating: 4.9
-    reviewCount: 10
+    rating: 4.91
+    reviewCount: 11
     features:
       - "化粧品。全成分は植物油とロウなど13種類で、食品成分100％にこだわったと表示"
       - "オリーブ果実油・マカデミアナッツ油・アロエベラ葉エキスを配合"
@@ -150,7 +150,7 @@ products:
     capacity: "4g"
     pricePerUnit: "約303円/g"
     rating: 4.64
-    reviewCount: 188
+    reviewCount: 189
     features:
       - "医薬部外品。有効成分は酢酸DL-α-トコフェロール・グリチルレチン酸ステアリル"
       - "アベンヌ温泉水（整肌成分）・ミツロウ・シア脂・植物性スクワランを配合"

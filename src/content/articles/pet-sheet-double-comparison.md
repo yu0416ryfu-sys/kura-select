@@ -4,7 +4,7 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -212,7 +212,7 @@ products:
     price: 3880
     capacity: "スーパーワイド 204枚"
     rating: 4.56
-    reviewCount: 15264
+    reviewCount: 15266
     features:
       - "薄型スーパーワイド204枚（同じページで厚型スーパーワイド104枚も選べる）"
       - "商品名に薄型は「1回使い切り」、厚型は「3回吸収」と表示"
@@ -279,7 +279,7 @@ products:
       - "伸縮性のある素材のため、表示寸法と実寸が若干違う場合がある"
     recommendedFor: "留守番が長く、厚型で交換の回数を減らしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pxxxn.3rdw6036.g00pxxxn.3rdw72f2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftomcat%2Far601010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftomcat%2Fi%2F10019272%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tomcat/cabinet/img-up_3_1789/1187002_dec_mmodnb.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tomcat/cabinet/doggoods/toiletries/petsheets/7054_0.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

@@ -4,7 +4,7 @@ description: "衣料用漂白剤を1回あたりのコストで徹底比較。�
 category: "laundry-detergent"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 products:
   - rank: 1
     name: "ワイドハイター つめかえ用 720ml"
@@ -47,7 +47,7 @@ products:
     capacity: "820ml×3セット（2460ml）"
     pricePerUnit: "約0.64円/ml"
     rating: 4.81
-    reviewCount: 99
+    reviewCount: 100
     features:
       - "液体タイプの衣料用酸素系漂白剤"
       - "洗剤と一緒に洗濯機へ入れて使う設計"

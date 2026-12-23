@@ -4,7 +4,7 @@ description: "ファブリーズとリセッシュのおすすめ8選を、無�
 category: "sanitizing-spray"
 publishedAt: "2026-12-15"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -115,8 +115,8 @@ products:
     price: 440
     capacity: "350ml"
     pricePerUnit: "約1.3円/ml"
-    rating: 3
-    reviewCount: 1
+    rating: 4
+    reviewCount: 2
     features:
       - "体臭・タバコ・焼肉などのニオイの瞬間消臭をうたう強いニオイ向けタイプ"
       - "タバコや焼肉のニオイの原因物質に対する消臭技術「デオドライザーZ」を採用"

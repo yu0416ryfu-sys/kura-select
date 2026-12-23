@@ -4,7 +4,7 @@ description: "防災・災害備蓄用の簡易トイレおすすめ8選を1回�
 category: "portable-toilet"
 publishedAt: "2026-07-10"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -104,7 +104,7 @@ products:
     price: 1280
     capacity: "60回分（50回＋10回）"
     rating: 4.5
-    reviewCount: 7971
+    reviewCount: 7972
     features:
       - "1箱は凝固剤60袋（50袋＋10袋）と黒い汚物袋60枚、防臭袋5枚"
       - "凝固剤1袋で500mlの水が約30秒で固まる表示"
@@ -206,7 +206,7 @@ products:
     price: 1800
     capacity: "50回分"
     rating: 4.46
-    reviewCount: 4115
+    reviewCount: 4116
     features:
       - "粉の凝固剤ではなく、吸水ポリマーのシートに吸わせるタイプ"
       - "通常版の50回分は吸水シート60枚と汚物袋20枚の構成"

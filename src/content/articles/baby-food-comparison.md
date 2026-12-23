@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -146,8 +146,8 @@ products:
     price: 6436
     capacity: "100g×12個（1200g）"
     pricePerUnit: "約5.4円/g"
-    rating: 4.76
-    reviewCount: 21
+    rating: 4.73
+    reviewCount: 22
     features:
       - "ほうれんそう粥・小松菜と人参のお粥など、おかゆとおじやの4種"
       - "有機JASのガラス瓶入りで、化学合成添加物は不使用と表示"

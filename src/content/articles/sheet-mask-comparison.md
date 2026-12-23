@@ -4,7 +4,7 @@ description: "毎日使える大容量シートマスクのおすすめ8選を1�
 category: "sheet-mask"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -184,8 +184,8 @@ products:
     price: 4400
     capacity: "32枚×2個（64枚）"
     pricePerUnit: "約69円/枚"
-    rating: 4.88
-    reviewCount: 8
+    rating: 4.89
+    reviewCount: 9
     features:
       - "化粧水タイプの大容量ボックス（フタ付き）が2個。区分は化粧品"
       - "セラミドNP・NG・APを配合。全成分にエタノールと香料の表示がない"
@@ -222,7 +222,7 @@ products:
       - "全成分にピーナッツ油を含むので、気になる人は成分を確かめたい"
     recommendedFor: "液の多い厚手のマスクで、乾燥しやすい時期をしのぎたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00po0zn.3rdw627e.g00po0zn.3rdw7621/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fluire%2Fpdm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fluire%2Fi%2F10005100%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/3gfmask02-2_off50_2.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/luire/cabinet/plus04/3gfmask-2_off50_3.jpg?_ex=128x128"
     genreId: "503020"
     offers:
       - provider: "yahoo"

@@ -4,7 +4,7 @@ description: "キッチンシンクの排水口ネット（水切りネット）
 category: "drain-net"
 publishedAt: "2026-05-29"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -214,9 +214,9 @@ products:
   - rank: 7
     name: "ストリックスデザイン 抗菌ストッキング水切り袋 浅型 100枚"
     brand: "ストリックスデザイン"
-    price: 767
+    price: 795
     capacity: "100枚"
-    pricePerUnit: "約7.7円/枚"
+    pricePerUnit: "約8.0円/枚"
     rating: 0
     reviewCount: 0
     features:
@@ -286,7 +286,7 @@ products:
     capacity: "8枚×5個（40枚）"
     pricePerUnit: "約54円/枚"
     rating: 4.78
-    reviewCount: 45
+    reviewCount: 46
     features:
       - "ポリプロピレン・ポリエステル製のヘアキャッチャー"
       - "台所・浴室どちらの排水口にも対応"
