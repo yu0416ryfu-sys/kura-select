@@ -66,11 +66,11 @@ products:
   - rank: 3
     name: "ユニ・チャーム 超快適マスク プリーツタイプ ふつう 50枚"
     brand: "ユニ・チャーム"
-    price: 2260
+    price: 1900
     capacity: "50枚"
-    pricePerUnit: "約45円/枚"
-    rating: 4.92
-    reviewCount: 13
+    pricePerUnit: "約38円/枚"
+    rating: 4.5
+    reviewCount: 6
     features:
       - "独自の超快適素材で肌への刺激が少ない"
       - "プリーツ構造で口まわりに空間ができて息がしやすい"
@@ -83,8 +83,8 @@ products:
       - "コスパ重視の安価品より1枚単価が高め"
       - "立体型と比べると顔に密着しやすい"
     recommendedFor: "肌へのやさしさと着用感を重視する方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugwon.3rdw61af.g00ugwon.3rdw786a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fechi-zen-r%2Fcho-kaiteki-mask-m-50-1pc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fechi-zen-r%2Fi%2F10000005%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/echi-zen-r/cabinet/biiino/item/main-image/20240213101506_1.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u679n.3rdw6354.g00u679n.3rdw7de8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmart-in%2F4903111579907-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmart-in%2Fi%2F10019957%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mart-in/cabinet/sku-pro_01/4903111579907-001.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

@@ -4,7 +4,7 @@ description: "ローション配合の保湿ティッシュを肌あたりとコ
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -42,6 +42,40 @@ products:
         available: true
     genreId: "100670"
   - rank: 2
+    name: "ネピア 鼻セレブ 潤いつづく濃厚保湿ティッシュ 200組×3個"
+    brand: "王子ネピア（鼻セレブ）"
+    price: 884
+    capacity: "400枚（200組）×3個"
+    pricePerUnit: "約1.5円/組"
+    rating: 4.78
+    reviewCount: 9
+    features:
+      - "ティッシュペーパー本体のまとめ買い候補"
+      - "箱タイプまたはソフトパックで選べる"
+      - "家庭でストックしやすい容量構成"
+    pros:
+      - "日常の消耗品をまとめて比較できる"
+      - "保管場所に合わせて形状を選びやすい"
+      - "家族使いのストック候補になる"
+    cons:
+      - "紙質や肌ざわりは好みが分かれる"
+      - "大容量品は置き場所の確認が必要"
+    recommendedFor: "ティッシュをまとめ買いで備えたい家庭"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901121636078%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10034538%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/078/4901121636078.jpg?_ex=128x128"
+    genreId: "100670"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkeyroom%2Fkeyroom-10000082.html"
+        matchStatus: "pending"
+        updatedAt: "2026-12-18"
+        price: 4278
+        rating: 4.88
+        reviewCount: 8
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/keyroom_keyroom-10000082"
+        available: true
+  - rank: 3
     name: "ネピア 鼻セレブ 200組×20箱 まとめ買い"
     brand: "日本製紙クレシア（鼻セレブ）"
     price: 6700
@@ -64,40 +98,6 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tvoan.3rdw6634.g00tvoan.3rdw7deb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-relight%2F100-4901121636085cs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-relight%2Fi%2F10001060%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/k-relight/cabinet/thum1/imgrc0084303832.jpg?_ex=128x128"
     genreId: "100670"
-  - rank: 3
-    name: "ネピア 鼻セレブ 潤いつづく濃厚保湿ティッシュ 200組×3個"
-    brand: "王子ネピア（鼻セレブ）"
-    price: 1087
-    capacity: "400枚（200組）×3個"
-    pricePerUnit: "約1.8円/組"
-    rating: 4.59
-    reviewCount: 79
-    features:
-      - "ティッシュペーパー本体のまとめ買い候補"
-      - "箱タイプまたはソフトパックで選べる"
-      - "家庭でストックしやすい容量構成"
-    pros:
-      - "日常の消耗品をまとめて比較できる"
-      - "保管場所に合わせて形状を選びやすい"
-      - "家族使いのストック候補になる"
-    cons:
-      - "紙質や肌ざわりは好みが分かれる"
-      - "大容量品は置き場所の確認が必要"
-    recommendedFor: "ティッシュをまとめ買いで備えたい家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901121636078%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10818648%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/078/4901121636078.jpg?_ex=128x128"
-    genreId: "100670"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkeyroom%2Fkeyroom-10000082.html"
-        matchStatus: "pending"
-        updatedAt: "2026-12-18"
-        price: 4278
-        rating: 4.88
-        reviewCount: 8
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/keyroom_keyroom-10000082"
-        available: true
   - rank: 4
     name: "ネピア 鼻セレブ 濃厚保湿ティッシュ アンパンマン"
     brand: "ネピア（nepia）"

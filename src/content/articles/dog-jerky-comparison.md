@@ -10,9 +10,9 @@ products:
   - rank: 1
     name: "鴨むね肉ハード薄切り 60g×3パック"
     brand: "伊藤家の食卓"
-    price: 1080
+    price: 1200
     capacity: "60g×3パック（180g）"
-    pricePerUnit: "約6.0円/g"
+    pricePerUnit: "約6.7円/g"
     rating: 4.7
     reviewCount: 40
     features:

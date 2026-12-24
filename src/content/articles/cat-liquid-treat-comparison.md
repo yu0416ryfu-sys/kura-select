@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 draft: false
 products:
   - rank: 1
@@ -80,8 +80,8 @@ products:
     price: 3980
     capacity: "14g×60本（840g）"
     pricePerUnit: "約4.7円/g"
-    rating: 4.86
-    reviewCount: 7
+    rating: 5
+    reviewCount: 1
     features:
       - "まぐろゼリー1種とペースト2種が20本ずつ"
       - "原材料にでんぷん・増粘安定剤・調味料などを使用、原産国はタイ"
@@ -93,8 +93,8 @@ products:
       - "ゼリーが混ざるので、ペーストだけが欲しい人には合わない"
       - "対象は成猫で、子猫向けではない"
     recommendedFor: "体重別の本数の目安がはっきりした商品を、成猫に使いたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4902201218634%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11362227%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/634/4902201218634.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4902201218634%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10051162%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/634/4902201218634.jpg?_ex=128x128"
     genreId: "112125"
     offers:
       - provider: "yahoo"

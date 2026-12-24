@@ -63,6 +63,28 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/101/4901201119101.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 3
+    name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"
+    brand: "加藤珈琲店"
+    price: 4212
+    capacity: "100袋（1袋8g）"
+    pricePerUnit: "約42円/袋"
+    rating: 4.66
+    reviewCount: 167
+    features:
+      - "スペシャルティのグァテマラを100%使ったストレートコーヒー"
+      - "1袋8g"
+      - "アラビカ種だけを使うと店が表示"
+    pros:
+      - "香りと味わいが好きでリピートしているという声"
+      - "家族や高齢の親にも好評という声"
+    cons:
+      - "届いた回によって味や色が薄いという声がある"
+      - "100袋の終わりのほうで香りが弱くなったという声がある"
+    recommendedFor: "ブレンドではなく、1つの産地の豆の香りを毎日飲みたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pl5fn.3rdw6571.g00pl5fn.3rdw7e5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgourmetcoffee%2F1013-100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgourmetcoffee%2Fi%2F10005892%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1000/1013-100r.jpg?_ex=128x128"
+    genreId: "506539"
+  - rank: 4
     name: "澤井珈琲 ドリップバッグ ビタークラシック ビターゴールド 2種"
     brand: "澤井珈琲"
     price: 4444
@@ -82,29 +104,7 @@ products:
       - "以前より香りや味が変わったという声がある"
     recommendedFor: "苦味のあるブレンドを2種類、交互に飲みたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00powbn.3rdw6530.g00powbn.3rdw79a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fdp-clbg200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005067%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261219/dp-clbg100_t_00.jpg?_ex=128x128"
-    genreId: "506539"
-  - rank: 4
-    name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"
-    brand: "加藤珈琲店"
-    price: 4644
-    capacity: "100袋（1袋8g）"
-    pricePerUnit: "約46円/袋"
-    rating: 4.66
-    reviewCount: 167
-    features:
-      - "スペシャルティのグァテマラを100%使ったストレートコーヒー"
-      - "1袋8g"
-      - "アラビカ種だけを使うと店が表示"
-    pros:
-      - "香りと味わいが好きでリピートしているという声"
-      - "家族や高齢の親にも好評という声"
-    cons:
-      - "届いた回によって味や色が薄いという声がある"
-      - "100袋の終わりのほうで香りが弱くなったという声がある"
-    recommendedFor: "ブレンドではなく、1つの産地の豆の香りを毎日飲みたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pl5fn.3rdw6571.g00pl5fn.3rdw7e5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgourmetcoffee%2F1013-100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgourmetcoffee%2Fi%2F10005892%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1000/1013-100r.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261224/dp-clbg100_t_00.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 5
     name: "キーコーヒー ドリップ オン オリジナルブレンド"
@@ -162,6 +162,39 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yukariya-enya_agf-drip-special100"
         available: true
   - rank: 7
+    name: "小川珈琲店 小川プレミアムブレンド ドリップコーヒー"
+    brand: "小川珈琲"
+    price: 3689
+    capacity: "50袋（1袋10g）"
+    pricePerUnit: "約74円/袋"
+    rating: 5
+    reviewCount: 9
+    features:
+      - "1袋10g"
+      - "メキシコ豆を30%配合したやわらかな味わいのブレンド"
+      - "フック式で、蒸らしは約20秒"
+    pros:
+      - "やわらかく味わい深いという声"
+      - "粉の量が、UCC が示すレギュラーコーヒーの1杯の適量（10〜12g）に近い"
+    cons:
+      - "推奨のお湯の量が商品ページに書かれていない"
+      - "袋数が少なく、毎日数杯飲むと早く無くなる"
+    recommendedFor: "1袋の粉の量を重視し、濃いめに淹れたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qpdqn.3rdw67a5.g00qpdqn.3rdw7b85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-tano%2F660-8381%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2Fi%2F10635039%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/p-tano/cabinet/shohin600_02/660-8381.jpg?_ex=128x128"
+    genreId: "506539"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6608381.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-16"
+        price: 3689
+        rating: 4.61
+        reviewCount: 64
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6608381"
+        available: true
+  - rank: 8
     name: "モンカフェ プレミアムブレンド"
     brand: "片岡物産"
     price: 2484
@@ -193,39 +226,6 @@ products:
         rating: 0
         reviewCount: 2
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6646891"
-        available: true
-  - rank: 8
-    name: "小川珈琲店 小川プレミアムブレンド ドリップコーヒー"
-    brand: "小川珈琲"
-    price: 4179
-    capacity: "50袋（1袋10g）"
-    pricePerUnit: "約84円/袋"
-    rating: 4.75
-    reviewCount: 28
-    features:
-      - "1袋10g"
-      - "メキシコ豆を30%配合したやわらかな味わいのブレンド"
-      - "フック式で、蒸らしは約20秒"
-    pros:
-      - "やわらかく味わい深いという声"
-      - "粉の量が、UCC が示すレギュラーコーヒーの1杯の適量（10〜12g）に近い"
-    cons:
-      - "推奨のお湯の量が商品ページに書かれていない"
-      - "袋数が少なく、毎日数杯飲むと早く無くなる"
-    recommendedFor: "1袋の粉の量を重視し、濃いめに淹れたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rzxdn.3rdw6568.g00rzxdn.3rdw787c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4970690969511%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsoukaidrink%2Fi%2F10013870%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/soukaidrink/cabinet/511/4970690969511.jpg?_ex=128x128"
-    genreId: "506539"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6608381.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-16"
-        price: 3689
-        rating: 4.61
-        reviewCount: 64
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6608381"
         available: true
 tags:
   - "ドリップコーヒー おすすめ"
