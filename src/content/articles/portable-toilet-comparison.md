@@ -4,7 +4,7 @@ description: "防災・災害備蓄用の簡易トイレおすすめ8選を1回�
 category: "portable-toilet"
 publishedAt: "2026-07-10"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 draft: false
 products:
   - rank: 1
@@ -47,8 +47,8 @@ products:
     price: 6980
     capacity: "100回分"
     pricePerUnit: "約70円/回"
-    rating: 4.47
-    reviewCount: 733
+    rating: 4.48
+    reviewCount: 734
     features:
       - "使い捨てパンツ10枚とポケットティッシュが付いた女性向けのセット"
       - "凝固剤・排便袋・処理袋はすべて日本製で、凝固剤に防災士監修の表示"
@@ -104,7 +104,7 @@ products:
     price: 1280
     capacity: "60回分（50回＋10回）"
     rating: 4.5
-    reviewCount: 7972
+    reviewCount: 7975
     features:
       - "1箱は凝固剤60袋（50袋＋10袋）と黒い汚物袋60枚、防臭袋5枚"
       - "凝固剤1袋で500mlの水が約30秒で固まる表示"
@@ -172,7 +172,7 @@ products:
     price: 1580
     capacity: "50回分"
     rating: 4.59
-    reviewCount: 756
+    reviewCount: 757
     features:
       - "凝固剤50回分・黒の排泄用袋50枚・便座カバー2枚・防臭袋5枚・手袋100枚（50組）"
       - "15年保存と防災士監修の表示あり"

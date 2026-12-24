@@ -4,7 +4,7 @@ description: "レンジフードフィルター（換気扇フィルター）の
 category: "range-hood-filter"
 publishedAt: "2026-10-05"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 draft: false
 products:
   - rank: 1
@@ -106,7 +106,7 @@ products:
     capacity: "29.7cm×34cm 18枚"
     pricePerUnit: "約510円/枚"
     rating: 4.66
-    reviewCount: 711
+    reviewCount: 712
     features:
       - "6枚入りの袋を3袋まとめたセット"
       - "不燃性ガラス繊維タイプ（メーカー表示）"

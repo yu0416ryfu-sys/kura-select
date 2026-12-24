@@ -4,7 +4,7 @@ description: "猫砂を鉱物系・木炭系・おから系・紙系・木質ペ
 category: "cat-litter"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 draft: false
 products:
   - rank: 1
@@ -105,7 +105,7 @@ products:
     capacity: "6L×8袋（48L）"
     pricePerUnit: "約108円/L"
     rating: 4.59
-    reviewCount: 3370
+    reviewCount: 3371
     features:
       - "国産おから（大豆粕）由来の植物系猫砂"
       - "トイレに流せる・燃えるゴミに出せる処理方法の選択肢が広い"
@@ -241,7 +241,7 @@ products:
     capacity: "5L×4袋（20L）"
     pricePerUnit: "約170円/L"
     rating: 4.68
-    reviewCount: 2485
+    reviewCount: 2486
     features:
       - "ベントナイト鉱物系・固まるタイプの消臭猫砂"
       - "大手メーカーライオンによる消臭設計"
@@ -274,7 +274,7 @@ products:
     price: 4997
     capacity: "6L×3箱（18L）"
     rating: 4.66
-    reviewCount: 189
+    reviewCount: 190
     features:
       - "ベントナイト鉱物系・細粒タイプの固まる猫砂"
       - "正規輸入品で無香・芳香のバリエーションあり"

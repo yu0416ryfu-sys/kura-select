@@ -4,7 +4,7 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 draft: false
 products:
   - rank: 1
@@ -114,7 +114,7 @@ products:
     capacity: "スーパーワイド 100枚（25枚×4パック）"
     pricePerUnit: "約44円/枚"
     rating: 4.36
-    reviewCount: 1893
+    reviewCount: 1895
     features:
       - "約60×90cmの厚型、1枚約80g"
       - "全体吸収量の目安は約1200cc、目安体重は約25kgまで"
@@ -225,7 +225,7 @@ products:
       - "寸法や吸収量は販売ページの文字情報では読めず、画像や包装で確かめたい"
     recommendedFor: "1回ごとに替えられる環境で、薄型を多めに使いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s5lzn.3rdw67b4.g00s5lzn.3rdw7923/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryouhin-monogatari%2F10000024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fryouhin-monogatari%2Fi%2F10000024%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ryouhin-monogatari/cabinet/renewal2025/thumbnail_sheet2/famy_petsheets_thumb.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ryouhin-monogatari/cabinet/renewal2025/thumbnail_sheet2/petsheets-small_main.jpg?_ex=128x128"
     genreId: "409755"
   - rank: 9
     name: "ペットシーツ 60×60cm 業務用 まとめ買い"
@@ -233,7 +233,7 @@ products:
     price: 3680
     capacity: "60×60cm 300枚"
     rating: 4.42
-    reviewCount: 1585
+    reviewCount: 1587
     features:
       - "約60×60cmのスクエア形、1枚約30g、体重目安は約25kgまで"
       - "厚さ約0.5cmの薄型、6層構造"

@@ -4,7 +4,7 @@ description: "コンタクトレンズ洗浄液を1mLあたりのコストで徹
 category: "contact-lens"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 products:
   - rank: 1
     name: "ロートCキューブ ソフトワン モイストa"
@@ -81,7 +81,7 @@ products:
     capacity: "355mL×10本"
     pricePerUnit: "約1.1円/mL"
     rating: 4.78
-    reviewCount: 2403
+    reviewCount: 2404
     features:
       - "ソフトコンタクトレンズ向けの洗浄・すすぎ・消毒・保存に対応"
       - "レニューフレッシュをまとめて備えられる10本セット"

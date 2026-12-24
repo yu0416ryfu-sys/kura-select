@@ -4,15 +4,15 @@ description: "箱なしで省スペースなソフトパックティッシュを
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 draft: false
 products:
   - rank: 1
     name: "ハロー ソフトパックティッシュ 150組×100個"
     brand: "ハロー"
-    price: 5280
+    price: 5456
     capacity: "150組×100個"
-    pricePerUnit: "約0.35円/組"
+    pricePerUnit: "約0.36円/組"
     rating: 4.59
     reviewCount: 758
     features:
@@ -57,7 +57,7 @@ products:
     price: 6480
     capacity: "200組×80個"
     rating: 4.66
-    reviewCount: 1323
+    reviewCount: 1325
     features:
       - "1パック200組（400枚）・5個×16パックの80個"
       - "シートは189×195mmで、この記事の中では大きめ"

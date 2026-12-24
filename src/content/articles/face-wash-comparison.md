@@ -4,7 +4,7 @@ description: "洗顔料を1gあたりのコストで徹底比較。ビオレ・�
 category: "face-wash"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 products:
   - rank: 1
     name: "ダヴ ビューティモイスチャー 洗顔料 130g"
@@ -70,8 +70,8 @@ products:
     brand: "花王（ビオレ）"
     price: 1219
     capacity: "180g"
-    rating: 4.8
-    reviewCount: 15
+    rating: 4.81
+    reviewCount: 16
     features:
       - "泡立てずに使う、泡立たないタイプの洗顔料"
       - "直径3cmほどを顔になじませ、30秒ほどくるくるしてから洗い流す"
@@ -130,7 +130,7 @@ products:
     capacity: "110g"
     pricePerUnit: "約18円/g"
     rating: 4.6
-    reviewCount: 2144
+    reviewCount: 2145
     features:
       - "ベントナイトやカオリンなどのクレイを配合した洗顔料"
       - "泡立てネットで泡立てて使う"
@@ -145,7 +145,7 @@ products:
       - "不使用の欄と全成分の記載が食い違って見えるので、エタノールを避けたい方は全成分を確認したい"
     recommendedFor: "ネットで泡立てて、クレイ入りのさっぱりした洗い上がりを試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tfrwn.3rdw669e.g00tfrwn.3rdw74a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdomecare%2Fdmc_micro-cray-wash%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdomecare%2Fi%2F10000008%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/domecare/cabinet/microcraywash/mcwsam2-8.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/domecare/cabinet/campain1/30per/mcwsamnew_30per.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

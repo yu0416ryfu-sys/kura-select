@@ -4,7 +4,7 @@ description: "A4コピー用紙のおすすめ9選を、高白色・標準白色
 category: "copy-paper"
 publishedAt: "2026-10-31"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-25"
 draft: false
 products:
   - rank: 1
@@ -48,7 +48,7 @@ products:
     capacity: "500枚×10冊（5000枚）"
     pricePerUnit: "約0.86円/枚"
     rating: 4.62
-    reviewCount: 180
+    reviewCount: 181
     features:
       - "白色度92%・坪量67g/m²・紙厚約90μm（商品ページ表記）"
       - "PEFC認証材を原料にした高白色タイプ"

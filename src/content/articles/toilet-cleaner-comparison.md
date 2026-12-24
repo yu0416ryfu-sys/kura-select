@@ -4,7 +4,7 @@ description: "トイレ用洗剤9商品を塩素系・酸性・中性の液性�
 category: "toilet-cleaner"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-25"
 products:
   - rank: 1
     name: "除菌洗浄トイレハイター"
@@ -270,7 +270,7 @@ products:
     price: 1980
     capacity: "1000ml"
     rating: 4.67
-    reviewCount: 126
+    reviewCount: 127
     features:
       - "塩酸（9.5%）を含む酸性の尿石除去剤"
       - "粘度のある洗浄液と横向きノズル。用途は陶器製のトイレの便器"

@@ -4,7 +4,7 @@ description: "ロイヤルカナン・グレインフリーなど人気キャッ
 category: "cat-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 draft: false
 products:
   - rank: 1
@@ -230,7 +230,7 @@ products:
   - rank: 8
     name: "ロイヤルカナン インドア 7+ 室内中高齢猫用 3.5kg"
     brand: "ロイヤルカナン"
-    price: 5254
+    price: 5759
     capacity: "3.5kg"
     rating: 4.82
     reviewCount: 156
@@ -258,12 +258,12 @@ products:
         reviewCount: 97
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/familypet_52905133"
         available: true
-    priceMax: 19800
+    priceMax: 21598
     genreId: "565724"
   - rank: 9
     name: "ロイヤルカナン インドア 4kg"
     brand: "ロイヤルカナン"
-    price: 5995
+    price: 6476
     capacity: "4kg"
     rating: 4.67
     reviewCount: 738
@@ -291,7 +291,7 @@ products:
         available: true
         rating: 4.75
         reviewCount: 1388
-    priceMax: 11691
+    priceMax: 12144
     genreId: "565724"
   - rank: 10
     name: "ニュートロ ナチュラルチョイス キャット"

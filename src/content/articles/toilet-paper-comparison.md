@@ -4,7 +4,7 @@ description: "シングルのトイレットペーパーを1mあたりの単価�
 category: "toilet-paper"
 publishedAt: "2024-11-01"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 products:
   - rank: 1
     name: "コアユース 無包装 シングル 芯なし"
@@ -43,9 +43,9 @@ products:
   - rank: 2
     name: "コアユース シングル 芯なし"
     brand: "コアユース"
-    price: 4950
+    price: 5440
     capacity: "170m×48ロール"
-    pricePerUnit: "約0.61円/m"
+    pricePerUnit: "約0.67円/m"
     rating: 4.52
     reviewCount: 2090
     features:
@@ -138,7 +138,7 @@ products:
     capacity: "150m×48ロール"
     pricePerUnit: "約0.73円/m"
     rating: 4.67
-    reviewCount: 2919
+    reviewCount: 2920
     features:
       - "芯なしの長巻きタイプで交換頻度を抑えやすい"
       - "個包装仕様で保管時に汚れを防ぎやすい"

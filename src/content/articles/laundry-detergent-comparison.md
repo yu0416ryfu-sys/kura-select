@@ -4,7 +4,7 @@ description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？
 category: "laundry-detergent"
 publishedAt: "2024-11-15"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-25"
 products:
   - rank: 1
     name: "ファーファ 液体洗剤 ベビーフローラル 1100g×8個"
@@ -149,8 +149,8 @@ products:
     price: 2380
     capacity: "760g×2個"
     pricePerUnit: "約1.6円/g"
-    rating: 4.37
-    reviewCount: 19
+    rating: 4.4
+    reviewCount: 20
     features:
       - "液体タイプの衣料用洗剤（弱アルカリ性・蛍光剤無配合）"
       - "天然酵素とケア成分（コットンミルク）を配合したシリーズ"

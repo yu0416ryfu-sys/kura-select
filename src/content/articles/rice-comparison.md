@@ -4,7 +4,7 @@ description: "お米を1kgあたりの価格で比較。無洗米・コシヒカ
 category: "rice"
 publishedAt: "2026-05-09"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-25"
 products:
   - rank: 1
     name: "国内産 ブレンド米 白米 10kg（訳あり）"
@@ -168,7 +168,7 @@ products:
   - rank: 6
     name: "令和7年 佐渡産コシヒカリ 特別栽培米 2kg"
     brand: "食の宝島佐渡"
-    price: 3890
+    price: 3980
     capacity: "2kg"
     features:
       - "佐渡産コシヒカリの2kg商品"
@@ -197,7 +197,7 @@ products:
         available: true
         rating: 0
         reviewCount: 0
-    priceMax: 18750
+    priceMax: 20210
     genreId: "201184"
   - rank: 7
     name: "秋田県産 あきたこまち 18kg〜20kg"
