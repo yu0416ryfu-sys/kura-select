@@ -4,7 +4,7 @@ description: "お米を1kgあたりの価格で比較。無洗米・コシヒカ
 category: "rice"
 publishedAt: "2026-05-09"
 articleType: "comparison"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-26"
 products:
   - rank: 1
     name: "国内産 ブレンド米 白米 10kg（訳あり）"
@@ -94,7 +94,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s0tcn.3rdw6532.g00s0tcn.3rdw747a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkomeya-ookura%2Fniikoshi-010-musen%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkomeya-ookura%2Fi%2F10000140%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     rating: 4.56
     reviewCount: 25
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/komeya-ookura/cabinet/musen/musen02/10niiko-mu01new.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/komeya-ookura/cabinet/musen/musen02/10niiko-mu01.jpg?_ex=128x128"
     pricePerUnit: "約618円/kg"
     offers:
       - provider: "yahoo"

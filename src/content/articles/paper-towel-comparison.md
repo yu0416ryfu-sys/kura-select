@@ -4,7 +4,7 @@ description: "手拭き用ペーパータオルのおすすめ10選を、1枚（
 category: "kitchen-paper"
 publishedAt: "2026-10-14"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -207,7 +207,7 @@ products:
     capacity: "200組×36袋"
     pricePerUnit: "約0.81円/組"
     rating: 4.85
-    reviewCount: 47
+    reviewCount: 48
     features:
       - "小判（170×218mm・商品ページ表記）の2枚重ね"
       - "ソフトタイプで蛍光染料不使用"

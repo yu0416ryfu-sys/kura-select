@@ -4,7 +4,7 @@ description: "使い捨て手袋を1枚あたりのコストで徹底比較。�
 category: "disposable-gloves"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-26"
 products:
   - rank: 1
     name: "PVC手袋 粉なし 2000枚（100枚×20箱）"
@@ -242,7 +242,7 @@ products:
     price: 890
     capacity: "100枚"
     rating: 4.71
-    reviewCount: 1683
+    reviewCount: 1684
     features:
       - "ニトリルゴム製・粉なしの左右兼用（1箱100枚）"
       - "SS〜LL の5サイズ、白・青・黒"

@@ -4,7 +4,7 @@ description: "乳児用粉ミルクのおすすめ8選を、大缶と詰め替�
 category: "baby-formula"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -247,11 +247,11 @@ products:
   - rank: 8
     name: "森永 E赤ちゃん 大缶 800g"
     brand: "森永乳業"
-    price: 3974
+    price: 3775
     capacity: "800g"
-    pricePerUnit: "約5.0円/g"
-    rating: 4.58
-    reviewCount: 93
+    pricePerUnit: "約4.7円/g"
+    rating: 4.59
+    reviewCount: 94
     features:
       - "すべての牛乳たんぱく質を酵素で分解したペプチドミルク（ミルクアレルギー疾患用ではない）"
       - "栄養成分は「はぐくみ」と同じで、乳児用調製粉乳として許可を受けているとメーカーが説明"

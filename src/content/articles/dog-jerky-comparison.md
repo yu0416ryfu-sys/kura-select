@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -33,9 +33,9 @@ products:
   - rank: 2
     name: "PackunxCOCOA 国産 鶏ささみのジャーキー 200g お徳用"
     brand: "PackunxCOCOA"
-    price: 1362
+    price: 1403
     capacity: "200g"
-    pricePerUnit: "約6.8円/g"
+    pricePerUnit: "約7.0円/g"
     rating: 4.75
     reviewCount: 16
     features:
@@ -72,7 +72,7 @@ products:
     capacity: "150g×2個（300g）"
     pricePerUnit: "約15円/g"
     rating: 4.77
-    reviewCount: 198
+    reviewCount: 199
     features:
       - "原材料は山梨産鹿肉の赤身、製造国は日本"
       - "低温乾燥の無添加ジャーキーと説明"

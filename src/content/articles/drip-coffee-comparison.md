@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
     rating: 4.65
-    reviewCount: 545
+    reviewCount: 547
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -63,28 +63,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/101/4901201119101.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 3
-    name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"
-    brand: "加藤珈琲店"
-    price: 4212
-    capacity: "100袋（1袋8g）"
-    pricePerUnit: "約42円/袋"
-    rating: 4.66
-    reviewCount: 167
-    features:
-      - "スペシャルティのグァテマラを100%使ったストレートコーヒー"
-      - "1袋8g"
-      - "アラビカ種だけを使うと店が表示"
-    pros:
-      - "香りと味わいが好きでリピートしているという声"
-      - "家族や高齢の親にも好評という声"
-    cons:
-      - "届いた回によって味や色が薄いという声がある"
-      - "100袋の終わりのほうで香りが弱くなったという声がある"
-    recommendedFor: "ブレンドではなく、1つの産地の豆の香りを毎日飲みたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pl5fn.3rdw6571.g00pl5fn.3rdw7e5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgourmetcoffee%2F1013-100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgourmetcoffee%2Fi%2F10005892%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1000/1013-100r.jpg?_ex=128x128"
-    genreId: "506539"
-  - rank: 4
     name: "澤井珈琲 ドリップバッグ ビタークラシック ビターゴールド 2種"
     brand: "澤井珈琲"
     price: 4444
@@ -105,6 +83,28 @@ products:
     recommendedFor: "苦味のあるブレンドを2種類、交互に飲みたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00powbn.3rdw6530.g00powbn.3rdw79a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fdp-clbg200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005067%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261224/dp-clbg100_t_00.jpg?_ex=128x128"
+    genreId: "506539"
+  - rank: 4
+    name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"
+    brand: "加藤珈琲店"
+    price: 4644
+    capacity: "100袋（1袋8g）"
+    pricePerUnit: "約46円/袋"
+    rating: 4.66
+    reviewCount: 167
+    features:
+      - "スペシャルティのグァテマラを100%使ったストレートコーヒー"
+      - "1袋8g"
+      - "アラビカ種だけを使うと店が表示"
+    pros:
+      - "香りと味わいが好きでリピートしているという声"
+      - "家族や高齢の親にも好評という声"
+    cons:
+      - "届いた回によって味や色が薄いという声がある"
+      - "100袋の終わりのほうで香りが弱くなったという声がある"
+    recommendedFor: "ブレンドではなく、1つの産地の豆の香りを毎日飲みたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pl5fn.3rdw6571.g00pl5fn.3rdw7e5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgourmetcoffee%2F1013-100%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgourmetcoffee%2Fi%2F10005892%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gourmetcoffee/cabinet/1000/1013-100r.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 5
     name: "キーコーヒー ドリップ オン オリジナルブレンド"

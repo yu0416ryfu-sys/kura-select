@@ -5,7 +5,7 @@ category: "tissue-paper"
 publishedAt: "2026-04-29"
 articleType: "comparison"
 ranking: false
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-26"
 products:
   - rank: 1
     name: "スコッティ ティッシュペーパー フラワーボックス"
@@ -15,7 +15,7 @@ products:
     capacity: "500枚×60箱"
     pricePerUnit: "約0.53円/組"
     rating: 4.71
-    reviewCount: 890
+    reviewCount: 891
     features:
       - "160組320枚入りの大容量ボックス"
       - "フラワーパック12箱セットでまとめ買い対応"
