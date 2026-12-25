@@ -154,7 +154,7 @@ products:
       - "詰め替え作業が必要で少し手間"
       - "大容量のため保管スペースを取る"
       - "特定の素材（革・和装品など）には使用不可"
-    recommendedFor: "布製品・空間の消臭除菌を手軽にしたい方・ファブリーズユーザー"
+    recommendedFor: "布製品の消臭除菌を手軽にしたい方・ファブリーズユーザー"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F598757%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11321967%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/757/598757.jpg?_ex=128x128"
     genreId: "568537"
@@ -240,7 +240,7 @@ products:
     rating: 4.74
     reviewCount: 331
     features:
-      - "ハイパー消臭成分でニオイの原因菌に速効対応"
+      - "植物性の抽出エキスを使った空間用の消臭スプレー（除菌機能はなし）"
       - "100%天然由来成分で無香料・無添加"
       - "ゴミ箱・生ゴミ・タバコ臭など幅広い空間に対応"
     pros:
