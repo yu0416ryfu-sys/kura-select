@@ -17,7 +17,9 @@ KuraSelect の `pnpm update-products` が生成した商品照合候補レポー
 - 出力は `reports/auto/product-match/match-<実行日>.jsonl`。`reports/ai-matches/` の下には何も書かない
 - 検証（コマンド③）が通ったら、元の入力を `done/` へ移す（コマンド④）
 - 再検索は `find-replacement.mjs` を1件ずつ順に回し、1商品3回まで。429 が出たら再検索をやめ、残りは理由に「再検索未実施」と書いて、下の4分類をそのまま当てる（様子見に入った行も、要約に「再検索未実施」と付ける）
-- 元の出品が生きているかは、写しの `candidates` か `find-replacement.mjs --allow-variant` の結果に、同じショップコード＋商品コードがあるかで見る。見つからないことを「売り切れ」と断定しない
+- 元の出品が生きているかは、写しの `candidates` に同じショップコード＋商品コードがあるかで見る。無ければ、差し替え先を探す前に必ずコマンド⑤の `--same-shop` を1回回し、「元の出品: … → あり」と出るかで決める（店を指定しない再検索だけでは、残っている出品を取りこぼす。2026-12-26 の試しで22件中4件）。この1回も「1商品3回まで」に数える。見つからないことを「売り切れ」と断定しない
+- `itemUrl`・`affiliateUrl` はアフィリエイト形式（`https://hb.afl.rakuten.co.jp/…`）で返る。ショップコードと商品コードは、`find-replacement.mjs` なら `direct` の行、写しの候補なら `directItemUrl` で見比べる。`add-<実行日>.json` の `directItemUrl` には `direct` の値を書く
+- 再検索のキーワードに半角1文字の語（「S」「M」など）を入れない（API が 400 を返す）
 - 商品ページ・ブラウザは開かない。ページを見ないと決められない点は「未確認」と書く
 - 記事・`data/` を書き換えない。適用・コミット・push をしない。ユーザーに質問しない（決められないものは判断が必要なものに入れる）
 - 出力の JSONL と `add-<実行日>.json` は Write ツールで書く。入力の写しは大きいので Write で書き直さない
@@ -58,7 +60,11 @@ node .claude/skills/kura-product-match-ai/scripts/validate-output.mjs reports/au
 node -e "const fs=require('fs'),d=process.argv[1],q='reports/toAI/kura-product-match-ai/',n='product-match-input-'+d+'.jsonl';if(fs.existsSync(q+'done/'+n))throw new Error('done に同名あり');fs.renameSync(q+n,q+'done/'+n)" <実行日>
 ```
 
-⑤ 再検索
+⑤ 再検索（1つ目は元の出品の確認で、キーワードはブランド名と種類だけの短い語にする。2つ目は差し替え先を探すとき）
+
+```bash
+node --experimental-strip-types scripts/find-replacement.mjs --slug=<slug> --rank=<N> --keyword="<短い商品名>" --hits=30 --allow-variant --same-shop
+```
 
 ```bash
 node --experimental-strip-types scripts/find-replacement.mjs --slug=<slug> --rank=<N> --keyword="<短い商品名>" --hits=30 --allow-variant
