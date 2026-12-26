@@ -1,11 +1,80 @@
 ---
 name: kura-product-match-ai
-description: KuraSelect の reports/toAI/kura-product-match-ai/product-match-input-*.jsonl をもとに、update-products が自動更新できなかった商品の楽天候補を照合し、reports/ai-matches/pending/ に置ける JSONL を生成するスキル。商品候補の同一性判定、比較記事向けの商品名整形、capacity / pricePerUnit の整合判断を行う。
+description: KuraSelect の reports/toAI/kura-product-match-ai/product-match-input-*.jsonl をもとに、update-products が自動更新できなかった商品の楽天候補を照合し、reports/ai-matches/pending/ に置ける JSONL を生成するスキル。商品候補の同一性判定、比較記事向けの商品名整形、capacity / pricePerUnit の整合判断を行う。定期実行 kura-product-sync-daily から呼ばれたときは案を出すだけで適用しない。「照合の案を適用して」「照合の提案どおり進めて」と頼まれた場合は、その案を適用する手順に使う。
 ---
 
 # kura-product-match-ai
 
 KuraSelect の `pnpm update-products` が生成した商品照合候補レポートを読み、AI適用用 JSONL を作る。
+
+## 定期実行モード（定期実行 kura-product-sync-daily から呼ばれたとき）
+
+以下の節の判定方針・商品名・capacity・出力形式・必須ルールはそのまま使い、次だけを変える。
+
+- 対象は今日の `product-match-input-<実行日>.jsonl` だけ
+- 使うコマンドは下の「コマンド」のとおりに打つ（許可リストの形に合わせてある。無人の回なので、別の形にすると確認待ちで止まりうる）
+- 最初に入力を `reports/auto/product-match/input-<実行日>.jsonl` に写す（元の入力は書き換えない）。再検索で見つけた候補は `add-<実行日>.json` に `[{"articleFile":"…","name":"<current.name>","candidates":[{…}]}]` の形で書き、コマンド②で写しの `candidates` に足す。候補のキーは入力と同じ（`itemName`・`itemUrl`・`directItemUrl`・`affiliateUrl`・`price`・`rating`・`reviewCount`・`imageUrl`）
+- 出力は `reports/auto/product-match/match-<実行日>.jsonl`。`reports/ai-matches/` の下には何も書かない
+- 検証（コマンド③）が通ったら、元の入力を `done/` へ移す（コマンド④）
+- 再検索は `find-replacement.mjs` を1件ずつ順に回し、1商品3回まで。429 が出たら再検索をやめ、残りは理由に「再検索未実施」と書いて、下の4分類をそのまま当てる（様子見に入った行も、要約に「再検索未実施」と付ける）
+- 元の出品が生きているかは、写しの `candidates` か `find-replacement.mjs --allow-variant` の結果に、同じショップコード＋商品コードがあるかで見る。見つからないことを「売り切れ」と断定しない
+- 商品ページ・ブラウザは開かない。ページを見ないと決められない点は「未確認」と書く
+- 記事・`data/` を書き換えない。適用・コミット・push をしない。ユーザーに質問しない（決められないものは判断が必要なものに入れる）
+- 出力の JSONL と `add-<実行日>.json` は Write ツールで書く。入力の写しは大きいので Write で書き直さない
+- 出力の各行に `failureStreak`（連続回数）を足す。前日の `match-<前日>.jsonl` に同じ商品（`articleFile` と `current.name` が同じ。rank は並び替えで変わるので使わない）があれば、その値に1を足す。無ければ1
+- 結果は下の4分類で、呼び出し元の要約に書く。判断が必要なものには、おすすめを1つ・差し替え先・単価順の位置・直しが要る本文の見出しを添える
+- `declined.jsonl` にある商品（`articleFile` と `name` が同じ）は、出力の行を `review` / `manual`・理由「見送り済み」で書き（行を省くと検証が行数の不一致で落ちる）、要約では件数だけを書く。`current.rakutenUrl` がアフィリエイト URL でない商品は見送りの対象にせず、4分類を当てる
+
+4分類の決め方（上から順に当てる）:
+
+1. `failure.stage` が `item-get-failed`・`failureStreak` が1・元の出品が見つかった・`current.rakutenUrl` が `https://hb.afl.rakuten.co.jp/` で始まる → 対応不要（出力の行は `review` / `manual`。理由に「元の出品あり・差し替え不要」と書く）
+2. `failure.stage` が `item-get-failed`・`failureStreak` が1・rank が1でない・`current.rakutenUrl` が上と同じ形で始まる → 様子見（出力の行は照合の判定のまま書く）
+3. `replace` → 差し替え案
+4. それ以外 → 人間の判断が必要
+
+コマンド:
+
+① 入力を写す
+
+```bash
+node -e "const fs=require('fs'),d=process.argv[1],p='reports/auto/product-match/';fs.mkdirSync(p,{recursive:true});fs.copyFileSync('reports/toAI/kura-product-match-ai/product-match-input-'+d+'.jsonl',p+'input-'+d+'.jsonl')" <実行日>
+```
+
+② 再検索の候補を足す（`add-<実行日>.json` を書いたときだけ・1回だけ）
+
+```bash
+node -e "const fs=require('fs'),d=process.argv[1],p='reports/auto/product-match/',f=p+'input-'+d+'.jsonl',L=fs.readFileSync(f,'utf8').split('\n').filter(Boolean).map(x=>JSON.parse(x));for(const a of JSON.parse(fs.readFileSync(p+'add-'+d+'.json','utf8'))){const x=L.find(x=>x.articleFile===a.articleFile&&x.current.name===a.name);if(!x)throw new Error('該当なし '+a.name);x.candidates.push(...a.candidates)}fs.writeFileSync(f,L.map(x=>JSON.stringify(x)).join('\n')+'\n')" <実行日>
+```
+
+③ 検証
+
+```bash
+node .claude/skills/kura-product-match-ai/scripts/validate-output.mjs reports/auto/product-match/input-<実行日>.jsonl reports/auto/product-match/match-<実行日>.jsonl
+```
+
+④ 元の入力を done/ へ移す
+
+```bash
+node -e "const fs=require('fs'),d=process.argv[1],q='reports/toAI/kura-product-match-ai/',n='product-match-input-'+d+'.jsonl';if(fs.existsSync(q+'done/'+n))throw new Error('done に同名あり');fs.renameSync(q+n,q+'done/'+n)" <実行日>
+```
+
+⑤ 再検索
+
+```bash
+node --experimental-strip-types scripts/find-replacement.mjs --slug=<slug> --rank=<N> --keyword="<短い商品名>" --hits=30 --allow-variant
+```
+
+## 案を適用するとき（人間が承認した後・チャットで）
+
+1. `git status --porcelain --untracked-files=no` が空で、`reports/ai-matches/pending/` が空であることを確かめる。空でなければ止まって伝える。`git log origin/main..HEAD` に定期実行のコミットが残っていれば、承認を取って先に push する（適用のコミットと同じ push に混ぜない）
+2. 使うのは一番新しい日付の `reports/auto/product-match/match-*.jsonl` だけ。今日のものでなければ、古い案であることを伝えてから進める
+3. 承認された行だけを取り出す。判断が必要だった商品は、承認された内容で `replace` か `review` / `delete` の行に書き直す。維持・見送り・対応不要の行は入れない。見送りと言われた商品は `declined.jsonl` に1行足す
+4. 取り出した行と、写しの同じ商品の行を同じ順に並べた2つのファイルを作り、`validate-output.mjs` に通す。`rank/current.name mismatch` の行は、記事の今の rank に直してからもう一度通す
+5. 凍結を確かめ直す（「着手前: 凍結の確認」の節）
+6. 通ったファイルを `reports/ai-matches/pending/product-match-output-<実行日>.jsonl` に置き、対象の記事だけに絞って回す: `MSYS_NO_PATHCONV=1 pnpm update-products -- --file="/^(?:a-comparison|b-comparison)(?:[.]md)?$/"`。`failed 0` で、`pending/` が空になったことを確かめる（残っていると翌朝の自動同期が止まる）
+7. 対象外の記事の価格履歴の追記を戻す。差し替えで合わなくなった商品説明・本文は、承認された範囲で直し、本文か FAQ を直したら `pnpm content:stamp`
+8. `pnpm test` と `pnpm build`。コミットの件名は「商品の照合結果を適用（YYYY-MM-DD・差し替えN件）」。「商品データ更新 …」の件名は使わない。push は人間の承認を取り、その日のうちに行う（残すと翌朝の自動同期が止まる）
+9. 適用の同期で `product-match-input-<今日>.jsonl` が新しくできていたら、件数と商品を伝え、`done/product-match-input-<今日>-apply.jsonl` に名前を変えて移す（失敗が続く商品は翌朝の回でまた照合される）
 
 ## 対象入力
 
@@ -23,7 +92,7 @@ reports/toAI/kura-product-match-ai/product-match-input-*.jsonl
 
 ## 出力先
 
-AI判定結果は以下に置く。
+AI判定結果は以下に置く（定期実行モードでは置かない）。
 
 ```text
 reports/ai-matches/pending/product-match-output-YYYY-MM-DD.jsonl
