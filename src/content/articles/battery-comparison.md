@@ -110,11 +110,11 @@ products:
         reviewCount: 3540
     genreId: "212634"
   - rank: 4
-    name: "富士通 アルカリ乾電池 プレミアムS 単3形 8本×4パック"
+    name: "富士通 アルカリ乾電池 プレミアムS 単3形 8本×5パック"
     brand: "富士通（FDK）"
-    price: 2859
-    capacity: "8本×4パック（32本）"
-    pricePerUnit: "約89円/本"
+    price: 3739
+    capacity: "8本×5パック（40本）"
+    pricePerUnit: "約93円/本"
     rating: 0
     reviewCount: 0
     features:
@@ -129,8 +129,8 @@ products:
       - "Panasonicアルカリと比べると購入できる店舗・販路が限られる場合がある"
       - "12+4本パックは形状上まとめ保管が若干手間になる"
     recommendedFor: "富士通ブランドの電池を愛用している方・高品質アルカリを16本まとめて購入したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00sxaln.3rdw610a.g00sxaln.3rdw7f93/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoikenkou%2F4976680272753-4mail%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyoikenkou%2Fi%2F10274367%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yoikenkou/cabinet/2019b/4976680272753.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pxeon.3rdw65e7.g00pxeon.3rdw7f2f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fesco%2Flr6ps8s5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fesco%2Fi%2F10084749%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/esco/cabinet/main/lamp/den/lr6ps8s5.jpg?_ex=128x128"
     genreId: "212634"
     offers:
       - provider: "yahoo"
@@ -285,7 +285,7 @@ products:
     price: 1000
     capacity: "40本"
     rating: 4.64
-    reviewCount: 1268
+    reviewCount: 1269
     features:
       - "単3×40本・単4×40本・単3×20本+単4×20本から選べる構成"
       - "5年保存対応のアルカリ電池でコスパ重視の設計"

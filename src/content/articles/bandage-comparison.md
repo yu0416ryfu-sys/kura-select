@@ -4,7 +4,7 @@ description: "絆創膏（ばんそうこう）のおすすめ8選を1枚あた�
 category: "bandage"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -110,6 +110,40 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_3331455"
         available: true
   - rank: 4
+    name: "キズリバテープ ウレタンタイプ 伸縮自在 ST60 60枚"
+    brand: "キズリバテープ（共立薬品工業）"
+    price: 555
+    capacity: "60枚"
+    pricePerUnit: "約9.3円/枚"
+    rating: 5
+    reviewCount: 1
+    features:
+      - "指の関節にもフィットする伸縮性ウレタンタイプ"
+      - "消毒薬を含むパッドを使った医薬部外品"
+      - "フタル酸エステルを使用していない素材"
+    pros:
+      - "よく曲げる指先や関節に貼りやすい"
+      - "肌にやさしい粘着剤で日常使いしやすい"
+      - "中容量で使い切りやすい"
+    cons:
+      - "薬剤入りパッドが合わない人には無薬タイプの方が向く"
+      - "大量に常備したい場合は100枚入りの方が単価を抑えやすい"
+    recommendedFor: "関節に貼ることが多く、伸びるタイプを中容量で試したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F103-4987059002680%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F12405357%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/vic202202/4987059002680.jpg?_ex=128x128"
+    genreId: "568428"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987059002680.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-18"
+        price: 778
+        rating: 5
+        reviewCount: 7
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4987059002680"
+        available: true
+  - rank: 5
     name: "ニチバン ケアリーヴ 素肌タイプ Mサイズ 100枚"
     brand: "ニチバン（ケアリーヴ）"
     price: 1037
@@ -143,40 +177,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10092408"
         available: true
     genreId: "204748"
-  - rank: 5
-    name: "キズリバテープ ウレタンタイプ 伸縮自在 ST60 60枚"
-    brand: "キズリバテープ（共立薬品工業）"
-    price: 778
-    capacity: "60枚"
-    pricePerUnit: "約13円/枚"
-    rating: 4.25
-    reviewCount: 4
-    features:
-      - "指の関節にもフィットする伸縮性ウレタンタイプ"
-      - "消毒薬を含むパッドを使った医薬部外品"
-      - "フタル酸エステルを使用していない素材"
-    pros:
-      - "よく曲げる指先や関節に貼りやすい"
-      - "肌にやさしい粘着剤で日常使いしやすい"
-      - "中容量で使い切りやすい"
-    cons:
-      - "薬剤入りパッドが合わない人には無薬タイプの方が向く"
-      - "大量に常備したい場合は100枚入りの方が単価を抑えやすい"
-    recommendedFor: "関節に貼ることが多く、伸びるタイプを中容量で試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fr000269197505%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10140979%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/680/4987059002680.jpg?_ex=128x128"
-    genreId: "568428"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987059002680.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-18"
-        price: 778
-        rating: 5
-        reviewCount: 7
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_4987059002680"
-        available: true
   - rank: 6
     name: "バンドエイド 超フィット Mサイズ 100枚"
     brand: "バンドエイド（BAND-AID）"

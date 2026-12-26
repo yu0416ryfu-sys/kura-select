@@ -4,15 +4,15 @@ description: "お風呂防カビ剤を1回あたりのコストで比較。く�
 category: "bath-mold-preventer"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
     name: "らくハピ お風呂カビーヌ 防カビ 無香性"
     brand: "アース製薬（らくハピ）"
-    price: 2549
+    price: 2600
     capacity: "5個"
-    pricePerUnit: "約510円/個"
+    pricePerUnit: "約520円/個"
     rating: 0
     reviewCount: 0
     features:
@@ -27,8 +27,8 @@ products:
       - "使用前に説明書を確認する必要がある"
       - "カビ取り剤として使う商品ではない"
     recommendedFor: "無香性の浴室防カビ剤を選びたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F547908%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11138926%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/908/547908.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4901080085412-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F12416847%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/2022b/4901080085412.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -40,7 +40,7 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/soukai_547908"
         available: true
-    genreId: "216834"
+    genreId: "216017"
   - rank: 2
     name: "ルックプラス おふろの防カビくん煙剤 フローラルの香り 3個"
     brand: "ルック（LION）"

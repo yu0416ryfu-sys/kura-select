@@ -4,7 +4,7 @@ description: "毎日のボディケアに使うローション・ボディミル
 category: "body-lotion"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -112,11 +112,11 @@ products:
   - rank: 4
     name: "エリザベスアーデン グリーンティー ボディローション 500mL"
     brand: "Elizabeth Arden（エリザベスアーデン）"
-    price: 1848
+    price: 1858
     capacity: "500mL"
     pricePerUnit: "約3.7円/mL"
-    rating: 4.59
-    reviewCount: 120
+    rating: 4.51
+    reviewCount: 102
     features:
       - "グリーンティーの香りのボディローション"
       - "大容量のミルクタイプ"
@@ -129,8 +129,8 @@ products:
       - "香りの好みが分かれる"
       - "高保湿タイプを求める方には軽めの使用感"
     recommendedFor: "香り付きの全身ローションを探している方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pv5mn.3rdw6f56.g00pv5mn.3rdw7561/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkousuimonogatari%2F954266%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkousuimonogatari%2Fi%2F10012800%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kousuimonogatari/cabinet/66/954266_1.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00quion.3rdw6e7d.g00quion.3rdw731c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10000210%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosharecafe%2Fi%2F10000210%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/osharecafe/cabinet/ranking_top3/rank_10000210.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -142,7 +142,7 @@ products:
         reviewCount: 152
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/bettysbeauty_10910012"
         available: true
-    genreId: "111120"
+    genreId: "216670"
   - rank: 5
     name: "5種のヒアルロン酸配合スキンローション 600ml×3本"
     brand: "3種のヒアルロン酸配合スキンローショ"

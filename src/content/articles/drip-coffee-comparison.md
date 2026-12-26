@@ -13,8 +13,8 @@ products:
     price: 3697
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
-    rating: 4.65
-    reviewCount: 547
+    rating: 4.66
+    reviewCount: 548
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -82,7 +82,7 @@ products:
       - "以前より香りや味が変わったという声がある"
     recommendedFor: "苦味のあるブレンドを2種類、交互に飲みたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00powbn.3rdw6530.g00powbn.3rdw79a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fdp-clbg200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005067%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/raknewthum/261224/dp-clbg100_t_00.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/thum/thum3/dp-clbg100_t_00.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 4
     name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"
@@ -162,39 +162,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yukariya-enya_agf-drip-special100"
         available: true
   - rank: 7
-    name: "小川珈琲店 小川プレミアムブレンド ドリップコーヒー"
-    brand: "小川珈琲"
-    price: 3689
-    capacity: "50袋（1袋10g）"
-    pricePerUnit: "約74円/袋"
-    rating: 5
-    reviewCount: 9
-    features:
-      - "1袋10g"
-      - "メキシコ豆を30%配合したやわらかな味わいのブレンド"
-      - "フック式で、蒸らしは約20秒"
-    pros:
-      - "やわらかく味わい深いという声"
-      - "粉の量が、UCC が示すレギュラーコーヒーの1杯の適量（10〜12g）に近い"
-    cons:
-      - "推奨のお湯の量が商品ページに書かれていない"
-      - "袋数が少なく、毎日数杯飲むと早く無くなる"
-    recommendedFor: "1袋の粉の量を重視し、濃いめに淹れたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qpdqn.3rdw67a5.g00qpdqn.3rdw7b85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-tano%2F660-8381%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2Fi%2F10635039%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/p-tano/cabinet/shohin600_02/660-8381.jpg?_ex=128x128"
-    genreId: "506539"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6608381.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-16"
-        price: 3689
-        rating: 4.61
-        reviewCount: 64
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6608381"
-        available: true
-  - rank: 8
     name: "モンカフェ プレミアムブレンド"
     brand: "片岡物産"
     price: 2484
@@ -226,6 +193,39 @@ products:
         rating: 0
         reviewCount: 2
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6646891"
+        available: true
+  - rank: 8
+    name: "小川珈琲店 小川プレミアムブレンド ドリップコーヒー"
+    brand: "小川珈琲"
+    price: 4136
+    capacity: "50袋（1袋10g）"
+    pricePerUnit: "約83円/袋"
+    rating: 5
+    reviewCount: 2
+    features:
+      - "1袋10g"
+      - "メキシコ豆を30%配合したやわらかな味わいのブレンド"
+      - "フック式で、蒸らしは約20秒"
+    pros:
+      - "やわらかく味わい深いという声"
+      - "粉の量が、UCC が示すレギュラーコーヒーの1杯の適量（10〜12g）に近い"
+    cons:
+      - "推奨のお湯の量が商品ページに書かれていない"
+      - "袋数が少なく、毎日数杯飲むと早く無くなる"
+    recommendedFor: "1袋の粉の量を重視し、濃いめに淹れたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qsftn.3rdw6d43.g00qsftn.3rdw7010/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F70781458%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaumall%2Fi%2F10464226%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kaumall/cabinet/500_345/c7154251sl.jpg?_ex=128x128"
+    genreId: "506539"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6608381.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-16"
+        price: 3689
+        rating: 4.61
+        reviewCount: 64
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6608381"
         available: true
 tags:
   - "ドリップコーヒー おすすめ"

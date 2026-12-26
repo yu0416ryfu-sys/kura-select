@@ -111,6 +111,28 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kamiyasan-store/cabinet/06137907/imgrc0103044949.jpg?_ex=128x128"
     genreId: "100670"
   - rank: 5
+    name: "POPティシュ 200W 200組 5箱×12パック（60箱）"
+    brand: "坪野谷紙業（POPティシュ）"
+    price: 6120
+    capacity: "200組×5箱×12（60箱）"
+    pricePerUnit: "約0.51円/組"
+    rating: 0
+    reviewCount: 0
+    features:
+      - "1箱200組、5箱パック×12の60箱入り"
+      - "原料はパルプ100%と表示"
+      - "5箱パック1つの大きさは約11.5×23×26.5cm、重さ約1.05kg（販売ページの表記）"
+    pros:
+      - "送料無料で60箱がまとめて届く"
+      - "組数・原料・大きさを販売ページの文字で確かめられる"
+    cons:
+      - "この出品にはまだレビューがなく、紙質の傾向が分からない"
+      - "60箱分の置き場所が必要"
+    recommendedFor: "パルプ100%の200組入りを、60箱まとめて補充したい家庭・事業所"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qhoan.3rdw6e00.g00qhoan.3rdw73e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7300545%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10236626%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/tasya156/7300545-e.jpg?_ex=128x128"
+    genreId: "100670"
+  - rank: 6
     name: "スコッティ ティッシュペーパー フラワーボックス"
     brand: "日本製紙クレシア（スコッティ）"
     price: 7999
@@ -144,7 +166,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/lefutur_scottie500"
         available: true
     genreId: "100670"
-  - rank: 6
+  - rank: 7
     name: "イットコティッシュ 150組 60箱"
     brand: "イトマン"
     price: 4873
@@ -167,7 +189,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q242n.3rdw6f72.g00q242n.3rdw7b52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fitoman%2Fittokotissu%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fitoman%2Fi%2F10000374%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/itoman/cabinet/tissue/ittoco_20150001/20150001.jpg?_ex=128x128"
     genreId: "100670"
-  - rank: 7
+  - rank: 8
     name: "王子ネピア ネピネピ ティシュ 150組×5箱"
     brand: "ネピア"
     price: 445
@@ -189,7 +211,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4901121182889-today202504%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F12642906%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/2024v/4901121182889.jpg?_ex=128x128"
     genreId: "100670"
-  - rank: 8
+  - rank: 9
     name: "クリネックス ティシュー 180組 5箱×12パック（60箱）"
     brand: "日本製紙クレシア（クリネックス）"
     price: 6699
@@ -211,28 +233,6 @@ products:
     recommendedFor: "柔らかさも重視しつつ、ケースでまとめ買いしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pui9n.3rdw6af3.g00pui9n.3rdw7b1b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F29313%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10027769%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/021/main-29313t.jpg?_ex=128x128"
-    genreId: "100670"
-  - rank: 9
-    name: "業務用ティッシュ POPティシュ200W 60箱"
-    brand: "メーカー名の記載なし（業務用容器カイコムの出品）"
-    price: 8018
-    capacity: "200組×5箱×12（60箱）"
-    pricePerUnit: "約0.67円/組"
-    rating: 3.5
-    reviewCount: 2
-    features:
-      - "5小箱×12の60箱入り"
-      - "業務用の食品容器・厨房用品を扱う仕入れショップの出品"
-      - "組数・原料・寸法は販売ページの文字情報に記載なし（商品名は「200W」）"
-    pros:
-      - "送料無料で60箱がまとめて届く"
-      - "業務用品の仕入れと一緒に注文できる"
-    cons:
-      - "組数・原料・寸法を文字情報で確かめられない（商品画像の説明を要確認）"
-      - "レビューが少なく紙質の傾向が分からない"
-    recommendedFor: "業務用品とまとめてティッシュを補充したい事業所"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00saddn.3rdw6ebe.g00saddn.3rdw7146/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaicom-pack%2F190942%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaicom-pack%2Fi%2F10023307%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kaicom-pack/cabinet/adsum1/190942.jpg?_ex=128x128"
     genreId: "100670"
   - rank: 10
     name: "スコッティ カシミヤ ティッシュペーパー 220組×20箱"
@@ -292,7 +292,7 @@ faqs:
 
 ### 比較表の商品を、中身で読み分ける
 
-比較表に並ぶ商品を、1箱の組数・届く箱数・原料で分けると次のとおりです（2026年11月4日に各商品の販売ページで確認）。
+比較表に並ぶ商品を、1箱の組数・届く箱数・原料で分けると次のとおりです（2026年11月4日に各商品の販売ページで確認。POPティシュ200W は12月26日に確認）。
 
 | 表示の目印 | 1箱の組数 | 届く箱数 | 合計の組数 | 紙の原料（販売ページの表記） |
 |---|---|---|---|---|
@@ -301,7 +301,7 @@ faqs:
 | クリネックス 180組 | 180組（360枚） | 5箱パック×12＝60箱 | 10,800組 | パルプ100％ |
 | イットコ 150組 | 150組（300枚） | 5箱×12パック＝60箱 | 9,000組 | 再生紙100％ |
 | ネピネピ 150組 | 150組（300枚） | 5箱 | 750組 | フレッシュパルプ100％ |
-| POPティシュ200W | 文字表記なし（比較表の容量は商品名の「200W」を200組として扱っています） | 5小箱×12＝60箱 | 確かめられず | 記載なし |
+| POPティシュ200W | 200組 | 5箱パック×12＝60箱 | 12,000組 | パルプ100％ |
 | スコッティ カシミヤ | 220組（440枚） | 1箱ずつ20箱 | 4,400組 | 厳選した高品質パルプ |
 
 比較表にスコッティ 200組の60箱が複数並んでいるのは、<strong>同じ商品を別々の店が出している</strong>ためです。確認した時点では、3つの出品で商品ページに書かれた JAN コードが同じでした（もう1つは JAN の記載がなく、組数・箱数・柄が同じ）。中身が同じなので、値段が近いときは、送料・発送までの日数・配達日の指定・置き配の扱いを各店のページで見比べて選びます。
@@ -326,7 +326,7 @@ faqs:
 | イットコ 150組 | しっかりとした使い心地。再生紙100％ | 評価が分かれる：しっかりしている・値段の割に肌ざわりが良い | 評価が分かれる：固い・カサカサする |
 | スコッティ カシミヤ | 塗工をしていない、ティシュー本来のふんわり感とやわらかさ | 柔らかい・肌ざわりが良い | 紙が密で、鼻をかむとき息苦しい |
 
-ネピネピと POPティシュ200W は、読んだ時点でレビューが数件しかなく、傾向はまとめられませんでした。
+ネピネピは読んだ時点でレビューが数件しかなく、POPティシュ200W の出品にはまだレビューがないため、傾向はまとめられませんでした。
 
 （2026年11月4日に、各商品の楽天のレビューを星1〜3と星5を中心に読んだ傾向です）
 
@@ -363,7 +363,7 @@ faqs:
 | イットコ 150組 60箱 | 52.8×35.8×49.0cm | 9,000組 | 約10.3L |
 | スコッティ カシミヤ 20箱 | 62.8×45.2×25.7cm | 4,400組 | 約16.6L |
 
-（クリネックス・ネピネピ・POPティシュ200W は、段ボールの大きさの記載がありませんでした）
+（クリネックス・ネピネピ・POPティシュ200W は、段ボールの大きさの記載がありませんでした。POPティシュ200W は、商品の大きさとして約11.5×23×26.5cm と書かれています）
 
 同じ組数を置くのに要る場所は、商品によって2倍以上違います。スコッティ 200組は5箱パック1つが約22.9×11×23cmとコンパクトで、レビューでも、コンパクトで保管に場所を取らないという声が多くありました。スコッティ カシミヤは1箱が約24.8×10.9×12.1cmと大きく、箱が大きいので、保管場所に困らない人に向くという声がありました。
 
@@ -371,10 +371,10 @@ faqs:
 
 ## 「業務用」と書かれたケースは家庭用と何が違う？
 
-比較表で「業務用」の言葉が出てくるのは、イットコと POPティシュ200W です。ただ、「業務用」は<strong>ケース単位で売っていること</strong>を指している場合があり、紙そのものが家庭用と違うとは限りません。
+比較表で「業務用」の言葉が出てくるのは、イットコです。ただ、「業務用」は<strong>ケース単位で売っていること</strong>を指している場合があり、紙そのものが家庭用と違うとは限りません。
 
 - **イットコ 150組**：出品名に「業務用」とありますが、販売ページでは「ご家庭やオフィス・商業施設等におすすめ」と説明されています。再生紙100％・無香料・取り出し口フィルムつきです
-- **POPティシュ200W**：業務用の食品容器・厨房用品を扱う仕入れショップの出品です。販売ページの文字情報には組数・原料・寸法の記載がなく、商品名の「200W」から先は確かめられませんでした。購入前に商品画像の説明を確認してください
+- **POPティシュ200W**：「業務用」とは書かれていませんが、同じ60箱のケース売りです。販売ページの表記は200組・パルプ100％です
 - **スコッティ・クリネックスの60箱**：店頭で売られている5箱パックを12個まとめた<strong>ケース販売</strong>で、中身は5箱パックと同じ製品です
 
 家庭で選ぶなら、「業務用」の文字よりも、1箱の組数・原料・合計の組数の3つで比べるほうが確実です。

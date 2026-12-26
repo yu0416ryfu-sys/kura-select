@@ -4,7 +4,7 @@ description: "父の日に贈りやすい実用ギフトを比較。名入れボ
 category: "gift"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -152,8 +152,8 @@ products:
       - "靴下だけだと少し軽く見える場合がある"
     recommendedFor: "実用性を重視しつつ、定番ブランドで外したくない方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qdfon.3rdw68e5.g00qdfon.3rdw78b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelicious%2Frl-m-sk-d0420%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdelicious%2Fi%2F10018069%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/delicious/cabinet/20/rl-m-sk-d0420_1.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"

@@ -170,28 +170,27 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/kyusyusangyou_dotwan-008"
         available: true
   - rank: 7
-    name: "馬肉ジャーキー スライス 30g×3パック"
+    name: "割烹板前 馬肉ジャーキー 30g"
     brand: "安井商店"
-    price: 1500
-    capacity: "30g×3パック（90g）"
-    pricePerUnit: "約17円/g"
-    rating: 4.84
-    reviewCount: 494
+    price: 540
+    capacity: "30g"
+    pricePerUnit: "約18円/g"
+    rating: 4.83
+    reviewCount: 6
     features:
-      - "原材料は馬肉だけ"
+      - "原材料は馬肉だけで、赤身肉を48時間低温乾燥"
       - "加工は日本、原料産地はカナダ・南米・ヨーロッパと分けて表示"
       - "保存料・添加物・着色料を使っていないと表示"
     pros:
-      - "手で簡単に割れて、小型犬にも与えやすいという声"
-      - "薄くパリッとした食感"
-      - "小袋に分かれていて、1袋ずつ開けられる"
+      - "30gの1袋なので、口に合うかを少量で試しやすい"
+      - "犬の体重別に、1日あたりの目安量が商品ページの画像に書かれている"
     cons:
-      - "真空包装ではないと販売者が明記している"
+      - "内容量は本文が30g、商品画像の一部が35gで、表示がそろっていない"
       - "開封後は冷蔵し、1週間をめどに使い切るよう案内している"
-      - "大型犬には量が足りないという声がある"
-    recommendedFor: "小型犬に、小袋で馬肉のジャーキーを試したい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqp4n.3rdw65e4.g00rqp4n.3rdw7841/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyasui829%2Fbaniku001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyasui829%2Fi%2F10000075%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yasui829/cabinet/banikuoyatu/baniku-siba1.jpg?_ex=128x128"
+      - "中型犬以上に目安量どおり与えると、1袋が1日前後でなくなる"
+    recommendedFor: "馬肉のジャーキーを、まず1袋だけ試したい小型犬の飼い主"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqp4n.3rdw65e4.g00rqp4n.3rdw7841/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyasui829%2Fbaniku002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyasui829%2Fi%2F10000076%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yasui829/cabinet/banikuoyatu/oyatu002.jpg?_ex=128x128"
     genreId: "409651"
   - rank: 8
     name: "やしろのめぐみ 鹿肉ジャーキー スネ肉 70g"

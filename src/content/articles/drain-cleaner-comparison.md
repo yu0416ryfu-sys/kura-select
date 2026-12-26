@@ -4,7 +4,7 @@ description: "排水口クリーナーを容量あたりのコストで比較。
 category: "drain-cleaner"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-26"
 draft: false
 products:
   - rank: 1
@@ -170,11 +170,11 @@ products:
   - rank: 7
     name: "ピーピースルーF 600g"
     brand: "和協産業"
-    price: 1900
+    price: 2240
     capacity: "600g"
-    pricePerUnit: "約3.2円/g"
-    rating: 4.82
-    reviewCount: 17
+    pricePerUnit: "約3.7円/g"
+    rating: 4.47
+    reviewCount: 1371
     features:
       - "粉末（白色細粒状）の業務用排水管洗浄剤（600g）"
       - "1回100〜150gを撒き、温水で流し入れて置くタイプ"
@@ -187,8 +187,8 @@ products:
       - "大便器・洋式トイレには適さない"
       - "アルミ製品には使えず、保護具を着けて扱う必要がある"
     recommendedFor: "粉末タイプを1本から試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00q8den.3rdw61ea.g00q8den.3rdw7cb4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseikatsuzakka-plus1%2F4560275310151%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseikatsuzakka-plus1%2Fi%2F10158253%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/seikatsuzakka-plus1/cabinet/240901/4560275310151.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r74en.3rdw6e21.g00r74en.3rdw7279/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-nontarou%2Fts-00013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-nontarou%2Fi%2F10000110%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-nontarou/cabinet/sale/root_hz/ts-00013.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

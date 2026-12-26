@@ -208,11 +208,11 @@ products:
   - rank: 8
     name: "DENT.EX ウルトラフロスS 10本入×10パック"
     brand: "ライオン（DENT.EX）"
-    price: 4850
+    price: 4839
     capacity: "10本×10パック（100回）"
-    pricePerUnit: "約49円/回"
-    rating: 4.86
-    reviewCount: 99
+    pricePerUnit: "約48円/回"
+    rating: 3.82
+    reviewCount: 11
     features:
       - "Y字フォルダー付きで奥歯にも届きやすい設計"
       - "10本×10パックの大量まとめ買いセット"
@@ -225,8 +225,8 @@ products:
       - "1本使い切りのためロールタイプよりごみが多い"
       - "まとめ買いのため初期費用が高め"
     recommendedFor: "奥歯のケアを重視する方・まとめ買いで節約したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F13122%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10000202%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/wb_logo_6/04080.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t0trn.3rdw642b.g00t0trn.3rdw7fbc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkelly-s%2Flion-00019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkelly-s%2Fi%2F10005040%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kelly-s/cabinet/shohin-img2/lion-00019.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -237,7 +237,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/d-fit_13122"
         available: false
         matchNotes: "capacity不一致: capacity不一致"
-    genreId: "208218"
+    genreId: "204758"
   - rank: 9
     name: "オーラルケア フロアフロス 250m 歯科専売品"
     brand: "fluorfloss"

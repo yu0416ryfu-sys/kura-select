@@ -43,11 +43,11 @@ products:
   - rank: 2
     name: "花王 ニベアUV　ニベアサン ウォータージェル SPF50 詰替え"
     brand: "花王（ニベア）"
-    price: 975
+    price: 900
     capacity: "125g"
-    pricePerUnit: "約7.8円/g"
-    rating: 4.8
-    reviewCount: 15
+    pricePerUnit: "約7.2円/g"
+    rating: 4.88
+    reviewCount: 24
     features:
       - "大容量160gでたっぷり使えるポンプタイプ"
       - "ジェルタイプで伸びが良くベタつかない"
@@ -60,8 +60,8 @@ products:
       - "汗・水に弱くこまめな塗り直しが必要"
       - "ウォータープルーフではない"
     recommendedFor: "毎日使いでコスパを重視する方・家族で共有したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F103-4901301298706%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F10627469%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/re2021/4901301298706.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s6cvn.3rdw68eb.g00s6cvn.3rdw74cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanohanadrg%2F4901301298706%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnanohanadrg%2Fi%2F10000929%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/nanohanadrg/cabinet/4901301298706.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

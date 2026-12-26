@@ -10,11 +10,11 @@ products:
   - rank: 1
     name: "冷爽 COOL ボディシート 30枚×10袋"
     brand: "ベストプライスショップ"
-    price: 2350
+    price: 2580
     capacity: "30枚×10袋（300枚）"
-    pricePerUnit: "約7.8円/枚"
-    rating: 4.67
-    reviewCount: 6
+    pricePerUnit: "約8.6円/枚"
+    rating: 0
+    reviewCount: 0
     features:
       - "メントール配合の冷感タイプのからだ用シート"
       - "シトラス系の香りつき"
@@ -27,8 +27,8 @@ products:
       - "冷感が強めなので刺激が苦手な人には向かない"
       - "香りつきのため無香料を探している人には合わない"
     recommendedFor: "夏のあいだ切らさずに使いたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rh2yn.3rdw6f5a.g00rh2yn.3rdw7514/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbp-shop%2F20240702%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbp-shop%2Fi%2F10030414%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/bp-shop/cabinet/goq013/coolsheet_x10.gif?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t7l9n.3rdw6381.g00t7l9n.3rdw7fc7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakakabeshop%2F4589506156948-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakakabeshop%2Fi%2F10025060%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/akakabeshop/cabinet/tool108/20261203_154355/000/4589506156948-10.jpg?_ex=128x128"
     genreId: "507854"
     offers:
       - provider: "yahoo"

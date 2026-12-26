@@ -7,6 +7,40 @@ articleType: "comparison"
 updatedAt: "2026-12-26"
 products:
   - rank: 1
+    name: "リセッシュ 除菌EX デオドラントパワー 香りが残らないタイプ 本体 360mL"
+    brand: "花王（リセッシュ）"
+    price: 470
+    capacity: "360mL"
+    pricePerUnit: "約1.3円/mL"
+    rating: 0
+    reviewCount: 0
+    features:
+      - "99.9%除菌＆ウイルス除去（エンベロープタイプ）"
+      - "汗臭・加齢臭・タバコ臭をしっかり消臭"
+      - "6時間後も消臭効果が持続する長時間処方"
+    pros:
+      - "1プッシュあたり約0.47円で圧倒的コスパ"
+      - "大容量詰め替えで買い足し頻度が減る"
+      - "除菌・消臭ともに高い効果"
+    cons:
+      - "香りの好みが分かれる"
+      - "本体スプレーボトルが別途必要"
+    recommendedFor: "コスパ重視の方・大量に使う方・加齢臭対策に・部屋干し臭対策に"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r62zn.3rdw6fc8.g00r62zn.3rdw7ed1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fl-nana%2F4901301349033%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fl-nana%2Fi%2F10168708%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/l-nana/cabinet/ac16/a-4901301349033.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrugpure%2F4901301349033-1jvso.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-18"
+        price: 1130
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/drugpure_4901301349033-1jvso"
+        available: true
+    genreId: "112831"
+  - rank: 2
     name: "ファブリーズ W除菌+消臭 詰め替え 1280ml×2セット"
     brand: "P&G（ファブリーズ）"
     price: 3297
@@ -29,40 +63,6 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F598757%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11321967%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/757/598757.jpg?_ex=128x128"
     genreId: "568537"
-  - rank: 2
-    name: "リセッシュ 除菌EX デオドラントパワー 香りが残らないタイプ 本体 360mL"
-    brand: "花王（リセッシュ）"
-    price: 488
-    capacity: "360mL"
-    pricePerUnit: "約1.4円/mL"
-    rating: 5
-    reviewCount: 2
-    features:
-      - "99.9%除菌＆ウイルス除去（エンベロープタイプ）"
-      - "汗臭・加齢臭・タバコ臭をしっかり消臭"
-      - "6時間後も消臭効果が持続する長時間処方"
-    pros:
-      - "1プッシュあたり約0.47円で圧倒的コスパ"
-      - "大容量詰め替えで買い足し頻度が減る"
-      - "除菌・消臭ともに高い効果"
-    cons:
-      - "香りの好みが分かれる"
-      - "本体スプレーボトルが別途必要"
-    recommendedFor: "コスパ重視の方・大量に使う方・加齢臭対策に・部屋干し臭対策に"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rummn.3rdw60cd.g00rummn.3rdw75f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fofficeyu%2Fo24-44304%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fofficeyu%2Fi%2F10513207%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/officeyu/cabinet/202410/44304.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdrugpure%2F4901301349033-1jvso.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-18"
-        price: 1130
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/drugpure_4901301349033-1jvso"
-        available: true
-    genreId: "401619"
   - rank: 3
     name: "ランドリン ファブリックミスト クラシックフローラル 370mL"
     brand: "ネイチャーラボ（ランドリン）"
