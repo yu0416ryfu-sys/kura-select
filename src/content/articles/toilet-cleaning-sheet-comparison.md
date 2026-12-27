@@ -4,7 +4,7 @@ description: "トイレ掃除シートを1枚あたりのコストで比較。�
 category: "toilet-cleaner"
 publishedAt: "2026-06-02"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2026-12-27"
 draft: false
 products:
   - rank: 1
@@ -81,8 +81,8 @@ products:
     price: 1980
     capacity: "30枚×10個（300枚）"
     pricePerUnit: "約6.6円/枚"
-    rating: 4.68
-    reviewCount: 19
+    rating: 4.7
+    reviewCount: 20
     features:
       - "流せるトイレ用掃除シート"
       - "エンボス加工のシート"

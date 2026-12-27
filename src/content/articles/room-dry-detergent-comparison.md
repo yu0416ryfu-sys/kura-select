@@ -4,7 +4,7 @@ description: "部屋干し用の洗濯洗剤とドライマーク用洗剤を容
 category: "laundry-detergent"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-27"
 products:
   - rank: 1
     name: "アタック 抗菌EX 部屋干し用 つめかえ用 2030g"
@@ -312,7 +312,7 @@ products:
     price: 3780
     capacity: "1000ml"
     rating: 4.63
-    reviewCount: 1287
+    reviewCount: 1288
     features:
       - "クリーニング店向けに作られたというおしゃれ着用の液体洗剤（カチオン系）"
       - "ウール・シルク・レーヨン・キュプラなども洗える"

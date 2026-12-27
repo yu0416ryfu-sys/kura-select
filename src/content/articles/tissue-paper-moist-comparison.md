@@ -4,7 +4,7 @@ description: "ローション配合の保湿ティッシュを肌あたりとコ
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-27"
 draft: false
 products:
   - rank: 1
@@ -44,7 +44,7 @@ products:
   - rank: 2
     name: "ネピア 鼻セレブ 潤いつづく濃厚保湿ティッシュ 200組×3個"
     brand: "王子ネピア（鼻セレブ）"
-    price: 884
+    price: 891
     capacity: "400枚（200組）×3個"
     pricePerUnit: "約1.5円/組"
     rating: 4.78

@@ -4,7 +4,7 @@ description: "猫砂を鉱物系・木炭系・おから系・紙系・木質ペ
 category: "cat-litter"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-27"
 draft: false
 products:
   - rank: 1
@@ -206,7 +206,7 @@ products:
     price: 2680
     capacity: "5L×4袋（20L）"
     rating: 4.61
-    reviewCount: 1988
+    reviewCount: 1990
     features:
       - "ベントナイト鉱物系・ペレットタイプの固まる猫砂"
       - "抗菌・脱臭機能付きで衛生管理を考慮した設計"
@@ -241,7 +241,7 @@ products:
     capacity: "5L×4袋（20L）"
     pricePerUnit: "約170円/L"
     rating: 4.68
-    reviewCount: 2487
+    reviewCount: 2488
     features:
       - "ベントナイト鉱物系・固まるタイプの消臭猫砂"
       - "大手メーカーライオンによる消臭設計"

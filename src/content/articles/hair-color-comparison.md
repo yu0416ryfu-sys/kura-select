@@ -4,7 +4,7 @@ description: "ヘアボーテ・レフィーネ・KUROなど市販の白髪染�
 category: "hair-color"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-27"
 draft: false
 products:
   - rank: 1
@@ -38,7 +38,7 @@ products:
     capacity: "100g×2袋"
     pricePerUnit: "約7.9円/g"
     rating: 4.42
-    reviewCount: 3192
+    reviewCount: 3193
     features:
       - "化粧品（染毛料）のヘナ粉末。100g×2袋の初回限定セット"
       - "ナチュラル・インディゴ・ブラウン・ダークブラウンの4種類"
@@ -130,7 +130,7 @@ products:
     capacity: "350g"
     pricePerUnit: "約16円/g"
     rating: 4.29
-    reviewCount: 3287
+    reviewCount: 3290
     features:
       - "シャンプー・トリートメント・白髪染めを1本にしたクリームシャンプー（350g）"
       - "塩基性染料・HC染料に炭を配合（成分表示）"
@@ -185,8 +185,8 @@ products:
     price: 17424
     capacity: "3個"
     pricePerUnit: "約5808円/個"
-    rating: 4.53
-    reviewCount: 1784
+    rating: 4.52
+    reviewCount: 1786
     features:
       - "KUROクリームシャンプー400gの3本セット（メーカー公式店）"
       - "黒3本・茶3本・黒2本と茶1本・茶2本と黒1本の4通りから選べる"

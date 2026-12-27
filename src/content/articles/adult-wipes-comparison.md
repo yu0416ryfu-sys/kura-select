@@ -4,7 +4,7 @@ description: "介護用・大人用おしりふきのおすすめ9選を1枚あ�
 category: "adult-wipes"
 publishedAt: "2026-07-10"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-27"
 draft: false
 products:
   - rank: 1
@@ -150,8 +150,8 @@ products:
     price: 1056
     capacity: "60枚×3袋（180枚）"
     pricePerUnit: "約5.9円/枚"
-    rating: 4.5
-    reviewCount: 2
+    rating: 4.67
+    reviewCount: 3
     features:
       - "パイル&メッシュ構造の超大判シート"
       - "厚手でしっかり拭ける設計"

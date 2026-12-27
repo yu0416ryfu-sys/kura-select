@@ -4,7 +4,7 @@ description: "サントリー・アサヒ・エビアンなど人気の天然水
 category: "mineral-water"
 publishedAt: "2026-05-23"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-27"
 draft: false
 products:
   - rank: 1
@@ -71,7 +71,7 @@ products:
     capacity: "500mL×24本（12L）"
     pricePerUnit: "約109円/L"
     rating: 4.69
-    reviewCount: 2726
+    reviewCount: 2729
     features:
       - "飲み切りやすい500mLサイズ・24本入り"
       - "楽天市場限定販売のオリジナル天然水"
@@ -90,9 +90,9 @@ products:
   - rank: 4
     name: "いろはす 天然水 ラベルレス"
     brand: "コカコーラ（いろはす）"
-    price: 1870
+    price: 1956
     capacity: "2L×8本（16L）"
-    pricePerUnit: "約117円/L"
+    pricePerUnit: "約122円/L"
     rating: 2.5
     reviewCount: 2
     features:

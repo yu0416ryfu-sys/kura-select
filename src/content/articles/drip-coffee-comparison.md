@@ -4,7 +4,7 @@ description: "1杯用のドリップコーヒー（ドリップバッグ）の�
 category: "drip-coffee"
 publishedAt: "2026-12-02"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-27"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 3697
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
-    rating: 4.66
-    reviewCount: 548
+    rating: 4.65
+    reviewCount: 551
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -82,7 +82,7 @@ products:
       - "以前より香りや味が変わったという声がある"
     recommendedFor: "苦味のあるブレンドを2種類、交互に飲みたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00powbn.3rdw6530.g00powbn.3rdw79a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fdp-clbg200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10005067%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/thum/thum3/dp-clbg100_t_00.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/slt/deal/10/dp-clbg100_t_00.jpg?_ex=128x128"
     genreId: "506539"
   - rank: 4
     name: "加藤珈琲店 グァテマラ100% ドリップバッグコーヒー"
@@ -113,7 +113,7 @@ products:
     capacity: "120袋（1袋8g）"
     pricePerUnit: "約53円/袋"
     rating: 4.38
-    reviewCount: 216
+    reviewCount: 217
     features:
       - "1袋8gの極細挽きで、名称はレギュラーコーヒー（粉）"
       - "賞味期間は製造日から19ヵ月と表示"

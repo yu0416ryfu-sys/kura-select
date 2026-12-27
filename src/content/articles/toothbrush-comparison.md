@@ -4,7 +4,7 @@ description: "歯ブラシを1本あたりのコストで徹底比較。Shu&Shu�
 category: "toothpaste"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-27"
 products:
   - rank: 1
     name: "FEED Shu&Shu 大人用歯ブラシアソート 20本 M"
@@ -35,7 +35,7 @@ products:
     capacity: "50本"
     pricePerUnit: "約73円/本"
     rating: 4.66
-    reviewCount: 1364
+    reviewCount: 1365
     features:
       - "歯ブラシ本体または電動歯ブラシ"
       - "まとめ買いしやすい本数"
@@ -180,8 +180,8 @@ products:
     price: 2877
     capacity: "10本"
     pricePerUnit: "約288円/本"
-    rating: 4.76
-    reviewCount: 25
+    rating: 4.77
+    reviewCount: 26
     features:
       - "歯科専売のDENT.EX システマシリーズ"
       - "コンパクトヘッドで奥歯まで届きやすい"

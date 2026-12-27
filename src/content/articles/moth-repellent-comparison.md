@@ -4,7 +4,7 @@ description: "クローゼット用・引き出し用の衣類防虫剤を1個�
 category: "moth-repellent"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2026-12-27"
 products:
   - rank: 1
     name: "ムシューダ 1年間有効 防虫剤 引き出し・衣装ケース用 32個入×2箱セット"
@@ -46,8 +46,8 @@ products:
     price: 2640
     capacity: "32個×3箱"
     pricePerUnit: "約28円/個"
-    rating: 4.67
-    reviewCount: 92
+    rating: 4.68
+    reviewCount: 93
     features:
       - "3箱セットで大量の引き出し・衣装ケースをまとめてカバー"
       - "1年間有効でシーズン交換の手間を最小化"
@@ -284,8 +284,8 @@ products:
     price: 1628
     capacity: "3個×2"
     pricePerUnit: "約271円/個"
-    rating: 4.74
-    reviewCount: 144
+    rating: 4.73
+    reviewCount: 145
     features:
       - "有効期間1年で年1回の交換でOK"
       - "衣類への移り香防止処方"
