@@ -41,38 +41,27 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_nk85293"
         available: true
   - rank: 2
-    name: "いち髪 ヘアマスク 200g"
-    brand: "クラシエ（いち髪）"
-    price: 1000
-    capacity: "200g"
-    pricePerUnit: "約5.0円/g"
-    rating: 4.89
-    reviewCount: 28
+    name: "フィーノ プレミアムタッチ 濃厚美容液ヘアマスク 230g"
+    brand: "ファイントゥデイ（フィーノ）"
+    price: 1018
+    capacity: "230g"
+    pricePerUnit: "約4.4円/g"
+    rating: 4.67
+    reviewCount: 3
     features:
-      - "米ぬか・山椿など和の保湿成分配合"
-      - "日本の水・日本人の髪に合わせた処方"
-      - "なめらかな指通りと自然なツヤを実現"
+      - "6種の美容液成分を配合した、特に傷んだ髪用のマスク"
+      - "週1〜2回の集中トリートメントタイプ"
+      - "1回の目安はセミロングでティースプーン2杯程度"
     pros:
-      - "和成分配合でしっとりまとまる仕上がり"
-      - "日本人の髪質に最適化された処方"
-      - "いち髪シリーズとの相性が良く統一ケアが可能"
+      - "すぐにすすいでもよく、置き時間を取れない日も使える"
+      - "髪の傷んだ部分を中心に使え、手入れの的を絞りやすい"
+      - "洗い流すタイプで、シャンプー後の手入れに組み込みやすい"
     cons:
-      - "強いダメージへの即効性はフィーノに劣る"
-      - "1g単価はLUXより高め"
-    recommendedFor: "和成分・自然派ケアにこだわる方・しっとりまとまる仕上がりを好む方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4901417618795-today%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F11969571%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/2020a/4901417618795.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frich0808store%2Fap-4901417618795.html"
-        matchStatus: "matched"
-        updatedAt: "2026-10-14"
-        price: 1488
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rich0808store_ap-4901417618795"
-        available: true
-        rating: 0
-        reviewCount: 0
+      - "毎日使用タイプではなく週1〜2回の集中ケア向け"
+      - "ヘビーな使用感のため細い髪は重くなりすぎることがある"
+    recommendedFor: "カラー・パーマのダメージを集中ケアしたい方・サロン品質を求める方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4550516493583%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11363123%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/583/4550516493583.jpg?_ex=128x128"
     genreId: "210695"
   - rank: 3
     name: "ダイアン パワートリートメントマスク 本体"
@@ -109,6 +98,40 @@ products:
         available: true
     genreId: "210695"
   - rank: 4
+    name: "いち髪 ヘアマスク 200g"
+    brand: "クラシエ（いち髪）"
+    price: 1155
+    capacity: "200g"
+    pricePerUnit: "約5.8円/g"
+    rating: 4.5
+    reviewCount: 16
+    features:
+      - "コメヌカ油などの「純・和草プレミアムオイル」を配合"
+      - "日本の水・日本人の髪に合わせた処方"
+      - "なめらかな指通りと自然なツヤを実現"
+    pros:
+      - "和成分配合でしっとりまとまる仕上がり"
+      - "日本人の髪質に最適化された処方"
+      - "いち髪シリーズとの相性が良く統一ケアが可能"
+    cons:
+      - "強いダメージへの即効性はフィーノに劣る"
+      - "1g単価はLUXより高め"
+    recommendedFor: "和成分・自然派ケアにこだわる方・しっとりまとまる仕上がりを好む方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901417618795%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10950718%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/795/4901417618795.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frich0808store%2Fap-4901417618795.html"
+        matchStatus: "matched"
+        updatedAt: "2026-10-14"
+        price: 1488
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/rich0808store_ap-4901417618795"
+        available: true
+        rating: 0
+        reviewCount: 0
+    genreId: "210695"
+  - rank: 5
     name: "BC クア カラースペシフィック ヘアマスク 500g"
     brand: "シュワルツコフ"
     price: 4048
@@ -131,7 +154,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qklvn.3rdw6cc2.g00qklvn.3rdw7141/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fymura7200%2Fschwarzkopf-kur-clsphm500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fymura7200%2Fi%2F10009582%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ymura7200/cabinet/schwrzkopf/schwarzkopf-spc8.jpg?_ex=128x128"
     genreId: "210695"
-  - rank: 5
+  - rank: 6
     name: "ケラスターゼ DP フォンダン オレオリラックス 200mL"
     brand: "ケラスターゼ"
     price: 4400
@@ -165,7 +188,7 @@ products:
         rating: 4.69
         reviewCount: 45
     genreId: "210695"
-  - rank: 6
+  - rank: 7
     name: "スペシャルトリートメント マスク オレオ リラックス 200mL"
     brand: "ケラスターゼ"
     price: 7040
@@ -188,7 +211,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tnoan.3rdw67ba.g00tnoan.3rdw7286/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkerastase-varie%2Fdp-masqor_200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkerastase-varie%2Fi%2F10000002%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kerastase-varie/cabinet/thumbna/dp-masqor_200/2.jpg?_ex=128x128"
     genreId: "210695"
-  - rank: 7
+  - rank: 8
     name: "オルナオーガニック ヘアトリートメント 180g"
     brand: "ALLNA ORGANIC（イルミルド）"
     price: 2380
@@ -211,7 +234,7 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/coupon/905b07gkxh2ss-20.jpg?_ex=128x128"
     priceMax: 4760
     genreId: "210695"
-  - rank: 8
+  - rank: 9
     name: "クイーンズバスルーム システムトリートメント Step1 Step2 各240g×2"
     brand: "クイーンズバスルーム"
     price: 6600
@@ -234,29 +257,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/que-bath/cabinet/10259420/imgrc0089577437.jpg?_ex=128x128"
     priceMax: 13200
     genreId: "210695"
-  - rank: 9
-    name: "フィーノ プレミアムタッチ 浸透美容液ヘアマスク 230g"
-    brand: "ファイントゥデイ（フィーノ）"
-    price: 2340
-    capacity: "-"
-    pricePerUnit: "-"
-    rating: 5
-    reviewCount: 11
-    features:
-      - "7種の美容液成分配合で傷んだ髪を集中補修"
-      - "週1〜2回の集中トリートメントタイプ"
-      - "230gの大容量でコスパが良い"
-    pros:
-      - "楽天市場ランキング上位の人気No.1トリートメント"
-      - "1回使うだけでサロン帰りのようなツヤと指通りを実感"
-      - "コスパと効果のバランスが最高水準"
-    cons:
-      - "毎日使用タイプではなく週1〜2回の集中ケア向け"
-      - "ヘビーな使用感のため細い髪は重くなりすぎることがある"
-    recommendedFor: "カラー・パーマのダメージを集中ケアしたい方・サロン品質を求める方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t3jpn.3rdw65f5.g00t3jpn.3rdw7f69/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F2873936011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamada-denki%2Fi%2F10607476%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000343/2873936011.jpg?_ex=128x128"
-    genreId: "210716"
 tags:
   - "ヘアトリートメント おすすめ"
   - "ヘアマスク コスパ"
@@ -285,9 +285,9 @@ faqs:
 
 | 用途 | 候補 | 見るポイント |
 |------|------|--------------|
-| 市販系で続けやすい | [いち髪 ヘアマスク 200g](#product-2) | 単価が手頃で週数回のケアに取り入れやすい |
+| 市販系で続けやすい | [いち髪 ヘアマスク 200g](#product-4) | 単価が手頃で週数回のケアに取り入れやすい |
 | ダメージケア重視 | [ダイアン パワートリートメントマスク](#product-3) | カラー・ブリーチ後のケア候補 |
-| 大容量のサロン系を選びたい | [BC クア カラースペシフィック ヘアマスク](#product-4) | 500gの大容量で継続しやすい |
+| 大容量のサロン系を選びたい | [BC クア カラースペシフィック ヘアマスク](#product-5) | 500gの大容量で継続しやすい |
 
 シャンプーやコンディショナーも合わせて見直すなら、[シャンプーのコスパ比較](/articles/shampoo-comparison/) と [コンディショナーのコスパ比較](/articles/conditioner-comparison/) も参考になります。
 
