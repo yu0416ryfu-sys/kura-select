@@ -2,7 +2,7 @@
 title: "トイレットペーパー シングル コスパ最強ランキング【2026年版】おすすめ9選"
 description: "シングルのトイレットペーパーを1mあたりの単価で徹底比較。長尺・芯なし・まとめ買い・箱買いの人気9選をコスパ最強ランキングで紹介。選び方のポイントも解説します。"
 category: "toilet-paper"
-publishedAt: "2024-11-01"
+publishedAt: "2026-04-29"
 articleType: "comparison"
 updatedAt: "2026-12-29"
 products:

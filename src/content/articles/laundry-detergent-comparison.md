@@ -2,7 +2,7 @@
 title: "洗濯洗剤 おすすめ10選【2026年版】液体・粉末徹底比較｜ジェルボールとの違い・部屋干し対応"
 description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？人気10選を1回分の使用量で比べる方法と、部屋干しの抗菌表示・すすぎ1回・自動投入の可否での選び分けを解説。ジェルボールとの違いや使用期限も整理しました。価格は毎週自動更新。"
 category: "laundry-detergent"
-publishedAt: "2024-11-15"
+publishedAt: "2026-04-29"
 articleType: "comparison"
 updatedAt: "2026-12-29"
 products:

@@ -1,8 +1,15 @@
 ---
+import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Container from "../components/layout/Container.astro";
 import JsonLd from "../components/seo/JsonLd.astro";
 import { SITE, url } from "../lib/site";
+import { countArticlesByCategory } from "../lib/featured-categories";
+
+// 記事数は手で書かず、ビルドのたびに数える（/sitemap/ と同じく draft だけを除く）
+const publicArticles = (await getCollection("articles")).filter((article) => !article.data.draft);
+const articleCount = publicArticles.length;
+const categoryCount = countArticlesByCategory(publicArticles).size;
 
 const profileImageUrl = `${SITE.url}/images/profile.jpg`;
 
@@ -30,7 +37,7 @@ const jsonLdData = [
 
 <BaseLayout
   title="このサイトについて｜運営者情報と単位価格で比較する方法"
-  description="「結局どれが一番お得？」の答えを単位価格で出すサイトです。運営者は30代専業主婦のゆきんこ。2024年11月開設、現在100本以上の比較記事を掲載。毎週月曜を目安に楽天APIで価格を更新しています。"
+  description="「結局どれが一番お得？」の答えを単位価格で出すサイトです。運営者は30代専業主婦のゆきんこ。2026年4月開設、現在100本以上の記事を掲載。週1回以上を目安に、楽天APIで価格を更新しています。"
 >
   <JsonLd slot="head" data={jsonLdData} />
 
@@ -38,7 +45,7 @@ const jsonLdData = [
     <h1 class="text-2xl md:text-3xl font-bold text-[var(--color-text)] mb-2">
       このサイトについて
     </h1>
-    <p class="text-sm text-[var(--color-text-sub)] mb-10">最終更新日: 2026年8月</p>
+    <p class="text-sm text-[var(--color-text-sub)] mb-10">最終更新日: 2026年12月</p>
 
     <div class="space-y-10 text-[var(--color-text)] leading-relaxed">
 
@@ -57,7 +64,7 @@ const jsonLdData = [
           そこで気になったのが、<strong>単位あたりの価格</strong>です。大容量だから安いと思って買ったら、実は1枚あたりは割高だった——そんな経験、ありませんか？「まとめ買いセール」の表示を見ても、他の商品と本当に比べられているのか自信が持てない。
         </p>
         <p>
-          「単位あたりのコスパで並べたら、どれが一番お得なんだろう？」という疑問を自分で解決したくて、2024年11月に暮らセレクトを開設しました。30代の専業主婦として、毎日の買い物をもう少し賢くしたい——そのシンプルな動機が出発点です。
+          「単位あたりのコスパで並べたら、どれが一番お得なんだろう？」という疑問を自分で解決したくて、2026年4月に暮らセレクトを開設しました。30代の専業主婦として、毎日の買い物をもう少し賢くしたい——そのシンプルな動機が出発点です。
         </p>
       </section>
 
@@ -71,8 +78,8 @@ const jsonLdData = [
             <ul class="space-y-2 text-sm text-[var(--color-text-sub)]">
               <li>単位あたり価格（1枚・1g・1ml・1m など）でのコスパ比較</li>
               <li>楽天市場の主要商品を横並びで比較</li>
-              <li>毎週月曜を目安に楽天APIで価格を更新（購入前にリンク先で最終確認を）</li>
-              <li>現在115本・82カテゴリで、幅広い日用品をカバー（2026年8月時点）</li>
+              <li>週1回以上を目安に、楽天APIで価格を更新（購入前にリンク先で最終確認を）</li>
+              <li>現在{articleCount}本・{categoryCount}カテゴリで、幅広い日用品をカバー</li>
             </ul>
           </div>
           <div class="bg-[var(--color-surface)] border border-[var(--color-border)] rounded-xl p-5">
@@ -107,7 +114,7 @@ const jsonLdData = [
           <div>
             <h3 class="font-semibold mb-2">価格データの取得方法</h3>
             <p class="text-[var(--color-text-sub)] text-sm">
-              価格は<strong>楽天ウェブサービスAPI</strong>を通じて取得し、<strong>毎週月曜を目安に自動更新</strong>しています。ただし、更新タイミングやセール・値上がりの反映遅れにより、実際の価格と異なる場合があります。必ず購入前に各商品ページで最新価格をご確認ください。
+              価格は<strong>楽天ウェブサービスAPI</strong>を通じて取得し、<strong>週1回以上を目安に更新</strong>しています。ただし、更新タイミングやセール・値上がりの反映遅れにより、実際の価格と異なる場合があります。必ず購入前に各商品ページで最新価格をご確認ください。
             </p>
           </div>
 
@@ -162,7 +169,7 @@ const jsonLdData = [
           </div>
           <div>
             <p class="font-bold text-lg mb-1 text-[var(--color-text)]">ゆきんこ</p>
-            <p class="text-sm text-[var(--color-text-sub)] mb-3">30代・専業主婦 ／ 2024年11月よりサイト運営</p>
+            <p class="text-sm text-[var(--color-text-sub)] mb-3">30代・専業主婦 ／ 2026年4月よりサイト運営</p>
             <p class="text-sm leading-relaxed mb-3 text-[var(--color-text)]">
               子どもが生まれてから日用品の消費ペースが一気に増えて、「結局どれが一番お得なんだろう？」と
               悩むことが増えました。まとめ買いをしても本当に安かったのか分からないのがずっと気になっていて、
@@ -197,11 +204,11 @@ const jsonLdData = [
           </div>
           <div class="py-3 grid grid-cols-3 gap-2">
             <dt class="font-semibold text-[var(--color-text-sub)] col-span-1">開設日</dt>
-            <dd class="col-span-2">2024年11月</dd>
+            <dd class="col-span-2">2026年4月</dd>
           </div>
           <div class="py-3 grid grid-cols-3 gap-2">
             <dt class="font-semibold text-[var(--color-text-sub)] col-span-1">掲載記事数</dt>
-            <dd class="col-span-2">115本・82カテゴリ（2026年8月時点）</dd>
+            <dd class="col-span-2">{articleCount}本・{categoryCount}カテゴリ</dd>
           </div>
           <div class="py-3 grid grid-cols-3 gap-2">
             <dt class="font-semibold text-[var(--color-text-sub)] col-span-1">お問い合わせ</dt>
