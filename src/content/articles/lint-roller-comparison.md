@@ -38,17 +38,17 @@ products:
     rating: 4.87
     reviewCount: 30
     features:
-      - "カーペットや衣類のホコリ取りに使える"
-      - "本体または替えテープとして選べる"
-      - "日常掃除に取り入れやすい"
+      - "フローリング・畳・カーペット・ビニール床に使えるスペアテープ"
+      - "幅160mm・紙管内径38mm、50周巻の3巻入りを6袋セット"
+      - "カットしやすい山型カットと、めくり位置がわかるライン入り"
     pros:
-      - "手軽に掃除できる"
-      - "ペット毛や髪の毛対策に向く"
-      - "ストックしやすい"
+      - "床に貼りつきにくい2層構造で、部屋ごとにテープを替えずに使いやすい"
+      - "まとめ買いで買い足しの回数を減らせる"
+      - "日本製で、メーカー公式ショップから買える"
     cons:
-      - "対応サイズの確認が必要"
-      - "床材によって使い分けが必要"
-    recommendedFor: "粘着クリーナーを本体・替えテープで比較したい方"
+      - "本体は付かないため、幅160mmに対応する本体が必要"
+      - "毛足の長いじゅうたんには使えない"
+    recommendedFor: "フローリングもカーペットも1種類のテープで掃除したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406020464-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000004%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/20261201-1.jpg?_ex=128x128"
     genreId: "567230"
@@ -129,17 +129,17 @@ products:
     rating: 4.71
     reviewCount: 35
     features:
-      - "カーペットや衣類のホコリ取りに使える"
-      - "本体または替えテープとして選べる"
-      - "日常掃除に取り入れやすい"
+      - "床用に柄が伸び縮みする本体"
+      - "高さ約91〜112.5cmで調節できる"
+      - "ケース一体型で重さは約407g"
     pros:
-      - "手軽に掃除できる"
+      - "立ったまま床を掃除しやすい"
+      - "ケース一体型なので、そのまま掃除を始められる"
       - "ペット毛や髪の毛対策に向く"
-      - "ストックしやすい"
     cons:
-      - "対応サイズの確認が必要"
-      - "床材によって使い分けが必要"
-    recommendedFor: "粘着クリーナーを本体・替えテープで比較したい方"
+      - "替えテープの対応サイズが出品ページに書かれておらず、確認が必要"
+      - "ハンディタイプより収納場所を取る"
+    recommendedFor: "かがまずに床を掃除できる本体を探している方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u7mtn.3rdw60c8.g00u7mtn.3rdw7b25/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhihirose%2F090102024522831996070%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhihirose%2Fi%2F10015591%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hihirose/cabinet/11747284/4522831996070_01.jpg?_ex=128x128"
     genreId: "567230"
@@ -152,17 +152,17 @@ products:
     rating: 4.8
     reviewCount: 5
     features:
-      - "カーペットや衣類のホコリ取りに使える"
-      - "本体または替えテープとして選べる"
-      - "日常掃除に取り入れやすい"
+      - "カーペット用の強粘着スペアテープ（3巻入り）"
+      - "テープの紙に抗菌加工（床を除菌するものではない）"
+      - "幅160mm・紙管内径38mm、カットしやすい山型カット"
     pros:
-      - "手軽に掃除できる"
-      - "ペット毛や髪の毛対策に向く"
-      - "ストックしやすい"
+      - "スジ塗りの強粘着でカーペットのゴミを取りやすい"
+      - "ミシン目をずらしてあり、2枚めくれしにくい"
+      - "1袋から試しやすい"
     cons:
-      - "対応サイズの確認が必要"
-      - "床材によって使い分けが必要"
-    recommendedFor: "粘着クリーナーを本体・替えテープで比較したい方"
+      - "フローリングや畳には貼りつくため使えない"
+      - "本体は付かないため、幅160mmに対応する本体が必要"
+    recommendedFor: "カーペット中心の部屋で、強粘着のスペアテープを1袋から試したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406022581-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000042%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/compass1726808768.jpg?_ex=128x128"
     genreId: "567230"
@@ -175,17 +175,16 @@ products:
     rating: 0
     reviewCount: 0
     features:
-      - "カーペットや衣類のホコリ取りに使える"
       - "幅160mmの各社共通サイズの替えテープが使える、ケース付きの本体"
-      - "日常掃除に取り入れやすい"
+      - "レッドドットデザイン賞を受賞したデザイン"
+      - "ホワイトとブラックの2色"
     pros:
-      - "手軽に掃除できる"
-      - "ペット毛や髪の毛対策に向く"
-      - "ストックしやすい"
+      - "出したままでも部屋になじみやすい"
+      - "棚やラックに置いて、気づいたときに使いやすい"
     cons:
-      - "対応サイズの確認が必要"
-      - "床材によって使い分けが必要"
-    recommendedFor: "粘着クリーナーを本体・替えテープで比較したい方"
+      - "替えテープは「各社共通」の表記がある商品を選ぶ必要がある"
+      - "柄が短く、広い床を立ったまま掃除するのには向かない"
+    recommendedFor: "出したままにできるデザインの本体を選びたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tgjxn.3rdw6f0e.g00tgjxn.3rdw70fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frikeizakka%2Fsrs-cr001-cr002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frikeizakka%2Fi%2F10003856%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rikeizakka/cabinet/07089752/sarasa/interior/3_000000000130.jpg?_ex=128x128"
     genreId: "567230"
