@@ -4,7 +4,7 @@ description: "紙コップ・紙皿など使い捨て食器のおすすめ10選�
 category: "disposable-tableware"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -237,11 +237,11 @@ products:
   - rank: 8
     name: "フジナップ ペーパープレート 13cm 業務用 2400枚"
     brand: "フジナップ"
-    price: 10626
+    price: 11088
     capacity: "2400枚"
-    pricePerUnit: "約4.4円/枚"
-    rating: 5
-    reviewCount: 4
+    pricePerUnit: "約4.6円/枚"
+    rating: 0
+    reviewCount: 0
     features:
       - "直径13cmのコンパクトな取り皿サイズ"
       - "パルプ100%素材のペーパープレート"
@@ -254,8 +254,8 @@ products:
       - "ケース購入のため初期費用と保管場所が必要"
       - "メイン料理を盛るには小さめのサイズ"
     recommendedFor: "小さめの取り皿をまとめて使いたい方・屋外イベントで使う方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6mcn.3rdw6191.g00r6mcn.3rdw73f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffujix-sizai%2F215400%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffujix-sizai%2Fi%2F10000836%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/fujix-sizai/cabinet/shohin02/215400.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qzpon.3rdw630b.g00qzpon.3rdw77ae/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanseidou%2F215400%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanseidou%2Fi%2F10023091%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sanseidou/cabinet/03222026/11489910/imgrc0096998864.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

@@ -14,7 +14,7 @@ products:
     capacity: "100袋（1袋7g）"
     pricePerUnit: "約37円/袋"
     rating: 4.66
-    reviewCount: 555
+    reviewCount: 557
     features:
       - "直火焙煎の深煎りブレンドで、苦味とキレのある味わい"
       - "フックではなく、サイドの厚紙を左右に広げてカップに掛ける"
@@ -162,39 +162,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/yukariya-enya_agf-drip-special100"
         available: true
   - rank: 7
-    name: "モンカフェ プレミアムブレンド"
-    brand: "片岡物産"
-    price: 2484
-    capacity: "30袋"
-    pricePerUnit: "約83円/袋"
-    rating: 4.82
-    reviewCount: 22
-    features:
-      - "スペシャルティグレード豆を使用し、コロンビアとブラジルの豆が80%以上"
-      - "果実味のある甘さと酸味のブレンド"
-      - "引っかけやすく注ぎやすいと表示した個包装"
-    pros:
-      - "マイルドで、カップに引っかけやすいという声"
-      - "1日1〜2杯ならちょうど使い切れる袋数という声"
-    cons:
-      - "1袋の粉の量が商品ページに書かれていない"
-      - "送料無料の条件に届かないと送料がかかる"
-    recommendedFor: "まず少ない袋数で試し、酸味のある味が合うか確かめたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901305213422%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11131610%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/422/4901305213422.jpg?_ex=128x128"
-    genreId: "506539"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6646891.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-16"
-        price: 2283
-        rating: 0
-        reviewCount: 2
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6646891"
-        available: true
-  - rank: 8
     name: "小川珈琲店 小川プレミアムブレンド ドリップコーヒー"
     brand: "小川珈琲"
     price: 4136
@@ -226,6 +193,39 @@ products:
         rating: 4.61
         reviewCount: 64
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6608381"
+        available: true
+  - rank: 8
+    name: "モンカフェ プレミアムブレンド"
+    brand: "片岡物産"
+    price: 2682
+    capacity: "30袋"
+    pricePerUnit: "約89円/袋"
+    rating: 4.4
+    reviewCount: 10
+    features:
+      - "スペシャルティグレード豆を使用し、コロンビアとブラジルの豆が80%以上"
+      - "果実味のある甘さと酸味のブレンド"
+      - "引っかけやすく注ぎやすいと表示した個包装"
+    pros:
+      - "マイルドで、カップに引っかけやすいという声"
+      - "1日1〜2杯ならちょうど使い切れる袋数という声"
+    cons:
+      - "1袋の粉の量が商品ページに書かれていない"
+      - "送料無料の条件に届かないと送料がかかる"
+    recommendedFor: "まず少ない袋数で試し、酸味のある味が合うか確かめたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901305213422%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10020831%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/422/4901305213422.jpg?_ex=128x128"
+    genreId: "506539"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F6646891.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-16"
+        price: 2283
+        rating: 0
+        reviewCount: 2
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_6646891"
         available: true
 tags:
   - "ドリップコーヒー おすすめ"

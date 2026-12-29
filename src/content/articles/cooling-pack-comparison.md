@@ -4,7 +4,7 @@ description: "繰り返し使えるステンレス製・ハードタイプの保
 category: "cooling-pack"
 publishedAt: "2026-05-24"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2026-12-29"
 products:
   - rank: 1
     name: "HUGEL 氷点下保冷剤 急速凍結タイプ Mサイズ HHK-M"
@@ -241,8 +241,8 @@ products:
       - "サイズや対応条件は購入前に確認したい"
       - "価格や在庫は更新時点で変わる可能性がある"
     recommendedFor: "選択肢を増やして用途に合う商品を比較したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00svmtn.3rdw6312.g00svmtn.3rdw778e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmecu%2Fshock-hl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmecu%2Fi%2F10003501%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mecu/cabinet/photo/point/new01/shock-hl.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00up95n.3rdw6c18.g00up95n.3rdw7fb9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcampmarket%2Fcooler-shock-h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcampmarket%2Fi%2F10000076%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/campmarket/cabinet/11810315/13522836/imgrc0104433063.jpg?_ex=128x128"
     priceMax: 1540
     genreId: "568877"
   - rank: 9

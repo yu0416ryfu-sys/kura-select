@@ -112,9 +112,9 @@ products:
   - rank: 4
     name: "キズリバテープ ウレタンタイプ 伸縮自在 ST60 60枚"
     brand: "キズリバテープ（共立薬品工業）"
-    price: 555
+    price: 438
     capacity: "60枚"
-    pricePerUnit: "約9.3円/枚"
+    pricePerUnit: "約7.3円/枚"
     rating: 5
     reviewCount: 1
     features:
@@ -129,8 +129,8 @@ products:
       - "薬剤入りパッドが合わない人には無薬タイプの方が向く"
       - "大量に常備したい場合は100枚入りの方が単価を抑えやすい"
     recommendedFor: "関節に貼ることが多く、伸びるタイプを中容量で試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F103-4987059002680%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F12405357%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/vic202202/4987059002680.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r2wen.3rdw6cec.g00r2wen.3rdw7a93/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokunou%2F4987059002680%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokunou%2Fi%2F10001767%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/sokunou/cabinet/img16/4987059002680.jpg?_ex=128x128"
     genreId: "568428"
     offers:
       - provider: "yahoo"

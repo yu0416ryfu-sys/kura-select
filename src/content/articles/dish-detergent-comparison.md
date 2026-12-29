@@ -179,10 +179,10 @@ products:
   - rank: 6
     name: "ジョイ プロフェッショナル 除菌ジョイコンパクト 業務用 4L"
     brand: "P&G（ジョイ）"
-    price: 2810
+    price: 2720
     capacity: "4L"
-    rating: 4.43
-    reviewCount: 40
+    rating: 4.71
+    reviewCount: 7
     features:
       - "コンパクト処方で少量でもよく落ちる"
       - "食洗機非対応・手洗い専用設計"
@@ -195,8 +195,8 @@ products:
       - "キュキュットより若干価格が高め"
       - "香りが強めと感じる方も"
     recommendedFor: "洗浄力最優先の方・油の多い料理をする方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rqlbn.3rdw622d.g00rqlbn.3rdw72ca/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-home%2F7269456%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-home%2Fi%2F10092406%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/k-home/cabinet/06135991/09344783/7269456.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4902430493123%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F11979483%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/renewal02/4902430493123.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"
@@ -209,7 +209,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/takuhaibin_m7269456"
         available: true
     genreId: "216012"
-    pricePerUnit: "約0.70円/mL"
+    pricePerUnit: "約0.68円/mL"
   - rank: 7
     name: "キュキュット 業務用 4.5L"
     brand: "花王（キュキュット）"

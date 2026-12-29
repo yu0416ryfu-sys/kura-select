@@ -192,6 +192,29 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tealife-cafe/cabinet/drink/ceylon/97036_ice_thumb.jpg?_ex=128x128"
     genreId: "100351"
   - rank: 9
+    name: "トワイニング ティーバッグ ベストファイブ 50袋入"
+    brand: "トワイニング"
+    price: 1621
+    capacity: "50袋"
+    pricePerUnit: "約32円/袋"
+    rating: 4.67
+    reviewCount: 18
+    features:
+      - "アールグレイやダージリンなど、5種類の詰め合わせ"
+      - "種類ごとに、蒸らし時間の目安と合う飲み方を案内"
+      - "1袋ずつの個包装で、持ち運びにも使えると案内"
+    pros:
+      - "その日の気分で種類を選んで楽しめるという声が多い"
+      - "個包装なので、開けたときに香りが立つという声"
+      - "好みの種類を探してから、単品を買い足す使い方の声"
+    cons:
+      - "苦手な種類が入っていると、その分が余りやすい"
+      - "原材料に香料と柑橘の果皮があり、茶葉だけの紅茶を飲みたい人には合わない"
+    recommendedFor: "香りの違う紅茶を飲み比べたい人や、家族で好みが分かれる家庭"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4901305126142%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10019956%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/142/4901305126142.jpg?_ex=128x128"
+    genreId: "100351"
+  - rank: 10
     name: "アーマッドティー イングリッシュブレックファースト 40袋"
     brand: "アーマッドティー"
     price: 1300
@@ -214,29 +237,6 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rwmtn.3rdw695d.g00rwmtn.3rdw75c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediafan%2Fpoint0501-3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediafan%2Fi%2F10008888%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/mediafan/cabinet/point/img001/img003/imgrc0120565258.jpg?_ex=128x128"
     genreId: "201439"
-  - rank: 10
-    name: "トワイニング ティーバッグ ベストファイブ 50袋入"
-    brand: "トワイニング"
-    price: 1757
-    capacity: "50袋"
-    pricePerUnit: "約35円/袋"
-    rating: 4.58
-    reviewCount: 129
-    features:
-      - "アールグレイやダージリンなど、5種類の詰め合わせ"
-      - "種類ごとに、蒸らし時間の目安と合う飲み方を案内"
-      - "1袋ずつの個包装で、持ち運びにも使えると案内"
-    pros:
-      - "その日の気分で種類を選んで楽しめるという声が多い"
-      - "個包装なので、開けたときに香りが立つという声"
-      - "好みの種類を探してから、単品を買い足す使い方の声"
-    cons:
-      - "苦手な種類が入っていると、その分が余りやすい"
-      - "原材料に香料と柑橘の果皮があり、茶葉だけの紅茶を飲みたい人には合わない"
-    recommendedFor: "香りの違う紅茶を飲み比べたい人や、家族で好みが分かれる家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rzxdn.3rdw6568.g00rzxdn.3rdw787c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4901305126142%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsoukaidrink%2Fi%2F10005982%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/soukaidrink/cabinet/142/4901305126142.jpg?_ex=128x128"
-    genreId: "100351"
 tags:
   - "紅茶 ティーバッグ おすすめ"
   - "紅茶 ティーバッグ コスパ"

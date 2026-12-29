@@ -4,17 +4,17 @@ description: "IH対応フライパンを26cm中心に7製品比較。軽量タ�
 category: "cooking-pot"
 publishedAt: "2026-06-06"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
     name: "アイリスオーヤマ スキレットコートパン IH対応 26cm"
     brand: "アイリスオーヤマ"
-    price: 2728
+    price: 3060
     capacity: "1個"
-    pricePerUnit: "約2728円/個"
-    rating: 4.67
-    reviewCount: 3
+    pricePerUnit: "約3060円/個"
+    rating: 4
+    reviewCount: 2
     features:
       - "IH・ガス火対応の26cmスキレット風フライパン"
       - "底厚設計で熱が伝わりやすい仕様"
@@ -27,8 +27,8 @@ products:
       - "一般的な軽量フライパンより重さを感じる場合がある"
       - "収納時は通常の浅型フライパンよりかさばりやすい"
     recommendedFor: "焼き物に使いやすいスキレット風タイプを探す方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tl2kn.3rdw67a7.g00tl2kn.3rdw7a79/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuyadenki%2F7422941010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsuyadenki%2Fi%2F10105958%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/matsuyadenki/cabinet/a07000385/7422941010.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pr3yn.3rdw6681.g00pr3yn.3rdw7485/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F520908%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10097484%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/jishahin25/520908.jpg?_ex=128x128"
     genreId: "215927"
   - rank: 2
     name: "アイリスオーヤマ ナチュかるフライパン IH対応 26cm"
