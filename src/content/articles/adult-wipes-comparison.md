@@ -4,7 +4,7 @@ description: "介護用・大人用おしりふきのおすすめ9選を1枚あ�
 category: "adult-wipes"
 publishedAt: "2026-07-10"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -47,8 +47,8 @@ products:
     price: 2980
     capacity: "72枚×10パック（720枚）"
     pricePerUnit: "約4.1円/枚"
-    rating: 4.59
-    reviewCount: 78
+    rating: 4.57
+    reviewCount: 79
     features:
       - "ヒアルロン酸配合の弱酸性シート"
       - "ノンアルコール・無香料で肌への刺激に配慮"

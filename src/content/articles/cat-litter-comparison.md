@@ -4,7 +4,7 @@ description: "猫砂を鉱物系・木炭系・おから系・紙系・木質ペ
 category: "cat-litter"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -48,7 +48,7 @@ products:
     capacity: "6.5L×8袋（52L）"
     pricePerUnit: "約99円/L"
     rating: 4.55
-    reviewCount: 2400
+    reviewCount: 2401
     features:
       - "国産再生紙由来の紙製猫砂"
       - "濡れると色が変わる変色機能付き"
@@ -241,7 +241,7 @@ products:
     capacity: "5L×4袋（20L）"
     pricePerUnit: "約170円/L"
     rating: 4.68
-    reviewCount: 2488
+    reviewCount: 2491
     features:
       - "ベントナイト鉱物系・固まるタイプの消臭猫砂"
       - "大手メーカーライオンによる消臭設計"
@@ -273,8 +273,8 @@ products:
     brand: "EVER CLEAN"
     price: 4997
     capacity: "6L×3箱（18L）"
-    rating: 4.66
-    reviewCount: 191
+    rating: 4.67
+    reviewCount: 192
     features:
       - "ベントナイト鉱物系・細粒タイプの固まる猫砂"
       - "正規輸入品で無香・芳香のバリエーションあり"

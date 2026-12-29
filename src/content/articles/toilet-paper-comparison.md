@@ -4,14 +4,14 @@ description: "シングルのトイレットペーパーを1mあたりの単価�
 category: "toilet-paper"
 publishedAt: "2024-11-01"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 products:
   - rank: 1
     name: "コアユース 無包装 シングル 芯なし"
     brand: "春日製紙"
-    price: 4825
+    price: 5135
     capacity: "170m×48ロール"
-    pricePerUnit: "約0.59円/m"
+    pricePerUnit: "約0.63円/m"
     rating: 4.61
     reviewCount: 853
     features:
@@ -46,8 +46,8 @@ products:
     price: 5440
     capacity: "170m×48ロール"
     pricePerUnit: "約0.67円/m"
-    rating: 4.52
-    reviewCount: 2094
+    rating: 4.53
+    reviewCount: 2095
     features:
       - "芯なしのロングタイプで交換の手間を減らしやすい"
       - "再生紙を使用した家庭用にも業務用にも使える仕様"
@@ -81,7 +81,7 @@ products:
     capacity: "150m×48ロール"
     pricePerUnit: "約0.71円/m"
     rating: 4.78
-    reviewCount: 1094
+    reviewCount: 1097
     features:
       - "太穴コアレスのシングルトイレットペーパー"
       - "再生紙を使用した長巻きタイプ"
@@ -171,7 +171,7 @@ products:
     capacity: "110m×45ロール"
     pricePerUnit: "約0.80円/m"
     rating: 4.72
-    reviewCount: 1120
+    reviewCount: 1122
     features:
       - "国産のシングルトイレットペーパー"
       - "個包装で保管時の衛生面に配慮しやすい"
@@ -206,7 +206,7 @@ products:
     capacity: "150m×36ロール"
     pricePerUnit: "約0.81円/m"
     rating: 4.63
-    reviewCount: 772
+    reviewCount: 773
     features:
       - "芯なしの長巻きシングルトイレットペーパー"
       - "個包装で分けて保管しやすい"

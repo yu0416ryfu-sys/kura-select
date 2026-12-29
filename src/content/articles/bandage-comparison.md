@@ -4,7 +4,7 @@ description: "絆創膏（ばんそうこう）のおすすめ8選を1枚あた�
 category: "bandage"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -47,8 +47,8 @@ products:
     price: 310
     capacity: "100枚"
     pricePerUnit: "約3.1円/枚"
-    rating: 4.42
-    reviewCount: 12
+    rating: 4.38
+    reviewCount: 13
     features:
       - "水に強い防水タイプの救急絆創膏"
       - "キズに貼り付きにくい特殊パッドを採用"

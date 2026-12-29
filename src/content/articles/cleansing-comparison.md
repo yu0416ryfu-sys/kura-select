@@ -4,7 +4,7 @@ description: "クレンジングを1mLあたりのコストで徹底比較。DHC
 category: "cleansing"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 products:
   - rank: 1
     name: "レステモ クレンジングオイル プロサイズ 480mL"
@@ -252,8 +252,8 @@ products:
     brand: "Anua"
     price: 2300
     capacity: "200mL"
-    rating: 4.69
-    reviewCount: 583
+    rating: 4.68
+    reviewCount: 584
     features:
       - "ドクダミエキスを配合したオイルタイプ（化粧品・韓国製）"
       - "本体・リフィル・セットから選べる（リフィルは使用期限が1年以上残ったものを発送）"

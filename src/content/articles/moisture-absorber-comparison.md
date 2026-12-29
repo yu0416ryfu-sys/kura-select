@@ -4,7 +4,7 @@ description: "除湿剤おすすめ9選を吸湿量1mLあたりの単価で徹�
 category: "moisture-absorber"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 products:
   - rank: 1
     name: "水とりぞうさん 除湿剤 3個入×15個セット（タンクタイプ）"
@@ -171,8 +171,8 @@ products:
     price: 1870
     capacity: "350mL×15個（5,250mL分）"
     pricePerUnit: "約0.36円/mL"
-    rating: 4.72
-    reviewCount: 50
+    rating: 4.73
+    reviewCount: 51
     features:
       - "容器に入れ替えて使う詰め替え用の薬剤袋"
       - "液がたまるタイプで交換時期が分かりやすい"

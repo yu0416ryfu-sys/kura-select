@@ -4,7 +4,7 @@ description: "食器用スポンジ・キッチンスポンジを1個あたり�
 category: "kitchen-sponge"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-29"
 products:
   - rank: 1
     name: "ダスキン 台所用スポンジ 抗菌タイプ 6個セット"
@@ -116,7 +116,7 @@ products:
     capacity: "10個"
     pricePerUnit: "約248円/個"
     rating: 4.82
-    reviewCount: 330
+    reviewCount: 331
     features:
       - "まとめ買い向けのキッチンスポンジ"
       - "シンプルな設計のスポンジ"
@@ -164,7 +164,7 @@ products:
       - "価格はページ確認が必要"
     recommendedFor: "デザイン性を重視する方・キッチンを楽しくコーディネートしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rbcon.3rdw6193.g00rbcon.3rdw7b41/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikaiteki-shop%2F10000528%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikaiteki-shop%2Fi%2F10010192%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikaiteki-shop/cabinet/10000528-1.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikaiteki-shop/cabinet/10000528-1228.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

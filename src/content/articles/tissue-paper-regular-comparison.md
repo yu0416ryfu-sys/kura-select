@@ -4,7 +4,7 @@ description: "普段使いのティッシュペーパーを1組あたりの価�
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -71,7 +71,7 @@ products:
     capacity: "200組×60箱（12,000組）"
     pricePerUnit: "約0.46円/組"
     rating: 4.8
-    reviewCount: 1629
+    reviewCount: 1630
     features:
       - "1箱400枚（200組）・5箱パック×12の60箱入り"
       - "シートサイズ198×206mm（2023年10月に198×216mmから変更）"
@@ -214,9 +214,9 @@ products:
   - rank: 9
     name: "クリネックス ティシュー 180組 5箱×12パック（60箱）"
     brand: "日本製紙クレシア（クリネックス）"
-    price: 6699
+    price: 6999
     capacity: "180組×5箱×12パック（60箱）"
-    pricePerUnit: "約0.62円/組"
+    pricePerUnit: "約0.65円/組"
     rating: 4.62
     reviewCount: 146
     features:

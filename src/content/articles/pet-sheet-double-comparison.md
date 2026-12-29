@@ -4,7 +4,7 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -77,9 +77,9 @@ products:
   - rank: 3
     name: "コスパがいいペットシーツ スーパーワイド"
     brand: "charm"
-    price: 5280
+    price: 5720
     capacity: "200枚"
-    pricePerUnit: "約26円/枚"
+    pricePerUnit: "約29円/枚"
     rating: 0
     reviewCount: 0
     features:
@@ -114,7 +114,7 @@ products:
     capacity: "スーパーワイド 100枚（25枚×4パック）"
     pricePerUnit: "約44円/枚"
     rating: 4.36
-    reviewCount: 1895
+    reviewCount: 1896
     features:
       - "約60×90cmの厚型、1枚約80g"
       - "全体吸収量の目安は約1200cc、目安体重は約25kgまで"
@@ -212,7 +212,7 @@ products:
     price: 3880
     capacity: "スーパーワイド 204枚"
     rating: 4.56
-    reviewCount: 15271
+    reviewCount: 15277
     features:
       - "薄型スーパーワイド204枚（同じページで厚型スーパーワイド104枚も選べる）"
       - "商品名に薄型は「1回使い切り」、厚型は「3回吸収」と表示"
@@ -233,7 +233,7 @@ products:
     price: 3680
     capacity: "60×60cm 300枚"
     rating: 4.42
-    reviewCount: 1588
+    reviewCount: 1590
     features:
       - "約60×60cmのスクエア形、1枚約30g、体重目安は約25kgまで"
       - "厚さ約0.5cmの薄型、6層構造"

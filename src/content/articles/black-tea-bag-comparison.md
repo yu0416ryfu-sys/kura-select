@@ -4,13 +4,13 @@ description: "紅茶ティーバッグのおすすめ10選を、1袋あたりの
 category: "black-tea-bag"
 articleType: "comparison"
 publishedAt: "2026-12-22"
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
     name: "日東紅茶 デイ＆デイ ティーバッグ 100袋"
     brand: "日東紅茶"
-    price: 1026
+    price: 1030
     capacity: "100袋"
     pricePerUnit: "約10円/袋"
     rating: 5
@@ -37,7 +37,7 @@ products:
     capacity: "100袋"
     pricePerUnit: "約11円/袋"
     rating: 4.66
-    reviewCount: 153
+    reviewCount: 155
     features:
       - "緑茶用の品種「やぶきた」を使った国産の和紅茶"
       - "お湯でも水出しでも使えると案内"
@@ -59,8 +59,8 @@ products:
     price: 1200
     capacity: "110袋"
     pricePerUnit: "約11円/袋"
-    rating: 4.54
-    reviewCount: 206
+    rating: 4.55
+    reviewCount: 207
     features:
       - "静岡県産の茶葉だけを使った国産紅茶"
       - "無漂白の立体的なテトラ型ティーバッグ"
@@ -77,29 +77,6 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/tea-agent/cabinet/black_tea/06201453/imgrc0119984059.jpg?_ex=128x128"
     genreId: "100351"
   - rank: 4
-    name: "八重撫子 国産紅茶 鹿児島県産 ティーバッグ 2.2g×100包"
-    brand: "八重撫子"
-    price: 1200
-    capacity: "100袋"
-    pricePerUnit: "約12円/袋"
-    rating: 4.65
-    reviewCount: 49
-    features:
-      - "鹿児島県産の茶葉を使った国産紅茶"
-      - "チャック付きのアルミ袋入り"
-      - "100℃のお湯でも淹れられるが、温度が高いと苦味が出ると案内"
-    pros:
-      - "渋みが少なく飲みやすいという声"
-      - "ミルクとも相性がよいという声"
-      - "袋にチャックがあり、別の容器に移さなくても使いやすい"
-    cons:
-      - "香りが弱く、紅茶らしくないと感じた人もいる"
-      - "商品ページに、保存方法と賞味期限の目安が見当たらない"
-    recommendedFor: "苦味やえぐみの少ない国産紅茶を、チャック付きの袋のまま使いたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rrlnn.3rdw6aa9.g00rrlnn.3rdw7458/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fherbsupple%2F20222000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fherbsupple%2Fi%2F10001417%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/herbsupple/cabinet/10675652/kagoshimatea_rakuten.jpg?_ex=128x128"
-    genreId: "100351"
-  - rank: 5
     name: "リプトン イエローラベル ティーバッグ 50包×3セット"
     brand: "リプトン"
     price: 1784
@@ -121,6 +98,29 @@ products:
     recommendedFor: "飲み慣れた定番の味を、ストレートにもミルクティーにも使いたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F618354%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11356201%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/354/618354.jpg?_ex=128x128"
+    genreId: "100351"
+  - rank: 5
+    name: "八重撫子 国産紅茶 鹿児島県産 ティーバッグ 2.2g×100包"
+    brand: "八重撫子"
+    price: 1300
+    capacity: "100袋"
+    pricePerUnit: "約13円/袋"
+    rating: 4.66
+    reviewCount: 50
+    features:
+      - "鹿児島県産の茶葉を使った国産紅茶"
+      - "チャック付きのアルミ袋入り"
+      - "100℃のお湯でも淹れられるが、温度が高いと苦味が出ると案内"
+    pros:
+      - "渋みが少なく飲みやすいという声"
+      - "ミルクとも相性がよいという声"
+      - "袋にチャックがあり、別の容器に移さなくても使いやすい"
+    cons:
+      - "香りが弱く、紅茶らしくないと感じた人もいる"
+      - "商品ページに、保存方法と賞味期限の目安が見当たらない"
+    recommendedFor: "苦味やえぐみの少ない国産紅茶を、チャック付きの袋のまま使いたい人"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rrlnn.3rdw6aa9.g00rrlnn.3rdw7458/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fherbsupple%2F20222000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fherbsupple%2Fi%2F10001417%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/herbsupple/cabinet/10675652/kagoshimatea_rakuten.jpg?_ex=128x128"
     genreId: "100351"
   - rank: 6
     name: "日東紅茶 デイリークラブ ティーバッグ 20袋×6個"
@@ -151,8 +151,8 @@ products:
     price: 1380
     capacity: "100袋"
     pricePerUnit: "約14円/袋"
-    rating: 4.7
-    reviewCount: 151
+    rating: 4.71
+    reviewCount: 153
     features:
       - "鹿児島産かくまもと産を、同じ値段で選べる和紅茶"
       - "1袋に対して多めのお湯で淹れる案内"
@@ -197,8 +197,8 @@ products:
     price: 1300
     capacity: "40袋"
     pricePerUnit: "約33円/袋"
-    rating: 4.4
-    reviewCount: 5
+    rating: 4.5
+    reviewCount: 6
     features:
       - "1袋ずつアルミで包んだ個包装"
       - "ミルクを入れるとコクが増すと案内しているブレンド"

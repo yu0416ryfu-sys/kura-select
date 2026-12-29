@@ -4,7 +4,7 @@ description: "大人用紙おむつ・尿とりパッドのおすすめ10選を1
 category: "adult-diaper"
 publishedAt: "2026-06-14"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 products:
   - rank: 1
     name: "ひまわり にっこり緑茶パッド 2回吸収 30枚×8袋"
@@ -13,7 +13,7 @@ products:
     capacity: "30枚×8袋（240枚）"
     pricePerUnit: "約26円/枚"
     rating: 4.7
-    reviewCount: 1143
+    reviewCount: 1144
     features:
       - "男女共用の尿とりパッド（24×53cm・約2回分）"
       - "緑茶シート配合（販売ページの説明は消臭・抗菌）"

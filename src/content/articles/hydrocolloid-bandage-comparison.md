@@ -4,7 +4,7 @@ description: "ハイドロコロイド絆創膏のおすすめ7選を1枚あた�
 category: "bandage"
 publishedAt: "2026-09-23"
 articleType: "comparison"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -146,9 +146,9 @@ products:
   - rank: 5
     name: "キズパワーパッド ふつうサイズ 10枚入×2コセット"
     brand: "バンドエイド（BAND-AID）"
-    price: 1493
+    price: 1690
     capacity: "20枚（10枚入×2コセット）"
-    pricePerUnit: "約75円/枚"
+    pricePerUnit: "約85円/枚"
     rating: 4.65
     reviewCount: 186
     features:
@@ -180,9 +180,9 @@ products:
   - rank: 6
     name: "キズパワーパッド 水仕事用 10枚入×2コセット"
     brand: "バンドエイド（BAND-AID）"
-    price: 1493
+    price: 1690
     capacity: "20枚（10枚入×2コセット）"
-    pricePerUnit: "約75円/枚"
+    pricePerUnit: "約85円/枚"
     rating: 4.54
     reviewCount: 84
     features:

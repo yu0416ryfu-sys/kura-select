@@ -4,7 +4,7 @@ description: "VT・THE スポットエイド・夜用タイプなど人気ニキ
 category: "acne-patch"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 draft: false
 products:
   - rank: 1
@@ -14,7 +14,7 @@ products:
     capacity: "144枚"
     pricePerUnit: "約14円/枚"
     rating: 4.68
-    reviewCount: 1096
+    reviewCount: 1098
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの3個セット（計144枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -59,8 +59,8 @@ products:
     price: 1480
     capacity: "96枚"
     pricePerUnit: "約15円/枚"
-    rating: 4.65
-    reviewCount: 227
+    rating: 4.64
+    reviewCount: 228
     features:
       - "VT PRO CICA クリアスポットパッチ 48枚入りの2個セット（計96枚）"
       - "1個に10mm×18枚・12mm×30枚の2サイズ入り。素材はハイドロコロイド"
@@ -279,7 +279,7 @@ products:
     price: 880
     capacity: "48枚"
     rating: 4.51
-    reviewCount: 1611
+    reviewCount: 1612
     features:
       - "1個48枚（10mm×18枚・12mm×30枚）の2サイズ入り。素材はハイドロコロイド"
       - "ツボクサ由来の成分配合とうたう化粧品（韓国製）。全成分にアシアチコシド・マデカシン酸・アシアチン酸"
