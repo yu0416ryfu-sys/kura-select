@@ -192,7 +192,7 @@ products:
       - "P&Gブランドの安定した品質"
       - "泡切れがよく後処理が楽"
     cons:
-      - "キュキュットより若干価格が高め"
+      - "大容量ボトルのため小分け容器が必要"
       - "香りが強めと感じる方も"
     recommendedFor: "洗浄力最優先の方・油の多い料理をする方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ru0on.3rdw60b7.g00ru0on.3rdw7edf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4902430493123%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F11979483%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
