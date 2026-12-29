@@ -27,3 +27,12 @@ export function getCompareCountLabel(data: ArticleData): string {
   if (services.length > 0) return `${services.length}サービスを比較`;
   return `${getArticleProducts(data).length}商品を比較`;
 }
+
+/**
+ * 記事に出す日付（updatedAt ?? publishedAt）の名前。
+ * updatedAt は価格・画像などの同期で進むので、「記事の更新」と読まれない名前にする。
+ */
+export function getArticleDateLabel(data: ArticleData): string {
+  if (!data.updatedAt) return "公開";
+  return getArticleProducts(data).length > 0 ? "価格などの更新" : "更新";
+}

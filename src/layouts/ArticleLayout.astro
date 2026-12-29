@@ -28,6 +28,7 @@ import {
 import { getArticleTargetUnit } from "../lib/capacity";
 import { buildProductJsonLd, buildServiceJsonLd } from "../lib/structured-data";
 import { SITE, url } from "../lib/site";
+import { getArticleDateLabel } from "../lib/article";
 import type { CollectionEntry } from "astro:content";
 import type { MarkdownHeading } from "astro";
 import ArticleToc from "../components/article/ArticleToc.astro";
@@ -245,13 +246,13 @@ const productJsonLds = products
           <h1 class="text-2xl md:text-3xl font-bold text-[var(--color-text)] leading-tight mb-4">
             {data.title}
           </h1>
-          <!-- 更新日を主・公開日を従として出す（SERP に公開日が拾われるのを防ぐ） -->
+          <!-- 更新日を主・公開日を従として出す（SERP に公開日が拾われるのを防ぐ）。updatedAt は価格の同期でも進むので、名前は getArticleDateLabel で決める -->
           <div class="flex flex-col gap-0.5">
             <time
               datetime={(data.updatedAt ?? data.publishedAt).toISOString()}
               class="text-sm font-medium text-[var(--color-text)]"
             >
-              {formatJaDate(data.updatedAt ?? data.publishedAt)} 更新
+              {getArticleDateLabel(data)}: {formatJaDate(data.updatedAt ?? data.publishedAt)}
             </time>
             {data.updatedAt && (
               <time datetime={data.publishedAt.toISOString()} class="text-xs text-[var(--color-text-sub)]">
@@ -457,7 +458,7 @@ const productJsonLds = products
                   >
                     <span class="text-sm font-medium leading-snug">{a.data.title}</span>
                     <span class="block text-xs text-[var(--color-text-sub)] mt-0.5">
-                      {(a.data.updatedAt ?? a.data.publishedAt).toLocaleDateString("ja-JP")} 更新
+                      {getArticleDateLabel(a.data)}: {(a.data.updatedAt ?? a.data.publishedAt).toLocaleDateString("ja-JP")}
                     </span>
                   </a>
                 </li>

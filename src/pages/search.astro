@@ -6,7 +6,7 @@ import { getCollection } from "astro:content";
 import { formatPriceOrConfirmation } from "../lib/price";
 import { productImageSrc } from "../lib/image";
 import { SITE, url } from "../lib/site";
-import { getArticleProducts, getArticleServices } from "../lib/article";
+import { getArticleDateLabel, getArticleProducts, getArticleServices } from "../lib/article";
 
 const categories = await getCollection("categories");
 const categoryNameById = new Map(categories.map((cat) => [cat.id, cat.data.name]));
@@ -29,7 +29,7 @@ const searchData = {
       categoryName,
       href: url(`/articles/${article.id}`),
       updatedAt: displayDate.toISOString(),
-      updatedAtLabel: displayDate.toLocaleDateString("ja-JP"),
+      updatedAtLabel: `${getArticleDateLabel(article.data)}: ${displayDate.toLocaleDateString("ja-JP")}`,
       keywords: [
         article.data.title,
         article.data.description,
@@ -139,7 +139,7 @@ const searchDataJson = JSON.stringify(searchData).replace(/</g, "\\u003c");
             <p class="text-xs font-medium text-[var(--color-primary)] mb-2">${escapeHtml(article.categoryName)}</p>
             <h3 class="font-bold text-[var(--color-text)] leading-snug group-hover:text-[var(--color-primary)] transition-colors">${escapeHtml(article.title)}</h3>
             <p class="text-sm text-[var(--color-text-sub)] mt-2 line-clamp-2 leading-relaxed">${escapeHtml(article.description)}</p>
-            <time datetime="${escapeHtml(article.updatedAt)}" class="block text-xs text-[var(--color-text-sub)] mt-3">更新日: ${escapeHtml(article.updatedAtLabel)}</time>
+            <time datetime="${escapeHtml(article.updatedAt)}" class="block text-xs text-[var(--color-text-sub)] mt-3">${escapeHtml(article.updatedAtLabel)}</time>
           </a>
         `).join("")
         : `<p class="text-sm text-[var(--color-text-sub)]">該当する記事はありません。</p>`;

@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Container from "../../components/layout/Container.astro";
 import { getCollection } from "astro:content";
 import { url } from "../../lib/site";
-import { getCompareCountLabel } from "../../lib/article";
+import { getArticleDateLabel, getCompareCountLabel } from "../../lib/article";
 import type { CollectionEntry } from "astro:content";
 
 type ArticleEntry = CollectionEntry<"articles">;
@@ -75,12 +75,12 @@ const articles = (await getCollection("articles"))
               <p class="text-sm text-[var(--color-text-sub)] mt-2 line-clamp-3 leading-relaxed">
                 {article.data.description}
               </p>
-              <div class="flex items-center justify-between gap-3 mt-4">
+              <div class="flex flex-wrap items-center justify-between gap-x-3 mt-4">
                 <time
                   datetime={getDisplayDate(article).toISOString()}
                   class="text-xs text-[var(--color-text-sub)]"
                 >
-                  更新日: {getDisplayDate(article).toLocaleDateString("ja-JP")}
+                  {getArticleDateLabel(article.data)}: {getDisplayDate(article).toLocaleDateString("ja-JP")}
                 </time>
                 <span class="shrink-0 text-xs text-[var(--color-primary)] font-medium">
                   {getCompareCountLabel(article.data)}
