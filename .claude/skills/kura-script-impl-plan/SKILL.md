@@ -12,7 +12,7 @@ description: |
 ## 1. Workflow
 
 1. 対象のファイル（script・lib・tests・テンプレ・スキル・記事など）と `package.json` を必要な範囲だけ Read する。類似の既存計画書が明示された場合のみ `docs/` も確認する。
-2. 効き目の見込みに使う実績を読む（読むだけ。新たに API を叩かない）: 最新の `reports/weekly/snapshot-*.md`、`reports/affiliate-performance-log.md` の直近の行、運用の手間を減らす計画なら `docs/TODO.md` の該当行。メモリ `project_seo_lessons`・`project_*_rejected` で没案と重ならないかを確かめる（読めない環境では「メモリ未確認」と書く）。
+2. 効き目の見込みに使う実績を読む（読むだけ。新たに API を叩かない）: 最新の `reports/weekly/snapshot-*.md`、`reports/affiliate-performance-log.md` の直近の行、運用の手間を減らす計画なら `docs/TODO.md` の該当行。メモリ `project_seo_lessons`・`project_*_rejected` で没案と重ならないかを確かめる（読めない環境では「メモリ未確認」と書く）。検索・構造化データ・AI 検索・著者表示・レビューの根拠・AI 利用に関わる計画なら、`docs/OFFICIAL_SEARCH_RULES.md`（公式ルールと当サイトの扱い）も読む（読めなければ「未確認」と書く）。「違うが今は直さない」の行を変える計画なら、その理由が今も成り立つかを本体に書く。
 3. 本体 `docs/IMPLEMENTATION_PLAN_{FEATURE}_{YYYY-MM-DD}.md`（§2 の本文 1〜9）と、別紙 `docs/IMPLEMENTATION_PLAN_{FEATURE}_{YYYY-MM-DD}.notes.md`（§2 の別紙 10〜12）の2ファイルを作り、§2 の名前と順番で節を置く。版を上げて新しいファイル（`_V2` など）にするときは、別紙も同じ名前に合わせて作り、前の版のレビュー履歴を引き継ぐ。
 4. §3 のセルフレビューを実施し、問題があれば計画書をその場で修正する。
 5. §4 のとおりに締める。
