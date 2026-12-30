@@ -30,6 +30,29 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/vic202403/4991087869993.jpg?_ex=128x128"
     genreId: "567230"
   - rank: 2
+    name: "アイム ミラクルくる 替えテープ 抗菌加工 70周巻"
+    brand: "アイム"
+    price: 598
+    capacity: "3巻（1巻70周）"
+    pricePerUnit: "約199円/巻"
+    rating: 4.8
+    reviewCount: 5
+    features:
+      - "カーペット用の強粘着スペアテープ（3巻入り）"
+      - "テープの紙に抗菌加工（床を除菌するものではない）"
+      - "幅160mm・紙管内径38mm、カットしやすい山型カット"
+    pros:
+      - "スジ塗りの強粘着でカーペットのゴミを取りやすい"
+      - "ミシン目をずらしてあり、2枚めくれしにくい"
+      - "1袋から試しやすい"
+    cons:
+      - "フローリングや畳には貼りつくため使えない"
+      - "本体は付かないため、幅160mmに対応する本体が必要"
+    recommendedFor: "カーペット中心の部屋で、強粘着のスペアテープを1袋から試したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406022581-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000042%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/compass1726808768.jpg?_ex=128x128"
+    genreId: "567230"
+  - rank: 3
     name: "アイム ミラクルくるsoujikko 粘着クリーナー"
     brand: "アイム"
     price: 4607
@@ -52,7 +75,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406020464-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000004%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/20261201-1.jpg?_ex=128x128"
     genreId: "567230"
-  - rank: 3
+  - rank: 4
     name: "3M スコッチ・ブライト ペタコロ用スペアテープ 2巻"
     brand: "3M（スコッチ・ブライト）"
     price: 513
@@ -86,12 +109,35 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/newfrontier_ob-2948702"
         available: true
-  - rank: 4
-    name: "ニトムズ コロコロ スペアテープ フロアクリン 3巻入り"
+  - rank: 5
+    name: "アイリスオーヤマ 粘着クリーナー スペアテープ 90周巻"
+    brand: "アイリスオーヤマ"
+    price: 820
+    capacity: "3巻（1巻90周）"
+    pricePerUnit: "約273円/巻"
+    rating: 4.8
+    reviewCount: 10
+    features:
+      - "カーペット用の強粘着スペアテープ（3巻入り）"
+      - "1巻90周でたっぷり使える"
+      - "斜めカットでめくりやすい"
+    pros:
+      - "1巻が90周と長めで、交換の回数を減らせる"
+      - "幅160mm・芯内径38mmの各社共通サイズ"
+      - "めくりやすいミシン目入り"
+    cons:
+      - "強粘着タイプのため、フローリングには向かない"
+      - "本体は付かないため、幅160mmに対応する本体が必要"
+    recommendedFor: "カーペットの掃除に、1巻が長いスペアテープを使いたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qhoan.3rdw6e00.g00qhoan.3rdw73e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F528254%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10018584%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/web06/e-net_299166.jpg?_ex=128x128"
+    genreId: "101839"
+  - rank: 6
+    name: "ニトムズ コロコロ スペアテープ フロアクリン 5袋セット"
     brand: "ニトムズ"
     price: 4580
-    capacity: "3巻（1巻40周）"
-    pricePerUnit: "約1527円/巻"
+    capacity: "15巻（1巻45周）"
+    pricePerUnit: "約305円/巻"
     rating: 4.74
     reviewCount: 133
     features:
@@ -103,8 +149,8 @@ products:
       - "床に貼り付かない特殊粘着剤"
       - "めくりやすいミシン目設計"
     cons:
-      - "1巻あたりの単価は高め"
-      - "3巻入りなのでまとめ買い感は薄い"
+      - "少量だけ試したい場合には量が多い"
+      - "5袋分の保管場所が必要"
     recommendedFor: "フローリングで使いたい方・めくりやすさを重視する方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qw0cn.3rdw6b5c.g00qw0cn.3rdw7b11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhareya%2Fnc2500_5set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhareya%2Fi%2F10000317%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hareya/cabinet/syouhin/daily3/nc4352x5_on.jpg?_ex=128x128"
@@ -112,15 +158,16 @@ products:
       - provider: "yahoo"
         label: "Yahoo!"
         url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftanomail%2F2649654.html"
-        matchStatus: "matched"
+        matchStatus: "rejected"
         updatedAt: "2026-12-14"
         price: 3630
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tanomail_2649654"
         available: true
         rating: 0
         reviewCount: 1
+        matchNotes: "別商品のため除外（2026-12-30）: リンク先はオフィスコロコロ フロアクリン240（C3116・幅240mm・3巻）で、楽天側は幅160mm・3巻入り×5袋"
     genreId: "567230"
-  - rank: 5
+  - rank: 7
     name: "LIFELEX 伸縮タイプ 粘着クリーナー"
     brand: "LIFELEX"
     price: 1990
@@ -143,30 +190,7 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u7mtn.3rdw60c8.g00u7mtn.3rdw7b25/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhihirose%2F090102024522831996070%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhihirose%2Fi%2F10015591%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hihirose/cabinet/11747284/4522831996070_01.jpg?_ex=128x128"
     genreId: "567230"
-  - rank: 6
-    name: "アイム ミラクルくる 替えテープ 抗菌加工 70周 1袋"
-    brand: "アイム"
-    price: 598
-    capacity: "70周×1袋"
-    pricePerUnit: "約8.5円/周"
-    rating: 4.8
-    reviewCount: 5
-    features:
-      - "カーペット用の強粘着スペアテープ（3巻入り）"
-      - "テープの紙に抗菌加工（床を除菌するものではない）"
-      - "幅160mm・紙管内径38mm、カットしやすい山型カット"
-    pros:
-      - "スジ塗りの強粘着でカーペットのゴミを取りやすい"
-      - "ミシン目をずらしてあり、2枚めくれしにくい"
-      - "1袋から試しやすい"
-    cons:
-      - "フローリングや畳には貼りつくため使えない"
-      - "本体は付かないため、幅160mmに対応する本体が必要"
-    recommendedFor: "カーペット中心の部屋で、強粘着のスペアテープを1袋から試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u0k0n.3rdw6b8e.g00u0k0n.3rdw7ca2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimximx%2F4978406022581-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimximx%2Fi%2F10000042%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/imximx/cabinet/compass1726808768.jpg?_ex=128x128"
-    genreId: "567230"
-  - rank: 7
+  - rank: 8
     name: "b2c カーペットクリーナー"
     brand: "sarasa design"
     price: 3080
@@ -188,29 +212,6 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tgjxn.3rdw6f0e.g00tgjxn.3rdw70fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frikeizakka%2Fsrs-cr001-cr002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frikeizakka%2Fi%2F10003856%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rikeizakka/cabinet/07089752/sarasa/interior/3_000000000130.jpg?_ex=128x128"
     genreId: "567230"
-  - rank: 8
-    name: "アイリスオーヤマ 粘着クリーナー スペアテープ 90巻入り"
-    brand: "アイリスオーヤマ"
-    price: 820
-    capacity: "-"
-    pricePerUnit: "-"
-    rating: 4.8
-    reviewCount: 10
-    features:
-      - "90巻入りの圧倒的大容量パック"
-      - "1巻90周でたっぷり使える"
-      - "斜めカットでめくりやすい"
-    pros:
-      - "大容量で1巻あたりの単価を下げやすい"
-      - "大容量なので長期間買い足し不要"
-      - "めくりやすいミシン目入り"
-    cons:
-      - "粘着力は標準的でペットの毛にはやや弱め"
-      - "保管場所のスペースが必要"
-    recommendedFor: "コスパ最優先の方・大容量のまとめ買い派の方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qhoan.3rdw6e00.g00qhoan.3rdw73e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F528254%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10018584%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/web06/e-net_299166.jpg?_ex=128x128"
-    genreId: "101839"
 tags:
   - "コロコロ おすすめ"
   - "粘着クリーナー コスパ"
