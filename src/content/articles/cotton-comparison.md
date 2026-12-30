@@ -1,10 +1,10 @@
 ---
-title: "コットン コスパ最強ランキング【2026年版】おすすめ7選｜1枚あたりで比較"
-description: "化粧用コットンはどれが安くてコスパがいい？シルコット・大容量タイプなど人気7選を1枚あたりのコストで比較し、拭き取り・パック・ネイルオフの3用途で選び分けを解説。吸水性と毛羽立ちにくさも整理しました。価格は毎週自動更新。"
+title: "コットン コスパ最強ランキング【2026年版】おすすめ6選｜1枚あたりで比較"
+description: "化粧用コットンはどれが安くてコスパがいい？シルコット・大容量タイプなど人気6選を1枚あたりのコストで比較し、拭き取り・パック・ネイルオフの3用途で選び分けを解説。吸水性と毛羽立ちにくさも整理しました。価格は毎週自動更新。"
 category: "cotton"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-30"
 products:
   - rank: 1
     name: "業務用フェイシャルコットン エステ化粧用"
@@ -132,29 +132,6 @@ products:
         reviewCount: 0
     genreId: "111797"
   - rank: 5
-    name: "フェイシャルコットンパッド"
-    brand: "Luvum"
-    price: 400
-    capacity: "50枚"
-    pricePerUnit: "約8.0円/枚"
-    rating: 4.67
-    reviewCount: 3
-    features:
-      - "フェイシャルケア向けの単品コットンパッド"
-      - "ふき取りやメイク落とし補助に使いやすいタイプ"
-      - "日々のスキンケアで扱いやすいパッド形状"
-    pros:
-      - "まず少量から試したい方に選びやすい"
-      - "化粧水やエッセンスを含ませて使いやすい"
-      - "クレンジング後のふき取りにも取り入れやすい"
-    cons:
-      - "継続利用ではセット品とのコスパ比較が必要"
-      - "一般的な大判コットンより用途が限定される場合がある"
-    recommendedFor: "コットンパッドを少量から試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u5myn.3rdw6d6d.g00u5myn.3rdw7a77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyeppeuda%2Fluvum-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyeppeuda%2Fi%2F10000127%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yeppeuda/cabinet/luvum/luvum_00/luvum-4_00.jpg?_ex=128x128"
-    genreId: "562084"
-  - rank: 6
     name: "フェイシャルコットンパッド セット"
     brand: "Luvum"
     price: 2000
@@ -172,12 +149,12 @@ products:
       - "毛羽立ちにくさを重視したい方の候補になる"
     cons:
       - "ブランドや使用感の好みが分かれる場合がある"
-      - "少量だけ試したい方は単品候補との比較が必要"
+      - "5箱セットなので、少量だけ試したい方には量が多い"
     recommendedFor: "韓国コスメ系のコットンパッドをまとめて使いたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u5myn.3rdw6d6d.g00u5myn.3rdw7a77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyeppeuda%2Fluvumset-5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyeppeuda%2Fi%2F10000132%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yeppeuda/cabinet/luvum/luvum_00/luvumset-5_00.jpg?_ex=128x128"
     genreId: "562084"
-  - rank: 7
+  - rank: 6
     name: "クオリティー コットン"
     brand: "SK-II"
     price: 990

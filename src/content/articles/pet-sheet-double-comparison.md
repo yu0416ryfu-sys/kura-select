@@ -4,7 +4,7 @@ description: "ペットシーツのダブル（スーパーワイド）サイズ
 category: "pet-sheet"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -165,15 +165,15 @@ products:
   - rank: 6
     name: "超薄型ペットシーツ 超大判"
     brand: "StylePlus"
-    price: 5000
-    capacity: "超大判 64枚（16枚×4袋）"
-    pricePerUnit: "約78円/枚"
-    rating: 4.7
-    reviewCount: 120
+    price: 1670
+    capacity: "超大判 16枚"
+    pricePerUnit: "約104円/枚"
+    rating: 4.2
+    reviewCount: 5
     features:
       - "超大判（約98×128cm）、1枚の重さ約104g"
       - "対象は体重約40kgまで（約40kgまでの子で約2回分を吸収する表示）"
-      - "16枚×4袋の64枚、強力プレスの超薄型"
+      - "1袋16枚入り、強力プレスの超薄型"
     pros:
       - "一般的なスーパーワイドより大きく、床やサークルを広く覆える"
       - "はみ出しの失敗が減った、介護や多頭飼いで助かる、という購入者の声がある"
@@ -181,8 +181,8 @@ products:
       - "スポット吸収・両面吸収の機能はなく、吸収体の端での排尿は漏れることがある"
       - "ズレ防止の裏面テープは付いておらず、裁断して使えない"
     recommendedFor: "介護や多頭飼いで、床やサークルを広く覆いたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qup5n.3rdw613f.g00qup5n.3rdw7be1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstyleplus%2F31052%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstyleplus%2Fi%2F10011055%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/styleplus/cabinet/brand/sa/styleplus/style_ooban.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qup5n.3rdw613f.g00qup5n.3rdw7be1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstyleplus%2F310521p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstyleplus%2Fi%2F10011059%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/styleplus/cabinet/product_img/201903regulation/imgrc0077295239.jpg?_ex=128x128"
     genreId: "409755"
   - rank: 7
     name: "超吸収厚型プレミアムペットシート 猛吸くんPREMIUM"
@@ -463,7 +463,7 @@ faqs:
 
 | 入り数 | 1日2枚使う場合 | 1日4枚使う場合 | 1日6枚使う場合 |
 |---|---|---|---|
-| 64枚（16枚×4袋） | 32日 | 16日 | 約11日 |
+| 16枚（1袋） | 8日 | 4日 | 約3日 |
 | 100枚（25枚×4袋） | 50日 | 25日 | 約17日 |
 | 200枚（50枚×4袋） | 100日 | 50日 | 約33日 |
 | 300枚 | 150日 | 75日 | 50日 |
@@ -475,7 +475,7 @@ faqs:
 
 - <strong>ケース販売で、開封後は返品できないことが多い。</strong> 掲載品の複数の販売ページに、段ボールのケース販売で開封後の返品・交換はできないと書かれています。「ペットシーツ 薄型 ダブルワイド 200枚 大容量」の販売ページは、初めてなら少量タイプで試すよう案内しています
 - <strong>届け先によっては買えない・送料がかかる。</strong> 北海道・沖縄・離島への注文をキャンセルする、別途送料がかかる、と書いた商品があります
-- <strong>置き場所。</strong> 大判の箱は大きく、超大判のケースは約55×33×高さ33.5cmと書かれています。小分け包装のため湿気にくく管理が容易、と説明している商品もあります
+- <strong>置き場所。</strong> 大判をまとめ買いすると箱も大きくなるので、置く場所を先に決めておきます。小分け包装のため湿気にくく管理が容易、と説明している商品もあります
 
 同じ犬用品でもドッグフードは、開封後1〜1.5か月で使い切れる量が袋の大きさの目安になります（体重別の量の出し方は [ドッグフードの比較](/articles/dog-food-comparison/) にまとめています）。
 

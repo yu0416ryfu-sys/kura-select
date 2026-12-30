@@ -4,43 +4,10 @@ description: "ロイヤルカナン・グレインフリーなど人気キャッ
 category: "cat-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
-    name: "ロイヤルカナン インドア 室内で生活する成猫用 10kg"
-    brand: "ロイヤルカナン"
-    price: 12905
-    capacity: "10kg"
-    pricePerUnit: "約1.3円/g"
-    rating: 5
-    reviewCount: 3
-    features:
-      - "生後12か月から7歳までの、室内で暮らす成猫用の総合栄養食"
-      - "10kgの1袋。小分けされていなかったという購入者の声がある"
-      - "同じインドアに400g・2kg・4kgの袋もある（ロイヤルカナンのラインナップ）"
-    pros:
-      - "体重4kg前後の猫が4匹いる家庭なら、1袋を1か月半ほどで使い切れる計算（3匹だと2か月ほど）"
-      - "小さい袋で食べるか確かめてから、同じフードの大袋に移れる"
-    cons:
-      - "体重4kgの猫1匹だと使い切るまで約半年かかり、開封後1〜1.5か月の目安を大きく超える"
-      - "7歳を過ぎたらインドア 7+ をメーカーがすすめている"
-    recommendedFor: "室内で暮らす成猫が4匹前後いて、インドアを食べ慣れている家庭"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ptqcn.3rdw6ddc.g00ptqcn.3rdw7122/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdogandcat%2F3182550706940%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdogandcat%2Fi%2F10062844%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/dogandcat/cabinet/brand/ra/royalcanin/3182550706940.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F75320.html"
-        matchStatus: "matched"
-        updatedAt: "2026-11-04"
-        price: 15657
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/chanet_75320"
-        available: true
-        rating: 4.74
-        reviewCount: 752
-    genreId: "565724"
-  - rank: 2
     name: "ペットライブラリー ピュアボウル グレインフリー 7歳以上 800g"
     brand: "ペットライブラリー"
     price: 1184
@@ -72,6 +39,39 @@ products:
         reviewCount: 0
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10148480"
         available: true
+    genreId: "565724"
+  - rank: 2
+    name: "ロイヤルカナン インドア 室内で生活する成猫用 10kg"
+    brand: "ロイヤルカナン"
+    price: 15399
+    capacity: "10kg"
+    pricePerUnit: "約1.5円/g"
+    rating: 4.73
+    reviewCount: 841
+    features:
+      - "生後12か月から7歳までの、室内で暮らす成猫用の総合栄養食"
+      - "10kgの1袋。小分けされていなかったという購入者の声がある"
+      - "同じインドアに400g・2kg・4kgの袋もある（ロイヤルカナンのラインナップ）"
+    pros:
+      - "体重4kg前後の猫が4匹いる家庭なら、1袋を1か月半ほどで使い切れる計算（3匹だと2か月ほど）"
+      - "小さい袋で食べるか確かめてから、同じフードの大袋に移れる"
+    cons:
+      - "体重4kgの猫1匹だと使い切るまで約半年かかり、開封後1〜1.5か月の目安を大きく超える"
+      - "7歳を過ぎたらインドア 7+ をメーカーがすすめている"
+    recommendedFor: "室内で暮らす成猫が4匹前後いて、インドアを食べ慣れている家庭"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qufsn.3rdw6149.g00qufsn.3rdw719a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-105176-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10013214%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/w-105176-00-00.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchanet%2F75320.html"
+        matchStatus: "matched"
+        updatedAt: "2026-11-04"
+        price: 15657
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/chanet_75320"
+        available: true
+        rating: 4.74
+        reviewCount: 752
     genreId: "565724"
   - rank: 3
     name: "ロイヤルカナン キトン 2kg"

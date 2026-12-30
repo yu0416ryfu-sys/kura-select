@@ -4,29 +4,29 @@ description: "歯ブラシを1本あたりのコストで徹底比較。Shu&Shu�
 category: "toothpaste"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 products:
   - rank: 1
-    name: "FEED Shu&Shu 大人用歯ブラシアソート 20本 M"
-    brand: "Ciメディカル"
-    price: 1200
+    name: "FEED シュシュアルファ 大人用歯ブラシ 20本 M"
+    brand: "フィード（FEED）"
+    price: 890
     capacity: "20本"
-    pricePerUnit: "約60円/本"
+    pricePerUnit: "約45円/本"
     rating: 5
     reviewCount: 1
     features:
-      - "歯ブラシ本体または電動歯ブラシ"
-      - "まとめ買いしやすい本数"
+      - "日本製の大人用歯ブラシ20本セット"
+      - "ナイロンのフラット毛で、毛のかたさはふつう（M）"
+      - "ヘッドは幅8.4×長さ23.1mm、全長174mm"
     pros:
-      - "家族分をまとめて備えやすい"
-      - "交換用ストックに向く"
-      - "用途に合わせて選べる"
+      - "20本入りで、家族分や交換用をまとめて備えやすい"
+      - "コンパクトなヘッドと長めの首で、奥まで届きやすい形"
     cons:
-      - "毛のかたさやサイズ確認が必要"
-      - "電動タイプは替えブラシ確認が必要"
-    recommendedFor: "歯ブラシを本数と使いやすさで比較したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tbfbn.3rdw6cbf.g00tbfbn.3rdw75f8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhiyocohealth%2Fshuandshu-m20%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhiyocohealth%2Fi%2F10001497%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hiyocohealth/cabinet/09504983/imgrc0117762758.jpg?_ex=128x128"
+      - "色は選べず、おまかせで届く"
+      - "送料が別にかかるため、合計額で比べる必要がある"
+    recommendedFor: "シンプルなふつうの歯ブラシを、まとめて備えたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tbfbn.3rdw6cbf.g00tbfbn.3rdw75f8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhiyocohealth%2Fshu-m%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhiyocohealth%2Fi%2F10000626%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/hiyocohealth/cabinet/09504983/imgrc0102894615.jpg?_ex=128x128"
     genreId: "506385"
   - rank: 2
     name: "Shu&Shu 歯ブラシ"
