@@ -164,11 +164,11 @@ products:
   - rank: 7
     name: "小川珈琲店 小川プレミアムブレンド ドリップコーヒー"
     brand: "小川珈琲"
-    price: 4136
+    price: 4330
     capacity: "50袋（1袋10g）"
-    pricePerUnit: "約83円/袋"
-    rating: 5
-    reviewCount: 2
+    pricePerUnit: "約87円/袋"
+    rating: 4.69
+    reviewCount: 16
     features:
       - "1袋10g"
       - "メキシコ豆を30%配合したやわらかな味わいのブレンド"
@@ -180,8 +180,8 @@ products:
       - "推奨のお湯の量が商品ページに書かれていない"
       - "袋数が少なく、毎日数杯飲むと早く無くなる"
     recommendedFor: "1袋の粉の量を重視し、濃いめに淹れたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qsftn.3rdw6d43.g00qsftn.3rdw7010/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F70781458%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaumall%2Fi%2F10464226%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kaumall/cabinet/500_345/c7154251sl.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ugynn.3rdw6d73.g00ugynn.3rdw7c64/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4970690969511%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10024078%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/511/4970690969511.jpg?_ex=128x128"
     genreId: "506539"
     offers:
       - provider: "yahoo"
