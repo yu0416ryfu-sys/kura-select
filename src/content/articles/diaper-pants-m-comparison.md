@@ -4,7 +4,7 @@ description: "パンツ型おむつのMサイズを1枚あたりの価格で比�
 category: "diaper"
 publishedAt: "2026-08-14"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -184,8 +184,8 @@ products:
     price: 1980
     capacity: "46枚"
     pricePerUnit: "約43円/枚"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "低刺激・無添加・弱酸性をうたう設計"
       - "保湿成分を配合したやわらかなシート"
@@ -218,7 +218,7 @@ products:
     price: 2315
     capacity: "52枚"
     pricePerUnit: "約45円/枚"
-    rating: 5
+    rating: 0
     reviewCount: 0
     features:
       - "たっち期向けのMサイズパンツ型"

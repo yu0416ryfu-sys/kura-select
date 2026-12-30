@@ -4,7 +4,7 @@ description: "キッチンシンクの排水口ネット（水切りネット）
 category: "drain-net"
 publishedAt: "2026-05-29"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -183,7 +183,7 @@ products:
     price: 378
     capacity: "50枚"
     pricePerUnit: "約7.6円/枚"
-    rating: 5
+    rating: 0
     reviewCount: 0
     features:
       - "浅型・深型どちらのバスケットにも対応できる兼用設計"

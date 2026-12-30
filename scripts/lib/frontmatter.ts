@@ -518,6 +518,26 @@ export function pickSalePriceRange(item: {
 }
 
 /**
+ * 評価とレビュー件数の組を、記事へ書く値に整える（null は「取得できなかった＝既存値を残す」）。
+ * レビュー0件のときは評価も 0 にする。null のままだと、差し替え前の店やレビューが消える前の
+ * 評価が「0件」の横に残る。
+ */
+export function resolveReviewFields(average: unknown, count: unknown): {
+  rating: number | null;
+  reviewCount: number | null;
+} {
+  const toNumber = (v: unknown): number | null => {
+    if (typeof v !== 'number' && (typeof v !== 'string' || v.trim() === '')) return null;
+    const n = Number(v);
+    return Number.isFinite(n) && n >= 0 ? n : null;
+  };
+  const reviewCount = toNumber(count);
+  if (reviewCount === 0) return { rating: 0, reviewCount: 0 };
+  // 件数が 0 でないのに評価だけ 0 の応答は矛盾しているので、評価は更新しない
+  return { rating: toNumber(average) || null, reviewCount };
+}
+
+/**
  * 楽天の容量選択式商品名かどうかを判定する。
  * 例: "2kg 5kg 10kg" は価格が最小容量側を指すことがあるため自動単価更新を避ける。
  */

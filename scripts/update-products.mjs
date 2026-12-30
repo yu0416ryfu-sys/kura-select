@@ -19,7 +19,7 @@
 import { readFileSync, writeFileSync, appendFileSync, readdirSync, existsSync, mkdirSync, renameSync } from 'fs';
 import { resolve, join, basename, dirname } from 'path';
 import { spawnSync } from 'child_process';
-import { extractProductNames, buildSearchKeyword, updateProductInFrontmatter, extractProductSnapshot, extractProductSnapshotByRank, extractProductCapacity, extractProductRakutenUrl, extractCapacityTotal, normalizeCapacityTotal, calcPricePerUnit, getArticleTargetUnit, extractCapacityFromItemName, analyzeCapacityFromItemName, isMultiMeasureVariantItemName, isSalesQuantityVariantItemName, hasVariantPriceRange, RAKUTEN_PRICE_RANGE_ELEMENTS, pickSalePriceRange, mergeExistingMeasureWithSalesQuantity, isSameMeasureBaseWithExistingQuantity, isCutNotationOfSameCapacity, isSalesQuantityCapacity, hasMeasureCapacity, isLikelySalesQuantityCapacityMisread, removeProductFromFrontmatter, reorderProductsByPricePerUnit, syncPricePerUnitWithPolicy, limitProductsByRank, syncTitleProductCount, updateUpdatedAt, fixNameCapacityConflicts, extractAllProductsData, extractArticleTitle, extractArticleCategory, extractArticleType, isProductManagedArticle, isRankedArticle, buildArticleSearchKeyword } from './lib/frontmatter.ts';
+import { extractProductNames, buildSearchKeyword, updateProductInFrontmatter, extractProductSnapshot, extractProductSnapshotByRank, extractProductCapacity, extractProductRakutenUrl, extractCapacityTotal, normalizeCapacityTotal, calcPricePerUnit, getArticleTargetUnit, extractCapacityFromItemName, analyzeCapacityFromItemName, isMultiMeasureVariantItemName, isSalesQuantityVariantItemName, hasVariantPriceRange, RAKUTEN_PRICE_RANGE_ELEMENTS, pickSalePriceRange, resolveReviewFields, mergeExistingMeasureWithSalesQuantity, isSameMeasureBaseWithExistingQuantity, isCutNotationOfSameCapacity, isSalesQuantityCapacity, hasMeasureCapacity, isLikelySalesQuantityCapacityMisread, removeProductFromFrontmatter, reorderProductsByPricePerUnit, syncPricePerUnitWithPolicy, limitProductsByRank, syncTitleProductCount, updateUpdatedAt, fixNameCapacityConflicts, extractAllProductsData, extractArticleTitle, extractArticleCategory, extractArticleType, isProductManagedArticle, isRankedArticle, buildArticleSearchKeyword } from './lib/frontmatter.ts';
 import { PAIR_AS_ONE_USE_ARTICLES } from '../src/lib/capacity.ts';
 import { applyAiCapacityToContent, buildProcessedAiCapacityFrozenProduct, buildCapacityReviewInputItem, computePendingFinalization, isSameRakutenItemUrl, parseJsonlPreservingRaw } from './lib/ai-capacity.ts';
 import { markProviderOffersForReview } from './lib/yahoo-offers.ts';
@@ -443,8 +443,7 @@ function getProductByRank(products, rank) {
 function buildAiMatchUpdates(match) {
   return {
     price: typeof match.newPrice === 'number' ? match.newPrice : null,
-    rating: typeof match.newRating === 'number' ? match.newRating : null,
-    reviewCount: typeof match.newReviewCount === 'number' ? match.newReviewCount : null,
+    ...resolveReviewFields(match.newRating, match.newReviewCount),
     affiliateUrl: typeof match.selectedAffiliateUrl === 'string' ? match.selectedAffiliateUrl : null,
     imageUrl: typeof match.selectedImageUrl === 'string' ? match.selectedImageUrl : null,
     pricePerUnit: match.newPricePerUnit ?? null,
@@ -1186,8 +1185,7 @@ async function fetchRakutenItem(shopCode, itemCode, productName) {
     name: target.itemName,
     price: target.itemPrice ?? null,
     ...pickSalePriceRange(target),
-    rating: target.reviewAverage ? Number(target.reviewAverage) : null,
-    reviewCount: target.reviewCount ? Number(target.reviewCount) : null,
+    ...resolveReviewFields(target.reviewAverage, target.reviewCount),
     itemUrl: target.itemUrl,
     imageUrl: target.mediumImageUrls?.[0] ?? null,
     affiliateUrl: target.affiliateUrl ?? null,
@@ -1292,8 +1290,7 @@ async function fetchRakutenItemFallback(shopCode, itemCode, productName) {
       name: target.itemName,
       price: target.itemPrice ?? null,
       ...pickSalePriceRange(target),
-      rating: target.reviewAverage ? Number(target.reviewAverage) : null,
-      reviewCount: target.reviewCount ? Number(target.reviewCount) : null,
+      ...resolveReviewFields(target.reviewAverage, target.reviewCount),
       itemUrl: target.itemUrl,
       imageUrl: target.mediumImageUrls?.[0] ?? null,
       affiliateUrl: target.affiliateUrl ?? null,
@@ -1398,8 +1395,7 @@ async function fetchRakutenSearch(keyword, { excludeUrlKeys = new Set() } = {}) 
     price: item.itemPrice ?? null,
     // 価格帯（選択式）判定に使う。販売期間中の選択肢の値が無いと帯を観測できず、既存の priceMax を残す
     ...pickSalePriceRange(item),
-    rating: item.reviewAverage ? Number(item.reviewAverage) : null,
-    reviewCount: item.reviewCount ? Number(item.reviewCount) : null,
+    ...resolveReviewFields(item.reviewAverage, item.reviewCount),
     itemUrl: item.itemUrl,
     imageUrl,
     affiliateUrl: item.affiliateUrl ?? null,
@@ -1492,8 +1488,7 @@ async function fetchRakutenSearchMany(keyword, hits = 30, page = 1) {
       name: item.itemName,
       price: item.itemPrice ?? null,
       ...pickSalePriceRange(item),
-      rating: item.reviewAverage ? Number(item.reviewAverage) : null,
-      reviewCount: item.reviewCount ? Number(item.reviewCount) : null,
+      ...resolveReviewFields(item.reviewAverage, item.reviewCount),
       itemUrl: item.itemUrl,
       affiliateUrl: item.affiliateUrl ?? null,
       imageUrl: item.mediumImageUrls?.[0] ?? null,

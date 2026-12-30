@@ -18,6 +18,7 @@ import {
   isSalesQuantityVariantItemName,
   hasVariantPriceRange,
   pickSalePriceRange,
+  resolveReviewFields,
   RAKUTEN_PRICE_RANGE_ELEMENTS,
   mergeExistingMeasureWithSalesQuantity,
   isSameMeasureBaseWithExistingQuantity,
@@ -1168,6 +1169,49 @@ describe("hasVariantPriceRange", () => {
     expect(hasVariantPriceRange(1740, undefined)).toBe(false);
     expect(hasVariantPriceRange(0, 4980)).toBe(false);
     expect(hasVariantPriceRange(Number.NaN, 4980)).toBe(false);
+  });
+});
+
+describe("resolveReviewFields", () => {
+  it("レビュー0件なら評価も 0 にする（null で古い評価を残さない）", () => {
+    expect(resolveReviewFields(0, 0)).toEqual({ rating: 0, reviewCount: 0 });
+    expect(resolveReviewFields(null, 0)).toEqual({ rating: 0, reviewCount: 0 });
+    expect(resolveReviewFields("0.0", "0")).toEqual({ rating: 0, reviewCount: 0 });
+  });
+
+  it("レビューがあればそのまま数値で返す", () => {
+    expect(resolveReviewFields(4.69, 16)).toEqual({ rating: 4.69, reviewCount: 16 });
+    expect(resolveReviewFields("4.5", "100")).toEqual({ rating: 4.5, reviewCount: 100 });
+  });
+
+  it("取得できなかった値は null（既存値を残す）", () => {
+    expect(resolveReviewFields(undefined, undefined)).toEqual({ rating: null, reviewCount: null });
+    expect(resolveReviewFields("", "")).toEqual({ rating: null, reviewCount: null });
+    expect(resolveReviewFields(4.5, null)).toEqual({ rating: 4.5, reviewCount: null });
+    expect(resolveReviewFields(0, 5)).toEqual({ rating: null, reviewCount: 5 });
+  });
+
+  it("記事に残っていた前の評価を 0 で上書きする", () => {
+    const content = `---
+title: "review test"
+products:
+  - rank: 1
+    name: "テスト商品"
+    price: 100
+    rating: 4.8
+    reviewCount: 55
+    rakutenUrl: "https://item.rakuten.co.jp/shop/item/"
+---
+本文
+`;
+    const updated = updateProductInFrontmatter(content, "テスト商品", {
+      price: 100,
+      ...resolveReviewFields(null, 0),
+      affiliateUrl: null,
+      imageUrl: null,
+      pricePerUnit: null,
+    } as never);
+    expect(extractProductSnapshotByRank(updated, 1)).toMatchObject({ rating: 0, reviewCount: 0 });
   });
 });
 
