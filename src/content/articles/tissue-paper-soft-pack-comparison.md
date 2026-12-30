@@ -4,7 +4,7 @@ description: "箱なしで省スペースなソフトパックティッシュを
 category: "tissue-paper"
 publishedAt: "2026-06-07"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -180,8 +180,8 @@ products:
     brand: "スマートエール"
     price: 3050
     capacity: "150組×50個（7500組）"
-    rating: 4.75
-    reviewCount: 20
+    rating: 4.76
+    reviewCount: 21
     features:
       - "スマートエールのソフトパック・1パック150組（300枚）"
       - "5パック×10個の50パック（同じページで90個も選べる）"

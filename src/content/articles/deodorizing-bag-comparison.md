@@ -4,7 +4,7 @@ description: "おむつ・生ゴミ用の防臭袋おすすめ9選をコスパ�
 category: "deodorizing-bag"
 publishedAt: "2026-07-28"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -48,7 +48,7 @@ products:
     capacity: "300枚"
     pricePerUnit: "約3.8円/枚"
     rating: 4.77
-    reviewCount: 861
+    reviewCount: 862
     features:
       - "本来は食パン用のポリプロピレン製袋"
       - "厚みのあるPP素材で口を結んで密閉しやすい"
@@ -172,8 +172,8 @@ products:
     price: 1815
     capacity: "100枚×2個（200枚）"
     pricePerUnit: "約9.1円/枚"
-    rating: 4.86
-    reviewCount: 511
+    rating: 4.87
+    reviewCount: 512
     features:
       - "シリーズ最小クラスの寸法"
       - "2個パックで1つを持ち歩き用に分けられる構成"

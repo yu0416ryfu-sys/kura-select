@@ -4,7 +4,7 @@ description: "電動歯ブラシの替えブラシをメーカー別にコスパ
 category: "toothpaste"
 publishedAt: "2026-05-23"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -147,9 +147,9 @@ products:
   - rank: 6
     name: "オーラルB iO 替えブラシ アルティメイトクリーン ホワイト 6本"
     brand: "Braun Oral-B"
-    price: 6639
+    price: 6609
     capacity: "6本"
-    pricePerUnit: "約1107円/本"
+    pricePerUnit: "約1102円/本"
     rating: 4
     reviewCount: 1
     features:
@@ -215,9 +215,9 @@ products:
   - rank: 8
     name: "ソニッケアー プレミアムクリーン 替えブラシ レギュラー 3本"
     brand: "Philips Sonicare"
-    price: 6680
+    price: 6780
     capacity: "3本"
-    pricePerUnit: "約2227円/本"
+    pricePerUnit: "約2260円/本"
     rating: 4.53
     reviewCount: 15
     features:

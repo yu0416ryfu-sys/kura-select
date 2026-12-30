@@ -212,7 +212,7 @@ products:
     price: 3880
     capacity: "スーパーワイド 204枚"
     rating: 4.56
-    reviewCount: 15277
+    reviewCount: 15281
     features:
       - "薄型スーパーワイド204枚（同じページで厚型スーパーワイド104枚も選べる）"
       - "商品名に薄型は「1回使い切り」、厚型は「3回吸収」と表示"

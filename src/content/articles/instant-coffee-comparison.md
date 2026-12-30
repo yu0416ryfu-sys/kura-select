@@ -4,7 +4,7 @@ description: "インスタントコーヒーのおすすめ7選を、詰め替�
 category: "instant-coffee"
 articleType: "comparison"
 publishedAt: "2026-12-08"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -47,8 +47,8 @@ products:
     price: 2029
     capacity: "135g×2袋（270g）"
     pricePerUnit: "約7.5円/g"
-    rating: 4.54
-    reviewCount: 72
+    rating: 4.55
+    reviewCount: 73
     features:
       - "冷たい水にもミルクにもさっと溶けると案内"
       - "開封口の大きいスタンディングパウチで、チャック付き"

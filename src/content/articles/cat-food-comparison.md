@@ -178,8 +178,8 @@ products:
     price: 2200
     capacity: "500g"
     pricePerUnit: "約4.4円/g"
-    rating: 4.5
-    reviewCount: 8
+    rating: 4.44
+    reviewCount: 9
     features:
       - "成猫用の総合栄養食。九州産の若どりを主原料にした国産のフード"
       - "香料・着色料・保存料は不使用と表示。玄米・大麦などの穀物は使っている"
@@ -201,7 +201,7 @@ products:
     capacity: "1個"
     pricePerUnit: "約2614円/個"
     rating: 4.65
-    reviewCount: 937
+    reviewCount: 938
     features:
       - "16種類から1つを選ぶ出品（インドア・グレインフリー・7歳以上・子ねこ用など）"
       - "内容量は種類によって1.6kg・2kg・2.2kg"

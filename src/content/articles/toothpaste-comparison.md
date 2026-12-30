@@ -4,7 +4,7 @@ description: "歯磨き粉をフッ素濃度・成分・コスパで徹底比較
 category: "toothpaste"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 products:
   - rank: 1
     name: "クリニカ アドバンテージ ハミガキ クールミント 130g×3本"
@@ -156,7 +156,7 @@ products:
       - "チューブから出しにくいという声があり、開封後は6か月以内に使う表示がある"
     recommendedFor: "研磨剤不使用で泡立たない歯磨き粉を探している方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pqgun.3rdw61a0.g00pqgun.3rdw7026/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcandy%2F073-4628%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcandy%2Fi%2F10454203%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/candy/cabinet/default/thum/1/4628-thum1ann.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/candy/cabinet/event_thum/1/4628-thum1ann.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

@@ -4,7 +4,7 @@ description: "犬猫用ペットシーツのレギュラーサイズを1枚あ�
 category: "pet-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 4780
     capacity: "レギュラー 1200枚"
     pricePerUnit: "約4.0円/枚"
-    rating: 4.64
-    reviewCount: 676
+    rating: 4.63
+    reviewCount: 679
     features:
       - "超薄型のレギュラー（約33×45cm）"
       - "1枚使ったらすぐ替える使い方を想定した業務用シーツ（販売ページの説明）"
@@ -70,7 +70,7 @@ products:
       - "サイズは購入時に選ぶので、レギュラーを選んでいるか確かめたい"
     recommendedFor: "1回ごとに替えながら、尿の色もこまめに見たい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00pq2rn.3rdw6833.g00pq2rn.3rdw7f8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurosu%2F10025751%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurosu%2Fi%2F10025751%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurosu/cabinet/img016/55103458ku_1.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kurosu/cabinet/rakulogo/rakulogo28/r3020_00463.jpg?_ex=128x128"
     offers:
       - provider: "amazon"
         label: "Amazon"
@@ -232,7 +232,7 @@ products:
     price: 4380
     capacity: "レギュラー 800枚"
     rating: 4.49
-    reviewCount: 45706
+    reviewCount: 45711
     features:
       - "1回使い捨ての薄型（レギュラー800枚は約33×44cm・200枚×4パック）"
       - "不織布・吸水紙・ポリマー・パルプ・吸水紙・バックシートの6層構造（販売ページの説明）"

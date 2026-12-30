@@ -4,7 +4,7 @@ description: "ジェルボール洗剤を1個あたりのコストで比較し�
 category: "laundry-detergent"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 products:
   - rank: 1
     name: "アリエール ジェルボール4D 微香 詰め替え メガジャンボ"
@@ -272,8 +272,8 @@ products:
     brand: "P&G（ボールド）"
     price: 3980
     capacity: "100個"
-    rating: 4.92
-    reviewCount: 12
+    rating: 4.85
+    reviewCount: 13
     features:
       - "石けん系のフレッシュサボンの香り"
       - "柔軟剤入り4in1で洗濯を1工程にまとめられる"

@@ -180,8 +180,8 @@ products:
     price: 2877
     capacity: "10本"
     pricePerUnit: "約288円/本"
-    rating: 4.77
-    reviewCount: 26
+    rating: 4.82
+    reviewCount: 17
     features:
       - "歯科専売のDENT.EX システマシリーズ"
       - "コンパクトヘッドで奥歯まで届きやすい"
@@ -194,7 +194,7 @@ products:
       - "ハンドルの色は選べない"
       - "ドラッグストアでは買いにくい"
     recommendedFor: "歯科専売の定番ブラシを同じ規格でまとめ買いしたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t0trn.3rdw642b.g00t0trn.3rdw7fbc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkelly-s%2F10002626%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkelly-s%2Fi%2F10004680%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t0trn.3rdw642b.g00t0trn.3rdw7fbc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkelly-s%2Fraion-004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkelly-s%2Fi%2F10005207%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/kelly-s/cabinet/2023/aimgrc0079136379.jpg?_ex=128x128"
     genreId: "506385"
     offers:

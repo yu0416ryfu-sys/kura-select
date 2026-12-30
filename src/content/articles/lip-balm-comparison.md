@@ -4,7 +4,7 @@ description: "リップクリームのおすすめ9選を、薬用（医薬部�
 category: "lip-balm"
 publishedAt: "2026-11-12"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -78,7 +78,7 @@ products:
   - rank: 3
     name: "キュレル リップケアクリーム 4.2g"
     brand: "キュレル"
-    price: 681
+    price: 680
     capacity: "4.2g"
     pricePerUnit: "約162円/g"
     rating: 4.63

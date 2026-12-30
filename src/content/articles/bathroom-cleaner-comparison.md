@@ -4,7 +4,7 @@ description: "お風呂用洗剤を容量あたりのコストで比較。最安
 category: "bathroom-cleaner"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 products:
   - rank: 1
     name: "ライオン おふろのルック つめかえ用 350ml"
@@ -217,8 +217,8 @@ products:
     price: 8910
     capacity: "300g×6個（18回分）"
     pricePerUnit: "約5.0円/g"
-    rating: 4.6
-    reviewCount: 379
+    rating: 4.59
+    reviewCount: 380
     features:
       - "植物由来100%のエコ風呂釜クリーナーお得6個セット"
       - "一つ穴・二つ穴両対応の万能風呂釜洗浄剤"

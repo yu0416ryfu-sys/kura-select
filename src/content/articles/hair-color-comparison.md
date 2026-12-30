@@ -4,7 +4,7 @@ description: "ヘアボーテ・レフィーネ・KUROなど市販の白髪染�
 category: "hair-color"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 draft: false
 products:
   - rank: 1
@@ -130,7 +130,7 @@ products:
     capacity: "350g"
     pricePerUnit: "約16円/g"
     rating: 4.29
-    reviewCount: 3292
+    reviewCount: 3300
     features:
       - "シャンプー・トリートメント・白髪染めを1本にしたクリームシャンプー（350g）"
       - "塩基性染料・HC染料に炭を配合（成分表示）"
@@ -186,7 +186,7 @@ products:
     capacity: "3個"
     pricePerUnit: "約5808円/個"
     rating: 4.52
-    reviewCount: 1786
+    reviewCount: 1787
     features:
       - "KUROクリームシャンプー400gの3本セット（メーカー公式店）"
       - "黒3本・茶3本・黒2本と茶1本・茶2本と黒1本の4通りから選べる"
@@ -230,7 +230,7 @@ products:
     price: 4380
     capacity: "300g"
     rating: 4.04
-    reviewCount: 2702
+    reviewCount: 2703
     features:
       - "化粧品の白髪用カラートリートメント（髪の表面に色をつける・HC染料と塩基性染料）"
       - "乾いた髪なら15〜30分、濡れた髪なら10〜15分おく（メーカーの説明）"
