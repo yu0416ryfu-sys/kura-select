@@ -4,7 +4,7 @@ description: "絆創膏（ばんそうこう）のおすすめ8選を1枚あた�
 category: "bandage"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -212,40 +212,6 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/rd-lohaco_wxj9152"
         available: true
   - rank: 7
-    name: "白十字 ファミリーケア ワンタッチパット Mサイズ 22枚"
-    brand: "白十字（ファミリーケア）"
-    price: 580
-    capacity: "22枚"
-    pricePerUnit: "約26円/枚"
-    rating: 4.6
-    reviewCount: 5
-    features:
-      - "広めのパッドでキズを覆うワンタッチパッドタイプ"
-      - "Mサイズ22枚入りの中容量パック"
-      - "貼りやすいワンタッチ設計"
-    pros:
-      - "広い範囲のキズを覆いたい用途に向く"
-      - "パッド面が大きく擦りキズなどに使いやすい"
-      - "常備用として少量から試しやすい"
-    cons:
-      - "1枚あたりの単価は標準タイプより高め"
-      - "ピンポイントの小さなキズには大きい場合がある"
-    recommendedFor: "広めのキズをしっかり覆いたい方・中容量で試したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00s0vmn.3rdw6eed.g00s0vmn.3rdw7144/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4987603464520%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10049828%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/09516818/4987603464520.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987603464520.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-18"
-        price: 580
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4987603464520"
-        available: true
-    genreId: "204748"
-  - rank: 8
     name: "ケアリーヴ 防水タイプ Mサイズ 40枚"
     brand: "ニチバン（ケアリーヴ）"
     price: 1096
@@ -279,6 +245,40 @@ products:
         reviewCount: 6
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/tsuruha_10053802"
         available: true
+  - rank: 8
+    name: "白十字 ファミリーケア ワンタッチパッド Mサイズ 22枚"
+    brand: "白十字（ファミリーケア）"
+    price: 801
+    capacity: "22枚"
+    pricePerUnit: "約36円/枚"
+    rating: 4.71
+    reviewCount: 7
+    features:
+      - "広めのパッドでキズを覆うワンタッチパッドタイプ"
+      - "Mサイズ22枚入りの中容量パック"
+      - "貼りやすいワンタッチ設計"
+    pros:
+      - "広い範囲のキズを覆いたい用途に向く"
+      - "パッド面が大きく擦りキズなどに使いやすい"
+      - "常備用として少量から試しやすい"
+    cons:
+      - "1枚あたりの単価は標準タイプより高め"
+      - "ピンポイントの小さなキズには大きい場合がある"
+    recommendedFor: "広めのキズをしっかり覆いたい方・中容量で試したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t4v0n.3rdw6d4a.g00t4v0n.3rdw708f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fladydrugplus%2F34987603464520%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fladydrugplus%2Fi%2F10103403%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/ladydrugplus/cabinet/pic2333/34987603464520_1.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987603464520.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-18"
+        price: 580
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/beisia_4987603464520"
+        available: true
+    genreId: "568428"
 tags:
   - "絆創膏 おすすめ"
   - "絆創膏 コスパ"
@@ -340,7 +340,7 @@ faqs:
 
 ## 擦り傷など広い範囲には大きめパッドを少量
 
-白十字 ファミリーケア ワンタッチパットのようにパッド面が広いタイプは、転んだときの擦り傷など**Mサイズでは覆いきれない範囲**に使います。出番は多くないので、大容量で買うより少量パックを救急箱に1つ入れておけば十分です。
+白十字 ファミリーケア ワンタッチパッドのようにパッド面が広いタイプは、転んだときの擦り傷など**Mサイズでは覆いきれない範囲**に使います。出番は多くないので、大容量で買うより少量パックを救急箱に1つ入れておけば十分です。
 
 ## ハイドロコロイドとは何が違うか
 

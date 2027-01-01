@@ -13,8 +13,8 @@ products:
     price: 4590
     capacity: "12個"
     pricePerUnit: "約383円/個"
-    rating: 4.64
-    reviewCount: 14
+    rating: 5
+    reviewCount: 2
     features:
       - "ヤシガラ活性炭を使った4層構造のフィルターとされる互換品"
       - "マクストラプロ互換で、新旧型のブリタポットの多くに対応とされている"
@@ -27,8 +27,8 @@ products:
       - "量が多いので、一人暮らしでは使い切るまでが長い"
       - "性能の数値は販売店の公表値で、第三者の試験結果ではない"
     recommendedFor: "交換の頻度が高い家庭で、互換品を大容量で買いたい人"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uhs4n.3rdw6e20.g00uhs4n.3rdw714a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyj-planning%2Fs276-12set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyj-planning%2Fi%2F10000055%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yj-planning/cabinet/s276/s276-new-12pcs.jpg?_ex=128x128"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00uyswn.3rdw6d36.g00uyswn.3rdw7baa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fevicivmonitor%2Fs276-12set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fevicivmonitor%2Fi%2F10000084%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/evicivmonitor/cabinet/14011238/14011239/s276-12set.jpg?_ex=128x128"
     genreId: "212495"
   - rank: 2
     name: "浄水器 交換用カートリッジ マクストラプロ互換 8個セット"
@@ -128,7 +128,7 @@ products:
     capacity: "8個"
     pricePerUnit: "約1079円/個"
     rating: 4.78
-    reviewCount: 27811
+    reviewCount: 27815
     features:
       - "ブリタ公式ショップが販売する日本仕様の純正カートリッジ"
       - "マクストラプロ規格のポット型浄水器に差し込んで使う"
