@@ -4,7 +4,7 @@ description: "コーヒーフィルターを1枚あたりのコストで徹底�
 category: "coffee-filter"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -149,8 +149,8 @@ products:
     price: 972
     capacity: "100枚（1-2杯用）"
     pricePerUnit: "約9.7円/枚"
-    rating: 5
-    reviewCount: 8
+    rating: 0
+    reviewCount: 0
     features:
       - "FSC認証・コンポスタブル認証取得の環境配慮製品"
       - "PFASフリーで化学物質を使わない無漂白タイプ"
@@ -217,8 +217,8 @@ products:
     price: 770
     capacity: "60枚（2-4杯用）"
     pricePerUnit: "約13円/枚"
-    rating: 4.95
-    reviewCount: 21
+    rating: 0
+    reviewCount: 0
     features:
       - "綿素材使用のコットンフィルター・ネルドリップに近い淹れ心地を実現"
       - "日本製・珈琲考具ドリッパー対応設計"

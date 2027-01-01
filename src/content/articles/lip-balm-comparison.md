@@ -4,7 +4,7 @@ description: "リップクリームのおすすめ9選を、薬用（医薬部�
 category: "lip-balm"
 publishedAt: "2026-11-12"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -260,7 +260,7 @@ products:
   - rank: 9
     name: "ニベア ディープモイスチャーリップ 3本セット"
     brand: "ニベア"
-    price: 1534
+    price: 1689
     capacity: "2.2g×3本（6.6g）"
     rating: 4.6
     reviewCount: 5

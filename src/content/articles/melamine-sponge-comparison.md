@@ -4,7 +4,7 @@ description: "メラミンスポンジを1個の大きさと1個あたりのコ�
 category: "melamine-sponge"
 publishedAt: "2026-06-03"
 articleType: "comparison"
-updatedAt: "2026-12-14"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -199,7 +199,7 @@ products:
       - "販売ページに使い方と使えない面の記載がないので、パッケージの注意を確かめる"
     recommendedFor: "厚手の大判をまとめて備えたい職場や作業場"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qn68n.3rdw6313.g00qn68n.3rdw75ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4903320048027%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11156091%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/674/4903320048027.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/cp/12/4903320048027_700.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
         label: "Yahoo!"

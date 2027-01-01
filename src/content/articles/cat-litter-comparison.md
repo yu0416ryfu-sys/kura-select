@@ -4,7 +4,7 @@ description: "猫砂を鉱物系・木炭系・おから系・紙系・木質ペ
 category: "cat-litter"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -237,9 +237,9 @@ products:
   - rank: 8
     name: "ペットキレイ ニオイをとる砂"
     brand: "ライオン"
-    price: 3401
+    price: 3511
     capacity: "5L×4袋（20L）"
-    pricePerUnit: "約170円/L"
+    pricePerUnit: "約176円/L"
     rating: 4.68
     reviewCount: 2492
     features:

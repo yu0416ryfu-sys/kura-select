@@ -4,7 +4,7 @@ description: "猫の液状おやつ（スティック状のペースト）のお
 category: "cat-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 5280
     capacity: "14g×120本（1680g）"
     pricePerUnit: "約3.1円/g"
-    rating: 4.35
-    reviewCount: 117
+    rating: 4.33
+    reviewCount: 118
     features:
       - "メーカー公式の目的表示は「おやつ（総合栄養食タイプ）」"
       - "ビタミン・ミネラル・タウリンなどを加えている"
@@ -196,7 +196,7 @@ products:
       - "20本が同じ味（ささみ・かつお・まぐろなどから選ぶ）"
     recommendedFor: "1本のカロリーが低いものを、少しずつあげたい人"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00rxfqn.3rdw6fcb.g00rxfqn.3rdw79d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpeppyshop%2Fra01654%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpeppyshop%2Fi%2F10002925%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/peppyshop/cabinet/cat/05494741/ra01654.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/peppyshop/cabinet/thum/01-01/ra01654.jpg?_ex=128x128"
     genreId: "565724"
     offers:
       - provider: "yahoo"

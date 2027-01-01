@@ -4,15 +4,15 @@ description: "繰り返し使えるステンレス製・ハードタイプの保
 category: "cooling-pack"
 publishedAt: "2026-05-24"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "HUGEL 氷点下保冷剤 急速凍結タイプ Mサイズ HHK-M"
     brand: "HUGEL"
     price: 999
     capacity: "Mサイズ 1個"
-    rating: 4.36
-    reviewCount: 162
+    rating: 0
+    reviewCount: 0
     features:
       - "ハードタイプで溶けてもかさばらず繰り返し使いやすい設計"
       - "M（540g）・L（830g）・XL（1.1kg）の3サイズから用途に応じて選べる"
@@ -84,7 +84,7 @@ products:
       - "価格や在庫は更新時点で変わる可能性がある"
     recommendedFor: "選択肢を増やして用途に合う商品を比較したい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qn68n.3rdw6313.g00qn68n.3rdw75ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4981325395827%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F10723457%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/orj/35/0-4981325395827.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/cp/04/0-4981325395827_700.jpg?_ex=128x128"
     genreId: "101991"
     offers:
       - provider: "yahoo"

@@ -4,7 +4,7 @@ description: "乳児用粉ミルクのおすすめ8選を、大缶と詰め替�
 category: "baby-formula"
 publishedAt: "2026-11-02"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -81,8 +81,8 @@ products:
     price: 4980
     capacity: "800g×2缶（1600g）"
     pricePerUnit: "約3.1円/g"
-    rating: 4.62
-    reviewCount: 45
+    rating: 4.63
+    reviewCount: 46
     features:
       - "0か月から1歳頃までの乳児用。ラクトフェリンと3種類のオリゴ糖を配合と表示"
       - "DHAとアラキドン酸を日本人の母乳と同じ比率で配合とメーカーが説明"
@@ -183,8 +183,8 @@ products:
     price: 6580
     capacity: "800g×2缶（1600g）"
     pricePerUnit: "約4.1円/g"
-    rating: 4.3
-    reviewCount: 10
+    rating: 0
+    reviewCount: 0
     features:
       - "0か月から1歳の誕生日頃まで。消費者庁許可の特別用途食品（乳児用調製粉乳）"
       - "2026年7月のリニューアルでポリアミン・アラキドン酸などを新たに配合と表示"

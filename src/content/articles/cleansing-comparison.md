@@ -4,7 +4,7 @@ description: "クレンジングを1mLあたりのコストで徹底比較。DHC
 category: "cleansing"
 publishedAt: "2026-05-03"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "レステモ クレンジングオイル プロサイズ 480mL"
@@ -137,8 +137,8 @@ products:
     price: 6116
     capacity: "290mL"
     pricePerUnit: "約21円/mL"
-    rating: 4.4
-    reviewCount: 800
+    rating: 0
+    reviewCount: 0
     features:
       - "コットンに含ませてふき取るウォータータイプ（洗い流さない）"
       - "290mLのつめかえ用（本体ボトルは別）"
@@ -229,8 +229,8 @@ products:
     brand: "コーセー（ソフティモ）"
     price: 2270
     capacity: "230mL"
-    rating: 4.3
-    reviewCount: 600
+    rating: 0
+    reviewCount: 0
     features:
       - "コーセーコスメポートのオイルタイプ（化粧品）。ポンプ式で1回2〜3プッシュの表示"
       - "ぬれた手OK・まつエクOK・洗顔不要の表示"
@@ -288,7 +288,7 @@ products:
     price: 4378
     capacity: "100mL"
     rating: 4.57
-    reviewCount: 1719
+    reviewCount: 1720
     features:
       - "乳酸桿菌／豆乳発酵液などを配合したオイルタイプ（日本製・化粧品）"
       - "W洗顔不要・マツエクOKの表示"

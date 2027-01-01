@@ -4,7 +4,7 @@ description: "蚊・マダニ対策の虫除けスプレーをコスパ・成分
 category: "insect-repellent"
 publishedAt: "2026-05-22"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -131,8 +131,8 @@ products:
     price: 1009
     capacity: "120mL"
     pricePerUnit: "約8.4円/mL"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "イカリジン高濃度配合で蚊・マダニへの効果が期待できる防除用医薬部外品"
       - "無香料設計で衣類や体への使用後のニオイが気になりにくい"
@@ -166,7 +166,7 @@ products:
     capacity: "30ml×2本＋15ml×1本（75ml）"
     pricePerUnit: "約18円/mL"
     rating: 4.25
-    reviewCount: 793
+    reviewCount: 795
     features:
       - "楽天市場で取り扱いのある追加候補"
       - "日用品として使いやすい定番タイプ"

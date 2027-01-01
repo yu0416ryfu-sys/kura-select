@@ -4,7 +4,7 @@ description: "ラップ・アルミホイルを1mあたりの価格で徹底比�
 category: "wrap-foil"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "NEWクレラップ ミニミニ 15cm"
@@ -111,9 +111,9 @@ products:
   - rank: 4
     name: "旭化成 サランラップ 家庭用 22cm×50m"
     brand: "旭化成（サランラップ）"
-    price: 498
+    price: 510
     capacity: "50m"
-    pricePerUnit: "約10.0円/m"
+    pricePerUnit: "約10円/m"
     rating: 4.78
     reviewCount: 9
     features:

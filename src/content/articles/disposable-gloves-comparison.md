@@ -4,7 +4,7 @@ description: "使い捨て手袋を1枚あたりのコストで徹底比較。�
 category: "disposable-gloves"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "PVC手袋 粉なし 2000枚（100枚×20箱）"
@@ -112,8 +112,8 @@ products:
     price: 1310
     capacity: "100枚"
     pricePerUnit: "約13円/枚"
-    rating: 4.75
-    reviewCount: 266
+    rating: 0
+    reviewCount: 0
     features:
       - "PVC製・粉なし・左右両用の100枚入り"
       - "S/M/L/XL の4サイズ（S〜L は手の幅7.5〜9.5cm）"
@@ -241,8 +241,8 @@ products:
     brand: "OHTE"
     price: 890
     capacity: "100枚"
-    rating: 4.7
-    reviewCount: 1694
+    rating: 4.71
+    reviewCount: 1698
     features:
       - "ニトリルゴム製・粉なしの左右兼用（1箱100枚）"
       - "SS〜LL の5サイズ、白・青・黒"

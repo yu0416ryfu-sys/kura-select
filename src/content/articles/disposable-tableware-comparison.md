@@ -4,7 +4,7 @@ description: "紙コップ・紙皿など使い捨て食器のおすすめ10選�
 category: "disposable-tableware"
 publishedAt: "2026-06-30"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -104,8 +104,8 @@ products:
     price: 825
     capacity: "12個"
     pricePerUnit: "約69円/個"
-    rating: 5
-    reviewCount: 2
+    rating: 0
+    reviewCount: 0
     features:
       - "おちょこ型の小ぶりな紙製の器"
       - "薄手ながら丈夫な作りのデザイン性の高い紙食器"

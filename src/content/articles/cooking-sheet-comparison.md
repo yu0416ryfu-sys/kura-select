@@ -4,7 +4,7 @@ description: "クッキングシートを1mあたりの価格で比較。家庭�
 category: "cooking-sheet"
 publishedAt: "2026-05-31"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "フジ クッキングシート 業務用 33cm×30m"
@@ -12,8 +12,8 @@ products:
     price: 997
     capacity: "30m"
     pricePerUnit: "約33円/m"
-    rating: 4.78
-    reviewCount: 154
+    rating: 0
+    reviewCount: 0
     features:
       - "両面シリコーン樹脂加工の耐油紙のロール"
       - "耐熱250℃（20分）の表示"

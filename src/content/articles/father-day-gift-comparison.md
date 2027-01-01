@@ -4,7 +4,7 @@ description: "父の日に贈りやすい実用ギフトを比較。名入れボ
 category: "gift"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -26,8 +26,8 @@ products:
       - "受け取る時期や保存方法を少し気にしたい"
     recommendedFor: "晩酌が好きなお父さんに、季節感のあるギフトを贈りたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00tjlgn.3rdw6b08.g00tjlgn.3rdw7ab7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgift-hiroba%2Fmsk-beer-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgift-hiroba%2Fi%2F10003185%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    rating: 4.37
-    reviewCount: 19
+    rating: 0
+    reviewCount: 0
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/gift-hiroba/cabinet/food/09693125/24051614.jpg?_ex=128x128"
     offers:
       - provider: "yahoo"
@@ -188,6 +188,8 @@ products:
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00u22ln.3rdw679d.g00u22ln.3rdw757e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaire-jorio%2F10000806%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaire-jorio%2Fi%2F10001107%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/naire-jorio/cabinet/11614016/compass1744359650.jpg?_ex=128x128"
     genreId: "407036"
+    rating: 0
+    reviewCount: 0
   - rank: 8
     name: "名入れ 木製ボールペン"
     brand: "名入れできる雑貨屋 リコルド"
@@ -255,6 +257,8 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/azul/cabinet/06834766/ochoko_04.jpg?_ex=128x128"
     priceMax: 22440
     genreId: "407036"
+    rating: 0
+    reviewCount: 0
 tags:
   - "父の日 プレゼント"
   - "父の日 ギフト"

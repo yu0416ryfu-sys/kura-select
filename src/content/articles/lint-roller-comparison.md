@@ -4,7 +4,7 @@ description: "粘着クリーナー（コロコロ）を1巻あたりのコス�
 category: "lint-roller"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "粘着クリーナー スペアテープ 粘着王 カーペット用 3巻入"
@@ -81,8 +81,8 @@ products:
     price: 513
     capacity: "2巻"
     pricePerUnit: "約257円/巻"
-    rating: 5
-    reviewCount: 2
+    rating: 0
+    reviewCount: 0
     features:
       - "花粉・ハウスダストもキャッチする強粘着"
       - "56周のロングタイプで長持ち"
@@ -173,8 +173,8 @@ products:
     price: 1990
     capacity: "1本"
     pricePerUnit: "約1990円/本"
-    rating: 4.71
-    reviewCount: 35
+    rating: 0
+    reviewCount: 0
     features:
       - "床用に柄が伸び縮みする本体"
       - "高さ約91〜112.5cmで調節できる"

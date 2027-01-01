@@ -4,7 +4,7 @@ description: "犬用の無添加ジャーキーのおすすめ8選を1gあたり
 category: "dog-treat"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -95,8 +95,8 @@ products:
     price: 1800
     capacity: "110g"
     pricePerUnit: "約16円/g"
-    rating: 4.59
-    reviewCount: 59
+    rating: 4.53
+    reviewCount: 60
     features:
       - "原材料はカナダ産馬肉、製造国は日本"
       - "調味料・防腐剤を使っていないと表示"

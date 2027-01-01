@@ -4,7 +4,7 @@ description: "食器用洗剤を1mLあたりの単価で徹底比較。ジョイ
 category: "dish-detergent"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "ヤシノミ洗剤 野菜・食器用 つめかえ用 1000mL"
@@ -115,7 +115,7 @@ products:
     capacity: "1550mL×5個（7750mL）"
     pricePerUnit: "約0.64円/mL"
     rating: 4.74
-    reviewCount: 970
+    reviewCount: 972
     features:
       - "除菌もできる濃縮タイプの食器用洗剤"
       - "詰め替え用の超ジャンボサイズ"
@@ -317,8 +317,8 @@ products:
     brand: "IVORY"
     price: 3130
     capacity: "709mL"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "海外ブランドの大容量食器用洗剤"
       - "濃縮タイプで油汚れに使いやすい"

@@ -4,7 +4,7 @@ description: "Mサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-17"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "メリーズ エアスルー テープ Mサイズ 52枚"
@@ -69,8 +69,8 @@ products:
     price: 1840
     capacity: "46枚"
     pricePerUnit: "約40円/枚"
-    rating: 4.5
-    reviewCount: 4
+    rating: 0
+    reviewCount: 0
     features:
       - "低刺激設計をうたうナチュラルムーニーのテープタイプ"
       - "メーカー公式ショップの販売ページ"
@@ -103,8 +103,8 @@ products:
     price: 2112
     capacity: "50枚"
     pricePerUnit: "約42円/枚"
-    rating: 5
-    reviewCount: 2
+    rating: 0
+    reviewCount: 0
     features:
       - "さらさらした肌ざわりをうたうテープタイプ"
       - "Mサイズ（6〜11kg）対応のテープ型"

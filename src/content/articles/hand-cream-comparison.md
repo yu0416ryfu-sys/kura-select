@@ -4,7 +4,7 @@ description: "ハンドクリームをコスパ・保湿力・成分で徹底比
 category: "hand-cream"
 publishedAt: "2026-05-04"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "ユースキン ハンドクリーム つけかえパウチ 180g"
@@ -105,7 +105,7 @@ products:
     capacity: "80g"
     pricePerUnit: "約31円/g"
     rating: 4.61
-    reviewCount: 1999
+    reviewCount: 2000
     features:
       - "80g入りのジャータイプ（商品区分は化粧品）"
       - "無香料で香りが苦手な方も使いやすい"
@@ -196,7 +196,7 @@ products:
     price: 2200
     capacity: "43g"
     rating: 4.7
-    reviewCount: 786
+    reviewCount: 788
     features:
       - "合成香料・合成着色料不使用をうたうハンドクリーム（商品区分は化粧品）"
       - "コラーゲン・ヒアルロン酸・セラミドを保湿成分として配合"
@@ -219,7 +219,7 @@ products:
     price: 3410
     capacity: "60g"
     rating: 4.57
-    reviewCount: 393
+    reviewCount: 394
     features:
       - "手肌と甘皮まで塗り込むハンドクリーム（商品区分は化粧品）"
       - "カメリア油やシア脂など植物性の油を多く使う処方"
@@ -269,6 +269,8 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/narushop/cabinet/unilever/vl-7.jpg?_ex=128x128"
     priceMax: 750
     genreId: "304759"
+    rating: 0
+    reviewCount: 0
   - rank: 10
     name: "ロクシタン パフュームド ハンドクリーム 30mL 香り選択"
     brand: "ロクシタン"

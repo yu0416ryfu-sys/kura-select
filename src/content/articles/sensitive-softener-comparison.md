@@ -4,7 +4,7 @@ description: "敏感肌・赤ちゃん向け柔軟剤を成分・安全性で徹
 category: "fabric-softener"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "さらさ 柔軟剤 詰替 超ジャンボ 1350ml×6袋"
@@ -118,7 +118,7 @@ products:
       - "ボタニカル系の香りが苦手な方には合わない"
     recommendedFor: "赤ちゃん・敏感肌の方・無添加処方にこだわる方・ボタニカル系が好みの方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00qn68n.3rdw6313.g00qn68n.3rdw75ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4589975542082%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11219609%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/1109/4589975542082.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/cp/10/4589975542082_700.jpg?_ex=128x128"
     genreId: "559647"
   - rank: 5
     name: "レールデュサボン 柔軟剤 センシュアルタッチ 詰め替え 960mL×3個"

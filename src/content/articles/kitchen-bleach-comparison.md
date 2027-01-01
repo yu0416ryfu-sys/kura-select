@@ -4,7 +4,7 @@ description: "キッチン用漂白剤を1mLあたりのコストで徹底比較
 category: "kitchen-bleach"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-22"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "花王 キッチンハイター 業務用 5kg×3本"
@@ -81,7 +81,7 @@ products:
     capacity: "5.26kg"
     pricePerUnit: "約0.66円/g"
     rating: 4.64
-    reviewCount: 1446
+    reviewCount: 1447
     features:
       - "過炭酸ナトリウム（酸素系）・炭酸ナトリウム・界面活性剤・香料を含む粉末（原産国は中国）"
       - "衣類・布製品・台所まわり・水まわりなどに使うマルチパーパスタイプ"
@@ -184,8 +184,8 @@ products:
     price: 754
     capacity: "300g"
     pricePerUnit: "約2.5円/g"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "成分は過炭酸ナトリウムと酵素の酸素系で、塩素系ではない"
       - "界面活性剤不使用"

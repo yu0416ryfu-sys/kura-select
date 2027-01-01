@@ -4,7 +4,7 @@ description: "制汗剤・デオドラントを容量あたりのコストで比
 category: "deodorant"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "Ban 汗ブロックロールオン プレミアムゴールドラベル 40mL"
@@ -228,8 +228,8 @@ products:
     price: 1687
     capacity: "180g"
     pricePerUnit: "約9.4円/g"
-    rating: 4.5
-    reviewCount: 100
+    rating: 0
+    reviewCount: 0
     features:
       - "銀含有アパタイトがニオイ菌を殺菌"
       - "24時間ずっとニオイケアできる持続処方"

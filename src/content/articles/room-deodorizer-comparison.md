@@ -4,7 +4,7 @@ description: "消臭剤のおすすめ8選をコスパで徹底比較。リセ�
 category: "room-deodorizer"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "ハルの消臭剤 消臭ビーズ 詰替用"
@@ -13,7 +13,7 @@ products:
     capacity: "4kg"
     pricePerUnit: "約1265円/kg"
     rating: 4.79
-    reviewCount: 3135
+    reviewCount: 3136
     features:
       - "部屋や玄関などのニオイ対策に使える"
       - "置き型・スプレー・詰替などから選べる"
@@ -164,8 +164,8 @@ products:
     price: 907
     capacity: "630mL"
     pricePerUnit: "約1.4円/mL"
-    rating: 4
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "衣類・布用ファブリックミスト（詰め替え用）"
       - "除菌EXで強力消臭・除菌"
@@ -201,8 +201,8 @@ products:
     price: 1430
     capacity: "680mL"
     pricePerUnit: "約2.1円/mL"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "汗・皮脂臭まで徹底消臭、24時間ニオイ0へ"
       - "布の奥まで浸透する中和消臭＋皮脂酸化ブロック技術"

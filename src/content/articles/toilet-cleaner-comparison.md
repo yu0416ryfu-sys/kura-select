@@ -4,7 +4,7 @@ description: "トイレ用洗剤9商品を塩素系・酸性・中性の液性�
 category: "toilet-cleaner"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-25"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "除菌洗浄トイレハイター"
@@ -148,8 +148,8 @@ products:
     price: 880
     capacity: "500mL"
     pricePerUnit: "約1.8円/mL"
-    rating: 4.61
-    reviewCount: 38
+    rating: 0
+    reviewCount: 0
     features:
       - "クエン酸（6%）と界面活性剤（アルキルグリコシド）の酸性トイレ用洗剤"
       - "用途は便器内・便座・トイレタンクと表示"

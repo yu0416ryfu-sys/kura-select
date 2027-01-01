@@ -4,7 +4,7 @@ description: "アイムス・ニュートロ・国産無添加など人気ドラ
 category: "dog-food"
 publishedAt: "2026-05-27"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -117,8 +117,8 @@ products:
     price: 17322
     capacity: "2kg×6個"
     pricePerUnit: "約1444円/kg"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "室内で暮らす小型犬（成犬時体重10kgまで）の成犬（生後10か月以上）用の2kg×6個セット"
       - "EPA・DHA源の魚油と藻類油を配合"

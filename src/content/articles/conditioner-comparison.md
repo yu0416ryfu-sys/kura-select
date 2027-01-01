@@ -4,7 +4,7 @@ description: "コンディショナーを1mLあたりのコストで徹底比較
 category: "conditioner"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "エッセンシャル しっとりまとまる コンディショナー 詰替 1080mL"
@@ -182,8 +182,8 @@ products:
     price: 448
     capacity: "280g"
     pricePerUnit: "約1.6円/g"
-    rating: 5
-    reviewCount: 7
+    rating: 0
+    reviewCount: 0
     features:
       - "ホワイトアルガンオイル配合でツヤのある仕上がり"
       - "ダメージ補修プロテイン配合"

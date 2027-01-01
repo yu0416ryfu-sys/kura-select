@@ -4,7 +4,7 @@ description: "洗濯槽クリーナーを容量あたりの単価と1回に使�
 category: "washing-machine-cleaner"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "過炭酸ナトリウム 酸素系漂白剤 950g"
@@ -47,7 +47,7 @@ products:
     capacity: "5.26kg"
     pricePerUnit: "約0.66円/g"
     rating: 4.64
-    reviewCount: 1446
+    reviewCount: 1447
     features:
       - "過炭酸ナトリウムが主成分の酸素系（炭酸ナトリウム・界面活性剤・香料入り）"
       - "洗濯物・カーペット・台所まわりなど多用途（販売ページの用途欄）"
@@ -80,8 +80,8 @@ products:
     price: 1509
     capacity: "550g×3本"
     pricePerUnit: "約0.91円/g"
-    rating: 4.5
-    reviewCount: 200
+    rating: 0
+    reviewCount: 0
     features:
       - "次亜塩素酸塩が主成分の塩素系液体（アルカリ性・防サビ剤配合）"
       - "縦型・ドラム式・二槽式に使える（メーカーの説明）"
@@ -205,8 +205,8 @@ products:
     price: 2525
     capacity: "200g×3個（3回分）"
     pricePerUnit: "約4.2円/g"
-    rating: 4.65
-    reviewCount: 855
+    rating: 4.64
+    reviewCount: 856
     features:
       - "塩素化イソシアヌル酸塩が主成分の塩素系（アルカリ性）"
       - "縦型・ドラム式の両方に使える"

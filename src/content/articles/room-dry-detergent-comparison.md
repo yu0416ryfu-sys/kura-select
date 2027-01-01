@@ -4,7 +4,7 @@ description: "部屋干し用の洗濯洗剤とドライマーク用洗剤を容
 category: "laundry-detergent"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-27"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "アタック 抗菌EX 部屋干し用 つめかえ用 2030g"
@@ -12,8 +12,8 @@ products:
     price: 1399
     capacity: "2030g"
     pricePerUnit: "約0.69円/g"
-    rating: 4.88
-    reviewCount: 17
+    rating: 0
+    reviewCount: 0
     features:
       - "乾くまで抗菌をうたう部屋干し用の液体洗剤（すべての菌・カビの増殖を抑えるわけではない旨の注記あり）"
       - "すすぎ1回・残り湯・ドラム式に対応"
@@ -97,8 +97,8 @@ products:
     price: 1990
     capacity: "1.16kg"
     pricePerUnit: "約1.7円/g"
-    rating: 4.4
-    reviewCount: 5
+    rating: 0
+    reviewCount: 0
     features:
       - "18時間抗菌をうたう部屋干し用の液体洗剤（全ての菌の増殖を抑えるわけではない旨の注記あり）"
       - "酵素と蛍光増白剤を配合"
@@ -211,7 +211,7 @@ products:
     capacity: "500g"
     pricePerUnit: "約8.0円/g"
     rating: 4.69
-    reviewCount: 579
+    reviewCount: 580
     features:
       - "ドライマーク衣類を洗える中性の液体洗剤（毛・絹・綿・麻・合成繊維用）"
       - "販売ページで1000gの高級洗剤より洗浄力・柔らかさを低く表示したスタンダードタイプ"
@@ -275,11 +275,11 @@ products:
   - rank: 9
     name: "アリエール ジェルボール4D 部屋干し用 詰め替え 92個"
     brand: "P&G（アリエール）"
-    price: 5056
+    price: 4722
     capacity: "92個（92回分）"
-    pricePerUnit: "約55円/個"
-    rating: 4.75
-    reviewCount: 8
+    pricePerUnit: "約51円/個"
+    rating: 0
+    reviewCount: 0
     features:
       - "計量せずに使う部屋干し用のジェルボール"
       - "92個入りの詰め替え"

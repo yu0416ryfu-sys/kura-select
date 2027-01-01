@@ -4,7 +4,7 @@ description: "洗濯ネットおすすめ10選をコスパ・用途別に比較�
 category: "laundry-net"
 publishedAt: "2026-05-29"
 articleType: "comparison"
-updatedAt: "2026-12-12"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -173,8 +173,8 @@ products:
     price: 1000
     capacity: "1枚（40×50cm）"
     pricePerUnit: "約1000円/枚"
-    rating: 4.82
-    reviewCount: 98
+    rating: 0
+    reviewCount: 0
     features:
       - "蛍光増白剤不使用の素材で肌や環境への負荷を抑えた設計"
       - "YKK製専用ファスナーと高耐久ガード生地で繰り返し使用に対応"

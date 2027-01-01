@@ -4,7 +4,7 @@ description: "入浴剤を1回あたりのコストで徹底比較。バスク�
 category: "bath-additive"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "入浴剤 バラエティ詰め合わせ 100個セット"
@@ -129,7 +129,7 @@ products:
     capacity: "150g×6個（900g）"
     pricePerUnit: "約1.6円/g"
     rating: 4.43
-    reviewCount: 4370
+    reviewCount: 4374
     features:
       - "純度99%以上の硫酸マグネシウム配合"
       - "好みの香りを6種類から自由に選べる個包装"
@@ -197,8 +197,8 @@ products:
     brand: "バスクリン（きき湯）"
     price: 2095
     capacity: "360g×3"
-    rating: 4.83
-    reviewCount: 60
+    rating: 4.84
+    reviewCount: 61
     features:
       - "付属スプーンで量る顆粒の薬用入浴剤"
       - "200Lの湯に30gが目安"
@@ -232,7 +232,7 @@ products:
     price: 3800
     capacity: "750g（30回分）"
     rating: 4.68
-    reviewCount: 7287
+    reviewCount: 7288
     features:
       - "水素化ホウ素Na・炭酸水素Naなどを配合した水素入浴料"
       - "無香料の国産品で、商品区分は化粧品"

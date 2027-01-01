@@ -4,7 +4,7 @@ description: "入れ歯洗浄剤のおすすめ9選を1錠あたりの単価で�
 category: "denture-cleaner"
 publishedAt: "2026-06-14"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "タフデント クリア除菌 入れ歯洗浄剤 108錠"
@@ -254,7 +254,7 @@ products:
       - "保管スペースをやや確保したい"
     recommendedFor: "毎日ケアと週次ケアを分けて丁寧に手入れしたい方"
     rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r6h3n.3rdw6e54.g00r6h3n.3rdw719f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F7171%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10004542%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/shouhin10/25930_7171_sam.jpg?_ex=128x128"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2027_0101_p20/kirikae2/25930_7171_sam.jpg?_ex=128x128"
     genreId: "208216"
   - rank: 9
     name: "スマイルクリーナータブレット 90錠"
@@ -262,8 +262,8 @@ products:
     price: 3600
     capacity: "90錠"
     pricePerUnit: "約40円/錠"
-    rating: 4.34
-    reviewCount: 32
+    rating: 4.36
+    reviewCount: 33
     features:
       - "部分入れ歯・総入れ歯に対応するタブレットタイプ"
       - "過酸化尿素を配合した洗浄設計"

@@ -4,7 +4,7 @@ description: "洗濯洗剤は粉末と液体のどっちがコスパがいい？
 category: "laundry-detergent"
 publishedAt: "2026-04-29"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "ファーファ 液体洗剤 ベビーフローラル 1100g×8個"
@@ -284,8 +284,8 @@ products:
     brand: "アリエール（P&G）"
     price: 1430
     capacity: "1000g"
-    rating: 4.75
-    reviewCount: 16
+    rating: 0
+    reviewCount: 0
     features:
       - "酸性タイプの液体洗剤（品名は洗濯用合成洗剤）"
       - "99%除菌（菌の数）と洗濯槽のカビ対策をうたう"

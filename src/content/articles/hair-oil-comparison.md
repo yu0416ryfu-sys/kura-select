@@ -4,7 +4,7 @@ description: "洗い流さないヘアオイルを1mLあたりの単価で比較
 category: "hair-oil"
 publishedAt: "2026-05-25"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -47,8 +47,8 @@ products:
     brand: "YOLU（I-ne）"
     price: 1580
     capacity: "80mL"
-    rating: 3
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "就寝前のケア向けのオイル。洗い流す必要はなく、タオルドライした髪にも乾いた髪にも使える"
       - "水溶性コラーゲンと加水分解ヒアルロン酸を配合し、ポリクオタニウム-61で髪をコーティングして睡眠中の摩擦を軽減するとうたう"
@@ -131,7 +131,7 @@ products:
     price: 2949
     capacity: "150mL"
     rating: 4.56
-    reviewCount: 1174
+    reviewCount: 1175
     features:
       - "全成分はゴマ油・サフラワー油・ヒマワリ種子油・ホホバ種子油など植物オイルが中心で、シリコーンの記載はない"
       - "タオルドライ後のアウトバス、乾いた髪の仕上げ、手や体の保湿に使える"
@@ -190,7 +190,7 @@ products:
     price: 3520
     capacity: "100mL"
     rating: 4.64
-    reviewCount: 5085
+    reviewCount: 5093
     features:
       - "ブランシュ・シトラスベール・ジャスミンドレなど、複数の香りから選べる"
       - "ヘアのほか、手・爪・体やバスオイルとしても使えるマルチユースオイル"
@@ -226,7 +226,7 @@ products:
     price: 1100
     capacity: "75mL"
     rating: 4.75
-    reviewCount: 2965
+    reviewCount: 2967
     features:
       - "水を加えないアウトバストリートメント。全成分の先頭はシクロペンタシロキサン・ジメチコンで、海藻エキスやオリーブ果実油を配合"
       - "無香料・無着色で、防腐剤無添加"

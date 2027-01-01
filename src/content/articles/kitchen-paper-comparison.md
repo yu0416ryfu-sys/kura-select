@@ -4,7 +4,7 @@ description: "キッチンペーパーを1枚あたりのコストで徹底比�
 category: "kitchen-paper"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-18"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "ネピア 激吸収 キッチンタオル 4ロール×12パック（100カット）"
@@ -70,8 +70,8 @@ products:
     price: 4608
     capacity: "150枚×4ロール×4パック"
     pricePerUnit: "約1.9円/枚"
-    rating: 5
-    reviewCount: 4
+    rating: 0
+    reviewCount: 0
     features:
       - "3倍巻きで交換頻度が1/3に"
       - "エンボス加工で吸水力アップ"
@@ -105,8 +105,8 @@ products:
     price: 7440
     capacity: "100枚×2ロール×8袋（1600枚）"
     pricePerUnit: "約4.7円/枚"
-    rating: 4.8
-    reviewCount: 114
+    rating: 0
+    reviewCount: 0
     features:
       - "キッチン向けの紙製ペーパー"
       - "ロールまたはシートタイプで使い分けできる"
@@ -230,8 +230,8 @@ products:
     price: 4490
     capacity: "12ロール"
     pricePerUnit: "約374円/ロール"
-    rating: 4.53
-    reviewCount: 17
+    rating: 0
+    reviewCount: 0
     features:
       - "キッチンで使うペーパー用品"
       - "継続利用しやすい定番構成"

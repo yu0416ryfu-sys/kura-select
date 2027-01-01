@@ -4,7 +4,7 @@ description: "Sサイズのテープ型紙おむつを1枚あたりの価格で�
 category: "diaper"
 publishedAt: "2026-05-16"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "ムーニー マシュマロ肌ごこち テープ S 70枚×4袋"
@@ -116,7 +116,7 @@ products:
     capacity: "54枚×4個セット"
     pricePerUnit: "約33円/枚"
     rating: 4.74
-    reviewCount: 547
+    reviewCount: 548
     features:
       - "香料・ラテックス・合成着色料の3つが無添加・弱酸性のシート"
       - "アレルギーテスト実施済みの表示（すべての子にアレルギーが起こらないわけではない）"

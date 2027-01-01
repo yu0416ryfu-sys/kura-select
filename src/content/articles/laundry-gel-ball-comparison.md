@@ -4,7 +4,7 @@ description: "ジェルボール洗剤を1個あたりのコストで比較し�
 category: "laundry-detergent"
 publishedAt: "2026-05-05"
 articleType: "comparison"
-updatedAt: "2026-12-30"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "アリエール ジェルボール4D 微香 詰め替え メガジャンボ"
@@ -147,8 +147,8 @@ products:
     brand: "P&G（ボールド）"
     price: 4378
     capacity: "96個"
-    rating: 4.63
-    reviewCount: 8
+    rating: 0
+    reviewCount: 0
     features:
       - "柔軟剤入り4in1の大容量詰め替え"
       - "ホワイトティーを軸にした軽めの香り"
@@ -236,7 +236,7 @@ products:
   - rank: 8
     name: "ボールド ジェルボール4in1 ホワイトムスク＆フローラル 詰め替え 65個"
     brand: "P&G（ボールド）"
-    price: 5500
+    price: 5476
     capacity: "65個"
     rating: 5
     reviewCount: 2
@@ -266,7 +266,7 @@ products:
         imageUrl: "https://item-shopping.c.yimg.jp/i/j/worldglobal_20250727090631-01056"
         available: true
     genreId: "210182"
-    pricePerUnit: "約85円/個"
+    pricePerUnit: "約84円/個"
   - rank: 9
     name: "ボールド ジェルボール4in1 爽やかおひさまとフレッシュサボン 詰め替え 100個"
     brand: "P&G（ボールド）"

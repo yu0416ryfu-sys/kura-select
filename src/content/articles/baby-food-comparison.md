@@ -4,7 +4,7 @@ description: "7か月頃から食べられる市販のベビーフード（レ�
 category: "baby-food"
 publishedAt: "2026-11-22"
 articleType: "comparison"
-updatedAt: "2026-12-25"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -79,8 +79,8 @@ products:
     price: 605
     capacity: "80g×4個（320g）"
     pricePerUnit: "約1.9円/g"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "鶏のおかゆと、白身魚と野菜の洋風煮込みが1箱に1個ずつのカップ"
       - "ふたシールをはがせば、カップのままレンジで温められる"
@@ -168,8 +168,8 @@ products:
     price: 527
     capacity: "80g"
     pricePerUnit: "約6.6円/g"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "原材料は有機米（鹿児島県産）・有機たまねぎ・有機にんじん・有機じゃがいもだけ"
       - "有機JASで、食品添加物は不使用と表示。小麦・卵・乳・そば・落花生・えび・かには使っていない"

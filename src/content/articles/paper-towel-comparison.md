@@ -4,7 +4,7 @@ description: "手拭き用ペーパータオルのおすすめ10選を、1枚（
 category: "kitchen-paper"
 publishedAt: "2026-10-14"
 articleType: "comparison"
-updatedAt: "2026-12-29"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -196,7 +196,7 @@ products:
     capacity: "200枚×30パック"
     pricePerUnit: "約0.82円/枚"
     rating: 4.67
-    reviewCount: 405
+    reviewCount: 406
     features:
       - "中判（レギュラー）の1枚もの"
       - "日本製の業務用ペーパータオル"

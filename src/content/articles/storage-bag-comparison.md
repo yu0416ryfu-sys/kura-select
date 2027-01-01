@@ -4,7 +4,7 @@ description: "保存袋・フリーザーバッグを1枚あたりのコスト�
 category: "wrap-foil"
 publishedAt: "2026-05-01"
 articleType: "comparison"
-updatedAt: "2026-12-24"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
     name: "システムポリマー XP-11 スライダー付ジッパー保存袋"
@@ -180,8 +180,8 @@ products:
     price: 980
     capacity: "2枚"
     pricePerUnit: "約490円/枚"
-    rating: 5
-    reviewCount: 1
+    rating: 0
+    reviewCount: 0
     features:
       - "ポリエチレン・PET複合フィルムで冷凍対応の専用設計"
       - "乾燥防止・臭い移り防止機能を備えたパン専用保存袋"

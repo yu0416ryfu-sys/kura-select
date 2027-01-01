@@ -4,111 +4,9 @@ description: "ボディソープを1mLあたりのコストで比較。hadakara�
 category: "body-soap"
 publishedAt: "2026-04-30"
 articleType: "comparison"
-updatedAt: "2026-12-21"
+updatedAt: "2027-01-01"
 products:
   - rank: 1
-    name: "hadakara ボディソープ サラサラfeel 詰め替え 大型 750mL×2袋"
-    brand: "ライオン（hadakara）"
-    price: 2420
-    capacity: "750mL×2袋（1500mL）"
-    pricePerUnit: "約1.6円/mL"
-    rating: 4.51
-    reviewCount: 195
-    features:
-      - "吸着保湿技術で洗い上がりしっとり"
-      - "肌に保湿成分が残る独自処方"
-      - "サラサラ仕上がりでベタつかない"
-    pros:
-      - "大容量の詰め替えで1gあたりの単価が下がる"
-      - "洗い上がりの保湿感が長続き"
-      - "べたつかないサラサラ仕上がり"
-    cons:
-      - "泡立ちにはスポンジ等が必要"
-      - "さっぱり派にはやや保湿感が強い"
-    recommendedFor: "保湿重視の方・乾燥肌の方・コスパと保湿を両立したい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ushqn.3rdw6c96.g00ushqn.3rdw7735/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorinomiyakkoonline%2Fhsbst-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorinomiyakkoonline%2Fi%2F10000306%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/morinomiyakkoonline/cabinet/imgrc0155160637.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fasu-com%2F3739-009461.html"
-        matchStatus: "pending"
-        updatedAt: "2026-11-24"
-        price: 2149
-        rating: 0
-        reviewCount: 0
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/asu-com_3739-009461"
-        available: true
-    genreId: "100962"
-  - rank: 2
-    name: "キュレル ボディウォッシュ ポンプ 420mL"
-    brand: "花王（キュレル）"
-    price: 1100
-    capacity: "420mL"
-    pricePerUnit: "約2.6円/mL"
-    rating: 4.3
-    reviewCount: 10
-    features:
-      - "セラミド機能成分配合で肌のバリア機能を守る処方"
-      - "無香料・無着色・アルコールフリーの低刺激設計"
-      - "赤ちゃんにも使えると謳う敏感肌向け処方"
-    pros:
-      - "乾燥肌・敏感肌の方が選びやすい製薬会社発ブランド"
-      - "アルコールフリーで肌への刺激を抑えたい方に向く"
-      - "ポンプタイプで使い勝手がよく毎日の入浴に取り入れやすい"
-    cons:
-      - "1mLあたりのコストは大容量詰め替えと比べて高め"
-      - "洗浄力は控えめで脂性肌の方には物足りない場合がある"
-    recommendedFor: "乾燥肌・敏感肌の方・家族全員で低刺激のボディソープを使いたい方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t3lin.3rdw65d5.g00t3lin.3rdw70b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2Fkao289353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyayoi-cosme%2Fi%2F10013806%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yayoi-cosme/cabinet/11261184/4901301289353_1.jpg?_ex=128x128"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4901301289353.html"
-        matchStatus: "matched"
-        updatedAt: "2026-12-02"
-        price: 864
-        rating: 4.68
-        reviewCount: 25
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_4901301289353"
-        available: true
-    genreId: "100962"
-  - rank: 3
-    name: "ミノン 全身シャンプー 泡タイプ 詰め替え 400mL×3袋"
-    brand: "第一三共ヘルスケア（ミノン）"
-    price: 3300
-    capacity: "400mL×3袋（約300回分）"
-    pricePerUnit: "約2.8円/mL"
-    rating: 4.78
-    reviewCount: 103
-    features:
-      - "製薬会社開発の薬用処方"
-      - "植物性アミノ酸系洗浄成分100%"
-      - "赤ちゃんから大人まで全身に使える"
-    pros:
-      - "アミノ酸系で肌への刺激が最小限"
-      - "皮膚科医も推奨する低刺激処方"
-      - "頭から体まで全身に使える"
-    cons:
-      - "1mLあたりの価格がやや高い"
-      - "洗浄力は控えめで脂性肌には物足りない"
-    recommendedFor: "敏感肌・アトピー肌の方・赤ちゃんがいる家庭・低刺激にこだわる方"
-    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F68857%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10910706%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
-    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/857/68857.jpg?_ex=128x128"
-    genreId: "100962"
-    offers:
-      - provider: "yahoo"
-        label: "Yahoo!"
-        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2Ftk0475.html"
-        matchStatus: "matched"
-        updatedAt: "2026-10-23"
-        price: 2580
-        rating: 0
-        reviewCount: 1
-        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tksports82_tk0475"
-        available: true
-  - rank: 4
     name: "ダヴ ボディウォッシュ プレミアム モイスチャーケア 詰め替え 3kg"
     brand: "ユニリーバ（ダヴ）"
     price: 2548
@@ -151,7 +49,7 @@ products:
         matchNotes: "同容量。Amazon側単品構成をページ確認済み前提で採用"
         updatedAt: "2026-07-16T00:00:00.000Z"
     genreId: "100962"
-  - rank: 5
+  - rank: 2
     name: "Dove ボディウォッシュ プレミアム モイスチャーケア 詰め替え 330g×4個"
     brand: "ユニリーバ（ダヴ）"
     price: 1713
@@ -174,7 +72,7 @@ products:
     imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/myrepi-2/cabinet/2023b/4902111775227.jpg?_ex=128x128"
     genreId: "100962"
     pricePerUnit: "約1.3円/g"
-  - rank: 6
+  - rank: 3
     name: "みんなでみらいを 米ぬか酵素 ボディウォッシュ 詰替用 115g"
     brand: "みんなでみらいを"
     price: 1310
@@ -208,6 +106,108 @@ products:
         rating: 4.63
         reviewCount: 41
     genreId: "100962"
+  - rank: 4
+    name: "hadakara ボディソープ サラサラfeel 詰め替え 大型 750mL×2袋"
+    brand: "ライオン（hadakara）"
+    price: 2420
+    capacity: "750mL×2袋（1500mL）"
+    pricePerUnit: "約1.6円/mL"
+    rating: 0
+    reviewCount: 0
+    features:
+      - "吸着保湿技術で洗い上がりしっとり"
+      - "肌に保湿成分が残る独自処方"
+      - "サラサラ仕上がりでベタつかない"
+    pros:
+      - "大容量の詰め替えで1gあたりの単価が下がる"
+      - "洗い上がりの保湿感が長続き"
+      - "べたつかないサラサラ仕上がり"
+    cons:
+      - "泡立ちにはスポンジ等が必要"
+      - "さっぱり派にはやや保湿感が強い"
+    recommendedFor: "保湿重視の方・乾燥肌の方・コスパと保湿を両立したい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00ushqn.3rdw6c96.g00ushqn.3rdw7735/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorinomiyakkoonline%2Fhsbst-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorinomiyakkoonline%2Fi%2F10000306%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/morinomiyakkoonline/cabinet/imgrc0155160637.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fasu-com%2F3739-009461.html"
+        matchStatus: "pending"
+        updatedAt: "2026-11-24"
+        price: 2149
+        rating: 0
+        reviewCount: 0
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/asu-com_3739-009461"
+        available: true
+    genreId: "100962"
+  - rank: 5
+    name: "キュレル ボディウォッシュ ポンプ 420mL"
+    brand: "花王（キュレル）"
+    price: 1100
+    capacity: "420mL"
+    pricePerUnit: "約2.6円/mL"
+    rating: 4.3
+    reviewCount: 10
+    features:
+      - "セラミド機能成分配合で肌のバリア機能を守る処方"
+      - "無香料・無着色・アルコールフリーの低刺激設計"
+      - "赤ちゃんにも使えると謳う敏感肌向け処方"
+    pros:
+      - "乾燥肌・敏感肌の方が選びやすい製薬会社発ブランド"
+      - "アルコールフリーで肌への刺激を抑えたい方に向く"
+      - "ポンプタイプで使い勝手がよく毎日の入浴に取り入れやすい"
+    cons:
+      - "1mLあたりのコストは大容量詰め替えと比べて高め"
+      - "洗浄力は控えめで脂性肌の方には物足りない場合がある"
+    recommendedFor: "乾燥肌・敏感肌の方・家族全員で低刺激のボディソープを使いたい方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00t3lin.3rdw65d5.g00t3lin.3rdw70b4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyayoi-cosme%2Fkao289353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyayoi-cosme%2Fi%2F10013806%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/yayoi-cosme/cabinet/rakulogo/rakulogo28/12313027_01869.jpg?_ex=128x128"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fladydrugheartshop%2F4901301289353.html"
+        matchStatus: "matched"
+        updatedAt: "2026-12-02"
+        price: 864
+        rating: 4.68
+        reviewCount: 25
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/ladydrugheartshop_4901301289353"
+        available: true
+    genreId: "100962"
+  - rank: 6
+    name: "ミノン 全身シャンプー 泡タイプ 詰め替え 400mL×3袋"
+    brand: "第一三共ヘルスケア（ミノン）"
+    price: 3300
+    capacity: "400mL×3袋（約300回分）"
+    pricePerUnit: "約2.8円/mL"
+    rating: 4.78
+    reviewCount: 103
+    features:
+      - "製薬会社開発の薬用処方"
+      - "植物性アミノ酸系洗浄成分100%"
+      - "赤ちゃんから大人まで全身に使える"
+    pros:
+      - "アミノ酸系で肌への刺激が最小限"
+      - "皮膚科医も推奨する低刺激処方"
+      - "頭から体まで全身に使える"
+    cons:
+      - "1mLあたりの価格がやや高い"
+      - "洗浄力は控えめで脂性肌には物足りない"
+    recommendedFor: "敏感肌・アトピー肌の方・赤ちゃんがいる家庭・低刺激にこだわる方"
+    rakutenUrl: "https://hb.afl.rakuten.co.jp/hgc/g00r136n.3rdw697f.g00r136n.3rdw7383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F68857%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10910706%2F&rafcid=wsc_i_is_42b71141-7589-447e-ab9f-1c5e97e9d61f"
+    imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/857/68857.jpg?_ex=128x128"
+    genreId: "100962"
+    offers:
+      - provider: "yahoo"
+        label: "Yahoo!"
+        url: "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3770852&pid=892615315&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftksports82%2Ftk0475.html"
+        matchStatus: "matched"
+        updatedAt: "2026-10-23"
+        price: 2580
+        rating: 0
+        reviewCount: 1
+        imageUrl: "https://item-shopping.c.yimg.jp/i/j/tksports82_tk0475"
+        available: true
   - rank: 7
     name: "カウブランド 無添加 泡のボディソープ 詰め替え 450mL"
     brand: "牛乳石鹸"

@@ -4,7 +4,7 @@ description: "綿棒をコットン100%・紙軸・スパイラル・抗菌タ�
 category: "cotton-swab"
 publishedAt: "2026-05-26"
 articleType: "comparison"
-updatedAt: "2026-12-26"
+updatedAt: "2027-01-01"
 draft: false
 products:
   - rank: 1
@@ -13,8 +13,8 @@ products:
     price: 147
     capacity: "200本"
     pricePerUnit: "約0.73円/本"
-    rating: 5
-    reviewCount: 3
+    rating: 0
+    reviewCount: 0
     features:
       - "紙軸と、脱脂綿（コットン100%）の綿球"
       - "綿の表面にキトサンの抗菌加工（販売ページの表示）"
